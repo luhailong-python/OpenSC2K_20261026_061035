@@ -1,0 +1,39 @@
+newmtl grass
+Kd 1 1 1
+illum 0
+map_Kd ../../terrain/mesh/grass-native-periodic.png
+
+newmtl runway
+Kd 1 1 1
+illum 0
+map_Kd ../batch-23/xbld-dd-native.png
+
+newmtl junction
+Kd 1 1 1
+illum 0
+map_Kd ../batch-23/xbld-de-native-v2.png
+
+newmtl tarmac
+Kd 1 1 1
+illum 0
+map_Kd ../batch-23/xbld-e6-native.png
+
+newmtl pierTop
+Kd 1 1 1
+illum 0
+map_Kd ../batch-23/xbld-df-native.png
+
+newmtl pierWood
+Kd 1 1 1
+illum 0
+map_Kd pierWood-native-crop.png
+
+newmtl pierPile
+Kd 1 1 1
+illum 0
+map_Kd pierPile-native-crop.png
+
+newmtl pierBrass
+Kd 1 1 1
+illum 0
+map_Kd pierBrass-native-crop.png

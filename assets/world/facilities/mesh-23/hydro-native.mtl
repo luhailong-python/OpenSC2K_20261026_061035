@@ -1,0 +1,35 @@
+newmtl house
+Kd 1 1 1
+illum 0
+map_Kd hydro-service-component-native.png
+map_d hydro-service-component-native.png
+
+newmtl water
+Kd 1 1 1
+illum 0
+map_Kd ../../terrain/layered-water/water-native-material-512.png
+
+newmtl foam
+Kd 1 1 1
+illum 0
+map_Kd ../../terrain/flow-final/waterfall-native-periodic.png
+
+newmtl ivory
+Kd 1 1 1
+illum 0
+map_Kd ivory-native-crop.png
+
+newmtl wood
+Kd 1 1 1
+illum 0
+map_Kd wood-native-crop.png
+
+newmtl brass
+Kd 1 1 1
+illum 0
+map_Kd brass-native-crop.png
+
+newmtl jade
+Kd 1 1 1
+illum 0
+map_Kd jade-native-crop.png

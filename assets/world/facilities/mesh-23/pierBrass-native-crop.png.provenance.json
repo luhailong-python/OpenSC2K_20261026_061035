@@ -1,0 +1,16 @@
+{
+  "file": "assets/world/facilities/mesh-23/pierBrass-native-crop.png",
+  "sha256": "0e1d7adf46a6662e5e8d03954a06084260c974c3f970465f059b2ea45d6a7a46",
+  "source": {
+    "file": "assets/world/facilities/batch-23/xbld-df-native.png",
+    "sha256": "210a43bd68688cc7c0773a0df364335d8d2fb8f53fb2c4f37916bab3fbd07cdf",
+    "generationRecord": "assets/world/facilities/batch-23/xbld-df-native.png.generation.json"
+  },
+  "crop": [
+    1180,
+    379,
+    1192,
+    391
+  ],
+  "operation": "Native RGB byte-exact interior wood/pile/brass crop, opaqueAlpha255; no procedural RGB or enlargement."
+}

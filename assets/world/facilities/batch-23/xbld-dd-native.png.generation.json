@@ -1,0 +1,75 @@
+{
+  "schemaVersion": 1,
+  "assetId": "xbld-dd",
+  "file": "assets/world/facilities/batch-23/xbld-dd-native.png",
+  "sha256": "ad3d041dc826437efe6ae6372d4cf7c80811ae0b1cedfd891ef7e7a0b396e01f",
+  "width": 1254,
+  "height": 1254,
+  "format": "PNG",
+  "mode": "RGBA",
+  "generatedAt": null,
+  "generationStartedAt": "2026-10-30T06:36:32.914Z",
+  "batchStartedAt": "2026-10-30T06:26:16.093646+00:00",
+  "returnedAndAdoptedAt": "2026-10-30T06:41:07.332858+00:00",
+  "tool": "image_gen.imagegen",
+  "route": "builtin",
+  "artSource": "host_image",
+  "configSnapshot": {
+    "schema_version": 1,
+    "model": "gpt-image-2.5-sunburst",
+    "quality": "max",
+    "builtin_product": "ChatGPT Images 2.5",
+    "selection": "latest_verified",
+    "preferred_route": "builtin",
+    "verified_on": "2026-10-22",
+    "sources": {
+      "release": "https://openai.com/index/introducing-chatgpt-images-2-5/",
+      "model": "https://developers.openai.com/api/docs/models/gpt-image-2.5-sunburst",
+      "quality": "https://developers.openai.com/api/reference/resources/images/methods/generate"
+    }
+  },
+  "submittedParameters": {
+    "model": null,
+    "quality": null,
+    "transparent_background": true,
+    "referenced_image_paths": [
+      "E:\\work\\image\\OpenSC2K_20261026_061035\\reference\\art-style\\mail-ui-style.png",
+      "E:\\work\\image\\OpenSC2K_20261026_061035\\reference\\art-style\\team-ui-style.png",
+      "E:\\work\\image\\OpenSC2K_20261026_061035\\assets\\world\\facilities\\batch-19\\xbld-dc-native.png"
+    ]
+  },
+  "actualModel": null,
+  "actualQuality": null,
+  "unverifiedReason": "Host-managed tool exposes no model/quality selector or actual metadata; exact completion timestamp is not returned.",
+  "prompt": "records/world-23-xbld-dd.prompt.txt",
+  "references": [
+    "E:\\work\\image\\OpenSC2K_20261026_061035\\reference\\art-style\\mail-ui-style.png",
+    "E:\\work\\image\\OpenSC2K_20261026_061035\\reference\\art-style\\team-ui-style.png",
+    "E:\\work\\image\\OpenSC2K_20261026_061035\\assets\\world\\facilities\\batch-19\\xbld-dc-native.png"
+  ],
+  "evidence": {
+    "toolOutputFile": "C:\\Users\\luyua\\.codex\\generated_images\\01a181fa-26c4-76d2-8d71-f47ba866275c\\exec-ceef43c8-1dbd-4012-9b42-a82db61398f8.png",
+    "toolOutputBasename": "exec-ceef43c8-1dbd-4012-9b42-a82db61398f8.png",
+    "nativeFileSha256VerifiedAfterCopy": true,
+    "outputHint": "Generated image saved under the current Codex generated_images directory."
+  },
+  "alpha": {
+    "extrema": [
+      0,
+      255
+    ],
+    "transparentPixels": 1135211,
+    "partialPixels": 436950,
+    "nonzeroCanvasEdgePixels": 22
+  },
+  "sourceMapping": {
+    "sourceIdHex": "0xdd",
+    "sourceIdDecimal": 221,
+    "footprint": [
+      1,
+      1
+    ]
+  },
+  "status": "native-generated; registration-and-visual-geometry-review-pending",
+  "operation": "Byte-for-byte native output adoption; no crop, scaling, alpha cleanup or painting."
+}

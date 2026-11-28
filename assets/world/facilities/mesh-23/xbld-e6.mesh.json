@@ -1,0 +1,118 @@
+{
+  "schemaVersion": 1,
+  "assetId": "xbld-e6",
+  "parts": [
+    {
+      "positions": [
+        [
+          -0.7071067811865476,
+          0.0,
+          -0.7071067811865476
+        ],
+        [
+          0.7071067811865476,
+          0.0,
+          -0.7071067811865476
+        ],
+        [
+          0.7071067811865476,
+          0.0,
+          0.7071067811865476
+        ],
+        [
+          -0.7071067811865476,
+          0.0,
+          0.7071067811865476
+        ]
+      ],
+      "uv": [
+        [
+          0.4987981853486588,
+          0.2871979835435812
+        ],
+        [
+          0.9610171400488211,
+          0.5446390179653161
+        ],
+        [
+          0.4976139950166308,
+          0.8137679511854173
+        ],
+        [
+          0.03891214398580786,
+          0.5410863874154158
+        ]
+      ],
+      "normals": [
+        [
+          0.0,
+          -1.0,
+          0.0
+        ],
+        [
+          0.0,
+          -1.0,
+          0.0
+        ],
+        [
+          0.0,
+          -1.0,
+          0.0
+        ],
+        [
+          0.0,
+          -1.0,
+          0.0
+        ]
+      ],
+      "triangles": [
+        0,
+        1,
+        2,
+        0,
+        2,
+        3
+      ],
+      "material": "tarmac",
+      "forceOpaqueNativeInterior": true
+    }
+  ],
+  "materialPaths": {
+    "grass": "assets/world/terrain/mesh/grass-native-periodic.png",
+    "runway": "assets/world/facilities/batch-23/xbld-dd-native.png",
+    "junction": "assets/world/facilities/batch-23/xbld-de-native-v2.png",
+    "tarmac": "assets/world/facilities/batch-23/xbld-e6-native.png",
+    "pierTop": "assets/world/facilities/batch-23/xbld-df-native.png",
+    "pierWood": "assets/world/facilities/mesh-23/pierWood-native-crop.png",
+    "pierPile": "assets/world/facilities/mesh-23/pierPile-native-crop.png",
+    "pierBrass": "assets/world/facilities/mesh-23/pierBrass-native-crop.png"
+  },
+  "sourceFootprint": [
+    1,
+    1
+  ],
+  "sourceFloorCornersNative": [
+    [
+      625.5,
+      357.0
+    ],
+    [
+      1211.0,
+      683.0
+    ],
+    [
+      624.0,
+      1024.0
+    ],
+    [
+      43.0,
+      678.5
+    ]
+  ],
+  "ports": [
+    "N",
+    "E",
+    "S",
+    "W"
+  ]
+}

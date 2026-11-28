@@ -1,0 +1,16 @@
+{
+  "file": "assets/world/facilities/mesh-23/jade-native-crop.png",
+  "sha256": "980e60b23c96ee5c1ce12b6666feb4fec5bed43811cb386eba65640527207609",
+  "source": {
+    "file": "assets/world/facilities/mesh-23/hydro-service-component-native.png",
+    "sha256": "584ae93ddd1ad3e50dadd8b6cafd2087a1a29894b331e4cfc73934e5e98cd896",
+    "generationRecord": "assets/world/facilities/mesh-23/hydro-service-component-native.png.generation.json"
+  },
+  "operation": "Byte-exact RGB interior crop of native hydro component; opaque material Alpha255. No painting, enlargement or new AI original.",
+  "crop": [
+    625,
+    450,
+    645,
+    470
+  ]
+}

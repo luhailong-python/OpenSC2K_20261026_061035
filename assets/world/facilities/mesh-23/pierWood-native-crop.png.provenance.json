@@ -1,0 +1,16 @@
+{
+  "file": "assets/world/facilities/mesh-23/pierWood-native-crop.png",
+  "sha256": "85eb03f39aee4cab4b32ed130cfcc5fce2cf84b96e85c0c1203d889cf5ba0db3",
+  "source": {
+    "file": "assets/world/facilities/batch-23/xbld-df-native.png",
+    "sha256": "210a43bd68688cc7c0773a0df364335d8d2fb8f53fb2c4f37916bab3fbd07cdf",
+    "generationRecord": "assets/world/facilities/batch-23/xbld-df-native.png.generation.json"
+  },
+  "crop": [
+    700,
+    600,
+    732,
+    632
+  ],
+  "operation": "Native RGB byte-exact interior wood/pile/brass crop, opaqueAlpha255; no procedural RGB or enlargement."
+}
