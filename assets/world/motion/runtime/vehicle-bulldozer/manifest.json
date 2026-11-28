@@ -1,0 +1,161 @@
+{
+  "family": "vehicle-bulldozer",
+  "batch": "37",
+  "nativeFile": "assets/world/motion/batch-37/vehicle-bulldozer-native-v2.png",
+  "nativeSha256": "3b2124ac5146570d1c5bb006b017106dcefdf8be8a6f8ccebbccaab5dde70fb7",
+  "nativeGeneration": "assets/world/motion/batch-37/vehicle-bulldozer-native-v2.png.generation.json",
+  "nativeSize": [
+    1774,
+    887
+  ],
+  "nativeGrid": [
+    2,
+    1
+  ],
+  "frameCount": 2,
+  "canvas": [
+    96,
+    96
+  ],
+  "anchor": [
+    48,
+    88
+  ],
+  "strip": "assets/world/motion/runtime/vehicle-bulldozer/source-phases.png",
+  "stripSha256": "1f097032ee2df3c09782bfc7c7ffac2c1f49f025cf88f2f302139f32df4123f8",
+  "frames": [
+    {
+      "index": 0,
+      "nativeSourceFile": "assets/world/motion/batch-37/vehicle-bulldozer-native-v2.png",
+      "nativeSourceSha256": "3b2124ac5146570d1c5bb006b017106dcefdf8be8a6f8ccebbccaab5dde70fb7",
+      "nativeSourceGeneration": "assets/world/motion/batch-37/vehicle-bulldozer-native-v2.png.generation.json",
+      "sourceCell": 0,
+      "horizontalFlip": false,
+      "sourceCrop": [
+        0,
+        0,
+        887,
+        887
+      ],
+      "nativePixelCalibration": 1,
+      "sourceAlpha32BBox": [
+        155,
+        148,
+        757,
+        733
+      ],
+      "uniformFamilyScale": 0.12030075187969924,
+      "pixelPaste": [
+        12,
+        18
+      ],
+      "largeSpriteId": 1390,
+      "tiers": {
+        "large": {
+          "file": "assets/world/motion/runtime/vehicle-bulldozer/large/00.png",
+          "sha256": "b940e442ad351640380c15a48d4c8ae6f8f7505e148cb5d075119dc15fd5c2df",
+          "canvas": [
+            96,
+            96
+          ],
+          "spriteId": 1390,
+          "derived": true
+        },
+        "medium": {
+          "file": "assets/world/motion/runtime/vehicle-bulldozer/medium/00.png",
+          "sha256": "6a7fd7aa65ad1b7b908b114ac297f30ed87378b455c3c314059b27b31cffb362",
+          "canvas": [
+            48,
+            48
+          ],
+          "spriteId": 890,
+          "derived": true
+        },
+        "small": {
+          "file": "assets/world/motion/runtime/vehicle-bulldozer/small/00.png",
+          "sha256": "58d5ca19f5c082a91b98927a0f691ee263534d257ad2d6ee032eed03090402ce",
+          "canvas": [
+            24,
+            24
+          ],
+          "spriteId": 390,
+          "derived": true
+        }
+      }
+    },
+    {
+      "index": 1,
+      "nativeSourceFile": "assets/world/motion/batch-37/vehicle-bulldozer-native-v2.png",
+      "nativeSourceSha256": "3b2124ac5146570d1c5bb006b017106dcefdf8be8a6f8ccebbccaab5dde70fb7",
+      "nativeSourceGeneration": "assets/world/motion/batch-37/vehicle-bulldozer-native-v2.png.generation.json",
+      "sourceCell": 1,
+      "horizontalFlip": false,
+      "sourceCrop": [
+        887,
+        0,
+        1774,
+        887
+      ],
+      "nativePixelCalibration": 1,
+      "sourceAlpha32BBox": [
+        134,
+        121,
+        769,
+        786
+      ],
+      "uniformFamilyScale": 0.12030075187969924,
+      "pixelPaste": [
+        10,
+        8
+      ],
+      "largeSpriteId": 1391,
+      "tiers": {
+        "large": {
+          "file": "assets/world/motion/runtime/vehicle-bulldozer/large/01.png",
+          "sha256": "9b09cc7dec2a7b0756bf9c7587a396fd7664ba216d2065a72de54e37c8a3cd50",
+          "canvas": [
+            96,
+            96
+          ],
+          "spriteId": 1391,
+          "derived": true
+        },
+        "medium": {
+          "file": "assets/world/motion/runtime/vehicle-bulldozer/medium/01.png",
+          "sha256": "32b0455ccdf4631d471fbe946095918334f96908b89c5416e5e79a19d5ff2a82",
+          "canvas": [
+            48,
+            48
+          ],
+          "spriteId": 891,
+          "derived": true
+        },
+        "small": {
+          "file": "assets/world/motion/runtime/vehicle-bulldozer/small/01.png",
+          "sha256": "dbcc2e610f4e740e08ad68888787b859f65d42a00d79271715ebf4589297b718",
+          "canvas": [
+            24,
+            24
+          ],
+          "spriteId": 391,
+          "derived": true
+        }
+      }
+    }
+  ],
+  "animation": {
+    "isSourcePhase": false,
+    "previewFrameMs": null,
+    "sourceFixedTickMs": null,
+    "kind": "static geometric source views / modular pieces"
+  },
+  "operations": "Rounded equal-cell crop; alpha<=32 set0; common uniform downscale; integer translation; optional disclosed horizontal pixel flip. No RGB repaint, warp, new AI generation or artificial character-action animation. Final resampling alpha<=4 cleared to remove Lanczos ringing; native masters retained unchanged.",
+  "sourceCoverage": "All numbered source slots exported; renderer minimum-view tables remain authoritative. Extra scaled derivatives do not enable unsupported source views.",
+  "status": "native static source art and source-phase runtime PNGs accepted after actual light/dark100%contacts; original source state formulas and registration disclosed",
+  "qaContact": "assets/world/motion/qa/vehicle-bulldozer-light-dark.png",
+  "artProductionAccepted": true,
+  "qaRecords": [
+    "records/world-motion-native-export-qa.json",
+    "records/world-motion-browser-qa.json"
+  ]
+}

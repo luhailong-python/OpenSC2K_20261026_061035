@@ -1,0 +1,220 @@
+{
+  "family": "fx-tornado",
+  "batch": "38",
+  "nativeFile": "assets/world/motion/batch-38/fx-tornado-native.png",
+  "nativeSha256": "e0290f5aa57fbd564b4135526a387ffcd0d4b43b3d7b84426727e72e543fdd58",
+  "nativeGeneration": "assets/world/motion/batch-38/fx-tornado-native.png.generation.json",
+  "nativeSize": [
+    2172,
+    724
+  ],
+  "nativeGrid": [
+    3,
+    1
+  ],
+  "frameCount": 3,
+  "canvas": [
+    256,
+    384
+  ],
+  "anchor": [
+    128,
+    376
+  ],
+  "strip": "assets/world/motion/runtime/fx-tornado/source-phases.png",
+  "stripSha256": "01ccda2cea8eb64e82f6afc648196633fca54df03cf3a8f85166cab3a1e9a2d7",
+  "frames": [
+    {
+      "index": 0,
+      "nativeSourceFile": "assets/world/motion/batch-38/fx-tornado-native.png",
+      "nativeSourceSha256": "e0290f5aa57fbd564b4135526a387ffcd0d4b43b3d7b84426727e72e543fdd58",
+      "nativeSourceGeneration": "assets/world/motion/batch-38/fx-tornado-native.png.generation.json",
+      "sourceCell": 0,
+      "horizontalFlip": false,
+      "sourceCrop": [
+        0,
+        0,
+        724,
+        724
+      ],
+      "nativePixelCalibration": 1,
+      "sourceAlpha32BBox": [
+        29,
+        74,
+        645,
+        621
+      ],
+      "uniformFamilyScale": 0.38961038961038963,
+      "pixelPaste": [
+        8,
+        163
+      ],
+      "largeSpriteId": 1497,
+      "tiers": {
+        "large": {
+          "file": "assets/world/motion/runtime/fx-tornado/large/00.png",
+          "sha256": "323c86774c6e9ea4ea077094b6ca68cb2cba54ed30a7261df44c9f1a06d84e0e",
+          "canvas": [
+            256,
+            384
+          ],
+          "spriteId": 1497,
+          "derived": true
+        },
+        "medium": {
+          "file": "assets/world/motion/runtime/fx-tornado/medium/00.png",
+          "sha256": "8744677c809a9fa103374d5b325a7e8f1dbcac205603b73f699cbdb755f62480",
+          "canvas": [
+            128,
+            192
+          ],
+          "spriteId": 997,
+          "derived": true
+        },
+        "small": {
+          "file": "assets/world/motion/runtime/fx-tornado/small/00.png",
+          "sha256": "dc2bd48e48e1b792367c7569d2b0192f0b99c404fed7030edef75bdf7c8ef29f",
+          "canvas": [
+            64,
+            96
+          ],
+          "spriteId": 497,
+          "derived": true
+        }
+      }
+    },
+    {
+      "index": 1,
+      "nativeSourceFile": "assets/world/motion/batch-38/fx-tornado-native.png",
+      "nativeSourceSha256": "e0290f5aa57fbd564b4135526a387ffcd0d4b43b3d7b84426727e72e543fdd58",
+      "nativeSourceGeneration": "assets/world/motion/batch-38/fx-tornado-native.png.generation.json",
+      "sourceCell": 1,
+      "horizontalFlip": false,
+      "sourceCrop": [
+        724,
+        0,
+        1448,
+        724
+      ],
+      "nativePixelCalibration": 1,
+      "sourceAlpha32BBox": [
+        61,
+        72,
+        650,
+        622
+      ],
+      "uniformFamilyScale": 0.38961038961038963,
+      "pixelPaste": [
+        14,
+        162
+      ],
+      "largeSpriteId": 1498,
+      "tiers": {
+        "large": {
+          "file": "assets/world/motion/runtime/fx-tornado/large/01.png",
+          "sha256": "389ea38c8806ebe8d2596f9470bd8586aefe5520c4fff0502c8187e6fd9d7292",
+          "canvas": [
+            256,
+            384
+          ],
+          "spriteId": 1498,
+          "derived": true
+        },
+        "medium": {
+          "file": "assets/world/motion/runtime/fx-tornado/medium/01.png",
+          "sha256": "725aa834e0c299110fd123cbe2de39e9ae5146cd73c86015f57e49c94b8d19bc",
+          "canvas": [
+            128,
+            192
+          ],
+          "spriteId": 998,
+          "derived": true
+        },
+        "small": {
+          "file": "assets/world/motion/runtime/fx-tornado/small/01.png",
+          "sha256": "d6d7a82e3176c72bbbc6d39195841f346c9299ac3436375bbdfd38a79a1d582b",
+          "canvas": [
+            64,
+            96
+          ],
+          "spriteId": 498,
+          "derived": true
+        }
+      }
+    },
+    {
+      "index": 2,
+      "nativeSourceFile": "assets/world/motion/batch-38/fx-tornado-native.png",
+      "nativeSourceSha256": "e0290f5aa57fbd564b4135526a387ffcd0d4b43b3d7b84426727e72e543fdd58",
+      "nativeSourceGeneration": "assets/world/motion/batch-38/fx-tornado-native.png.generation.json",
+      "sourceCell": 2,
+      "horizontalFlip": false,
+      "sourceCrop": [
+        1448,
+        0,
+        2172,
+        724
+      ],
+      "nativePixelCalibration": 1,
+      "sourceAlpha32BBox": [
+        80,
+        76,
+        684,
+        622
+      ],
+      "uniformFamilyScale": 0.38961038961038963,
+      "pixelPaste": [
+        10,
+        163
+      ],
+      "largeSpriteId": 1499,
+      "tiers": {
+        "large": {
+          "file": "assets/world/motion/runtime/fx-tornado/large/02.png",
+          "sha256": "72b2491b2e841c9a2e57ddb97b9c9893d5ec31b0b2035890549626b855ab4957",
+          "canvas": [
+            256,
+            384
+          ],
+          "spriteId": 1499,
+          "derived": true
+        },
+        "medium": {
+          "file": "assets/world/motion/runtime/fx-tornado/medium/02.png",
+          "sha256": "f4dae2814b77e0487a15f3b8db066c0b9560c89fc32f36e7e250ca97fa23a2a5",
+          "canvas": [
+            128,
+            192
+          ],
+          "spriteId": 999,
+          "derived": true
+        },
+        "small": {
+          "file": "assets/world/motion/runtime/fx-tornado/small/02.png",
+          "sha256": "d66705f8b7263680afbc63ef7d9aef09a4f4af4fc1f10a36aa07099c3a2b809a",
+          "canvas": [
+            64,
+            96
+          ],
+          "spriteId": 499,
+          "derived": true
+        }
+      }
+    }
+  ],
+  "animation": {
+    "isSourcePhase": true,
+    "previewFrameMs": 150,
+    "sourceFixedTickMs": null,
+    "kind": "source phase FX"
+  },
+  "operations": "Rounded equal-cell crop; alpha<=32 set0; common uniform downscale; integer translation; optional disclosed horizontal pixel flip. No RGB repaint, warp, new AI generation or artificial character-action animation. Final resampling alpha<=4 cleared to remove Lanczos ringing; native masters retained unchanged.",
+  "sourceCoverage": "All numbered source slots exported; renderer minimum-view tables remain authoritative. Extra scaled derivatives do not enable unsupported source views.",
+  "status": "native static source art and source-phase runtime PNGs accepted after actual light/dark100%contacts; original source state formulas and registration disclosed",
+  "qaContact": "assets/world/motion/qa/fx-tornado-light-dark.png",
+  "artProductionAccepted": true,
+  "qaRecords": [
+    "records/world-motion-native-export-qa.json",
+    "records/world-motion-browser-qa.json"
+  ]
+}

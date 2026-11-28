@@ -1,0 +1,52 @@
+{
+  "schemaVersion": 1,
+  "assetId": "xbld-11",
+  "file": "assets/world/infrastructure-final/large/xbld-11.png",
+  "sha256": "54f97d22cfa3be988d4dca5fdf77b990a7638207ef6d6756aca6962a07ff89ec",
+  "route": "actual-webgl-fixed-camera-mesh-render",
+  "newNativeAIOriginal": false,
+  "sourceMesh": {
+    "file": "assets/world/power/mesh-25/xbld-11.mesh.json",
+    "sha256": "a59c098bff8c21f438c54ff3cdcc833739e9ee8d89bbd510bcecfdf28dbf3f22",
+    "objFile": "assets/world/power/mesh-25/xbld-11.obj",
+    "objSha256": "40748133463afca06fb55defcc1d060c7994e3fe83c002672431c4225c848ea9",
+    "textures": [
+      {
+        "file": "assets/world/power/mesh-25/cable-native-material.png",
+        "sha256": "6b8d0fbf8d3835cd8cf1d965d28e5c70d13bcc9ff196f06847366bc072e79383",
+        "provenance": "assets/world/power/mesh-25/cable-native-material.png.provenance.json"
+      },
+      {
+        "file": "assets/world/power/mesh-25/pole-native-cutout.png",
+        "sha256": "cd0537ef1725b8e716f2e33dc967c49e2fee31c901cd9cd061671aadb1237a89",
+        "provenance": "assets/world/power/mesh-25/pole-native-cutout.png.provenance.json"
+      },
+      {
+        "file": "assets/world/terrain/mesh/grass-native-periodic.png",
+        "sha256": "b80d42e81b75d865d2669b825d7eef973387dd616c10357f3e178620e3a61409",
+        "provenance": "assets/world/terrain/mesh/grass-native-periodic.png.provenance.json"
+      }
+    ]
+  },
+  "sourceReview": "assets/world/power/mesh-25/manifest.json",
+  "anchor": {
+    "topLeftXY": [
+      384,
+      576
+    ],
+    "unityBottomLeftUV": [
+      0.5,
+      0.25
+    ],
+    "meshOrigin": "source cell lower center at y0",
+    "pixelsPerUnit": 256,
+    "renderedCellPx": [
+      512,
+      256
+    ],
+    "sourceLevelRisePx": 192
+  },
+  "actualModel": null,
+  "actualQuality": null,
+  "operation": "Actual material sampling on saved true3D mesh; optional map-boundary skirts in isolated terrain PNGs. PNG is a fixed-camera render; runtime should use source mesh for neighbor-dependent terrain boundaries."
+}

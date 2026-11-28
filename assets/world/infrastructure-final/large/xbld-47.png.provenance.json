@@ -1,0 +1,52 @@
+{
+  "schemaVersion": 1,
+  "assetId": "xbld-47",
+  "file": "assets/world/infrastructure-final/large/xbld-47.png",
+  "sha256": "30b1301155702eb6055549c6be496b69acffa0fc417c4bb1951323b380a98f2b",
+  "route": "actual-webgl-fixed-camera-mesh-render",
+  "newNativeAIOriginal": false,
+  "sourceMesh": {
+    "file": "assets/world/networks/mesh-30/xbld-47.mesh.json",
+    "sha256": "c596a97330326348e36acc5271e8906262838d28e989ba957b5ef63444fd4fad",
+    "objFile": "assets/world/networks/mesh-30/xbld-47.obj",
+    "objSha256": "12c4b4c428a08cafdf3431e38dc381a54a72df674fe0ce73055fcb72a5139abd",
+    "textures": [
+      {
+        "file": "assets/world/power/mesh-25/cable-native-material.png",
+        "sha256": "6b8d0fbf8d3835cd8cf1d965d28e5c70d13bcc9ff196f06847366bc072e79383",
+        "provenance": "assets/world/power/mesh-25/cable-native-material.png.provenance.json"
+      },
+      {
+        "file": "assets/world/power/mesh-25/pole-native-cutout.png",
+        "sha256": "cd0537ef1725b8e716f2e33dc967c49e2fee31c901cd9cd061671aadb1237a89",
+        "provenance": "assets/world/power/mesh-25/pole-native-cutout.png.provenance.json"
+      },
+      {
+        "file": "assets/world/rail/interface-refinement-26/xbld-2c.png",
+        "sha256": "9be2f844ce4586b321e4420ba4db1b7867d5dbe8b990aa13bddcaf7c6d8a530b",
+        "provenance": "assets/world/rail/interface-refinement-26/xbld-2c.png.provenance.json"
+      }
+    ]
+  },
+  "sourceReview": "assets/world/networks/mesh-30/manifest.json",
+  "anchor": {
+    "topLeftXY": [
+      384,
+      576
+    ],
+    "unityBottomLeftUV": [
+      0.5,
+      0.25
+    ],
+    "meshOrigin": "source cell lower center at y0",
+    "pixelsPerUnit": 256,
+    "renderedCellPx": [
+      512,
+      256
+    ],
+    "sourceLevelRisePx": 192
+  },
+  "actualModel": null,
+  "actualQuality": null,
+  "operation": "Actual material sampling on saved true3D mesh; optional map-boundary skirts in isolated terrain PNGs. PNG is a fixed-camera render; runtime should use source mesh for neighbor-dependent terrain boundaries."
+}

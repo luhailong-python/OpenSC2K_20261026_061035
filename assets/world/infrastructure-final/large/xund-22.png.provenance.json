@@ -1,0 +1,28 @@
+{
+  "schemaVersion": 1,
+  "assetId": "xund-22",
+  "file": "assets/world/infrastructure-final/large/xund-22.png",
+  "sha256": "1cf2be4e9a0d3b61f3c2c466b45f0f2662455be39433981a9b738d4eac25f3ce",
+  "route": "byte-exact-native-pixel-derivative-copy",
+  "newNativeAIOriginal": false,
+  "sourceMesh": null,
+  "sourceReview": "records/world-32-specials-review.json",
+  "anchor": {
+    "topLeftXY": [
+      256.0,
+      128.0
+    ],
+    "unityBottomLeftUV": [
+      0.5,
+      0.5
+    ],
+    "pixelsPerUnit": 256,
+    "renderedCellPx": [
+      512,
+      256
+    ]
+  },
+  "actualModel": null,
+  "actualQuality": null,
+  "operation": "Exact selected native-pixel derivative copied to final delivery; no new raster art."
+}

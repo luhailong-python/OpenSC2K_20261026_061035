@@ -1,0 +1,57 @@
+{
+  "schemaVersion": 1,
+  "assetId": "xbld-4f",
+  "file": "assets/world/infrastructure-final/large/xbld-4f.png",
+  "sha256": "d05df09b6232b67bc6e75d773448a411fe294694acf0addde3d696f48a994ca3",
+  "route": "actual-webgl-fixed-camera-mesh-render",
+  "newNativeAIOriginal": false,
+  "sourceMesh": {
+    "file": "assets/world/networks/mesh-30/xbld-4f.mesh.json",
+    "sha256": "3da1d91b183f62c19a96d9065f44a57e30c0c9568f10750f9e29cddd28568449",
+    "objFile": "assets/world/networks/mesh-30/xbld-4f.obj",
+    "objSha256": "e3b0ddd5a61b1ad800b7fbd1b1aeedde7a9ccccf3494dcfc1ad48b90fe124db6",
+    "textures": [
+      {
+        "file": "assets/world/networks/batch-30/xbld-49-native.png",
+        "sha256": "81bbe1f11f1cd174059918cb702d50843c9bbde7257b1354df1db436a0927396",
+        "provenance": "assets/world/networks/batch-30/xbld-49-native.png.generation.json"
+      },
+      {
+        "file": "assets/world/power/mesh-25/cable-native-material.png",
+        "sha256": "6b8d0fbf8d3835cd8cf1d965d28e5c70d13bcc9ff196f06847366bc072e79383",
+        "provenance": "assets/world/power/mesh-25/cable-native-material.png.provenance.json"
+      },
+      {
+        "file": "assets/world/power/mesh-25/pole-native-cutout.png",
+        "sha256": "cd0537ef1725b8e716f2e33dc967c49e2fee31c901cd9cd061671aadb1237a89",
+        "provenance": "assets/world/power/mesh-25/pole-native-cutout.png.provenance.json"
+      },
+      {
+        "file": "assets/world/terrain/mesh/grass-native-periodic.png",
+        "sha256": "b80d42e81b75d865d2669b825d7eef973387dd616c10357f3e178620e3a61409",
+        "provenance": "assets/world/terrain/mesh/grass-native-periodic.png.provenance.json"
+      }
+    ]
+  },
+  "sourceReview": "assets/world/networks/mesh-30/manifest.json",
+  "anchor": {
+    "topLeftXY": [
+      384,
+      576
+    ],
+    "unityBottomLeftUV": [
+      0.5,
+      0.25
+    ],
+    "meshOrigin": "source cell lower center at y0",
+    "pixelsPerUnit": 256,
+    "renderedCellPx": [
+      512,
+      256
+    ],
+    "sourceLevelRisePx": 192
+  },
+  "actualModel": null,
+  "actualQuality": null,
+  "operation": "Actual material sampling on saved true3D mesh; optional map-boundary skirts in isolated terrain PNGs. PNG is a fixed-camera render; runtime should use source mesh for neighbor-dependent terrain boundaries."
+}

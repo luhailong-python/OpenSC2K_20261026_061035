@@ -1,0 +1,42 @@
+{
+  "schemaVersion": 1,
+  "assetId": "xbld-1f",
+  "file": "assets/world/infrastructure-final/large/xbld-1f.png",
+  "sha256": "7d39e38f51b253ab2fd32d59a8045726b217f62a42bab84240cc9e5b14ef91e6",
+  "route": "actual-webgl-fixed-camera-mesh-render",
+  "newNativeAIOriginal": false,
+  "sourceMesh": {
+    "file": "assets/world/networks/mesh-29/xbld-1f.mesh.json",
+    "sha256": "5e25098b32a4adab9b19499b04f7576834d6a53d65c8535a1da3bb6e4712e718",
+    "objFile": "assets/world/networks/mesh-29/xbld-1f.obj",
+    "objSha256": "5d23475097de0957ba0c675d906672854d2b5272623d68600bbfb2b381b1631a",
+    "textures": [
+      {
+        "file": "assets/world/roads/conformed-10/xbld-1e.png",
+        "sha256": "0e6cdb3b95bf8e8315deb108ad07829f34dfad986753d44d42de7829e2d233e9",
+        "provenance": "assets/world/roads/conformed-10/xbld-1e.png.provenance.json"
+      }
+    ]
+  },
+  "sourceReview": "assets/world/networks/mesh-29/manifest.json",
+  "anchor": {
+    "topLeftXY": [
+      384,
+      576
+    ],
+    "unityBottomLeftUV": [
+      0.5,
+      0.25
+    ],
+    "meshOrigin": "source cell lower center at y0",
+    "pixelsPerUnit": 256,
+    "renderedCellPx": [
+      512,
+      256
+    ],
+    "sourceLevelRisePx": 192
+  },
+  "actualModel": null,
+  "actualQuality": null,
+  "operation": "Actual material sampling on saved true3D mesh; optional map-boundary skirts in isolated terrain PNGs. PNG is a fixed-camera render; runtime should use source mesh for neighbor-dependent terrain boundaries."
+}

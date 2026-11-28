@@ -1,0 +1,28 @@
+{
+  "schemaVersion": 1,
+  "assetId": "xter-38",
+  "file": "assets/world/infrastructure-final/large/xter-38.png",
+  "sha256": "5513341054affca154a3392189a04e3c6e0f8cfb495216550c65e4c3b4e35083",
+  "route": "byte-exact-native-pixel-derivative-copy",
+  "newNativeAIOriginal": false,
+  "sourceMesh": null,
+  "sourceReview": "records/world-water-stitched-review.json",
+  "anchor": {
+    "topLeftXY": [
+      256.0,
+      128.0
+    ],
+    "unityBottomLeftUV": [
+      0.5,
+      0.5
+    ],
+    "pixelsPerUnit": 256,
+    "renderedCellPx": [
+      512,
+      256
+    ]
+  },
+  "actualModel": null,
+  "actualQuality": null,
+  "operation": "Exact selected native-pixel derivative copied to final delivery; no new raster art."
+}

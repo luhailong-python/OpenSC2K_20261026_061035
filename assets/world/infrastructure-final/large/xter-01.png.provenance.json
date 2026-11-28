@@ -1,0 +1,47 @@
+{
+  "schemaVersion": 1,
+  "assetId": "xter-01",
+  "file": "assets/world/infrastructure-final/large/xter-01.png",
+  "sha256": "f1b9ffeb76d52eee5edb2097c26b42117d541a368c690f5249acd810a7cc696d",
+  "route": "actual-webgl-fixed-camera-mesh-render",
+  "newNativeAIOriginal": false,
+  "sourceMesh": {
+    "file": "assets/world/terrain/mesh/xter-01.mesh.json",
+    "sha256": "1e0bf43704d2a4a748a034e0f9380f75373fecdc8052866bdeeab6ea4f53e100",
+    "objFile": "assets/world/terrain/mesh/xter-01.obj",
+    "objSha256": "d4f96c96fcc8054c477706b7d0cd77181601469feebe98719c91a48d3a51d48b",
+    "textures": [
+      {
+        "file": "assets/world/terrain/mesh/earth-native-crop.png",
+        "sha256": "80e82859da777d993d9ec9a4bde0fee6289564701c8c66539b417789bf46b0bb",
+        "provenance": "assets/world/terrain/mesh/earth-native-crop.png.provenance.json"
+      },
+      {
+        "file": "assets/world/terrain/mesh/grass-native-periodic.png",
+        "sha256": "b80d42e81b75d865d2669b825d7eef973387dd616c10357f3e178620e3a61409",
+        "provenance": "assets/world/terrain/mesh/grass-native-periodic.png.provenance.json"
+      }
+    ]
+  },
+  "sourceReview": "assets/world/terrain/mesh/manifest.json",
+  "anchor": {
+    "topLeftXY": [
+      384,
+      576
+    ],
+    "unityBottomLeftUV": [
+      0.5,
+      0.25
+    ],
+    "meshOrigin": "source cell lower center at y0",
+    "pixelsPerUnit": 256,
+    "renderedCellPx": [
+      512,
+      256
+    ],
+    "sourceLevelRisePx": 192
+  },
+  "actualModel": null,
+  "actualQuality": null,
+  "operation": "Actual material sampling on saved true3D mesh; optional map-boundary skirts in isolated terrain PNGs. PNG is a fixed-camera render; runtime should use source mesh for neighbor-dependent terrain boundaries."
+}

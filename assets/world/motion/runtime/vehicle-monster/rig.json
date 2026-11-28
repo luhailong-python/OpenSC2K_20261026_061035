@@ -1,0 +1,1302 @@
+{
+  "sourcePixelScale": 3,
+  "sourceBodyPosition": [
+    300,
+    450
+  ],
+  "sourceFormula": "Original offsets preserved verbatim in source-contract.json, source reproduction sample retained below. Native replacement padding differs, so runtime uses measured joint registration rather than claiming old top-left placement fits new images.",
+  "sourceReproductionSample": [
+    {
+      "spriteId": 1482,
+      "position": [
+        123,
+        372
+      ],
+      "flip": false
+    },
+    {
+      "spriteId": 1480,
+      "position": [
+        195,
+        243
+      ],
+      "flip": false
+    },
+    {
+      "spriteId": 1478,
+      "position": [
+        240,
+        225
+      ],
+      "flip": false
+    },
+    {
+      "spriteId": 1482,
+      "position": [
+        663,
+        372
+      ],
+      "flip": true
+    },
+    {
+      "spriteId": 1480,
+      "position": [
+        591,
+        243
+      ],
+      "flip": true
+    },
+    {
+      "spriteId": 1478,
+      "position": [
+        546,
+        225
+      ],
+      "flip": true
+    },
+    {
+      "spriteId": 1385,
+      "position": [
+        438,
+        396
+      ],
+      "flip": false
+    },
+    {
+      "spriteId": 1490,
+      "position": [
+        300,
+        120
+      ],
+      "flip": false
+    },
+    {
+      "spriteId": 1490,
+      "position": [
+        480,
+        120
+      ],
+      "flip": true
+    },
+    {
+      "spriteId": 1484,
+      "position": [
+        240,
+        300
+      ],
+      "flip": false
+    },
+    {
+      "spriteId": 1486,
+      "position": [
+        195,
+        318
+      ],
+      "flip": false
+    },
+    {
+      "spriteId": 1488,
+      "position": [
+        135,
+        465
+      ],
+      "flip": false
+    },
+    {
+      "spriteId": 1484,
+      "position": [
+        540,
+        300
+      ],
+      "flip": true
+    },
+    {
+      "spriteId": 1486,
+      "position": [
+        585,
+        318
+      ],
+      "flip": true
+    },
+    {
+      "spriteId": 1488,
+      "position": [
+        645,
+        465
+      ],
+      "flip": true
+    }
+  ],
+  "nativeJointRegistration": {
+    "1478": [
+      [
+        58,
+        65
+      ],
+      [
+        129,
+        167
+      ]
+    ],
+    "1479": [
+      [
+        43,
+        107
+      ],
+      [
+        159,
+        143
+      ]
+    ],
+    "1480": [
+      [
+        59,
+        61
+      ],
+      [
+        129,
+        167
+      ]
+    ],
+    "1481": [
+      [
+        50,
+        105
+      ],
+      [
+        160,
+        154
+      ]
+    ],
+    "1482": [
+      [
+        57,
+        72
+      ],
+      null
+    ],
+    "1483": [
+      [
+        44,
+        109
+      ],
+      null
+    ],
+    "1484": [
+      [
+        53,
+        57
+      ],
+      [
+        125,
+        167
+      ]
+    ],
+    "1485": [
+      [
+        42,
+        105
+      ],
+      [
+        143,
+        163
+      ]
+    ],
+    "1486": [
+      [
+        66,
+        66
+      ],
+      [
+        116,
+        168
+      ]
+    ],
+    "1487": [
+      [
+        57,
+        72
+      ],
+      [
+        133,
+        164
+      ]
+    ],
+    "1488": [
+      [
+        92,
+        83
+      ],
+      null
+    ],
+    "1489": [
+      [
+        76,
+        93
+      ],
+      null
+    ]
+  },
+  "parts": "manifest.json",
+  "poses": [
+    {
+      "dx": 128,
+      "dy": 0,
+      "headFrame": 0,
+      "file": "assets/world/motion/runtime/vehicle-monster/rig-0-0.png",
+      "layers": [
+        {
+          "spriteId": 1478,
+          "position": [
+            310,
+            285
+          ],
+          "flip": true
+        },
+        {
+          "spriteId": 1480,
+          "position": [
+            240,
+            391
+          ],
+          "flip": true
+        },
+        {
+          "spriteId": 1482,
+          "position": [
+            168,
+            486
+          ],
+          "flip": true
+        },
+        {
+          "spriteId": 1478,
+          "position": [
+            522,
+            285
+          ],
+          "flip": false
+        },
+        {
+          "spriteId": 1480,
+          "position": [
+            592,
+            391
+          ],
+          "flip": false
+        },
+        {
+          "spriteId": 1482,
+          "position": [
+            664,
+            486
+          ],
+          "flip": false
+        },
+        {
+          "spriteId": 1385,
+          "position": [
+            416,
+            280
+          ],
+          "flip": false
+        },
+        {
+          "spriteId": 1490,
+          "position": [
+            352,
+            155
+          ],
+          "flip": false
+        },
+        {
+          "spriteId": 1490,
+          "position": [
+            480,
+            155
+          ],
+          "flip": true
+        },
+        {
+          "spriteId": 1484,
+          "position": [
+            335,
+            367
+          ],
+          "flip": true
+        },
+        {
+          "spriteId": 1486,
+          "position": [
+            276,
+            468
+          ],
+          "flip": true
+        },
+        {
+          "spriteId": 1488,
+          "position": [
+            252,
+            553
+          ],
+          "flip": true
+        },
+        {
+          "spriteId": 1484,
+          "position": [
+            497,
+            367
+          ],
+          "flip": false
+        },
+        {
+          "spriteId": 1486,
+          "position": [
+            556,
+            468
+          ],
+          "flip": false
+        },
+        {
+          "spriteId": 1488,
+          "position": [
+            580,
+            553
+          ],
+          "flip": false
+        }
+      ],
+      "canvas": [
+        1024,
+        1024
+      ]
+    },
+    {
+      "dx": 128,
+      "dy": 0,
+      "headFrame": 1,
+      "file": "assets/world/motion/runtime/vehicle-monster/rig-0-1.png",
+      "layers": [
+        {
+          "spriteId": 1478,
+          "position": [
+            310,
+            285
+          ],
+          "flip": true
+        },
+        {
+          "spriteId": 1480,
+          "position": [
+            240,
+            391
+          ],
+          "flip": true
+        },
+        {
+          "spriteId": 1482,
+          "position": [
+            168,
+            486
+          ],
+          "flip": true
+        },
+        {
+          "spriteId": 1478,
+          "position": [
+            522,
+            285
+          ],
+          "flip": false
+        },
+        {
+          "spriteId": 1480,
+          "position": [
+            592,
+            391
+          ],
+          "flip": false
+        },
+        {
+          "spriteId": 1482,
+          "position": [
+            664,
+            486
+          ],
+          "flip": false
+        },
+        {
+          "spriteId": 1385,
+          "position": [
+            416,
+            280
+          ],
+          "flip": false
+        },
+        {
+          "spriteId": 1491,
+          "position": [
+            352,
+            155
+          ],
+          "flip": false
+        },
+        {
+          "spriteId": 1491,
+          "position": [
+            480,
+            155
+          ],
+          "flip": true
+        },
+        {
+          "spriteId": 1484,
+          "position": [
+            335,
+            367
+          ],
+          "flip": true
+        },
+        {
+          "spriteId": 1486,
+          "position": [
+            276,
+            468
+          ],
+          "flip": true
+        },
+        {
+          "spriteId": 1488,
+          "position": [
+            252,
+            553
+          ],
+          "flip": true
+        },
+        {
+          "spriteId": 1484,
+          "position": [
+            497,
+            367
+          ],
+          "flip": false
+        },
+        {
+          "spriteId": 1486,
+          "position": [
+            556,
+            468
+          ],
+          "flip": false
+        },
+        {
+          "spriteId": 1488,
+          "position": [
+            580,
+            553
+          ],
+          "flip": false
+        }
+      ],
+      "canvas": [
+        1024,
+        1024
+      ]
+    },
+    {
+      "dx": 191,
+      "dy": 63,
+      "headFrame": 0,
+      "file": "assets/world/motion/runtime/vehicle-monster/rig-1-0.png",
+      "layers": [
+        {
+          "spriteId": 1479,
+          "position": [
+            295,
+            243
+          ],
+          "flip": true
+        },
+        {
+          "spriteId": 1481,
+          "position": [
+            186,
+            281
+          ],
+          "flip": true
+        },
+        {
+          "spriteId": 1483,
+          "position": [
+            70,
+            326
+          ],
+          "flip": true
+        },
+        {
+          "spriteId": 1479,
+          "position": [
+            537,
+            243
+          ],
+          "flip": false
+        },
+        {
+          "spriteId": 1481,
+          "position": [
+            646,
+            281
+          ],
+          "flip": false
+        },
+        {
+          "spriteId": 1483,
+          "position": [
+            762,
+            326
+          ],
+          "flip": false
+        },
+        {
+          "spriteId": 1385,
+          "position": [
+            416,
+            280
+          ],
+          "flip": false
+        },
+        {
+          "spriteId": 1490,
+          "position": [
+            352,
+            155
+          ],
+          "flip": false
+        },
+        {
+          "spriteId": 1490,
+          "position": [
+            480,
+            155
+          ],
+          "flip": true
+        },
+        {
+          "spriteId": 1485,
+          "position": [
+            324,
+            319
+          ],
+          "flip": true
+        },
+        {
+          "spriteId": 1487,
+          "position": [
+            238,
+            410
+          ],
+          "flip": true
+        },
+        {
+          "spriteId": 1489,
+          "position": [
+            181,
+            481
+          ],
+          "flip": true
+        },
+        {
+          "spriteId": 1485,
+          "position": [
+            508,
+            319
+          ],
+          "flip": false
+        },
+        {
+          "spriteId": 1487,
+          "position": [
+            594,
+            410
+          ],
+          "flip": false
+        },
+        {
+          "spriteId": 1489,
+          "position": [
+            651,
+            481
+          ],
+          "flip": false
+        }
+      ],
+      "canvas": [
+        1024,
+        1024
+      ]
+    },
+    {
+      "dx": 191,
+      "dy": 63,
+      "headFrame": 1,
+      "file": "assets/world/motion/runtime/vehicle-monster/rig-1-1.png",
+      "layers": [
+        {
+          "spriteId": 1479,
+          "position": [
+            295,
+            243
+          ],
+          "flip": true
+        },
+        {
+          "spriteId": 1481,
+          "position": [
+            186,
+            281
+          ],
+          "flip": true
+        },
+        {
+          "spriteId": 1483,
+          "position": [
+            70,
+            326
+          ],
+          "flip": true
+        },
+        {
+          "spriteId": 1479,
+          "position": [
+            537,
+            243
+          ],
+          "flip": false
+        },
+        {
+          "spriteId": 1481,
+          "position": [
+            646,
+            281
+          ],
+          "flip": false
+        },
+        {
+          "spriteId": 1483,
+          "position": [
+            762,
+            326
+          ],
+          "flip": false
+        },
+        {
+          "spriteId": 1385,
+          "position": [
+            416,
+            280
+          ],
+          "flip": false
+        },
+        {
+          "spriteId": 1491,
+          "position": [
+            352,
+            155
+          ],
+          "flip": false
+        },
+        {
+          "spriteId": 1491,
+          "position": [
+            480,
+            155
+          ],
+          "flip": true
+        },
+        {
+          "spriteId": 1485,
+          "position": [
+            324,
+            319
+          ],
+          "flip": true
+        },
+        {
+          "spriteId": 1487,
+          "position": [
+            238,
+            410
+          ],
+          "flip": true
+        },
+        {
+          "spriteId": 1489,
+          "position": [
+            181,
+            481
+          ],
+          "flip": true
+        },
+        {
+          "spriteId": 1485,
+          "position": [
+            508,
+            319
+          ],
+          "flip": false
+        },
+        {
+          "spriteId": 1487,
+          "position": [
+            594,
+            410
+          ],
+          "flip": false
+        },
+        {
+          "spriteId": 1489,
+          "position": [
+            651,
+            481
+          ],
+          "flip": false
+        }
+      ],
+      "canvas": [
+        1024,
+        1024
+      ]
+    },
+    {
+      "dx": 149,
+      "dy": 42,
+      "headFrame": 0,
+      "file": "assets/world/motion/runtime/vehicle-monster/rig-2-0.png",
+      "layers": [
+        {
+          "spriteId": 1479,
+          "position": [
+            295,
+            243
+          ],
+          "flip": true
+        },
+        {
+          "spriteId": 1480,
+          "position": [
+            195,
+            325
+          ],
+          "flip": true
+        },
+        {
+          "spriteId": 1483,
+          "position": [
+            110,
+            383
+          ],
+          "flip": true
+        },
+        {
+          "spriteId": 1478,
+          "position": [
+            522,
+            285
+          ],
+          "flip": false
+        },
+        {
+          "spriteId": 1481,
+          "position": [
+            601,
+            347
+          ],
+          "flip": false
+        },
+        {
+          "spriteId": 1482,
+          "position": [
+            704,
+            429
+          ],
+          "flip": false
+        },
+        {
+          "spriteId": 1385,
+          "position": [
+            416,
+            280
+          ],
+          "flip": false
+        },
+        {
+          "spriteId": 1490,
+          "position": [
+            352,
+            155
+          ],
+          "flip": false
+        },
+        {
+          "spriteId": 1490,
+          "position": [
+            480,
+            155
+          ],
+          "flip": true
+        },
+        {
+          "spriteId": 1484,
+          "position": [
+            335,
+            367
+          ],
+          "flip": true
+        },
+        {
+          "spriteId": 1487,
+          "position": [
+            267,
+            462
+          ],
+          "flip": true
+        },
+        {
+          "spriteId": 1488,
+          "position": [
+            226,
+            543
+          ],
+          "flip": true
+        },
+        {
+          "spriteId": 1485,
+          "position": [
+            508,
+            319
+          ],
+          "flip": false
+        },
+        {
+          "spriteId": 1486,
+          "position": [
+            585,
+            416
+          ],
+          "flip": false
+        },
+        {
+          "spriteId": 1489,
+          "position": [
+            625,
+            491
+          ],
+          "flip": false
+        }
+      ],
+      "canvas": [
+        1024,
+        1024
+      ]
+    },
+    {
+      "dx": 149,
+      "dy": 42,
+      "headFrame": 1,
+      "file": "assets/world/motion/runtime/vehicle-monster/rig-2-1.png",
+      "layers": [
+        {
+          "spriteId": 1479,
+          "position": [
+            295,
+            243
+          ],
+          "flip": true
+        },
+        {
+          "spriteId": 1480,
+          "position": [
+            195,
+            325
+          ],
+          "flip": true
+        },
+        {
+          "spriteId": 1483,
+          "position": [
+            110,
+            383
+          ],
+          "flip": true
+        },
+        {
+          "spriteId": 1478,
+          "position": [
+            522,
+            285
+          ],
+          "flip": false
+        },
+        {
+          "spriteId": 1481,
+          "position": [
+            601,
+            347
+          ],
+          "flip": false
+        },
+        {
+          "spriteId": 1482,
+          "position": [
+            704,
+            429
+          ],
+          "flip": false
+        },
+        {
+          "spriteId": 1385,
+          "position": [
+            416,
+            280
+          ],
+          "flip": false
+        },
+        {
+          "spriteId": 1491,
+          "position": [
+            352,
+            155
+          ],
+          "flip": false
+        },
+        {
+          "spriteId": 1491,
+          "position": [
+            480,
+            155
+          ],
+          "flip": true
+        },
+        {
+          "spriteId": 1484,
+          "position": [
+            335,
+            367
+          ],
+          "flip": true
+        },
+        {
+          "spriteId": 1487,
+          "position": [
+            267,
+            462
+          ],
+          "flip": true
+        },
+        {
+          "spriteId": 1488,
+          "position": [
+            226,
+            543
+          ],
+          "flip": true
+        },
+        {
+          "spriteId": 1485,
+          "position": [
+            508,
+            319
+          ],
+          "flip": false
+        },
+        {
+          "spriteId": 1486,
+          "position": [
+            585,
+            416
+          ],
+          "flip": false
+        },
+        {
+          "spriteId": 1489,
+          "position": [
+            625,
+            491
+          ],
+          "flip": false
+        }
+      ],
+      "canvas": [
+        1024,
+        1024
+      ]
+    },
+    {
+      "dx": 170,
+      "dy": 21,
+      "headFrame": 0,
+      "file": "assets/world/motion/runtime/vehicle-monster/rig-3-0.png",
+      "layers": [
+        {
+          "spriteId": 1478,
+          "position": [
+            310,
+            285
+          ],
+          "flip": true
+        },
+        {
+          "spriteId": 1481,
+          "position": [
+            231,
+            347
+          ],
+          "flip": true
+        },
+        {
+          "spriteId": 1482,
+          "position": [
+            128,
+            429
+          ],
+          "flip": true
+        },
+        {
+          "spriteId": 1479,
+          "position": [
+            537,
+            243
+          ],
+          "flip": false
+        },
+        {
+          "spriteId": 1480,
+          "position": [
+            637,
+            325
+          ],
+          "flip": false
+        },
+        {
+          "spriteId": 1483,
+          "position": [
+            722,
+            383
+          ],
+          "flip": false
+        },
+        {
+          "spriteId": 1385,
+          "position": [
+            416,
+            280
+          ],
+          "flip": false
+        },
+        {
+          "spriteId": 1490,
+          "position": [
+            352,
+            155
+          ],
+          "flip": false
+        },
+        {
+          "spriteId": 1490,
+          "position": [
+            480,
+            155
+          ],
+          "flip": true
+        },
+        {
+          "spriteId": 1485,
+          "position": [
+            324,
+            319
+          ],
+          "flip": true
+        },
+        {
+          "spriteId": 1486,
+          "position": [
+            247,
+            416
+          ],
+          "flip": true
+        },
+        {
+          "spriteId": 1489,
+          "position": [
+            207,
+            491
+          ],
+          "flip": true
+        },
+        {
+          "spriteId": 1484,
+          "position": [
+            497,
+            367
+          ],
+          "flip": false
+        },
+        {
+          "spriteId": 1487,
+          "position": [
+            565,
+            462
+          ],
+          "flip": false
+        },
+        {
+          "spriteId": 1488,
+          "position": [
+            606,
+            543
+          ],
+          "flip": false
+        }
+      ],
+      "canvas": [
+        1024,
+        1024
+      ]
+    },
+    {
+      "dx": 170,
+      "dy": 21,
+      "headFrame": 1,
+      "file": "assets/world/motion/runtime/vehicle-monster/rig-3-1.png",
+      "layers": [
+        {
+          "spriteId": 1478,
+          "position": [
+            310,
+            285
+          ],
+          "flip": true
+        },
+        {
+          "spriteId": 1481,
+          "position": [
+            231,
+            347
+          ],
+          "flip": true
+        },
+        {
+          "spriteId": 1482,
+          "position": [
+            128,
+            429
+          ],
+          "flip": true
+        },
+        {
+          "spriteId": 1479,
+          "position": [
+            537,
+            243
+          ],
+          "flip": false
+        },
+        {
+          "spriteId": 1480,
+          "position": [
+            637,
+            325
+          ],
+          "flip": false
+        },
+        {
+          "spriteId": 1483,
+          "position": [
+            722,
+            383
+          ],
+          "flip": false
+        },
+        {
+          "spriteId": 1385,
+          "position": [
+            416,
+            280
+          ],
+          "flip": false
+        },
+        {
+          "spriteId": 1491,
+          "position": [
+            352,
+            155
+          ],
+          "flip": false
+        },
+        {
+          "spriteId": 1491,
+          "position": [
+            480,
+            155
+          ],
+          "flip": true
+        },
+        {
+          "spriteId": 1485,
+          "position": [
+            324,
+            319
+          ],
+          "flip": true
+        },
+        {
+          "spriteId": 1486,
+          "position": [
+            247,
+            416
+          ],
+          "flip": true
+        },
+        {
+          "spriteId": 1489,
+          "position": [
+            207,
+            491
+          ],
+          "flip": true
+        },
+        {
+          "spriteId": 1484,
+          "position": [
+            497,
+            367
+          ],
+          "flip": false
+        },
+        {
+          "spriteId": 1487,
+          "position": [
+            565,
+            462
+          ],
+          "flip": false
+        },
+        {
+          "spriteId": 1488,
+          "position": [
+            606,
+            543
+          ],
+          "flip": false
+        }
+      ],
+      "canvas": [
+        1024,
+        1024
+      ]
+    }
+  ],
+  "kind": "Data-driven mechanical source sprite parts; no image-to-video character actions",
+  "registrationReview": "Actual4source-bit poses and open/blink heads viewed on light/dark, visible sockets chained and no clipped alpha at canvas borders; measured replacement joint registration required.",
+  "artProductionAccepted": true
+}

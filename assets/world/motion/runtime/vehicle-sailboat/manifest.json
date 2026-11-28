@@ -1,0 +1,220 @@
+{
+  "family": "vehicle-sailboat",
+  "batch": "37",
+  "nativeFile": "assets/world/motion/batch-37/vehicle-sailboat-native.png",
+  "nativeSha256": "886790ccee2cb47cfcd623ff0f97cf033a1049a3df061a346328619995d72097",
+  "nativeGeneration": "assets/world/motion/batch-37/vehicle-sailboat-native.png.generation.json",
+  "nativeSize": [
+    2172,
+    724
+  ],
+  "nativeGrid": [
+    3,
+    1
+  ],
+  "frameCount": 3,
+  "canvas": [
+    160,
+    160
+  ],
+  "anchor": [
+    80,
+    152
+  ],
+  "strip": "assets/world/motion/runtime/vehicle-sailboat/source-phases.png",
+  "stripSha256": "b9765b9e12616bb9c34392f49e03b43022611dbe4c5c3215de400e60a5c45109",
+  "frames": [
+    {
+      "index": 0,
+      "nativeSourceFile": "assets/world/motion/batch-37/vehicle-sailboat-native.png",
+      "nativeSourceSha256": "886790ccee2cb47cfcd623ff0f97cf033a1049a3df061a346328619995d72097",
+      "nativeSourceGeneration": "assets/world/motion/batch-37/vehicle-sailboat-native.png.generation.json",
+      "sourceCell": 0,
+      "horizontalFlip": false,
+      "sourceCrop": [
+        0,
+        0,
+        724,
+        724
+      ],
+      "nativePixelCalibration": 1,
+      "sourceAlpha32BBox": [
+        99,
+        210,
+        617,
+        547
+      ],
+      "uniformFamilyScale": 0.2742857142857143,
+      "pixelPaste": [
+        9,
+        60
+      ],
+      "largeSpriteId": 1379,
+      "tiers": {
+        "large": {
+          "file": "assets/world/motion/runtime/vehicle-sailboat/large/00.png",
+          "sha256": "9e7a1b38e603d2464bff8664dbb3fd32cbbe3955a14a3fd3710846caba38bf51",
+          "canvas": [
+            160,
+            160
+          ],
+          "spriteId": 1379,
+          "derived": true
+        },
+        "medium": {
+          "file": "assets/world/motion/runtime/vehicle-sailboat/medium/00.png",
+          "sha256": "44ab4c240a91cbecfa8c9471f083e880610b5a3d395dcb6eb534d9426b645b01",
+          "canvas": [
+            80,
+            80
+          ],
+          "spriteId": 879,
+          "derived": true
+        },
+        "small": {
+          "file": "assets/world/motion/runtime/vehicle-sailboat/small/00.png",
+          "sha256": "adec523a0c37d4cfa1566e97b14e9cff07e8f84f003c5a676f87ac578dd28c87",
+          "canvas": [
+            40,
+            40
+          ],
+          "spriteId": 379,
+          "derived": true
+        }
+      }
+    },
+    {
+      "index": 1,
+      "nativeSourceFile": "assets/world/motion/batch-37/vehicle-sailboat-native.png",
+      "nativeSourceSha256": "886790ccee2cb47cfcd623ff0f97cf033a1049a3df061a346328619995d72097",
+      "nativeSourceGeneration": "assets/world/motion/batch-37/vehicle-sailboat-native.png.generation.json",
+      "sourceCell": 1,
+      "horizontalFlip": false,
+      "sourceCrop": [
+        724,
+        0,
+        1448,
+        724
+      ],
+      "nativePixelCalibration": 1,
+      "sourceAlpha32BBox": [
+        143,
+        91,
+        563,
+        616
+      ],
+      "uniformFamilyScale": 0.2742857142857143,
+      "pixelPaste": [
+        22,
+        8
+      ],
+      "largeSpriteId": 1380,
+      "tiers": {
+        "large": {
+          "file": "assets/world/motion/runtime/vehicle-sailboat/large/01.png",
+          "sha256": "56d790a3df11e546a1687361a11cee14ca278daab6b41d77adc7a8d66010de6e",
+          "canvas": [
+            160,
+            160
+          ],
+          "spriteId": 1380,
+          "derived": true
+        },
+        "medium": {
+          "file": "assets/world/motion/runtime/vehicle-sailboat/medium/01.png",
+          "sha256": "a6932c460d452946473e7b7dfbfa4e401df6efc9b54ba79e4df53e02dc769f53",
+          "canvas": [
+            80,
+            80
+          ],
+          "spriteId": 880,
+          "derived": true
+        },
+        "small": {
+          "file": "assets/world/motion/runtime/vehicle-sailboat/small/01.png",
+          "sha256": "c2fab2773ffce4ef22bf741c50546989de63c55d7f2b1dcd9da3e97de9baae5b",
+          "canvas": [
+            40,
+            40
+          ],
+          "spriteId": 380,
+          "derived": true
+        }
+      }
+    },
+    {
+      "index": 2,
+      "nativeSourceFile": "assets/world/motion/batch-37/vehicle-sailboat-native.png",
+      "nativeSourceSha256": "886790ccee2cb47cfcd623ff0f97cf033a1049a3df061a346328619995d72097",
+      "nativeSourceGeneration": "assets/world/motion/batch-37/vehicle-sailboat-native.png.generation.json",
+      "sourceCell": 2,
+      "horizontalFlip": false,
+      "sourceCrop": [
+        1448,
+        0,
+        2172,
+        724
+      ],
+      "nativePixelCalibration": 1,
+      "sourceAlpha32BBox": [
+        152,
+        91,
+        557,
+        594
+      ],
+      "uniformFamilyScale": 0.2742857142857143,
+      "pixelPaste": [
+        24,
+        14
+      ],
+      "largeSpriteId": 1381,
+      "tiers": {
+        "large": {
+          "file": "assets/world/motion/runtime/vehicle-sailboat/large/02.png",
+          "sha256": "8864bd92b17249223b9d59c01810be43c97ebd557c828c18d9a021a3fd9e2c00",
+          "canvas": [
+            160,
+            160
+          ],
+          "spriteId": 1381,
+          "derived": true
+        },
+        "medium": {
+          "file": "assets/world/motion/runtime/vehicle-sailboat/medium/02.png",
+          "sha256": "3397990914af20727f0d05ad1e0d1885a6bfab42bb2581520207cd3e25e05e4f",
+          "canvas": [
+            80,
+            80
+          ],
+          "spriteId": 881,
+          "derived": true
+        },
+        "small": {
+          "file": "assets/world/motion/runtime/vehicle-sailboat/small/02.png",
+          "sha256": "9d9f6aeb631887c59503426a1c140ff0c0f3f64b3c856209a47d416fda8c0c79",
+          "canvas": [
+            40,
+            40
+          ],
+          "spriteId": 381,
+          "derived": true
+        }
+      }
+    }
+  ],
+  "animation": {
+    "isSourcePhase": false,
+    "previewFrameMs": null,
+    "sourceFixedTickMs": null,
+    "kind": "static geometric source views / modular pieces"
+  },
+  "operations": "Rounded equal-cell crop; alpha<=32 set0; common uniform downscale; integer translation; optional disclosed horizontal pixel flip. No RGB repaint, warp, new AI generation or artificial character-action animation. Final resampling alpha<=4 cleared to remove Lanczos ringing; native masters retained unchanged.",
+  "sourceCoverage": "All numbered source slots exported; renderer minimum-view tables remain authoritative. Extra scaled derivatives do not enable unsupported source views.",
+  "status": "native static source art and source-phase runtime PNGs accepted after actual light/dark100%contacts; original source state formulas and registration disclosed",
+  "qaContact": "assets/world/motion/qa/vehicle-sailboat-light-dark.png",
+  "artProductionAccepted": true,
+  "qaRecords": [
+    "records/world-motion-native-export-qa.json",
+    "records/world-motion-browser-qa.json"
+  ]
+}

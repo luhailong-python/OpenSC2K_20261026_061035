@@ -1,0 +1,52 @@
+{
+  "schemaVersion": 1,
+  "assetId": "xbld-44",
+  "file": "assets/world/infrastructure-final/large/xbld-44.png",
+  "sha256": "f260dd1263a3957f63ac87bbfa2270020accd6f36d11e662007fe3bda844d2c2",
+  "route": "actual-webgl-fixed-camera-mesh-render",
+  "newNativeAIOriginal": false,
+  "sourceMesh": {
+    "file": "assets/world/networks/mesh-30/xbld-44.mesh.json",
+    "sha256": "c7b9ad3a643c0d874f1483911e3496794b2422db3997a01a65ee007ac0e35200",
+    "objFile": "assets/world/networks/mesh-30/xbld-44.obj",
+    "objSha256": "64a50e84e539a87f5e2c165d9b7995a6ac0dbc6897395a95ed5172fa648996f0",
+    "textures": [
+      {
+        "file": "assets/world/power/mesh-25/cable-native-material.png",
+        "sha256": "6b8d0fbf8d3835cd8cf1d965d28e5c70d13bcc9ff196f06847366bc072e79383",
+        "provenance": "assets/world/power/mesh-25/cable-native-material.png.provenance.json"
+      },
+      {
+        "file": "assets/world/power/mesh-25/pole-native-cutout.png",
+        "sha256": "cd0537ef1725b8e716f2e33dc967c49e2fee31c901cd9cd061671aadb1237a89",
+        "provenance": "assets/world/power/mesh-25/pole-native-cutout.png.provenance.json"
+      },
+      {
+        "file": "assets/world/roads/conformed-10/xbld-1e.png",
+        "sha256": "0e6cdb3b95bf8e8315deb108ad07829f34dfad986753d44d42de7829e2d233e9",
+        "provenance": "assets/world/roads/conformed-10/xbld-1e.png.provenance.json"
+      }
+    ]
+  },
+  "sourceReview": "assets/world/networks/mesh-30/manifest.json",
+  "anchor": {
+    "topLeftXY": [
+      384,
+      576
+    ],
+    "unityBottomLeftUV": [
+      0.5,
+      0.25
+    ],
+    "meshOrigin": "source cell lower center at y0",
+    "pixelsPerUnit": 256,
+    "renderedCellPx": [
+      512,
+      256
+    ],
+    "sourceLevelRisePx": 192
+  },
+  "actualModel": null,
+  "actualQuality": null,
+  "operation": "Actual material sampling on saved true3D mesh; optional map-boundary skirts in isolated terrain PNGs. PNG is a fixed-camera render; runtime should use source mesh for neighbor-dependent terrain boundaries."
+}

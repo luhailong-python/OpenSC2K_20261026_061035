@@ -1,0 +1,220 @@
+{
+  "family": "fx-explosion",
+  "batch": "38",
+  "nativeFile": "assets/world/motion/batch-38/fx-explosion-native.png",
+  "nativeSha256": "301b1620873c27c5f05e3bab8e5074396de9e919fb74b0d148b1955ef3e2bf77",
+  "nativeGeneration": "assets/world/motion/batch-38/fx-explosion-native.png.generation.json",
+  "nativeSize": [
+    2172,
+    724
+  ],
+  "nativeGrid": [
+    3,
+    1
+  ],
+  "frameCount": 3,
+  "canvas": [
+    320,
+    320
+  ],
+  "anchor": [
+    160,
+    312
+  ],
+  "strip": "assets/world/motion/runtime/fx-explosion/source-phases.png",
+  "stripSha256": "0ee010b718e6bcff6d4667492377422e66f8628825f8c39c7a986d1c7346f409",
+  "frames": [
+    {
+      "index": 0,
+      "nativeSourceFile": "assets/world/motion/batch-38/fx-explosion-native.png",
+      "nativeSourceSha256": "301b1620873c27c5f05e3bab8e5074396de9e919fb74b0d148b1955ef3e2bf77",
+      "nativeSourceGeneration": "assets/world/motion/batch-38/fx-explosion-native.png.generation.json",
+      "sourceCell": 0,
+      "horizontalFlip": false,
+      "sourceCrop": [
+        0,
+        0,
+        724,
+        724
+      ],
+      "nativePixelCalibration": 1,
+      "sourceAlpha32BBox": [
+        206,
+        261,
+        498,
+        526
+      ],
+      "uniformFamilyScale": 0.46200607902735563,
+      "pixelPaste": [
+        92,
+        190
+      ],
+      "largeSpriteId": 1387,
+      "tiers": {
+        "large": {
+          "file": "assets/world/motion/runtime/fx-explosion/large/00.png",
+          "sha256": "c3949aa9db5e2e368a94f6106b05414841036acd7a7c80390349058f695acf3e",
+          "canvas": [
+            320,
+            320
+          ],
+          "spriteId": 1387,
+          "derived": true
+        },
+        "medium": {
+          "file": "assets/world/motion/runtime/fx-explosion/medium/00.png",
+          "sha256": "1c31c62915b8e7ea125efbe3a2a9fd5bda20beaa0441506df6ed84cd41395443",
+          "canvas": [
+            160,
+            160
+          ],
+          "spriteId": 887,
+          "derived": true
+        },
+        "small": {
+          "file": "assets/world/motion/runtime/fx-explosion/small/00.png",
+          "sha256": "84377b57463bc751167f6fa02c22763ada817dee7e2328b4dba517a27ba827f9",
+          "canvas": [
+            80,
+            80
+          ],
+          "spriteId": 387,
+          "derived": true
+        }
+      }
+    },
+    {
+      "index": 1,
+      "nativeSourceFile": "assets/world/motion/batch-38/fx-explosion-native.png",
+      "nativeSourceSha256": "301b1620873c27c5f05e3bab8e5074396de9e919fb74b0d148b1955ef3e2bf77",
+      "nativeSourceGeneration": "assets/world/motion/batch-38/fx-explosion-native.png.generation.json",
+      "sourceCell": 1,
+      "horizontalFlip": false,
+      "sourceCrop": [
+        724,
+        0,
+        1448,
+        724
+      ],
+      "nativePixelCalibration": 1,
+      "sourceAlpha32BBox": [
+        20,
+        146,
+        647,
+        569
+      ],
+      "uniformFamilyScale": 0.46200607902735563,
+      "pixelPaste": [
+        15,
+        117
+      ],
+      "largeSpriteId": 1388,
+      "tiers": {
+        "large": {
+          "file": "assets/world/motion/runtime/fx-explosion/large/01.png",
+          "sha256": "7f51887c390eb58f99144a0ee919d60941b49d76765c0e89c307d3425f52ac69",
+          "canvas": [
+            320,
+            320
+          ],
+          "spriteId": 1388,
+          "derived": true
+        },
+        "medium": {
+          "file": "assets/world/motion/runtime/fx-explosion/medium/01.png",
+          "sha256": "ba021f18db998b99581939c9fc396bfae9350fd32654b2866a968a8f622c61c5",
+          "canvas": [
+            160,
+            160
+          ],
+          "spriteId": 888,
+          "derived": true
+        },
+        "small": {
+          "file": "assets/world/motion/runtime/fx-explosion/small/01.png",
+          "sha256": "7395716bf1a0e497ae61e65ca30338158edc3aae13ba119b6431f92892124994",
+          "canvas": [
+            80,
+            80
+          ],
+          "spriteId": 388,
+          "derived": true
+        }
+      }
+    },
+    {
+      "index": 2,
+      "nativeSourceFile": "assets/world/motion/batch-38/fx-explosion-native.png",
+      "nativeSourceSha256": "301b1620873c27c5f05e3bab8e5074396de9e919fb74b0d148b1955ef3e2bf77",
+      "nativeSourceGeneration": "assets/world/motion/batch-38/fx-explosion-native.png.generation.json",
+      "sourceCell": 2,
+      "horizontalFlip": false,
+      "sourceCrop": [
+        1448,
+        0,
+        2172,
+        724
+      ],
+      "nativePixelCalibration": 1,
+      "sourceAlpha32BBox": [
+        32,
+        104,
+        690,
+        593
+      ],
+      "uniformFamilyScale": 0.46200607902735563,
+      "pixelPaste": [
+        8,
+        86
+      ],
+      "largeSpriteId": 1389,
+      "tiers": {
+        "large": {
+          "file": "assets/world/motion/runtime/fx-explosion/large/02.png",
+          "sha256": "4bf3a440306e65e00df29a0cfdf5979036b52a4c3da2c95f7111c4821ec5844f",
+          "canvas": [
+            320,
+            320
+          ],
+          "spriteId": 1389,
+          "derived": true
+        },
+        "medium": {
+          "file": "assets/world/motion/runtime/fx-explosion/medium/02.png",
+          "sha256": "ac8e606527633a43c4535dd7618d572e0eb8edcc4783184aea224c29db0b9c78",
+          "canvas": [
+            160,
+            160
+          ],
+          "spriteId": 889,
+          "derived": true
+        },
+        "small": {
+          "file": "assets/world/motion/runtime/fx-explosion/small/02.png",
+          "sha256": "e597c10f81fd43d3180ab9333b8f856450abeecfa94c030e5c5a72cc24a8237a",
+          "canvas": [
+            80,
+            80
+          ],
+          "spriteId": 389,
+          "derived": true
+        }
+      }
+    }
+  ],
+  "animation": {
+    "isSourcePhase": true,
+    "previewFrameMs": 150,
+    "sourceFixedTickMs": null,
+    "kind": "source phase FX"
+  },
+  "operations": "Rounded equal-cell crop; alpha<=32 set0; common uniform downscale; integer translation; optional disclosed horizontal pixel flip. No RGB repaint, warp, new AI generation or artificial character-action animation. Final resampling alpha<=4 cleared to remove Lanczos ringing; native masters retained unchanged.",
+  "sourceCoverage": "All numbered source slots exported; renderer minimum-view tables remain authoritative. Extra scaled derivatives do not enable unsupported source views.",
+  "status": "native static source art and source-phase runtime PNGs accepted after actual light/dark100%contacts; original source state formulas and registration disclosed",
+  "qaContact": "assets/world/motion/qa/fx-explosion-light-dark.png",
+  "artProductionAccepted": true,
+  "qaRecords": [
+    "records/world-motion-native-export-qa.json",
+    "records/world-motion-browser-qa.json"
+  ]
+}

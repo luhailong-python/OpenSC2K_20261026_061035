@@ -1,0 +1,52 @@
+{
+  "schemaVersion": 1,
+  "assetId": "xund-1b",
+  "file": "assets/world/infrastructure-final/large/xund-1b.png",
+  "sha256": "e78e34ad398c53999c37a0e1242ae9e115316d31fe8ea9550bf68ca2c28ec867",
+  "route": "actual-webgl-fixed-camera-mesh-render",
+  "newNativeAIOriginal": false,
+  "sourceMesh": {
+    "file": "assets/world/underground/final-geometry/xund-1b.mesh.json",
+    "sha256": "a1d8d3a6b73a7ae5a6e588cc4a40afe07e85d885e9f2fdfdab5c818da0f92427",
+    "objFile": "assets/world/underground/final-geometry/xund-1b.obj",
+    "objSha256": "81fed00e5f5ecf6fdee0cf0e782bbd6a3c9f143a4bd65067a6a78afbd5122b3f",
+    "textures": [
+      {
+        "file": "assets/world/underground/volume-31/brass-native-crop.png",
+        "sha256": "a1e2e450a714ef2dc13dc4621c05d1197eb99ca7410737cc7da7dbf96d5a9d33",
+        "provenance": "assets/world/underground/volume-31/brass-native-crop.png.provenance.json"
+      },
+      {
+        "file": "assets/world/underground/volume-31/ivory-native-crop.png",
+        "sha256": "9991cef0ad197d36493e77a26a56d992be57c6e87f99c173c2311a39475cf769",
+        "provenance": "assets/world/underground/volume-31/ivory-native-crop.png.provenance.json"
+      },
+      {
+        "file": "assets/world/underground/volume-31/jade-native-crop.png",
+        "sha256": "942914360bef526115a4aaad19067c3ed74656f62334b5b253b0b898e9273e7f",
+        "provenance": "assets/world/underground/volume-31/jade-native-crop.png.provenance.json"
+      }
+    ]
+  },
+  "sourceReview": "assets/world/underground/final-geometry/manifest.json",
+  "anchor": {
+    "topLeftXY": [
+      384,
+      576
+    ],
+    "unityBottomLeftUV": [
+      0.5,
+      0.25
+    ],
+    "meshOrigin": "source cell lower center at y0",
+    "pixelsPerUnit": 256,
+    "renderedCellPx": [
+      512,
+      256
+    ],
+    "sourceLevelRisePx": 192
+  },
+  "actualModel": null,
+  "actualQuality": null,
+  "operation": "Actual material sampling on saved true3D mesh; optional map-boundary skirts in isolated terrain PNGs. PNG is a fixed-camera render; runtime should use source mesh for neighbor-dependent terrain boundaries."
+}

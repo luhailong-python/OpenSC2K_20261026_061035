@@ -1,0 +1,482 @@
+{
+  "variantCount": 18,
+  "variants": [
+    {
+      "variant": 0,
+      "sourcePose": 0,
+      "horizontalFlip": false,
+      "sourceScreenOffset": [
+        0,
+        0
+      ],
+      "sourcePixelScale": 16,
+      "pixelOffset": [
+        0,
+        0
+      ],
+      "canvas": [
+        768,
+        768
+      ],
+      "anchor": [
+        384,
+        576
+      ],
+      "file": "assets/world/motion/runtime/vehicle-train/variants/00.png",
+      "sha256": "1eb52baaf9a8d8970235934935bcbd0bad8e22b6a1a7d6ca89d7873e37d29d0b"
+    },
+    {
+      "variant": 1,
+      "sourcePose": 0,
+      "horizontalFlip": true,
+      "sourceScreenOffset": [
+        0,
+        0
+      ],
+      "sourcePixelScale": 16,
+      "pixelOffset": [
+        0,
+        0
+      ],
+      "canvas": [
+        768,
+        768
+      ],
+      "anchor": [
+        384,
+        576
+      ],
+      "file": "assets/world/motion/runtime/vehicle-train/variants/01.png",
+      "sha256": "b119af10b97b59e3476a7e756f462a9de3d4b9096f92d960ce26b11e6ab7b6e7"
+    },
+    {
+      "variant": 2,
+      "sourcePose": 3,
+      "horizontalFlip": true,
+      "sourceScreenOffset": [
+        0,
+        0
+      ],
+      "sourcePixelScale": 16,
+      "pixelOffset": [
+        0,
+        0
+      ],
+      "canvas": [
+        768,
+        768
+      ],
+      "anchor": [
+        384,
+        576
+      ],
+      "file": "assets/world/motion/runtime/vehicle-train/variants/02.png",
+      "sha256": "6cc001ca377911026990694f7db64cb6aca29f6296341a1a39183aca0677db6f"
+    },
+    {
+      "variant": 3,
+      "sourcePose": 3,
+      "horizontalFlip": false,
+      "sourceScreenOffset": [
+        0,
+        0
+      ],
+      "sourcePixelScale": 16,
+      "pixelOffset": [
+        0,
+        0
+      ],
+      "canvas": [
+        768,
+        768
+      ],
+      "anchor": [
+        384,
+        576
+      ],
+      "file": "assets/world/motion/runtime/vehicle-train/variants/03.png",
+      "sha256": "f0458c0723f141c2518e0838fb32cbfd9a2bcc3a8b4a91ee95e94a985abc579e"
+    },
+    {
+      "variant": 4,
+      "sourcePose": 4,
+      "horizontalFlip": false,
+      "sourceScreenOffset": [
+        0,
+        0
+      ],
+      "sourcePixelScale": 16,
+      "pixelOffset": [
+        0,
+        0
+      ],
+      "canvas": [
+        768,
+        768
+      ],
+      "anchor": [
+        384,
+        576
+      ],
+      "file": "assets/world/motion/runtime/vehicle-train/variants/04.png",
+      "sha256": "5754814bb01cc991d83935518011259a4b17079c43f3c43eb2617e9fcdff4b1b"
+    },
+    {
+      "variant": 5,
+      "sourcePose": 4,
+      "horizontalFlip": true,
+      "sourceScreenOffset": [
+        0,
+        0
+      ],
+      "sourcePixelScale": 16,
+      "pixelOffset": [
+        0,
+        0
+      ],
+      "canvas": [
+        768,
+        768
+      ],
+      "anchor": [
+        384,
+        576
+      ],
+      "file": "assets/world/motion/runtime/vehicle-train/variants/05.png",
+      "sha256": "a3df318884083647736e094004b8f41feaa5e40d2e062db6080aac4cbd2561a4"
+    },
+    {
+      "variant": 6,
+      "sourcePose": 2,
+      "horizontalFlip": false,
+      "sourceScreenOffset": [
+        16,
+        0
+      ],
+      "sourcePixelScale": 16,
+      "pixelOffset": [
+        256,
+        0
+      ],
+      "canvas": [
+        768,
+        768
+      ],
+      "anchor": [
+        384,
+        576
+      ],
+      "file": "assets/world/motion/runtime/vehicle-train/variants/06.png",
+      "sha256": "c11474565bbc9a0b1810087cdc5cf170016093158e028eadd4696a48896d8ddd"
+    },
+    {
+      "variant": 7,
+      "sourcePose": 1,
+      "horizontalFlip": false,
+      "sourceScreenOffset": [
+        0,
+        8
+      ],
+      "sourcePixelScale": 16,
+      "pixelOffset": [
+        0,
+        128
+      ],
+      "canvas": [
+        768,
+        768
+      ],
+      "anchor": [
+        384,
+        576
+      ],
+      "file": "assets/world/motion/runtime/vehicle-train/variants/07.png",
+      "sha256": "cb050be79d05d0300739eedeee979420cd9c4876d5588ee62f0e9bfb6aa399fe"
+    },
+    {
+      "variant": 8,
+      "sourcePose": 2,
+      "horizontalFlip": false,
+      "sourceScreenOffset": [
+        0,
+        0
+      ],
+      "sourcePixelScale": 16,
+      "pixelOffset": [
+        0,
+        0
+      ],
+      "canvas": [
+        768,
+        768
+      ],
+      "anchor": [
+        384,
+        576
+      ],
+      "file": "assets/world/motion/runtime/vehicle-train/variants/08.png",
+      "sha256": "12bc29dc822056c784080e6a122119a753cdee73dafe79e3c9014f8ca8ae8543"
+    },
+    {
+      "variant": 9,
+      "sourcePose": 1,
+      "horizontalFlip": false,
+      "sourceScreenOffset": [
+        0,
+        0
+      ],
+      "sourcePixelScale": 16,
+      "pixelOffset": [
+        0,
+        0
+      ],
+      "canvas": [
+        768,
+        768
+      ],
+      "anchor": [
+        384,
+        576
+      ],
+      "file": "assets/world/motion/runtime/vehicle-train/variants/09.png",
+      "sha256": "17ed837886a41b614955702cbdd167286413da2fdc6d4775a79d9551e047afdd"
+    },
+    {
+      "variant": 10,
+      "sourcePose": 3,
+      "horizontalFlip": true,
+      "sourceScreenOffset": [
+        0,
+        8
+      ],
+      "sourcePixelScale": 16,
+      "pixelOffset": [
+        0,
+        128
+      ],
+      "canvas": [
+        768,
+        768
+      ],
+      "anchor": [
+        384,
+        576
+      ],
+      "file": "assets/world/motion/runtime/vehicle-train/variants/10.png",
+      "sha256": "31e58a600094d90341d598fc1b91579e23cffdb909007a5221a9e6e2f5da1ab8"
+    },
+    {
+      "variant": 11,
+      "sourcePose": 3,
+      "horizontalFlip": false,
+      "sourceScreenOffset": [
+        0,
+        8
+      ],
+      "sourcePixelScale": 16,
+      "pixelOffset": [
+        0,
+        128
+      ],
+      "canvas": [
+        768,
+        768
+      ],
+      "anchor": [
+        384,
+        576
+      ],
+      "file": "assets/world/motion/runtime/vehicle-train/variants/11.png",
+      "sha256": "ea5f921b15d47410a53b2370a0d8df54ecb8d67d526b3f50e202378844de33b6"
+    },
+    {
+      "variant": 12,
+      "sourcePose": 4,
+      "horizontalFlip": false,
+      "sourceScreenOffset": [
+        0,
+        6
+      ],
+      "sourcePixelScale": 16,
+      "pixelOffset": [
+        0,
+        96
+      ],
+      "canvas": [
+        768,
+        768
+      ],
+      "anchor": [
+        384,
+        576
+      ],
+      "file": "assets/world/motion/runtime/vehicle-train/variants/12.png",
+      "sha256": "75e227fc0c889c4b60e2bebd20ae01d373a9c254f45a176ce0c4ea4c42717af1"
+    },
+    {
+      "variant": 13,
+      "sourcePose": 4,
+      "horizontalFlip": true,
+      "sourceScreenOffset": [
+        0,
+        6
+      ],
+      "sourcePixelScale": 16,
+      "pixelOffset": [
+        0,
+        96
+      ],
+      "canvas": [
+        768,
+        768
+      ],
+      "anchor": [
+        384,
+        576
+      ],
+      "file": "assets/world/motion/runtime/vehicle-train/variants/13.png",
+      "sha256": "68e241c18993f7bc64e84a860ed2314d102763714478583c8cba68216e574e43"
+    },
+    {
+      "variant": 14,
+      "sourcePose": 0,
+      "horizontalFlip": false,
+      "sourceScreenOffset": [
+        0,
+        0
+      ],
+      "sourcePixelScale": 16,
+      "pixelOffset": [
+        0,
+        0
+      ],
+      "canvas": [
+        768,
+        768
+      ],
+      "anchor": [
+        384,
+        576
+      ],
+      "file": "assets/world/motion/runtime/vehicle-train/variants/14.png",
+      "sha256": "1eb52baaf9a8d8970235934935bcbd0bad8e22b6a1a7d6ca89d7873e37d29d0b"
+    },
+    {
+      "variant": 15,
+      "sourcePose": 0,
+      "horizontalFlip": true,
+      "sourceScreenOffset": [
+        0,
+        0
+      ],
+      "sourcePixelScale": 16,
+      "pixelOffset": [
+        0,
+        0
+      ],
+      "canvas": [
+        768,
+        768
+      ],
+      "anchor": [
+        384,
+        576
+      ],
+      "file": "assets/world/motion/runtime/vehicle-train/variants/15.png",
+      "sha256": "b119af10b97b59e3476a7e756f462a9de3d4b9096f92d960ce26b11e6ab7b6e7"
+    },
+    {
+      "variant": 16,
+      "sourcePose": 2,
+      "horizontalFlip": false,
+      "sourceScreenOffset": [
+        8,
+        0
+      ],
+      "sourcePixelScale": 16,
+      "pixelOffset": [
+        128,
+        0
+      ],
+      "canvas": [
+        768,
+        768
+      ],
+      "anchor": [
+        384,
+        576
+      ],
+      "file": "assets/world/motion/runtime/vehicle-train/variants/16.png",
+      "sha256": "691f460c369c8466054b231f9f4e1e4a4c5c9e9fd51d85f63d2a2e851ebdca91"
+    },
+    {
+      "variant": 17,
+      "sourcePose": 1,
+      "horizontalFlip": false,
+      "sourceScreenOffset": [
+        0,
+        6
+      ],
+      "sourcePixelScale": 16,
+      "pixelOffset": [
+        0,
+        96
+      ],
+      "canvas": [
+        768,
+        768
+      ],
+      "anchor": [
+        384,
+        576
+      ],
+      "file": "assets/world/motion/runtime/vehicle-train/variants/17.png",
+      "sha256": "70d091213e8cf01492f2cf177dbb477e3e0f0c6c1f35c430b73d150434a513c2"
+    }
+  ],
+  "sourceTileVariants": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    50,
+    50,
+    50,
+    50,
+    50,
+    10,
+    11,
+    12,
+    13,
+    1,
+    0,
+    0,
+    1,
+    1,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+  ],
+  "sourceTransitionVariants": [
+    0,
+    17,
+    1,
+    16,
+    0,
+    17,
+    1,
+    16
+  ],
+  "sourceSmallMediumUnsupported": true
+}

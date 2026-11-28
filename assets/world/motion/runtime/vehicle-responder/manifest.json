@@ -1,0 +1,102 @@
+{
+  "family": "vehicle-responder",
+  "batch": "37",
+  "nativeFile": "assets/world/motion/batch-37/vehicle-responder-native.png",
+  "nativeSha256": "bba49562c81437958addf71a8097e542da63bd56d0aea712737e8a619e238e25",
+  "nativeGeneration": "assets/world/motion/batch-37/vehicle-responder-native.png.generation.json",
+  "nativeSize": [
+    1536,
+    1024
+  ],
+  "nativeGrid": [
+    1,
+    1
+  ],
+  "frameCount": 1,
+  "canvas": [
+    128,
+    192
+  ],
+  "anchor": [
+    64,
+    184
+  ],
+  "strip": "assets/world/motion/runtime/vehicle-responder/source-phases.png",
+  "stripSha256": "edf4c6aac18ab659c84813dd5b7b8a55d6af7f12d7746edfbc2a8e12adbb8895",
+  "frames": [
+    {
+      "index": 0,
+      "nativeSourceFile": "assets/world/motion/batch-37/vehicle-responder-native.png",
+      "nativeSourceSha256": "bba49562c81437958addf71a8097e542da63bd56d0aea712737e8a619e238e25",
+      "nativeSourceGeneration": "assets/world/motion/batch-37/vehicle-responder-native.png.generation.json",
+      "sourceCell": 0,
+      "horizontalFlip": false,
+      "sourceCrop": [
+        0,
+        0,
+        1536,
+        1024
+      ],
+      "nativePixelCalibration": 1,
+      "sourceAlpha32BBox": [
+        306,
+        78,
+        1261,
+        951
+      ],
+      "uniformFamilyScale": 0.11727748691099477,
+      "pixelPaste": [
+        8,
+        82
+      ],
+      "largeSpriteId": 1495,
+      "tiers": {
+        "large": {
+          "file": "assets/world/motion/runtime/vehicle-responder/large/00.png",
+          "sha256": "a216bd72a932cb722769054961ee7aaf09e08b9750253f8a5be2db079b8e74a4",
+          "canvas": [
+            128,
+            192
+          ],
+          "spriteId": 1495,
+          "derived": true
+        },
+        "medium": {
+          "file": "assets/world/motion/runtime/vehicle-responder/medium/00.png",
+          "sha256": "060526fe63997064ce251a32991eb1993a1b57bd24b8bcf1e2b2d414f5336daf",
+          "canvas": [
+            64,
+            96
+          ],
+          "spriteId": 995,
+          "derived": true
+        },
+        "small": {
+          "file": "assets/world/motion/runtime/vehicle-responder/small/00.png",
+          "sha256": "ce184fa1fff67696b5fa8548fac32073eb637ca3611e24ed45546a130546a81e",
+          "canvas": [
+            32,
+            48
+          ],
+          "spriteId": 495,
+          "derived": true
+        }
+      }
+    }
+  ],
+  "animation": {
+    "isSourcePhase": false,
+    "previewFrameMs": null,
+    "sourceFixedTickMs": null,
+    "kind": "static geometric source views / modular pieces"
+  },
+  "operations": "Rounded equal-cell crop; alpha<=32 set0; common uniform downscale; integer translation; optional disclosed horizontal pixel flip. No RGB repaint, warp, new AI generation or artificial character-action animation. Final resampling alpha<=4 cleared to remove Lanczos ringing; native masters retained unchanged.",
+  "sourceCoverage": "All numbered source slots exported; renderer minimum-view tables remain authoritative. Extra scaled derivatives do not enable unsupported source views.",
+  "status": "native static source art and source-phase runtime PNGs accepted after actual light/dark100%contacts; original source state formulas and registration disclosed",
+  "qaContact": "assets/world/motion/qa/vehicle-responder-light-dark.png",
+  "artProductionAccepted": true,
+  "qaRecords": [
+    "records/world-motion-native-export-qa.json",
+    "records/world-motion-browser-qa.json"
+  ]
+}

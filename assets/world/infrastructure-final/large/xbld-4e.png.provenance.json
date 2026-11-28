@@ -1,0 +1,47 @@
+{
+  "schemaVersion": 1,
+  "assetId": "xbld-4e",
+  "file": "assets/world/infrastructure-final/large/xbld-4e.png",
+  "sha256": "d69dd729ca4f8e24f9419d0173f3e9fd897d5430f40bce9c1f0c9b7412c9b945",
+  "route": "actual-webgl-fixed-camera-mesh-render",
+  "newNativeAIOriginal": false,
+  "sourceMesh": {
+    "file": "assets/world/networks/mesh-30/xbld-4e.mesh.json",
+    "sha256": "53000a4f1a628b2e70ee71a2389b1d67ea2cc8668a02d1f6c65dd25e736fa504",
+    "objFile": "assets/world/networks/mesh-30/xbld-4e.obj",
+    "objSha256": "557aab31684c3768c50465538b26e30f3bf6750e33d56bff2b306f1c8bd11c0e",
+    "textures": [
+      {
+        "file": "assets/world/networks/batch-30/xbld-49-native.png",
+        "sha256": "81bbe1f11f1cd174059918cb702d50843c9bbde7257b1354df1db436a0927396",
+        "provenance": "assets/world/networks/batch-30/xbld-49-native.png.generation.json"
+      },
+      {
+        "file": "assets/world/rail/interface-refinement-26/xbld-2c.png",
+        "sha256": "9be2f844ce4586b321e4420ba4db1b7867d5dbe8b990aa13bddcaf7c6d8a530b",
+        "provenance": "assets/world/rail/interface-refinement-26/xbld-2c.png.provenance.json"
+      }
+    ]
+  },
+  "sourceReview": "assets/world/networks/mesh-30/manifest.json",
+  "anchor": {
+    "topLeftXY": [
+      384,
+      576
+    ],
+    "unityBottomLeftUV": [
+      0.5,
+      0.25
+    ],
+    "meshOrigin": "source cell lower center at y0",
+    "pixelsPerUnit": 256,
+    "renderedCellPx": [
+      512,
+      256
+    ],
+    "sourceLevelRisePx": 192
+  },
+  "actualModel": null,
+  "actualQuality": null,
+  "operation": "Actual material sampling on saved true3D mesh; optional map-boundary skirts in isolated terrain PNGs. PNG is a fixed-camera render; runtime should use source mesh for neighbor-dependent terrain boundaries."
+}

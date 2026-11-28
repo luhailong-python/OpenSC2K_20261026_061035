@@ -1,0 +1,72 @@
+{
+  "schemaVersion": 1,
+  "assetId": "xbld-c6",
+  "file": "assets/world/infrastructure-final/large/xbld-c6.png",
+  "sha256": "ba8eb3bc88af7c3e8ce9785f6bac471e23355c663a5448ada6748edfdfd59700",
+  "route": "actual-webgl-fixed-camera-mesh-render",
+  "newNativeAIOriginal": false,
+  "sourceMesh": {
+    "file": "assets/world/facilities/mesh-23/xbld-c6.mesh.json",
+    "sha256": "ae36c1bb9dceb97ed3164769da9593a6daa2ae02fbc91e14163ce85c3255d20f",
+    "objFile": "assets/world/facilities/mesh-23/xbld-c6.obj",
+    "objSha256": "36dc77098e875dda8cff4cd8fc6346067f969a4bb929e2c3df98969a82b92ca1",
+    "textures": [
+      {
+        "file": "assets/world/facilities/mesh-23/brass-native-crop.png",
+        "sha256": "e7a765ef7974ad1fc87e73dffd5bee9d7f7b914a9c37d49514df4d650d3c6f64",
+        "provenance": "assets/world/facilities/mesh-23/brass-native-crop.png.provenance.json"
+      },
+      {
+        "file": "assets/world/facilities/mesh-23/hydro-service-component-native.png",
+        "sha256": "584ae93ddd1ad3e50dadd8b6cafd2087a1a29894b331e4cfc73934e5e98cd896",
+        "provenance": "assets/world/facilities/mesh-23/hydro-service-component-native.png.generation.json"
+      },
+      {
+        "file": "assets/world/facilities/mesh-23/ivory-native-crop.png",
+        "sha256": "a1017b41476ac79312260df24b02f738fddc01ec3507683374ff30ed352be084",
+        "provenance": "assets/world/facilities/mesh-23/ivory-native-crop.png.provenance.json"
+      },
+      {
+        "file": "assets/world/facilities/mesh-23/jade-native-crop.png",
+        "sha256": "980e60b23c96ee5c1ce12b6666feb4fec5bed43811cb386eba65640527207609",
+        "provenance": "assets/world/facilities/mesh-23/jade-native-crop.png.provenance.json"
+      },
+      {
+        "file": "assets/world/facilities/mesh-23/wood-native-crop.png",
+        "sha256": "37800ae749972b7dcf33da5fcf4d237f1314cd3d2b045c4f4c55aa9309978199",
+        "provenance": "assets/world/facilities/mesh-23/wood-native-crop.png.provenance.json"
+      },
+      {
+        "file": "assets/world/terrain/flow-final/waterfall-native-periodic.png",
+        "sha256": "623b50ce6700c0a12182edea19831d19c1682547113f68d71c11a6486cdf1882",
+        "provenance": "assets/world/terrain/flow-final/waterfall-native-periodic.png.provenance.json"
+      },
+      {
+        "file": "assets/world/terrain/layered-water/water-native-material-512.png",
+        "sha256": "7527ab41a9ae84c859097214caf6fade06d16654ed0a1d6541635d74fbbf6c6b",
+        "provenance": "assets/world/terrain/layered-water/water-native-material-512.png.provenance.json"
+      }
+    ]
+  },
+  "sourceReview": "assets/world/facilities/mesh-23/manifest.json",
+  "anchor": {
+    "topLeftXY": [
+      384,
+      576
+    ],
+    "unityBottomLeftUV": [
+      0.5,
+      0.25
+    ],
+    "meshOrigin": "source cell lower center at y0",
+    "pixelsPerUnit": 256,
+    "renderedCellPx": [
+      512,
+      256
+    ],
+    "sourceLevelRisePx": 192
+  },
+  "actualModel": null,
+  "actualQuality": null,
+  "operation": "Actual material sampling on saved true3D mesh; optional map-boundary skirts in isolated terrain PNGs. PNG is a fixed-camera render; runtime should use source mesh for neighbor-dependent terrain boundaries."
+}

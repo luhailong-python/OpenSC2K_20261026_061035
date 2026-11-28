@@ -1,0 +1,28 @@
+{
+  "schemaVersion": 1,
+  "assetId": "xbld-1d",
+  "file": "assets/world/infrastructure-final/large/xbld-1d.png",
+  "sha256": "6b3fe7a845052c03ce271cee5395d5439e5794b5de7d92e3e37c33a28d7ae2bd",
+  "route": "byte-exact-native-pixel-derivative-copy",
+  "newNativeAIOriginal": false,
+  "sourceMesh": null,
+  "sourceReview": "records/world-10-network-review.json",
+  "anchor": {
+    "topLeftXY": [
+      256.0,
+      128.0
+    ],
+    "unityBottomLeftUV": [
+      0.5,
+      0.5
+    ],
+    "pixelsPerUnit": 256,
+    "renderedCellPx": [
+      512,
+      256
+    ]
+  },
+  "actualModel": null,
+  "actualQuality": null,
+  "operation": "Exact selected native-pixel derivative copied to final delivery; no new raster art."
+}

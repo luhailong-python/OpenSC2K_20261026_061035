@@ -1,0 +1,338 @@
+{
+  "family": "vehicle-airplane",
+  "batch": "37",
+  "nativeFile": "assets/world/motion/batch-37/vehicle-airplane-native.png",
+  "nativeSha256": "3368a1c1ba2927ccb80c97757981994358cf00459f22142b6e3811b618cd28c3",
+  "nativeGeneration": "assets/world/motion/batch-37/vehicle-airplane-native.png.generation.json",
+  "nativeSize": [
+    1536,
+    1024
+  ],
+  "nativeGrid": [
+    3,
+    2
+  ],
+  "frameCount": 5,
+  "canvas": [
+    192,
+    160
+  ],
+  "anchor": [
+    96,
+    80
+  ],
+  "strip": "assets/world/motion/runtime/vehicle-airplane/source-phases.png",
+  "stripSha256": "0cc786bda95b1535a08ea714873c0353ebd747dff29ae73380a9908fa59c1f51",
+  "frames": [
+    {
+      "index": 0,
+      "nativeSourceFile": "assets/world/motion/batch-37/vehicle-airplane-native.png",
+      "nativeSourceSha256": "3368a1c1ba2927ccb80c97757981994358cf00459f22142b6e3811b618cd28c3",
+      "nativeSourceGeneration": "assets/world/motion/batch-37/vehicle-airplane-native.png.generation.json",
+      "sourceCell": 0,
+      "horizontalFlip": false,
+      "sourceCrop": [
+        0,
+        0,
+        512,
+        512
+      ],
+      "nativePixelCalibration": 1,
+      "sourceAlpha32BBox": [
+        45,
+        82,
+        474,
+        424
+      ],
+      "uniformFamilyScale": 0.41025641025641024,
+      "pixelPaste": [
+        8,
+        10
+      ],
+      "largeSpriteId": 1359,
+      "tiers": {
+        "large": {
+          "file": "assets/world/motion/runtime/vehicle-airplane/large/00.png",
+          "sha256": "edcf5083d95d56fd49480f391c84d1a7d31f20189546f6dfcb334b36cb98e991",
+          "canvas": [
+            192,
+            160
+          ],
+          "spriteId": 1359,
+          "derived": true
+        },
+        "medium": {
+          "file": "assets/world/motion/runtime/vehicle-airplane/medium/00.png",
+          "sha256": "c63c1f9f98219ba3bd3e29843b0432bb35d3fac8965a0f8e389fc4550060c99c",
+          "canvas": [
+            96,
+            80
+          ],
+          "spriteId": 859,
+          "derived": true
+        },
+        "small": {
+          "file": "assets/world/motion/runtime/vehicle-airplane/small/00.png",
+          "sha256": "54032954b014849512b602847f6cca495929f8d7d72b70406e52dee925257c16",
+          "canvas": [
+            48,
+            40
+          ],
+          "spriteId": 359,
+          "derived": true
+        }
+      }
+    },
+    {
+      "index": 1,
+      "nativeSourceFile": "assets/world/motion/batch-37/vehicle-airplane-native.png",
+      "nativeSourceSha256": "3368a1c1ba2927ccb80c97757981994358cf00459f22142b6e3811b618cd28c3",
+      "nativeSourceGeneration": "assets/world/motion/batch-37/vehicle-airplane-native.png.generation.json",
+      "sourceCell": 1,
+      "horizontalFlip": false,
+      "sourceCrop": [
+        512,
+        0,
+        1024,
+        512
+      ],
+      "nativePixelCalibration": 1,
+      "sourceAlpha32BBox": [
+        52,
+        95,
+        441,
+        381
+      ],
+      "uniformFamilyScale": 0.41025641025641024,
+      "pixelPaste": [
+        16,
+        22
+      ],
+      "largeSpriteId": 1360,
+      "tiers": {
+        "large": {
+          "file": "assets/world/motion/runtime/vehicle-airplane/large/01.png",
+          "sha256": "64a15bb0a2af442219975ea904d64812d6c0a0a4826136b37c3d835f51c77eb2",
+          "canvas": [
+            192,
+            160
+          ],
+          "spriteId": 1360,
+          "derived": true
+        },
+        "medium": {
+          "file": "assets/world/motion/runtime/vehicle-airplane/medium/01.png",
+          "sha256": "5a69fb4df89b505bf1975d9de53519c756b4b5c7b6a41af2afca16bc652c000b",
+          "canvas": [
+            96,
+            80
+          ],
+          "spriteId": 860,
+          "derived": true
+        },
+        "small": {
+          "file": "assets/world/motion/runtime/vehicle-airplane/small/01.png",
+          "sha256": "e78fdd3101cd6f6f6bd53c2fe16f0dcdeaed9059bd7fe50f2314aceb0eb09932",
+          "canvas": [
+            48,
+            40
+          ],
+          "spriteId": 360,
+          "derived": true
+        }
+      }
+    },
+    {
+      "index": 2,
+      "nativeSourceFile": "assets/world/motion/batch-37/vehicle-airplane-native.png",
+      "nativeSourceSha256": "3368a1c1ba2927ccb80c97757981994358cf00459f22142b6e3811b618cd28c3",
+      "nativeSourceGeneration": "assets/world/motion/batch-37/vehicle-airplane-native.png.generation.json",
+      "sourceCell": 2,
+      "horizontalFlip": false,
+      "sourceCrop": [
+        1024,
+        0,
+        1536,
+        512
+      ],
+      "nativePixelCalibration": 1,
+      "sourceAlpha32BBox": [
+        38,
+        122,
+        451,
+        392
+      ],
+      "uniformFamilyScale": 0.41025641025641024,
+      "pixelPaste": [
+        12,
+        24
+      ],
+      "largeSpriteId": 1361,
+      "tiers": {
+        "large": {
+          "file": "assets/world/motion/runtime/vehicle-airplane/large/02.png",
+          "sha256": "fc77ea89003f6f60418c168d624014cbb879072e035f3df272bac4e5a1e1bc78",
+          "canvas": [
+            192,
+            160
+          ],
+          "spriteId": 1361,
+          "derived": true
+        },
+        "medium": {
+          "file": "assets/world/motion/runtime/vehicle-airplane/medium/02.png",
+          "sha256": "72b57170cc10b1824e908254f607ae7d86e0886420d0ab47c9b531a89c362255",
+          "canvas": [
+            96,
+            80
+          ],
+          "spriteId": 861,
+          "derived": true
+        },
+        "small": {
+          "file": "assets/world/motion/runtime/vehicle-airplane/small/02.png",
+          "sha256": "403af44a5e660ee4ed473674782d6f0af6de12bab808e81eca30e3149d8098e7",
+          "canvas": [
+            48,
+            40
+          ],
+          "spriteId": 361,
+          "derived": true
+        }
+      }
+    },
+    {
+      "index": 3,
+      "nativeSourceFile": "assets/world/motion/batch-37/vehicle-airplane-native.png",
+      "nativeSourceSha256": "3368a1c1ba2927ccb80c97757981994358cf00459f22142b6e3811b618cd28c3",
+      "nativeSourceGeneration": "assets/world/motion/batch-37/vehicle-airplane-native.png.generation.json",
+      "sourceCell": 3,
+      "horizontalFlip": false,
+      "sourceCrop": [
+        0,
+        512,
+        512,
+        1024
+      ],
+      "nativePixelCalibration": 1,
+      "sourceAlpha32BBox": [
+        74,
+        81,
+        433,
+        382
+      ],
+      "uniformFamilyScale": 0.41025641025641024,
+      "pixelPaste": [
+        22,
+        18
+      ],
+      "largeSpriteId": 1362,
+      "tiers": {
+        "large": {
+          "file": "assets/world/motion/runtime/vehicle-airplane/large/03.png",
+          "sha256": "c96029e55b31b05aaec8a83ef0f31faea85f516e6a85152b3de1f8a9e0673dd0",
+          "canvas": [
+            192,
+            160
+          ],
+          "spriteId": 1362,
+          "derived": true
+        },
+        "medium": {
+          "file": "assets/world/motion/runtime/vehicle-airplane/medium/03.png",
+          "sha256": "42050d6aea4368bf7595a49730e571e20231894bda30dce6e51340bdfaf4dfc3",
+          "canvas": [
+            96,
+            80
+          ],
+          "spriteId": 862,
+          "derived": true
+        },
+        "small": {
+          "file": "assets/world/motion/runtime/vehicle-airplane/small/03.png",
+          "sha256": "2d82c60dc1ebab2f537aa03796311acdfbbc1785ae139f98f3f29be514db864a",
+          "canvas": [
+            48,
+            40
+          ],
+          "spriteId": 362,
+          "derived": true
+        }
+      }
+    },
+    {
+      "index": 4,
+      "nativeSourceFile": "assets/world/motion/batch-37/vehicle-airplane-native.png",
+      "nativeSourceSha256": "3368a1c1ba2927ccb80c97757981994358cf00459f22142b6e3811b618cd28c3",
+      "nativeSourceGeneration": "assets/world/motion/batch-37/vehicle-airplane-native.png.generation.json",
+      "sourceCell": 4,
+      "horizontalFlip": false,
+      "sourceCrop": [
+        512,
+        512,
+        1024,
+        1024
+      ],
+      "nativePixelCalibration": 1,
+      "sourceAlpha32BBox": [
+        43,
+        65,
+        470,
+        404
+      ],
+      "uniformFamilyScale": 0.41025641025641024,
+      "pixelPaste": [
+        8,
+        10
+      ],
+      "largeSpriteId": 1363,
+      "tiers": {
+        "large": {
+          "file": "assets/world/motion/runtime/vehicle-airplane/large/04.png",
+          "sha256": "384aa164d6b270902c9dc4f09e75471119872f90bb17a1c7b46862f3958afc89",
+          "canvas": [
+            192,
+            160
+          ],
+          "spriteId": 1363,
+          "derived": true
+        },
+        "medium": {
+          "file": "assets/world/motion/runtime/vehicle-airplane/medium/04.png",
+          "sha256": "82076c8ca868b662e66dfb53c90ceb42b11b8784600faf8f8150831b0dd1e08c",
+          "canvas": [
+            96,
+            80
+          ],
+          "spriteId": 863,
+          "derived": true
+        },
+        "small": {
+          "file": "assets/world/motion/runtime/vehicle-airplane/small/04.png",
+          "sha256": "6c9584c7b2ca8aab018c4479900f5c9cb39727bb0d679500d1ccc31952292241",
+          "canvas": [
+            48,
+            40
+          ],
+          "spriteId": 363,
+          "derived": true
+        }
+      }
+    }
+  ],
+  "animation": {
+    "isSourcePhase": false,
+    "previewFrameMs": null,
+    "sourceFixedTickMs": null,
+    "kind": "static geometric source views / modular pieces"
+  },
+  "operations": "Rounded equal-cell crop; alpha<=32 set0; common uniform downscale; integer translation; optional disclosed horizontal pixel flip. No RGB repaint, warp, new AI generation or artificial character-action animation. Final resampling alpha<=4 cleared to remove Lanczos ringing; native masters retained unchanged.",
+  "sourceCoverage": "All numbered source slots exported; renderer minimum-view tables remain authoritative. Extra scaled derivatives do not enable unsupported source views.",
+  "status": "native static source art and source-phase runtime PNGs accepted after actual light/dark100%contacts; original source state formulas and registration disclosed",
+  "qaContact": "assets/world/motion/qa/vehicle-airplane-light-dark.png",
+  "artProductionAccepted": true,
+  "qaRecords": [
+    "records/world-motion-native-export-qa.json",
+    "records/world-motion-browser-qa.json"
+  ]
+}

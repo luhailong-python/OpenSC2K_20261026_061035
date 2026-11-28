@@ -1,0 +1,57 @@
+{
+  "schemaVersion": 1,
+  "assetId": "xund-09",
+  "file": "assets/world/infrastructure-final/large/xund-09.png",
+  "sha256": "db6536fdee319a63bbfdb8f69c3a81614cd54395ca15ce4f64207911d6a780a8",
+  "route": "actual-webgl-fixed-camera-mesh-render",
+  "newNativeAIOriginal": false,
+  "sourceMesh": {
+    "file": "assets/world/underground/final-geometry/xund-09.mesh.json",
+    "sha256": "02de221ca6dd262f2010d3feaf0f3dd00fbefda085faef98f5488a2688153103",
+    "objFile": "assets/world/underground/final-geometry/xund-09.obj",
+    "objSha256": "a76d48eb69d39ca64fec29aef6540deac04d1cc2522b7c7b319b820494ab7eaa",
+    "textures": [
+      {
+        "file": "assets/world/underground/volume-31/concrete-native-crop.png",
+        "sha256": "8b21c362ef0ffefed8b8da4c861cf5653cf053e398d4eb28e5eccdc7a0b3a946",
+        "provenance": "assets/world/underground/volume-31/concrete-native-crop.png.provenance.json"
+      },
+      {
+        "file": "assets/world/underground/volume-31/steel-native-crop.png",
+        "sha256": "bf7cdca4d8965f4f1fb7f9588968fa94a47a2c7a124ad242c028dd7bb5eadb30",
+        "provenance": "assets/world/underground/volume-31/steel-native-crop.png.provenance.json"
+      },
+      {
+        "file": "assets/world/underground/volume-31/steeldark-native-crop.png",
+        "sha256": "cb5baec1fe8951b627173e7eb40b4d8fb8845bf7b2d91bfb3c99c601f95511d3",
+        "provenance": "assets/world/underground/volume-31/steeldark-native-crop.png.provenance.json"
+      },
+      {
+        "file": "assets/world/underground/volume-31/wood-native-crop.png",
+        "sha256": "94ce1569ad6876354b81fbeb92a5056d39f0f646b7bf353d688986592dd03c7b",
+        "provenance": "assets/world/underground/volume-31/wood-native-crop.png.provenance.json"
+      }
+    ]
+  },
+  "sourceReview": "assets/world/underground/final-geometry/manifest.json",
+  "anchor": {
+    "topLeftXY": [
+      384,
+      576
+    ],
+    "unityBottomLeftUV": [
+      0.5,
+      0.25
+    ],
+    "meshOrigin": "source cell lower center at y0",
+    "pixelsPerUnit": 256,
+    "renderedCellPx": [
+      512,
+      256
+    ],
+    "sourceLevelRisePx": 192
+  },
+  "actualModel": null,
+  "actualQuality": null,
+  "operation": "Actual material sampling on saved true3D mesh; optional map-boundary skirts in isolated terrain PNGs. PNG is a fixed-camera render; runtime should use source mesh for neighbor-dependent terrain boundaries."
+}

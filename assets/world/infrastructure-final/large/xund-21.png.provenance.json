@@ -1,0 +1,28 @@
+{
+  "schemaVersion": 1,
+  "assetId": "xund-21",
+  "file": "assets/world/infrastructure-final/large/xund-21.png",
+  "sha256": "45e0e7c2be9b39bf157495eec026daa9511703d07dfbd8617425fd2e6aaa0998",
+  "route": "byte-exact-native-pixel-derivative-copy",
+  "newNativeAIOriginal": false,
+  "sourceMesh": null,
+  "sourceReview": "records/world-32-surfaces-review.json",
+  "anchor": {
+    "topLeftXY": [
+      256.0,
+      128.0
+    ],
+    "unityBottomLeftUV": [
+      0.5,
+      0.5
+    ],
+    "pixelsPerUnit": 256,
+    "renderedCellPx": [
+      512,
+      256
+    ]
+  },
+  "actualModel": null,
+  "actualQuality": null,
+  "operation": "Exact selected native-pixel derivative copied to final delivery; no new raster art."
+}

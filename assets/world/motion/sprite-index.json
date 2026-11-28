@@ -1,0 +1,5081 @@
+{
+  "sourceSprites": 277,
+  "sprites": [
+    {
+      "spriteId": 359,
+      "family": "vehicle-airplane",
+      "sourceFrame": 0,
+      "view": "small",
+      "file": "assets/world/motion/runtime/vehicle-airplane/small/00.png",
+      "sha256": "54032954b014849512b602847f6cca495929f8d7d72b70406e52dee925257c16",
+      "canvas": [
+        48,
+        40
+      ],
+      "anchor": [
+        24,
+        20
+      ],
+      "sourceTickMs": null
+    },
+    {
+      "spriteId": 859,
+      "family": "vehicle-airplane",
+      "sourceFrame": 0,
+      "view": "medium",
+      "file": "assets/world/motion/runtime/vehicle-airplane/medium/00.png",
+      "sha256": "c63c1f9f98219ba3bd3e29843b0432bb35d3fac8965a0f8e389fc4550060c99c",
+      "canvas": [
+        96,
+        80
+      ],
+      "anchor": [
+        48,
+        40
+      ],
+      "sourceTickMs": null
+    },
+    {
+      "spriteId": 1359,
+      "family": "vehicle-airplane",
+      "sourceFrame": 0,
+      "view": "large",
+      "file": "assets/world/motion/runtime/vehicle-airplane/large/00.png",
+      "sha256": "edcf5083d95d56fd49480f391c84d1a7d31f20189546f6dfcb334b36cb98e991",
+      "canvas": [
+        192,
+        160
+      ],
+      "anchor": [
+        96,
+        80
+      ],
+      "sourceTickMs": null
+    },
+    {
+      "spriteId": 360,
+      "family": "vehicle-airplane",
+      "sourceFrame": 1,
+      "view": "small",
+      "file": "assets/world/motion/runtime/vehicle-airplane/small/01.png",
+      "sha256": "e78fdd3101cd6f6f6bd53c2fe16f0dcdeaed9059bd7fe50f2314aceb0eb09932",
+      "canvas": [
+        48,
+        40
+      ],
+      "anchor": [
+        24,
+        20
+      ],
+      "sourceTickMs": null
+    },
+    {
+      "spriteId": 860,
+      "family": "vehicle-airplane",
+      "sourceFrame": 1,
+      "view": "medium",
+      "file": "assets/world/motion/runtime/vehicle-airplane/medium/01.png",
+      "sha256": "5a69fb4df89b505bf1975d9de53519c756b4b5c7b6a41af2afca16bc652c000b",
+      "canvas": [
+        96,
+        80
+      ],
+      "anchor": [
+        48,
+        40
+      ],
+      "sourceTickMs": null
+    },
+    {
+      "spriteId": 1360,
+      "family": "vehicle-airplane",
+      "sourceFrame": 1,
+      "view": "large",
+      "file": "assets/world/motion/runtime/vehicle-airplane/large/01.png",
+      "sha256": "64a15bb0a2af442219975ea904d64812d6c0a0a4826136b37c3d835f51c77eb2",
+      "canvas": [
+        192,
+        160
+      ],
+      "anchor": [
+        96,
+        80
+      ],
+      "sourceTickMs": null
+    },
+    {
+      "spriteId": 361,
+      "family": "vehicle-airplane",
+      "sourceFrame": 2,
+      "view": "small",
+      "file": "assets/world/motion/runtime/vehicle-airplane/small/02.png",
+      "sha256": "403af44a5e660ee4ed473674782d6f0af6de12bab808e81eca30e3149d8098e7",
+      "canvas": [
+        48,
+        40
+      ],
+      "anchor": [
+        24,
+        20
+      ],
+      "sourceTickMs": null
+    },
+    {
+      "spriteId": 861,
+      "family": "vehicle-airplane",
+      "sourceFrame": 2,
+      "view": "medium",
+      "file": "assets/world/motion/runtime/vehicle-airplane/medium/02.png",
+      "sha256": "72b57170cc10b1824e908254f607ae7d86e0886420d0ab47c9b531a89c362255",
+      "canvas": [
+        96,
+        80
+      ],
+      "anchor": [
+        48,
+        40
+      ],
+      "sourceTickMs": null
+    },
+    {
+      "spriteId": 1361,
+      "family": "vehicle-airplane",
+      "sourceFrame": 2,
+      "view": "large",
+      "file": "assets/world/motion/runtime/vehicle-airplane/large/02.png",
+      "sha256": "fc77ea89003f6f60418c168d624014cbb879072e035f3df272bac4e5a1e1bc78",
+      "canvas": [
+        192,
+        160
+      ],
+      "anchor": [
+        96,
+        80
+      ],
+      "sourceTickMs": null
+    },
+    {
+      "spriteId": 362,
+      "family": "vehicle-airplane",
+      "sourceFrame": 3,
+      "view": "small",
+      "file": "assets/world/motion/runtime/vehicle-airplane/small/03.png",
+      "sha256": "2d82c60dc1ebab2f537aa03796311acdfbbc1785ae139f98f3f29be514db864a",
+      "canvas": [
+        48,
+        40
+      ],
+      "anchor": [
+        24,
+        20
+      ],
+      "sourceTickMs": null
+    },
+    {
+      "spriteId": 862,
+      "family": "vehicle-airplane",
+      "sourceFrame": 3,
+      "view": "medium",
+      "file": "assets/world/motion/runtime/vehicle-airplane/medium/03.png",
+      "sha256": "42050d6aea4368bf7595a49730e571e20231894bda30dce6e51340bdfaf4dfc3",
+      "canvas": [
+        96,
+        80
+      ],
+      "anchor": [
+        48,
+        40
+      ],
+      "sourceTickMs": null
+    },
+    {
+      "spriteId": 1362,
+      "family": "vehicle-airplane",
+      "sourceFrame": 3,
+      "view": "large",
+      "file": "assets/world/motion/runtime/vehicle-airplane/large/03.png",
+      "sha256": "c96029e55b31b05aaec8a83ef0f31faea85f516e6a85152b3de1f8a9e0673dd0",
+      "canvas": [
+        192,
+        160
+      ],
+      "anchor": [
+        96,
+        80
+      ],
+      "sourceTickMs": null
+    },
+    {
+      "spriteId": 363,
+      "family": "vehicle-airplane",
+      "sourceFrame": 4,
+      "view": "small",
+      "file": "assets/world/motion/runtime/vehicle-airplane/small/04.png",
+      "sha256": "6c9584c7b2ca8aab018c4479900f5c9cb39727bb0d679500d1ccc31952292241",
+      "canvas": [
+        48,
+        40
+      ],
+      "anchor": [
+        24,
+        20
+      ],
+      "sourceTickMs": null
+    },
+    {
+      "spriteId": 863,
+      "family": "vehicle-airplane",
+      "sourceFrame": 4,
+      "view": "medium",
+      "file": "assets/world/motion/runtime/vehicle-airplane/medium/04.png",
+      "sha256": "82076c8ca868b662e66dfb53c90ceb42b11b8784600faf8f8150831b0dd1e08c",
+      "canvas": [
+        96,
+        80
+      ],
+      "anchor": [
+        48,
+        40
+      ],
+      "sourceTickMs": null
+    },
+    {
+      "spriteId": 1363,
+      "family": "vehicle-airplane",
+      "sourceFrame": 4,
+      "view": "large",
+      "file": "assets/world/motion/runtime/vehicle-airplane/large/04.png",
+      "sha256": "384aa164d6b270902c9dc4f09e75471119872f90bb17a1c7b46862f3958afc89",
+      "canvas": [
+        192,
+        160
+      ],
+      "anchor": [
+        96,
+        80
+      ],
+      "sourceTickMs": null
+    },
+    {
+      "spriteId": 1364,
+      "family": "vehicle-helicopter",
+      "sourceFrame": 0,
+      "view": "large",
+      "file": "assets/world/motion/runtime/vehicle-helicopter/large/00.png",
+      "sha256": "f1e304a27b74d3d2986188ef718235f0a05d6128c81b02f5b571ee16fc8960cc",
+      "canvas": [
+        160,
+        160
+      ],
+      "anchor": [
+        80,
+        80
+      ],
+      "sourceTickMs": null
+    },
+    {
+      "spriteId": 1365,
+      "family": "vehicle-helicopter",
+      "sourceFrame": 1,
+      "view": "large",
+      "file": "assets/world/motion/runtime/vehicle-helicopter/large/01.png",
+      "sha256": "a64ce6846f52030ba98732c64f5df6615c7df2a68d17748f9ccf6af08660c436",
+      "canvas": [
+        160,
+        160
+      ],
+      "anchor": [
+        80,
+        80
+      ],
+      "sourceTickMs": null
+    },
+    {
+      "spriteId": 1366,
+      "family": "vehicle-helicopter",
+      "sourceFrame": 2,
+      "view": "large",
+      "file": "assets/world/motion/runtime/vehicle-helicopter/large/02.png",
+      "sha256": "d64a3b8dfa702f8cdb8b026289948a8d1d1869ff150fbd112a3883187e114545",
+      "canvas": [
+        160,
+        160
+      ],
+      "anchor": [
+        80,
+        80
+      ],
+      "sourceTickMs": null
+    },
+    {
+      "spriteId": 1367,
+      "family": "vehicle-helicopter",
+      "sourceFrame": 3,
+      "view": "large",
+      "file": "assets/world/motion/runtime/vehicle-helicopter/large/03.png",
+      "sha256": "5730862c3aa499cda2e68a4d3f60fcf91bb7665c90d2607b2623960fbfe382e5",
+      "canvas": [
+        160,
+        160
+      ],
+      "anchor": [
+        80,
+        80
+      ],
+      "sourceTickMs": null
+    },
+    {
+      "spriteId": 1368,
+      "family": "vehicle-helicopter",
+      "sourceFrame": 4,
+      "view": "large",
+      "file": "assets/world/motion/runtime/vehicle-helicopter/large/04.png",
+      "sha256": "95eea022e316b5358f1097dbb24136b4b2606432a51ebacbb4310a5e3d329722",
+      "canvas": [
+        160,
+        160
+      ],
+      "anchor": [
+        80,
+        80
+      ],
+      "sourceTickMs": null
+    },
+    {
+      "spriteId": 369,
+      "family": "vehicle-ship",
+      "sourceFrame": 0,
+      "view": "small",
+      "file": "assets/world/motion/runtime/vehicle-ship/small/00.png",
+      "sha256": "5024efa3a4f4e1c0416ba506c237d4bcbab4d43b9a1e612e1df5db44cb0923e6",
+      "canvas": [
+        56,
+        48
+      ],
+      "anchor": [
+        28,
+        46
+      ],
+      "sourceTickMs": null
+    },
+    {
+      "spriteId": 869,
+      "family": "vehicle-ship",
+      "sourceFrame": 0,
+      "view": "medium",
+      "file": "assets/world/motion/runtime/vehicle-ship/medium/00.png",
+      "sha256": "1189de24fb95c710cb0cb2d6d6c08501e9590345d843e8451902a1eaaebadafb",
+      "canvas": [
+        112,
+        96
+      ],
+      "anchor": [
+        56,
+        92
+      ],
+      "sourceTickMs": null
+    },
+    {
+      "spriteId": 1369,
+      "family": "vehicle-ship",
+      "sourceFrame": 0,
+      "view": "large",
+      "file": "assets/world/motion/runtime/vehicle-ship/large/00.png",
+      "sha256": "e0630de4b90b200eac10673d86a8226fe64d651bf46396435ac94899b01e913e",
+      "canvas": [
+        224,
+        192
+      ],
+      "anchor": [
+        112,
+        184
+      ],
+      "sourceTickMs": null
+    },
+    {
+      "spriteId": 370,
+      "family": "vehicle-ship",
+      "sourceFrame": 1,
+      "view": "small",
+      "file": "assets/world/motion/runtime/vehicle-ship/small/01.png",
+      "sha256": "22f86e168f5908faedf4fdb54e8bcdde9be2f5e74d053c5cfc32ba8358fab063",
+      "canvas": [
+        56,
+        48
+      ],
+      "anchor": [
+        28,
+        46
+      ],
+      "sourceTickMs": null
+    },
+    {
+      "spriteId": 870,
+      "family": "vehicle-ship",
+      "sourceFrame": 1,
+      "view": "medium",
+      "file": "assets/world/motion/runtime/vehicle-ship/medium/01.png",
+      "sha256": "9beed996a72f4cc11a79f8f1f04eeafd981cb3e078c65766e1d809fa52db7b46",
+      "canvas": [
+        112,
+        96
+      ],
+      "anchor": [
+        56,
+        92
+      ],
+      "sourceTickMs": null
+    },
+    {
+      "spriteId": 1370,
+      "family": "vehicle-ship",
+      "sourceFrame": 1,
+      "view": "large",
+      "file": "assets/world/motion/runtime/vehicle-ship/large/01.png",
+      "sha256": "be5b98d34177e17ab4c91806fe9a0b47eafe0630aac811a9ca9956e5815228f9",
+      "canvas": [
+        224,
+        192
+      ],
+      "anchor": [
+        112,
+        184
+      ],
+      "sourceTickMs": null
+    },
+    {
+      "spriteId": 371,
+      "family": "vehicle-ship",
+      "sourceFrame": 2,
+      "view": "small",
+      "file": "assets/world/motion/runtime/vehicle-ship/small/02.png",
+      "sha256": "5c07681f890265912587389b44f971613c342f6c3ae5c4e1a30628164784d6d8",
+      "canvas": [
+        56,
+        48
+      ],
+      "anchor": [
+        28,
+        46
+      ],
+      "sourceTickMs": null
+    },
+    {
+      "spriteId": 871,
+      "family": "vehicle-ship",
+      "sourceFrame": 2,
+      "view": "medium",
+      "file": "assets/world/motion/runtime/vehicle-ship/medium/02.png",
+      "sha256": "2fcd36279cf15e17f3d2c202efbf0c83987ff264fefeb7b503f0fc028c484c5a",
+      "canvas": [
+        112,
+        96
+      ],
+      "anchor": [
+        56,
+        92
+      ],
+      "sourceTickMs": null
+    },
+    {
+      "spriteId": 1371,
+      "family": "vehicle-ship",
+      "sourceFrame": 2,
+      "view": "large",
+      "file": "assets/world/motion/runtime/vehicle-ship/large/02.png",
+      "sha256": "97e4670c2153557636f300aed1a7d2a019f9c4f6b6109b67ad36da6d3f863f17",
+      "canvas": [
+        224,
+        192
+      ],
+      "anchor": [
+        112,
+        184
+      ],
+      "sourceTickMs": null
+    },
+    {
+      "spriteId": 372,
+      "family": "vehicle-ship",
+      "sourceFrame": 3,
+      "view": "small",
+      "file": "assets/world/motion/runtime/vehicle-ship/small/03.png",
+      "sha256": "45932f54d668123bd933309a072f0b1ef500e9f984a95be15220db4ab76e5855",
+      "canvas": [
+        56,
+        48
+      ],
+      "anchor": [
+        28,
+        46
+      ],
+      "sourceTickMs": null
+    },
+    {
+      "spriteId": 872,
+      "family": "vehicle-ship",
+      "sourceFrame": 3,
+      "view": "medium",
+      "file": "assets/world/motion/runtime/vehicle-ship/medium/03.png",
+      "sha256": "db72b776abf8c878d929c64fbdd13021a899ddb22a061aaa62435ab08c4c2846",
+      "canvas": [
+        112,
+        96
+      ],
+      "anchor": [
+        56,
+        92
+      ],
+      "sourceTickMs": null
+    },
+    {
+      "spriteId": 1372,
+      "family": "vehicle-ship",
+      "sourceFrame": 3,
+      "view": "large",
+      "file": "assets/world/motion/runtime/vehicle-ship/large/03.png",
+      "sha256": "dc688d317537cc37adb1e955c67710b9bdece4dd3d2c032f1b4f2116065a5002",
+      "canvas": [
+        224,
+        192
+      ],
+      "anchor": [
+        112,
+        184
+      ],
+      "sourceTickMs": null
+    },
+    {
+      "spriteId": 373,
+      "family": "vehicle-ship",
+      "sourceFrame": 4,
+      "view": "small",
+      "file": "assets/world/motion/runtime/vehicle-ship/small/04.png",
+      "sha256": "64bd6110118293a9b0812b2e6237666dfb091bf16b27418093a6265f52f0a619",
+      "canvas": [
+        56,
+        48
+      ],
+      "anchor": [
+        28,
+        46
+      ],
+      "sourceTickMs": null
+    },
+    {
+      "spriteId": 873,
+      "family": "vehicle-ship",
+      "sourceFrame": 4,
+      "view": "medium",
+      "file": "assets/world/motion/runtime/vehicle-ship/medium/04.png",
+      "sha256": "5d008f0108f1aa487eae3e5c2366befe4b7e5dbb462045504068d136e90ecc46",
+      "canvas": [
+        112,
+        96
+      ],
+      "anchor": [
+        56,
+        92
+      ],
+      "sourceTickMs": null
+    },
+    {
+      "spriteId": 1373,
+      "family": "vehicle-ship",
+      "sourceFrame": 4,
+      "view": "large",
+      "file": "assets/world/motion/runtime/vehicle-ship/large/04.png",
+      "sha256": "92dff64665936bcdb5c66bc6c73ae6e6acecbc8df7c976d4a8d38355fdedaca7",
+      "canvas": [
+        224,
+        192
+      ],
+      "anchor": [
+        112,
+        184
+      ],
+      "sourceTickMs": null
+    },
+    {
+      "spriteId": 390,
+      "family": "vehicle-bulldozer",
+      "sourceFrame": 0,
+      "view": "small",
+      "file": "assets/world/motion/runtime/vehicle-bulldozer/small/00.png",
+      "sha256": "58d5ca19f5c082a91b98927a0f691ee263534d257ad2d6ee032eed03090402ce",
+      "canvas": [
+        24,
+        24
+      ],
+      "anchor": [
+        12,
+        22
+      ],
+      "sourceTickMs": null
+    },
+    {
+      "spriteId": 890,
+      "family": "vehicle-bulldozer",
+      "sourceFrame": 0,
+      "view": "medium",
+      "file": "assets/world/motion/runtime/vehicle-bulldozer/medium/00.png",
+      "sha256": "6a7fd7aa65ad1b7b908b114ac297f30ed87378b455c3c314059b27b31cffb362",
+      "canvas": [
+        48,
+        48
+      ],
+      "anchor": [
+        24,
+        44
+      ],
+      "sourceTickMs": null
+    },
+    {
+      "spriteId": 1390,
+      "family": "vehicle-bulldozer",
+      "sourceFrame": 0,
+      "view": "large",
+      "file": "assets/world/motion/runtime/vehicle-bulldozer/large/00.png",
+      "sha256": "b940e442ad351640380c15a48d4c8ae6f8f7505e148cb5d075119dc15fd5c2df",
+      "canvas": [
+        96,
+        96
+      ],
+      "anchor": [
+        48,
+        88
+      ],
+      "sourceTickMs": null
+    },
+    {
+      "spriteId": 391,
+      "family": "vehicle-bulldozer",
+      "sourceFrame": 1,
+      "view": "small",
+      "file": "assets/world/motion/runtime/vehicle-bulldozer/small/01.png",
+      "sha256": "dbcc2e610f4e740e08ad68888787b859f65d42a00d79271715ebf4589297b718",
+      "canvas": [
+        24,
+        24
+      ],
+      "anchor": [
+        12,
+        22
+      ],
+      "sourceTickMs": null
+    },
+    {
+      "spriteId": 891,
+      "family": "vehicle-bulldozer",
+      "sourceFrame": 1,
+      "view": "medium",
+      "file": "assets/world/motion/runtime/vehicle-bulldozer/medium/01.png",
+      "sha256": "32b0455ccdf4631d471fbe946095918334f96908b89c5416e5e79a19d5ff2a82",
+      "canvas": [
+        48,
+        48
+      ],
+      "anchor": [
+        24,
+        44
+      ],
+      "sourceTickMs": null
+    },
+    {
+      "spriteId": 1391,
+      "family": "vehicle-bulldozer",
+      "sourceFrame": 1,
+      "view": "large",
+      "file": "assets/world/motion/runtime/vehicle-bulldozer/large/01.png",
+      "sha256": "9b09cc7dec2a7b0756bf9c7587a396fd7664ba216d2065a72de54e37c8a3cd50",
+      "canvas": [
+        96,
+        96
+      ],
+      "anchor": [
+        48,
+        88
+      ],
+      "sourceTickMs": null
+    },
+    {
+      "spriteId": 1374,
+      "family": "vehicle-train",
+      "sourceFrame": 0,
+      "view": "large",
+      "file": "assets/world/motion/runtime/vehicle-train/large/00.png",
+      "sha256": "526ec18219bc2966a376df91117aaf2a7529f74bf6f121a138812db21b2a9c2a",
+      "canvas": [
+        160,
+        128
+      ],
+      "anchor": [
+        80,
+        120
+      ],
+      "sourceTickMs": null
+    },
+    {
+      "spriteId": 1375,
+      "family": "vehicle-train",
+      "sourceFrame": 1,
+      "view": "large",
+      "file": "assets/world/motion/runtime/vehicle-train/large/01.png",
+      "sha256": "e7fb4b913815a09ffe34d2e9f88c982692fba4ab77491a09b67d51b6a8328efb",
+      "canvas": [
+        160,
+        128
+      ],
+      "anchor": [
+        80,
+        120
+      ],
+      "sourceTickMs": null
+    },
+    {
+      "spriteId": 1376,
+      "family": "vehicle-train",
+      "sourceFrame": 2,
+      "view": "large",
+      "file": "assets/world/motion/runtime/vehicle-train/large/02.png",
+      "sha256": "3eb18e57ee4dfcf0421ea2831ace785c4d76f16be2abec134d922da875e9321d",
+      "canvas": [
+        160,
+        128
+      ],
+      "anchor": [
+        80,
+        120
+      ],
+      "sourceTickMs": null
+    },
+    {
+      "spriteId": 1377,
+      "family": "vehicle-train",
+      "sourceFrame": 3,
+      "view": "large",
+      "file": "assets/world/motion/runtime/vehicle-train/large/03.png",
+      "sha256": "890f3e40c52cd645e6a5741ab136e6e0eb5a40a6c75bf8f663823d3402396e5c",
+      "canvas": [
+        160,
+        128
+      ],
+      "anchor": [
+        80,
+        120
+      ],
+      "sourceTickMs": null
+    },
+    {
+      "spriteId": 1378,
+      "family": "vehicle-train",
+      "sourceFrame": 4,
+      "view": "large",
+      "file": "assets/world/motion/runtime/vehicle-train/large/04.png",
+      "sha256": "769a874726d8225215d3df323b4d09530305b22ee5baa8f9f01e83ca4a31f242",
+      "canvas": [
+        160,
+        128
+      ],
+      "anchor": [
+        80,
+        120
+      ],
+      "sourceTickMs": null
+    },
+    {
+      "spriteId": 1379,
+      "family": "vehicle-sailboat",
+      "sourceFrame": 0,
+      "view": "large",
+      "file": "assets/world/motion/runtime/vehicle-sailboat/large/00.png",
+      "sha256": "9e7a1b38e603d2464bff8664dbb3fd32cbbe3955a14a3fd3710846caba38bf51",
+      "canvas": [
+        160,
+        160
+      ],
+      "anchor": [
+        80,
+        152
+      ],
+      "sourceTickMs": null
+    },
+    {
+      "spriteId": 1380,
+      "family": "vehicle-sailboat",
+      "sourceFrame": 1,
+      "view": "large",
+      "file": "assets/world/motion/runtime/vehicle-sailboat/large/01.png",
+      "sha256": "56d790a3df11e546a1687361a11cee14ca278daab6b41d77adc7a8d66010de6e",
+      "canvas": [
+        160,
+        160
+      ],
+      "anchor": [
+        80,
+        152
+      ],
+      "sourceTickMs": null
+    },
+    {
+      "spriteId": 1381,
+      "family": "vehicle-sailboat",
+      "sourceFrame": 2,
+      "view": "large",
+      "file": "assets/world/motion/runtime/vehicle-sailboat/large/02.png",
+      "sha256": "8864bd92b17249223b9d59c01810be43c97ebd557c828c18d9a021a3fd9e2c00",
+      "canvas": [
+        160,
+        160
+      ],
+      "anchor": [
+        80,
+        152
+      ],
+      "sourceTickMs": null
+    },
+    {
+      "spriteId": 382,
+      "family": "vehicle-dispatch",
+      "sourceFrame": 0,
+      "view": "small",
+      "file": "assets/world/motion/runtime/vehicle-dispatch/small/00.png",
+      "sha256": "1649513773169d672e6a5a224d9d041c3d0bba8ddab5f67d44e22e67e926df1e",
+      "canvas": [
+        24,
+        32
+      ],
+      "anchor": [
+        12,
+        30
+      ],
+      "sourceTickMs": null
+    },
+    {
+      "spriteId": 882,
+      "family": "vehicle-dispatch",
+      "sourceFrame": 0,
+      "view": "medium",
+      "file": "assets/world/motion/runtime/vehicle-dispatch/medium/00.png",
+      "sha256": "bb470a2b26e26b1bf3b12c702cdec9bb20d74f25ca5b936c87ff9b279d267af8",
+      "canvas": [
+        48,
+        64
+      ],
+      "anchor": [
+        24,
+        60
+      ],
+      "sourceTickMs": null
+    },
+    {
+      "spriteId": 1382,
+      "family": "vehicle-dispatch",
+      "sourceFrame": 0,
+      "view": "large",
+      "file": "assets/world/motion/runtime/vehicle-dispatch/large/00.png",
+      "sha256": "f83a0080d0ac08c1005311bbc60a9f0fb269045782d2c47d05f31484df7b1991",
+      "canvas": [
+        96,
+        128
+      ],
+      "anchor": [
+        48,
+        120
+      ],
+      "sourceTickMs": null
+    },
+    {
+      "spriteId": 383,
+      "family": "vehicle-dispatch",
+      "sourceFrame": 1,
+      "view": "small",
+      "file": "assets/world/motion/runtime/vehicle-dispatch/small/01.png",
+      "sha256": "e9c73f6e9d660771df66cc8b98e5fbbfa76eacbf41090aa38cbe5d35e060444d",
+      "canvas": [
+        24,
+        32
+      ],
+      "anchor": [
+        12,
+        30
+      ],
+      "sourceTickMs": null
+    },
+    {
+      "spriteId": 883,
+      "family": "vehicle-dispatch",
+      "sourceFrame": 1,
+      "view": "medium",
+      "file": "assets/world/motion/runtime/vehicle-dispatch/medium/01.png",
+      "sha256": "4003289c9c55b36646f56db5aa7548b70dade4a7a40fdd8f5c20b3a44167e02f",
+      "canvas": [
+        48,
+        64
+      ],
+      "anchor": [
+        24,
+        60
+      ],
+      "sourceTickMs": null
+    },
+    {
+      "spriteId": 1383,
+      "family": "vehicle-dispatch",
+      "sourceFrame": 1,
+      "view": "large",
+      "file": "assets/world/motion/runtime/vehicle-dispatch/large/01.png",
+      "sha256": "547eea5ce8bb4b3b344c2169b740c147847e53357ffdbfc38ae379643b46e6f8",
+      "canvas": [
+        96,
+        128
+      ],
+      "anchor": [
+        48,
+        120
+      ],
+      "sourceTickMs": null
+    },
+    {
+      "spriteId": 384,
+      "family": "vehicle-dispatch",
+      "sourceFrame": 2,
+      "view": "small",
+      "file": "assets/world/motion/runtime/vehicle-dispatch/small/02.png",
+      "sha256": "343f041f0972506b06d4252c73dc3c9e4e450532fd0911424fa84e02301145f4",
+      "canvas": [
+        24,
+        32
+      ],
+      "anchor": [
+        12,
+        30
+      ],
+      "sourceTickMs": null
+    },
+    {
+      "spriteId": 884,
+      "family": "vehicle-dispatch",
+      "sourceFrame": 2,
+      "view": "medium",
+      "file": "assets/world/motion/runtime/vehicle-dispatch/medium/02.png",
+      "sha256": "9845f1143525eb99a0bb31bed87c13763c020abe0c7bbaad1e123875a6d99649",
+      "canvas": [
+        48,
+        64
+      ],
+      "anchor": [
+        24,
+        60
+      ],
+      "sourceTickMs": null
+    },
+    {
+      "spriteId": 1384,
+      "family": "vehicle-dispatch",
+      "sourceFrame": 2,
+      "view": "large",
+      "file": "assets/world/motion/runtime/vehicle-dispatch/large/02.png",
+      "sha256": "2f447dc49bcd9a0725ac3bc451727e57fb497d6c65b0717d2720c8e55b2947fb",
+      "canvas": [
+        96,
+        128
+      ],
+      "anchor": [
+        48,
+        120
+      ],
+      "sourceTickMs": null
+    },
+    {
+      "spriteId": 1495,
+      "family": "vehicle-responder",
+      "sourceFrame": 0,
+      "view": "large",
+      "file": "assets/world/motion/runtime/vehicle-responder/large/00.png",
+      "sha256": "a216bd72a932cb722769054961ee7aaf09e08b9750253f8a5be2db079b8e74a4",
+      "canvas": [
+        128,
+        192
+      ],
+      "anchor": [
+        64,
+        184
+      ],
+      "sourceTickMs": null
+    },
+    {
+      "spriteId": 478,
+      "family": "vehicle-monster",
+      "sourceFrame": 0,
+      "view": "small",
+      "file": "assets/world/motion/runtime/vehicle-monster/small/00.png",
+      "sha256": "fc4a03bb64415871fa1d6f8c478aec6037f41ca3c0be00e92b3f676880074045",
+      "canvas": [
+        48,
+        48
+      ],
+      "anchor": [
+        24,
+        46
+      ],
+      "sourceTickMs": null
+    },
+    {
+      "spriteId": 978,
+      "family": "vehicle-monster",
+      "sourceFrame": 0,
+      "view": "medium",
+      "file": "assets/world/motion/runtime/vehicle-monster/medium/00.png",
+      "sha256": "86fcc1d4b8277f9e595dace3badbb4509bc16fec32f2dcf5352f96c8dc01018c",
+      "canvas": [
+        96,
+        96
+      ],
+      "anchor": [
+        48,
+        92
+      ],
+      "sourceTickMs": null
+    },
+    {
+      "spriteId": 1478,
+      "family": "vehicle-monster",
+      "sourceFrame": 0,
+      "view": "large",
+      "file": "assets/world/motion/runtime/vehicle-monster/large/00.png",
+      "sha256": "725f96f1e25c6a4edebc31b60141b4d003d5c7a438f3162ce50d978adc1601ae",
+      "canvas": [
+        192,
+        192
+      ],
+      "anchor": [
+        96,
+        184
+      ],
+      "sourceTickMs": null
+    },
+    {
+      "spriteId": 479,
+      "family": "vehicle-monster",
+      "sourceFrame": 1,
+      "view": "small",
+      "file": "assets/world/motion/runtime/vehicle-monster/small/01.png",
+      "sha256": "c58461ee91bfe6dd850221c7bf1a906cac45b2844cafbf753d0696966f694f98",
+      "canvas": [
+        48,
+        48
+      ],
+      "anchor": [
+        24,
+        46
+      ],
+      "sourceTickMs": null
+    },
+    {
+      "spriteId": 979,
+      "family": "vehicle-monster",
+      "sourceFrame": 1,
+      "view": "medium",
+      "file": "assets/world/motion/runtime/vehicle-monster/medium/01.png",
+      "sha256": "a1ec792d2819e9b76dc614d58d04e5d5b126f75afe90b7291aeefdc368855d60",
+      "canvas": [
+        96,
+        96
+      ],
+      "anchor": [
+        48,
+        92
+      ],
+      "sourceTickMs": null
+    },
+    {
+      "spriteId": 1479,
+      "family": "vehicle-monster",
+      "sourceFrame": 1,
+      "view": "large",
+      "file": "assets/world/motion/runtime/vehicle-monster/large/01.png",
+      "sha256": "0ed4236e8c61d2339ab697654244ebfd34660f8bd620648497eb68c861f4b3ea",
+      "canvas": [
+        192,
+        192
+      ],
+      "anchor": [
+        96,
+        184
+      ],
+      "sourceTickMs": null
+    },
+    {
+      "spriteId": 480,
+      "family": "vehicle-monster",
+      "sourceFrame": 2,
+      "view": "small",
+      "file": "assets/world/motion/runtime/vehicle-monster/small/02.png",
+      "sha256": "b1f210153021a74a59e252f91e6042f7ac6f081ab123978b8d98c6ee41e1ac01",
+      "canvas": [
+        48,
+        48
+      ],
+      "anchor": [
+        24,
+        46
+      ],
+      "sourceTickMs": null
+    },
+    {
+      "spriteId": 980,
+      "family": "vehicle-monster",
+      "sourceFrame": 2,
+      "view": "medium",
+      "file": "assets/world/motion/runtime/vehicle-monster/medium/02.png",
+      "sha256": "01b26c27647ec22a5a0747225b4899acb3dd5a841f7a2e062e209b8be6d194a7",
+      "canvas": [
+        96,
+        96
+      ],
+      "anchor": [
+        48,
+        92
+      ],
+      "sourceTickMs": null
+    },
+    {
+      "spriteId": 1480,
+      "family": "vehicle-monster",
+      "sourceFrame": 2,
+      "view": "large",
+      "file": "assets/world/motion/runtime/vehicle-monster/large/02.png",
+      "sha256": "c6738aec22912a232b98d92461b20b0a84445b29baae5f059d8c4b8e345e7e17",
+      "canvas": [
+        192,
+        192
+      ],
+      "anchor": [
+        96,
+        184
+      ],
+      "sourceTickMs": null
+    },
+    {
+      "spriteId": 481,
+      "family": "vehicle-monster",
+      "sourceFrame": 3,
+      "view": "small",
+      "file": "assets/world/motion/runtime/vehicle-monster/small/03.png",
+      "sha256": "22869995336f9792cce4b0430129887031f96881e7d757aa018189bb4df7fc8b",
+      "canvas": [
+        48,
+        48
+      ],
+      "anchor": [
+        24,
+        46
+      ],
+      "sourceTickMs": null
+    },
+    {
+      "spriteId": 981,
+      "family": "vehicle-monster",
+      "sourceFrame": 3,
+      "view": "medium",
+      "file": "assets/world/motion/runtime/vehicle-monster/medium/03.png",
+      "sha256": "76cba0d70b12cfb91372682a520084b680edeac35144709a95ba099e5df1ee63",
+      "canvas": [
+        96,
+        96
+      ],
+      "anchor": [
+        48,
+        92
+      ],
+      "sourceTickMs": null
+    },
+    {
+      "spriteId": 1481,
+      "family": "vehicle-monster",
+      "sourceFrame": 3,
+      "view": "large",
+      "file": "assets/world/motion/runtime/vehicle-monster/large/03.png",
+      "sha256": "4cb4b1656c9df6bf622f0111a8eb7ccffe3d3b599deda2ffe739a0495839728b",
+      "canvas": [
+        192,
+        192
+      ],
+      "anchor": [
+        96,
+        184
+      ],
+      "sourceTickMs": null
+    },
+    {
+      "spriteId": 482,
+      "family": "vehicle-monster",
+      "sourceFrame": 4,
+      "view": "small",
+      "file": "assets/world/motion/runtime/vehicle-monster/small/04.png",
+      "sha256": "d64e6d2a8eed4000c148727e044ff0a3aa1e2da26b222a13047c8c0355ae6d96",
+      "canvas": [
+        48,
+        48
+      ],
+      "anchor": [
+        24,
+        46
+      ],
+      "sourceTickMs": null
+    },
+    {
+      "spriteId": 982,
+      "family": "vehicle-monster",
+      "sourceFrame": 4,
+      "view": "medium",
+      "file": "assets/world/motion/runtime/vehicle-monster/medium/04.png",
+      "sha256": "8616c009475e6554c81348d9488f4c29c417cb46932abfbce1b93bd844dfdeec",
+      "canvas": [
+        96,
+        96
+      ],
+      "anchor": [
+        48,
+        92
+      ],
+      "sourceTickMs": null
+    },
+    {
+      "spriteId": 1482,
+      "family": "vehicle-monster",
+      "sourceFrame": 4,
+      "view": "large",
+      "file": "assets/world/motion/runtime/vehicle-monster/large/04.png",
+      "sha256": "e2338e73e9e3e87ec187b018d9327e651b3961ec8339fd52984a7a4895851c4d",
+      "canvas": [
+        192,
+        192
+      ],
+      "anchor": [
+        96,
+        184
+      ],
+      "sourceTickMs": null
+    },
+    {
+      "spriteId": 483,
+      "family": "vehicle-monster",
+      "sourceFrame": 5,
+      "view": "small",
+      "file": "assets/world/motion/runtime/vehicle-monster/small/05.png",
+      "sha256": "1ef7bf0bf0da1c5d3d0b47d94c4c88ed3101c59dac7d1dc9a2e81f167b91fc5a",
+      "canvas": [
+        48,
+        48
+      ],
+      "anchor": [
+        24,
+        46
+      ],
+      "sourceTickMs": null
+    },
+    {
+      "spriteId": 983,
+      "family": "vehicle-monster",
+      "sourceFrame": 5,
+      "view": "medium",
+      "file": "assets/world/motion/runtime/vehicle-monster/medium/05.png",
+      "sha256": "69396c3fc0db01fe15fb2587c266fde50d24a24ad278d58a88ac5a598c105e45",
+      "canvas": [
+        96,
+        96
+      ],
+      "anchor": [
+        48,
+        92
+      ],
+      "sourceTickMs": null
+    },
+    {
+      "spriteId": 1483,
+      "family": "vehicle-monster",
+      "sourceFrame": 5,
+      "view": "large",
+      "file": "assets/world/motion/runtime/vehicle-monster/large/05.png",
+      "sha256": "1c542e3520646b7604c58c60dc90510be926c05e40d9544aebeb84f49e044e01",
+      "canvas": [
+        192,
+        192
+      ],
+      "anchor": [
+        96,
+        184
+      ],
+      "sourceTickMs": null
+    },
+    {
+      "spriteId": 484,
+      "family": "vehicle-monster",
+      "sourceFrame": 6,
+      "view": "small",
+      "file": "assets/world/motion/runtime/vehicle-monster/small/06.png",
+      "sha256": "06696dff13267322450f5ab6f4eb943f373e847d14c113c9d0d3f6723a372f9e",
+      "canvas": [
+        48,
+        48
+      ],
+      "anchor": [
+        24,
+        46
+      ],
+      "sourceTickMs": null
+    },
+    {
+      "spriteId": 984,
+      "family": "vehicle-monster",
+      "sourceFrame": 6,
+      "view": "medium",
+      "file": "assets/world/motion/runtime/vehicle-monster/medium/06.png",
+      "sha256": "a4d12bf44496199299cefa9bc1d7e6500cd842d682c89877279226dfb2dca43b",
+      "canvas": [
+        96,
+        96
+      ],
+      "anchor": [
+        48,
+        92
+      ],
+      "sourceTickMs": null
+    },
+    {
+      "spriteId": 1484,
+      "family": "vehicle-monster",
+      "sourceFrame": 6,
+      "view": "large",
+      "file": "assets/world/motion/runtime/vehicle-monster/large/06.png",
+      "sha256": "1f7b67d2bee00ee9d909f20dcadd5b2cc0dce49a349a8fb6bac6bbf4945b9cd5",
+      "canvas": [
+        192,
+        192
+      ],
+      "anchor": [
+        96,
+        184
+      ],
+      "sourceTickMs": null
+    },
+    {
+      "spriteId": 485,
+      "family": "vehicle-monster",
+      "sourceFrame": 7,
+      "view": "small",
+      "file": "assets/world/motion/runtime/vehicle-monster/small/07.png",
+      "sha256": "3a9e4c4b5c5ed0930607db7c7425edb70bd03c8c40e8b8faaf3fc9bfe91e63fe",
+      "canvas": [
+        48,
+        48
+      ],
+      "anchor": [
+        24,
+        46
+      ],
+      "sourceTickMs": null
+    },
+    {
+      "spriteId": 985,
+      "family": "vehicle-monster",
+      "sourceFrame": 7,
+      "view": "medium",
+      "file": "assets/world/motion/runtime/vehicle-monster/medium/07.png",
+      "sha256": "290db63a3f70a5f3912267e36818b40911d9e451c48cb414d0fbdf069d9bf44c",
+      "canvas": [
+        96,
+        96
+      ],
+      "anchor": [
+        48,
+        92
+      ],
+      "sourceTickMs": null
+    },
+    {
+      "spriteId": 1485,
+      "family": "vehicle-monster",
+      "sourceFrame": 7,
+      "view": "large",
+      "file": "assets/world/motion/runtime/vehicle-monster/large/07.png",
+      "sha256": "1d01af0cb67ac775d60323c312a5975f6a1c52b001d3e3497adf7e70b7944bf1",
+      "canvas": [
+        192,
+        192
+      ],
+      "anchor": [
+        96,
+        184
+      ],
+      "sourceTickMs": null
+    },
+    {
+      "spriteId": 486,
+      "family": "vehicle-monster",
+      "sourceFrame": 8,
+      "view": "small",
+      "file": "assets/world/motion/runtime/vehicle-monster/small/08.png",
+      "sha256": "53ec15bde5e4692dad06ab9f8f0319706024868e9a37145ec8c1888b2d96dc6b",
+      "canvas": [
+        48,
+        48
+      ],
+      "anchor": [
+        24,
+        46
+      ],
+      "sourceTickMs": null
+    },
+    {
+      "spriteId": 986,
+      "family": "vehicle-monster",
+      "sourceFrame": 8,
+      "view": "medium",
+      "file": "assets/world/motion/runtime/vehicle-monster/medium/08.png",
+      "sha256": "1aa505d5e2766b3ad219b0d94f1c2130a912391c153e15b59064688ca02c2f82",
+      "canvas": [
+        96,
+        96
+      ],
+      "anchor": [
+        48,
+        92
+      ],
+      "sourceTickMs": null
+    },
+    {
+      "spriteId": 1486,
+      "family": "vehicle-monster",
+      "sourceFrame": 8,
+      "view": "large",
+      "file": "assets/world/motion/runtime/vehicle-monster/large/08.png",
+      "sha256": "3d5c9aff85a22b4ed87f232d0efcb48d036d7e711e6246e88d7f917f21f023f8",
+      "canvas": [
+        192,
+        192
+      ],
+      "anchor": [
+        96,
+        184
+      ],
+      "sourceTickMs": null
+    },
+    {
+      "spriteId": 487,
+      "family": "vehicle-monster",
+      "sourceFrame": 9,
+      "view": "small",
+      "file": "assets/world/motion/runtime/vehicle-monster/small/09.png",
+      "sha256": "ed81aec7de1c8fd677db2ad8b13bc837384892fc1ddd47b5dd60938a4bb7492c",
+      "canvas": [
+        48,
+        48
+      ],
+      "anchor": [
+        24,
+        46
+      ],
+      "sourceTickMs": null
+    },
+    {
+      "spriteId": 987,
+      "family": "vehicle-monster",
+      "sourceFrame": 9,
+      "view": "medium",
+      "file": "assets/world/motion/runtime/vehicle-monster/medium/09.png",
+      "sha256": "5c57b12186d4ce5f1806151731a1e9eeba4d1350942c157b3ab6c55553a1f224",
+      "canvas": [
+        96,
+        96
+      ],
+      "anchor": [
+        48,
+        92
+      ],
+      "sourceTickMs": null
+    },
+    {
+      "spriteId": 1487,
+      "family": "vehicle-monster",
+      "sourceFrame": 9,
+      "view": "large",
+      "file": "assets/world/motion/runtime/vehicle-monster/large/09.png",
+      "sha256": "ad4a20c4f53adaaa4dd54ed6316ef3abcdfc047ac64cbdea8f6afec5ab1b28e2",
+      "canvas": [
+        192,
+        192
+      ],
+      "anchor": [
+        96,
+        184
+      ],
+      "sourceTickMs": null
+    },
+    {
+      "spriteId": 488,
+      "family": "vehicle-monster",
+      "sourceFrame": 10,
+      "view": "small",
+      "file": "assets/world/motion/runtime/vehicle-monster/small/10.png",
+      "sha256": "fdb5f9e28e4396c02a432d26a136e791004ca1c609febf1e7570813219551aa2",
+      "canvas": [
+        48,
+        48
+      ],
+      "anchor": [
+        24,
+        46
+      ],
+      "sourceTickMs": null
+    },
+    {
+      "spriteId": 988,
+      "family": "vehicle-monster",
+      "sourceFrame": 10,
+      "view": "medium",
+      "file": "assets/world/motion/runtime/vehicle-monster/medium/10.png",
+      "sha256": "d3f98815c8add41c4d350de5cea5fd2a2af1f9bc6c7c58f9b26e1bc1e88406fa",
+      "canvas": [
+        96,
+        96
+      ],
+      "anchor": [
+        48,
+        92
+      ],
+      "sourceTickMs": null
+    },
+    {
+      "spriteId": 1488,
+      "family": "vehicle-monster",
+      "sourceFrame": 10,
+      "view": "large",
+      "file": "assets/world/motion/runtime/vehicle-monster/large/10.png",
+      "sha256": "72059c7d491f04317489b66a2a1973a979b76fcc06b65fbd8323cba131b039ef",
+      "canvas": [
+        192,
+        192
+      ],
+      "anchor": [
+        96,
+        184
+      ],
+      "sourceTickMs": null
+    },
+    {
+      "spriteId": 489,
+      "family": "vehicle-monster",
+      "sourceFrame": 11,
+      "view": "small",
+      "file": "assets/world/motion/runtime/vehicle-monster/small/11.png",
+      "sha256": "9a909cf03241cbc0b99cfe8a16302a6d8371068899d70911ee95566977f7d00c",
+      "canvas": [
+        48,
+        48
+      ],
+      "anchor": [
+        24,
+        46
+      ],
+      "sourceTickMs": null
+    },
+    {
+      "spriteId": 989,
+      "family": "vehicle-monster",
+      "sourceFrame": 11,
+      "view": "medium",
+      "file": "assets/world/motion/runtime/vehicle-monster/medium/11.png",
+      "sha256": "e6c35532eb2a7d11524ac7b8c36b8aaadbbdee416ad11d260e79348b23d23c0d",
+      "canvas": [
+        96,
+        96
+      ],
+      "anchor": [
+        48,
+        92
+      ],
+      "sourceTickMs": null
+    },
+    {
+      "spriteId": 1489,
+      "family": "vehicle-monster",
+      "sourceFrame": 11,
+      "view": "large",
+      "file": "assets/world/motion/runtime/vehicle-monster/large/11.png",
+      "sha256": "8916b1d459634512bb5a74414fc7944803688605d5407bff2de3ee079294399b",
+      "canvas": [
+        192,
+        192
+      ],
+      "anchor": [
+        96,
+        184
+      ],
+      "sourceTickMs": null
+    },
+    {
+      "spriteId": 490,
+      "family": "vehicle-monster",
+      "sourceFrame": 12,
+      "view": "small",
+      "file": "assets/world/motion/runtime/vehicle-monster/small/12.png",
+      "sha256": "1615f8bacd5dad944d28680d97168792d6f234f8ba53d522cddd13b3ff6a948d",
+      "canvas": [
+        48,
+        48
+      ],
+      "anchor": [
+        24,
+        46
+      ],
+      "sourceTickMs": null
+    },
+    {
+      "spriteId": 990,
+      "family": "vehicle-monster",
+      "sourceFrame": 12,
+      "view": "medium",
+      "file": "assets/world/motion/runtime/vehicle-monster/medium/12.png",
+      "sha256": "5d5cfdff0c6e03dcce2fa9b753d9fa641c2e0dc5c825091abe4a69d96defdfd4",
+      "canvas": [
+        96,
+        96
+      ],
+      "anchor": [
+        48,
+        92
+      ],
+      "sourceTickMs": null
+    },
+    {
+      "spriteId": 1490,
+      "family": "vehicle-monster",
+      "sourceFrame": 12,
+      "view": "large",
+      "file": "assets/world/motion/runtime/vehicle-monster/large/12.png",
+      "sha256": "17e12e603e4c0746bf6b9a1ed9ddbe28f9760e9fa2096ebdab50a7ffadca9171",
+      "canvas": [
+        192,
+        192
+      ],
+      "anchor": [
+        96,
+        184
+      ],
+      "sourceTickMs": null
+    },
+    {
+      "spriteId": 491,
+      "family": "vehicle-monster",
+      "sourceFrame": 13,
+      "view": "small",
+      "file": "assets/world/motion/runtime/vehicle-monster/small/13.png",
+      "sha256": "4dd9c7ee042bceaaf30dd8da4ebf0cd7c527be6970cf2ba9797bc66530cff303",
+      "canvas": [
+        48,
+        48
+      ],
+      "anchor": [
+        24,
+        46
+      ],
+      "sourceTickMs": null
+    },
+    {
+      "spriteId": 991,
+      "family": "vehicle-monster",
+      "sourceFrame": 13,
+      "view": "medium",
+      "file": "assets/world/motion/runtime/vehicle-monster/medium/13.png",
+      "sha256": "735796ceebe5838d01b82142e51a1dbe93e0779c4a8f449db2ffc484661faa14",
+      "canvas": [
+        96,
+        96
+      ],
+      "anchor": [
+        48,
+        92
+      ],
+      "sourceTickMs": null
+    },
+    {
+      "spriteId": 1491,
+      "family": "vehicle-monster",
+      "sourceFrame": 13,
+      "view": "large",
+      "file": "assets/world/motion/runtime/vehicle-monster/large/13.png",
+      "sha256": "c40fc0c446cd33acc84ac2e2124deed850e4e07d0a1826dc2e54d23f3a31b5e5",
+      "canvas": [
+        192,
+        192
+      ],
+      "anchor": [
+        96,
+        184
+      ],
+      "sourceTickMs": null
+    },
+    {
+      "spriteId": 385,
+      "family": "vehicle-monster",
+      "sourceFrame": 14,
+      "view": "small",
+      "file": "assets/world/motion/runtime/vehicle-monster/small/14.png",
+      "sha256": "1493b47aa2847ef8d4450b8a88ad598c1be5dcb1cd5ce5ca22c3959426eedcd3",
+      "canvas": [
+        48,
+        48
+      ],
+      "anchor": [
+        24,
+        46
+      ],
+      "sourceTickMs": null
+    },
+    {
+      "spriteId": 885,
+      "family": "vehicle-monster",
+      "sourceFrame": 14,
+      "view": "medium",
+      "file": "assets/world/motion/runtime/vehicle-monster/medium/14.png",
+      "sha256": "84ee58bae362b22d6f2c978a979cc083abe43c58808659bdf6290104ec307bbf",
+      "canvas": [
+        96,
+        96
+      ],
+      "anchor": [
+        48,
+        92
+      ],
+      "sourceTickMs": null
+    },
+    {
+      "spriteId": 1385,
+      "family": "vehicle-monster",
+      "sourceFrame": 14,
+      "view": "large",
+      "file": "assets/world/motion/runtime/vehicle-monster/large/14.png",
+      "sha256": "ffc093294b2fb24fc81cb5e23e7771ffcf48e91cf6d86e77fc92d766c9e322f0",
+      "canvas": [
+        192,
+        192
+      ],
+      "anchor": [
+        96,
+        184
+      ],
+      "sourceTickMs": null
+    },
+    {
+      "spriteId": 396,
+      "family": "fx-fire",
+      "sourceFrame": 0,
+      "view": "small",
+      "file": "assets/world/motion/runtime/fx-fire/small/00.png",
+      "sha256": "c18076be81532ff2fa48010d013b0d5fe564ee3347ec126e03b1886b55d58722",
+      "canvas": [
+        64,
+        80
+      ],
+      "anchor": [
+        32,
+        78
+      ],
+      "sourceTickMs": 100
+    },
+    {
+      "spriteId": 896,
+      "family": "fx-fire",
+      "sourceFrame": 0,
+      "view": "medium",
+      "file": "assets/world/motion/runtime/fx-fire/medium/00.png",
+      "sha256": "edc3432d201a508598e81cb0ac330bed8489a982bc12e5dd1b1fd504406be862",
+      "canvas": [
+        128,
+        160
+      ],
+      "anchor": [
+        64,
+        156
+      ],
+      "sourceTickMs": 100
+    },
+    {
+      "spriteId": 1396,
+      "family": "fx-fire",
+      "sourceFrame": 0,
+      "view": "large",
+      "file": "assets/world/motion/runtime/fx-fire/large/00.png",
+      "sha256": "b2577a5024d7f006d9c81477bc43f8506fe3f27e885638933a9007d258e9ae13",
+      "canvas": [
+        256,
+        320
+      ],
+      "anchor": [
+        128,
+        312
+      ],
+      "sourceTickMs": 100
+    },
+    {
+      "spriteId": 397,
+      "family": "fx-fire",
+      "sourceFrame": 1,
+      "view": "small",
+      "file": "assets/world/motion/runtime/fx-fire/small/01.png",
+      "sha256": "d9ab9f4f47424dfb639aad44f528ec1a4552753a9da9da05087cc6ff21d1f143",
+      "canvas": [
+        64,
+        80
+      ],
+      "anchor": [
+        32,
+        78
+      ],
+      "sourceTickMs": 100
+    },
+    {
+      "spriteId": 897,
+      "family": "fx-fire",
+      "sourceFrame": 1,
+      "view": "medium",
+      "file": "assets/world/motion/runtime/fx-fire/medium/01.png",
+      "sha256": "c21108112de90b5b1aabe161a18993dd148b824d3a27b30835b43b761f0918c4",
+      "canvas": [
+        128,
+        160
+      ],
+      "anchor": [
+        64,
+        156
+      ],
+      "sourceTickMs": 100
+    },
+    {
+      "spriteId": 1397,
+      "family": "fx-fire",
+      "sourceFrame": 1,
+      "view": "large",
+      "file": "assets/world/motion/runtime/fx-fire/large/01.png",
+      "sha256": "fcced9c996d7768b657df3b945a7de46aa0e3b3c61fc543731cbf0c2d3ff9429",
+      "canvas": [
+        256,
+        320
+      ],
+      "anchor": [
+        128,
+        312
+      ],
+      "sourceTickMs": 100
+    },
+    {
+      "spriteId": 398,
+      "family": "fx-fire",
+      "sourceFrame": 2,
+      "view": "small",
+      "file": "assets/world/motion/runtime/fx-fire/small/02.png",
+      "sha256": "7d7dcf869263ec3868f8a2ff23a2f089e8d19275e5509939d2635984cc188ea3",
+      "canvas": [
+        64,
+        80
+      ],
+      "anchor": [
+        32,
+        78
+      ],
+      "sourceTickMs": 100
+    },
+    {
+      "spriteId": 898,
+      "family": "fx-fire",
+      "sourceFrame": 2,
+      "view": "medium",
+      "file": "assets/world/motion/runtime/fx-fire/medium/02.png",
+      "sha256": "626a05783e50acdd8cfef8b51dea3f9e2dacd6ef6dd8a03f1ba88e536aedad3a",
+      "canvas": [
+        128,
+        160
+      ],
+      "anchor": [
+        64,
+        156
+      ],
+      "sourceTickMs": 100
+    },
+    {
+      "spriteId": 1398,
+      "family": "fx-fire",
+      "sourceFrame": 2,
+      "view": "large",
+      "file": "assets/world/motion/runtime/fx-fire/large/02.png",
+      "sha256": "969920fee4df47b1965885882192eb003140d9acba5261c6f5cdf240ef624217",
+      "canvas": [
+        256,
+        320
+      ],
+      "anchor": [
+        128,
+        312
+      ],
+      "sourceTickMs": 100
+    },
+    {
+      "spriteId": 399,
+      "family": "fx-fire",
+      "sourceFrame": 3,
+      "view": "small",
+      "file": "assets/world/motion/runtime/fx-fire/small/03.png",
+      "sha256": "71ce15e4afd9c8765d90d46f07868063e058a3102670b14f9512fbbe79bf6e7a",
+      "canvas": [
+        64,
+        80
+      ],
+      "anchor": [
+        32,
+        78
+      ],
+      "sourceTickMs": 100
+    },
+    {
+      "spriteId": 899,
+      "family": "fx-fire",
+      "sourceFrame": 3,
+      "view": "medium",
+      "file": "assets/world/motion/runtime/fx-fire/medium/03.png",
+      "sha256": "4a8ea8233b66a2b6aca9cbf63ce8dead0f8392da7b63d958b8d73279cc0c01af",
+      "canvas": [
+        128,
+        160
+      ],
+      "anchor": [
+        64,
+        156
+      ],
+      "sourceTickMs": 100
+    },
+    {
+      "spriteId": 1399,
+      "family": "fx-fire",
+      "sourceFrame": 3,
+      "view": "large",
+      "file": "assets/world/motion/runtime/fx-fire/large/03.png",
+      "sha256": "0e219907fcfcf9c5e6ff9b322c6d667ae2c5200fa55453747832a47525daed74",
+      "canvas": [
+        256,
+        320
+      ],
+      "anchor": [
+        128,
+        312
+      ],
+      "sourceTickMs": 100
+    },
+    {
+      "spriteId": 392,
+      "family": "fx-smoke",
+      "sourceFrame": 0,
+      "view": "small",
+      "file": "assets/world/motion/runtime/fx-smoke/small/00.png",
+      "sha256": "efb50f5d854201400646121efc459a27dc3f824218bade6f95c395460cfe733a",
+      "canvas": [
+        80,
+        80
+      ],
+      "anchor": [
+        40,
+        78
+      ],
+      "sourceTickMs": 100
+    },
+    {
+      "spriteId": 892,
+      "family": "fx-smoke",
+      "sourceFrame": 0,
+      "view": "medium",
+      "file": "assets/world/motion/runtime/fx-smoke/medium/00.png",
+      "sha256": "2491cadc83fd44fddaadd3f1aaa02cb9a8c105c60ed89916ed5cff09c5052be5",
+      "canvas": [
+        160,
+        160
+      ],
+      "anchor": [
+        80,
+        156
+      ],
+      "sourceTickMs": 100
+    },
+    {
+      "spriteId": 1392,
+      "family": "fx-smoke",
+      "sourceFrame": 0,
+      "view": "large",
+      "file": "assets/world/motion/runtime/fx-smoke/large/00.png",
+      "sha256": "e7d94e2533f5b1d71182aa574b5ef553562fca57a1352b1dd2f95e0046d395aa",
+      "canvas": [
+        320,
+        320
+      ],
+      "anchor": [
+        160,
+        312
+      ],
+      "sourceTickMs": 100
+    },
+    {
+      "spriteId": 393,
+      "family": "fx-smoke",
+      "sourceFrame": 1,
+      "view": "small",
+      "file": "assets/world/motion/runtime/fx-smoke/small/01.png",
+      "sha256": "29326937d734046a918ea363801edf0eefafd96f7de3a66c77d19e370056a4b0",
+      "canvas": [
+        80,
+        80
+      ],
+      "anchor": [
+        40,
+        78
+      ],
+      "sourceTickMs": 100
+    },
+    {
+      "spriteId": 893,
+      "family": "fx-smoke",
+      "sourceFrame": 1,
+      "view": "medium",
+      "file": "assets/world/motion/runtime/fx-smoke/medium/01.png",
+      "sha256": "c22efa1fc6b34da8369284b22230c64b119dbdb061d57504c2dac1d1a870716f",
+      "canvas": [
+        160,
+        160
+      ],
+      "anchor": [
+        80,
+        156
+      ],
+      "sourceTickMs": 100
+    },
+    {
+      "spriteId": 1393,
+      "family": "fx-smoke",
+      "sourceFrame": 1,
+      "view": "large",
+      "file": "assets/world/motion/runtime/fx-smoke/large/01.png",
+      "sha256": "a5dbe069c1d888a7163aca59e71fa633b973fa22c5d79816bda23da48ef3ea25",
+      "canvas": [
+        320,
+        320
+      ],
+      "anchor": [
+        160,
+        312
+      ],
+      "sourceTickMs": 100
+    },
+    {
+      "spriteId": 394,
+      "family": "fx-smoke",
+      "sourceFrame": 2,
+      "view": "small",
+      "file": "assets/world/motion/runtime/fx-smoke/small/02.png",
+      "sha256": "63a0384a48ee8ce16702b2251f99a6f4affe7fc4f9a70df92aff1771a738bdc4",
+      "canvas": [
+        80,
+        80
+      ],
+      "anchor": [
+        40,
+        78
+      ],
+      "sourceTickMs": 100
+    },
+    {
+      "spriteId": 894,
+      "family": "fx-smoke",
+      "sourceFrame": 2,
+      "view": "medium",
+      "file": "assets/world/motion/runtime/fx-smoke/medium/02.png",
+      "sha256": "456c36cfb8b57e9373041fc75967110a42238fe2279f8606f73f989dfaa1d635",
+      "canvas": [
+        160,
+        160
+      ],
+      "anchor": [
+        80,
+        156
+      ],
+      "sourceTickMs": 100
+    },
+    {
+      "spriteId": 1394,
+      "family": "fx-smoke",
+      "sourceFrame": 2,
+      "view": "large",
+      "file": "assets/world/motion/runtime/fx-smoke/large/02.png",
+      "sha256": "9bff680293631a3c027333c7fc352655db5d4a40995c37208d2d2613ba91bc9d",
+      "canvas": [
+        320,
+        320
+      ],
+      "anchor": [
+        160,
+        312
+      ],
+      "sourceTickMs": 100
+    },
+    {
+      "spriteId": 395,
+      "family": "fx-smoke",
+      "sourceFrame": 3,
+      "view": "small",
+      "file": "assets/world/motion/runtime/fx-smoke/small/03.png",
+      "sha256": "30ba1b9d500c907b903e890dbefd1f7dfb93d806636bfe4e8b5466a4c70b92db",
+      "canvas": [
+        80,
+        80
+      ],
+      "anchor": [
+        40,
+        78
+      ],
+      "sourceTickMs": 100
+    },
+    {
+      "spriteId": 895,
+      "family": "fx-smoke",
+      "sourceFrame": 3,
+      "view": "medium",
+      "file": "assets/world/motion/runtime/fx-smoke/medium/03.png",
+      "sha256": "1312f5303d2450b2dfee1aa038de539f0214b8e93835b007138797d33b5e13d8",
+      "canvas": [
+        160,
+        160
+      ],
+      "anchor": [
+        80,
+        156
+      ],
+      "sourceTickMs": 100
+    },
+    {
+      "spriteId": 1395,
+      "family": "fx-smoke",
+      "sourceFrame": 3,
+      "view": "large",
+      "file": "assets/world/motion/runtime/fx-smoke/large/03.png",
+      "sha256": "d9c569f7b35b79817a0758800f7eba7daabff3ea13733a85ecdf738251148802",
+      "canvas": [
+        320,
+        320
+      ],
+      "anchor": [
+        160,
+        312
+      ],
+      "sourceTickMs": 100
+    },
+    {
+      "spriteId": 887,
+      "family": "fx-explosion",
+      "sourceFrame": 0,
+      "view": "medium",
+      "file": "assets/world/motion/runtime/fx-explosion/medium/00.png",
+      "sha256": "1c31c62915b8e7ea125efbe3a2a9fd5bda20beaa0441506df6ed84cd41395443",
+      "canvas": [
+        160,
+        160
+      ],
+      "anchor": [
+        80,
+        156
+      ],
+      "sourceTickMs": null
+    },
+    {
+      "spriteId": 1387,
+      "family": "fx-explosion",
+      "sourceFrame": 0,
+      "view": "large",
+      "file": "assets/world/motion/runtime/fx-explosion/large/00.png",
+      "sha256": "c3949aa9db5e2e368a94f6106b05414841036acd7a7c80390349058f695acf3e",
+      "canvas": [
+        320,
+        320
+      ],
+      "anchor": [
+        160,
+        312
+      ],
+      "sourceTickMs": null
+    },
+    {
+      "spriteId": 888,
+      "family": "fx-explosion",
+      "sourceFrame": 1,
+      "view": "medium",
+      "file": "assets/world/motion/runtime/fx-explosion/medium/01.png",
+      "sha256": "ba021f18db998b99581939c9fc396bfae9350fd32654b2866a968a8f622c61c5",
+      "canvas": [
+        160,
+        160
+      ],
+      "anchor": [
+        80,
+        156
+      ],
+      "sourceTickMs": null
+    },
+    {
+      "spriteId": 1388,
+      "family": "fx-explosion",
+      "sourceFrame": 1,
+      "view": "large",
+      "file": "assets/world/motion/runtime/fx-explosion/large/01.png",
+      "sha256": "7f51887c390eb58f99144a0ee919d60941b49d76765c0e89c307d3425f52ac69",
+      "canvas": [
+        320,
+        320
+      ],
+      "anchor": [
+        160,
+        312
+      ],
+      "sourceTickMs": null
+    },
+    {
+      "spriteId": 889,
+      "family": "fx-explosion",
+      "sourceFrame": 2,
+      "view": "medium",
+      "file": "assets/world/motion/runtime/fx-explosion/medium/02.png",
+      "sha256": "ac8e606527633a43c4535dd7618d572e0eb8edcc4783184aea224c29db0b9c78",
+      "canvas": [
+        160,
+        160
+      ],
+      "anchor": [
+        80,
+        156
+      ],
+      "sourceTickMs": null
+    },
+    {
+      "spriteId": 1389,
+      "family": "fx-explosion",
+      "sourceFrame": 2,
+      "view": "large",
+      "file": "assets/world/motion/runtime/fx-explosion/large/02.png",
+      "sha256": "4bf3a440306e65e00df29a0cfdf5979036b52a4c3da2c95f7111c4821ec5844f",
+      "canvas": [
+        320,
+        320
+      ],
+      "anchor": [
+        160,
+        312
+      ],
+      "sourceTickMs": null
+    },
+    {
+      "spriteId": 497,
+      "family": "fx-tornado",
+      "sourceFrame": 0,
+      "view": "small",
+      "file": "assets/world/motion/runtime/fx-tornado/small/00.png",
+      "sha256": "dc2bd48e48e1b792367c7569d2b0192f0b99c404fed7030edef75bdf7c8ef29f",
+      "canvas": [
+        64,
+        96
+      ],
+      "anchor": [
+        32,
+        94
+      ],
+      "sourceTickMs": null
+    },
+    {
+      "spriteId": 997,
+      "family": "fx-tornado",
+      "sourceFrame": 0,
+      "view": "medium",
+      "file": "assets/world/motion/runtime/fx-tornado/medium/00.png",
+      "sha256": "8744677c809a9fa103374d5b325a7e8f1dbcac205603b73f699cbdb755f62480",
+      "canvas": [
+        128,
+        192
+      ],
+      "anchor": [
+        64,
+        188
+      ],
+      "sourceTickMs": null
+    },
+    {
+      "spriteId": 1497,
+      "family": "fx-tornado",
+      "sourceFrame": 0,
+      "view": "large",
+      "file": "assets/world/motion/runtime/fx-tornado/large/00.png",
+      "sha256": "323c86774c6e9ea4ea077094b6ca68cb2cba54ed30a7261df44c9f1a06d84e0e",
+      "canvas": [
+        256,
+        384
+      ],
+      "anchor": [
+        128,
+        376
+      ],
+      "sourceTickMs": null
+    },
+    {
+      "spriteId": 498,
+      "family": "fx-tornado",
+      "sourceFrame": 1,
+      "view": "small",
+      "file": "assets/world/motion/runtime/fx-tornado/small/01.png",
+      "sha256": "d6d7a82e3176c72bbbc6d39195841f346c9299ac3436375bbdfd38a79a1d582b",
+      "canvas": [
+        64,
+        96
+      ],
+      "anchor": [
+        32,
+        94
+      ],
+      "sourceTickMs": null
+    },
+    {
+      "spriteId": 998,
+      "family": "fx-tornado",
+      "sourceFrame": 1,
+      "view": "medium",
+      "file": "assets/world/motion/runtime/fx-tornado/medium/01.png",
+      "sha256": "725aa834e0c299110fd123cbe2de39e9ae5146cd73c86015f57e49c94b8d19bc",
+      "canvas": [
+        128,
+        192
+      ],
+      "anchor": [
+        64,
+        188
+      ],
+      "sourceTickMs": null
+    },
+    {
+      "spriteId": 1498,
+      "family": "fx-tornado",
+      "sourceFrame": 1,
+      "view": "large",
+      "file": "assets/world/motion/runtime/fx-tornado/large/01.png",
+      "sha256": "389ea38c8806ebe8d2596f9470bd8586aefe5520c4fff0502c8187e6fd9d7292",
+      "canvas": [
+        256,
+        384
+      ],
+      "anchor": [
+        128,
+        376
+      ],
+      "sourceTickMs": null
+    },
+    {
+      "spriteId": 499,
+      "family": "fx-tornado",
+      "sourceFrame": 2,
+      "view": "small",
+      "file": "assets/world/motion/runtime/fx-tornado/small/02.png",
+      "sha256": "d66705f8b7263680afbc63ef7d9aef09a4f4af4fc1f10a36aa07099c3a2b809a",
+      "canvas": [
+        64,
+        96
+      ],
+      "anchor": [
+        32,
+        94
+      ],
+      "sourceTickMs": null
+    },
+    {
+      "spriteId": 999,
+      "family": "fx-tornado",
+      "sourceFrame": 2,
+      "view": "medium",
+      "file": "assets/world/motion/runtime/fx-tornado/medium/02.png",
+      "sha256": "f4dae2814b77e0487a15f3b8db066c0b9560c89fc32f36e7e250ca97fa23a2a5",
+      "canvas": [
+        128,
+        192
+      ],
+      "anchor": [
+        64,
+        188
+      ],
+      "sourceTickMs": null
+    },
+    {
+      "spriteId": 1499,
+      "family": "fx-tornado",
+      "sourceFrame": 2,
+      "view": "large",
+      "file": "assets/world/motion/runtime/fx-tornado/large/02.png",
+      "sha256": "72b2491b2e841c9a2e57ddb97b9c9893d5ec31b0b2035890549626b855ab4957",
+      "canvas": [
+        256,
+        384
+      ],
+      "anchor": [
+        128,
+        376
+      ],
+      "sourceTickMs": null
+    },
+    {
+      "spriteId": 492,
+      "family": "fx-flood",
+      "sourceFrame": 0,
+      "view": "small",
+      "file": "assets/world/motion/runtime/fx-flood/small/00.png",
+      "sha256": "036f91bea8714af94f2146f6cb9cb50a24d8fe40dd08dfbcb475165699e191d3",
+      "canvas": [
+        128,
+        64
+      ],
+      "anchor": [
+        64,
+        62
+      ],
+      "sourceTickMs": null
+    },
+    {
+      "spriteId": 992,
+      "family": "fx-flood",
+      "sourceFrame": 0,
+      "view": "medium",
+      "file": "assets/world/motion/runtime/fx-flood/medium/00.png",
+      "sha256": "908262da5ba6ad47da15af9e98132725c7ea069a4c4be85f94a415888b775eb6",
+      "canvas": [
+        256,
+        128
+      ],
+      "anchor": [
+        128,
+        124
+      ],
+      "sourceTickMs": null
+    },
+    {
+      "spriteId": 1492,
+      "family": "fx-flood",
+      "sourceFrame": 0,
+      "view": "large",
+      "file": "assets/world/motion/runtime/fx-flood/large/00.png",
+      "sha256": "947bb85ddc5da6b98344559c294a924914282012c71670dc46c0b4b78b81d983",
+      "canvas": [
+        512,
+        256
+      ],
+      "anchor": [
+        256,
+        248
+      ],
+      "sourceTickMs": null
+    },
+    {
+      "spriteId": 496,
+      "family": "fx-toxic",
+      "sourceFrame": 0,
+      "view": "small",
+      "file": "assets/world/motion/runtime/fx-toxic/small/00.png",
+      "sha256": "f091bc4f7b2aaaeb95155819faea2490414923419d9e6faa25b555b2482b4792",
+      "canvas": [
+        96,
+        64
+      ],
+      "anchor": [
+        48,
+        62
+      ],
+      "sourceTickMs": null
+    },
+    {
+      "spriteId": 996,
+      "family": "fx-toxic",
+      "sourceFrame": 0,
+      "view": "medium",
+      "file": "assets/world/motion/runtime/fx-toxic/medium/00.png",
+      "sha256": "a7d05fe5f39607afb231c35d48ca54756e0ea080a701c717ba8d4c1078f2591a",
+      "canvas": [
+        192,
+        128
+      ],
+      "anchor": [
+        96,
+        124
+      ],
+      "sourceTickMs": null
+    },
+    {
+      "spriteId": 1496,
+      "family": "fx-toxic",
+      "sourceFrame": 0,
+      "view": "large",
+      "file": "assets/world/motion/runtime/fx-toxic/large/00.png",
+      "sha256": "c5d6a836dae7409311d12d2d9440cd5fc603eff46d2eae457e89df76cfa9b05b",
+      "canvas": [
+        384,
+        256
+      ],
+      "anchor": [
+        192,
+        248
+      ],
+      "sourceTickMs": null
+    },
+    {
+      "spriteId": 493,
+      "family": "fx-riot",
+      "sourceFrame": 0,
+      "view": "small",
+      "file": "assets/world/motion/runtime/fx-riot/small/00.png",
+      "sha256": "3e83abe955030ef7b7b424a95df66ae44451daf66ecf11da7d9adc03b5ba2e24",
+      "canvas": [
+        48,
+        48
+      ],
+      "anchor": [
+        24,
+        46
+      ],
+      "sourceTickMs": 100
+    },
+    {
+      "spriteId": 993,
+      "family": "fx-riot",
+      "sourceFrame": 0,
+      "view": "medium",
+      "file": "assets/world/motion/runtime/fx-riot/medium/00.png",
+      "sha256": "2a390b17b0ccb58d0aeaf3c89711c8a3afe86f68a1061c4724a636eaba39a307",
+      "canvas": [
+        96,
+        96
+      ],
+      "anchor": [
+        48,
+        92
+      ],
+      "sourceTickMs": 100
+    },
+    {
+      "spriteId": 1493,
+      "family": "fx-riot",
+      "sourceFrame": 0,
+      "view": "large",
+      "file": "assets/world/motion/runtime/fx-riot/large/00.png",
+      "sha256": "a12dcd5756c9312cf93160a62453714954c39872a098fcbd0d10fbb6d9c454e7",
+      "canvas": [
+        192,
+        192
+      ],
+      "anchor": [
+        96,
+        184
+      ],
+      "sourceTickMs": 100
+    },
+    {
+      "spriteId": 494,
+      "family": "fx-riot",
+      "sourceFrame": 1,
+      "view": "small",
+      "file": "assets/world/motion/runtime/fx-riot/small/01.png",
+      "sha256": "d411a292d81a191686a255c063b1cd6f51eea5cb2e5250bf99a85a0c9f6b856f",
+      "canvas": [
+        48,
+        48
+      ],
+      "anchor": [
+        24,
+        46
+      ],
+      "sourceTickMs": 100
+    },
+    {
+      "spriteId": 994,
+      "family": "fx-riot",
+      "sourceFrame": 1,
+      "view": "medium",
+      "file": "assets/world/motion/runtime/fx-riot/medium/01.png",
+      "sha256": "aaa3f8ff53a24086867ff46f5ed13321aca8bfb72255bf9c115d01604a1f51c8",
+      "canvas": [
+        96,
+        96
+      ],
+      "anchor": [
+        48,
+        92
+      ],
+      "sourceTickMs": 100
+    },
+    {
+      "spriteId": 1494,
+      "family": "fx-riot",
+      "sourceFrame": 1,
+      "view": "large",
+      "file": "assets/world/motion/runtime/fx-riot/large/01.png",
+      "sha256": "78bea368108aa1456d4a4e541809515e200e98c972af2396302cd3731999ea7c",
+      "canvas": [
+        192,
+        192
+      ],
+      "anchor": [
+        96,
+        184
+      ],
+      "sourceTickMs": 100
+    },
+    {
+      "spriteId": 1400,
+      "family": "traffic",
+      "sourceVariant": 1,
+      "view": "large",
+      "file": "assets/world/motion/traffic/large/traffic-01.png",
+      "sha256": "173df376cbcc6dbd1d09ba379909f7d2264996cc15c1c941d0379292ad2b76b9",
+      "canvas": [
+        768,
+        768
+      ],
+      "anchor": [
+        384,
+        576
+      ],
+      "footprint": [
+        1,
+        1
+      ]
+    },
+    {
+      "spriteId": 900,
+      "family": "traffic",
+      "sourceVariant": 1,
+      "view": "medium",
+      "file": "assets/world/motion/traffic/medium/traffic-01.png",
+      "sha256": "6c142e6ef166d2da0f6a0f28f88a65e15f51d724ce27a8fb631e8e0e8325d79c",
+      "canvas": [
+        384,
+        384
+      ],
+      "anchor": [
+        192,
+        288
+      ],
+      "footprint": [
+        1,
+        1
+      ]
+    },
+    {
+      "spriteId": 400,
+      "family": "traffic",
+      "sourceVariant": 1,
+      "view": "small",
+      "file": "assets/world/motion/traffic/small/traffic-01.png",
+      "sha256": "12dff78c3f704d755b6915e148999bda4207fdb4a1f77d1c95e301dd48d05e40",
+      "canvas": [
+        192,
+        192
+      ],
+      "anchor": [
+        96,
+        144
+      ],
+      "footprint": [
+        1,
+        1
+      ]
+    },
+    {
+      "spriteId": 1401,
+      "family": "traffic",
+      "sourceVariant": 2,
+      "view": "large",
+      "file": "assets/world/motion/traffic/large/traffic-02.png",
+      "sha256": "ccba58820689dd9a9d135d42bf33300a0c963acc8db4f1c40285105d4c4439b2",
+      "canvas": [
+        768,
+        768
+      ],
+      "anchor": [
+        384,
+        576
+      ],
+      "footprint": [
+        1,
+        1
+      ]
+    },
+    {
+      "spriteId": 901,
+      "family": "traffic",
+      "sourceVariant": 2,
+      "view": "medium",
+      "file": "assets/world/motion/traffic/medium/traffic-02.png",
+      "sha256": "b11b70707f74d3885c49c48d786d3cff96675ac7d45002d4c16bc95bef672941",
+      "canvas": [
+        384,
+        384
+      ],
+      "anchor": [
+        192,
+        288
+      ],
+      "footprint": [
+        1,
+        1
+      ]
+    },
+    {
+      "spriteId": 401,
+      "family": "traffic",
+      "sourceVariant": 2,
+      "view": "small",
+      "file": "assets/world/motion/traffic/small/traffic-02.png",
+      "sha256": "7e35290fa6fc345b1e31c5055c14dbe347e0449bafc7aeb2a1ce083d0329d06a",
+      "canvas": [
+        192,
+        192
+      ],
+      "anchor": [
+        96,
+        144
+      ],
+      "footprint": [
+        1,
+        1
+      ]
+    },
+    {
+      "spriteId": 1402,
+      "family": "traffic",
+      "sourceVariant": 3,
+      "view": "large",
+      "file": "assets/world/motion/traffic/large/traffic-03.png",
+      "sha256": "d97284fc44f618a899224b56d309bc4e74055a9b183d4788bb2c79060d23b889",
+      "canvas": [
+        768,
+        768
+      ],
+      "anchor": [
+        384,
+        576
+      ],
+      "footprint": [
+        1,
+        1
+      ]
+    },
+    {
+      "spriteId": 902,
+      "family": "traffic",
+      "sourceVariant": 3,
+      "view": "medium",
+      "file": "assets/world/motion/traffic/medium/traffic-03.png",
+      "sha256": "839f236994c2c2b30fcd88e87f0aa16ef5dfb3e08c61e010c0fb930b1fdbfb46",
+      "canvas": [
+        384,
+        384
+      ],
+      "anchor": [
+        192,
+        288
+      ],
+      "footprint": [
+        1,
+        1
+      ]
+    },
+    {
+      "spriteId": 402,
+      "family": "traffic",
+      "sourceVariant": 3,
+      "view": "small",
+      "file": "assets/world/motion/traffic/small/traffic-03.png",
+      "sha256": "317fec786ba91c0818ddb7ac70b129fde9de78c833614e130e3caa182a389b67",
+      "canvas": [
+        192,
+        192
+      ],
+      "anchor": [
+        96,
+        144
+      ],
+      "footprint": [
+        1,
+        1
+      ]
+    },
+    {
+      "spriteId": 1403,
+      "family": "traffic",
+      "sourceVariant": 4,
+      "view": "large",
+      "file": "assets/world/motion/traffic/large/traffic-04.png",
+      "sha256": "1ff15c4b731459939d55962ca3366dbef0b98de3141fb8f40efce288ac4258d0",
+      "canvas": [
+        768,
+        768
+      ],
+      "anchor": [
+        384,
+        576
+      ],
+      "footprint": [
+        1,
+        1
+      ]
+    },
+    {
+      "spriteId": 903,
+      "family": "traffic",
+      "sourceVariant": 4,
+      "view": "medium",
+      "file": "assets/world/motion/traffic/medium/traffic-04.png",
+      "sha256": "e5c1a21e3d3523ab027fb81667d3a670d524a7730eb3c003aea02d18aaf86d57",
+      "canvas": [
+        384,
+        384
+      ],
+      "anchor": [
+        192,
+        288
+      ],
+      "footprint": [
+        1,
+        1
+      ]
+    },
+    {
+      "spriteId": 403,
+      "family": "traffic",
+      "sourceVariant": 4,
+      "view": "small",
+      "file": "assets/world/motion/traffic/small/traffic-04.png",
+      "sha256": "c37d0ccbe78f5e5fe6812fc8bc0950a980b863a5b3687e577488aa597c2f9ea9",
+      "canvas": [
+        192,
+        192
+      ],
+      "anchor": [
+        96,
+        144
+      ],
+      "footprint": [
+        1,
+        1
+      ]
+    },
+    {
+      "spriteId": 1404,
+      "family": "traffic",
+      "sourceVariant": 5,
+      "view": "large",
+      "file": "assets/world/motion/traffic/large/traffic-05.png",
+      "sha256": "671dc7021e529faf8e899c7bd76c3540c93cd4e7d22a4feebf78e1a66e34decd",
+      "canvas": [
+        768,
+        768
+      ],
+      "anchor": [
+        384,
+        576
+      ],
+      "footprint": [
+        1,
+        1
+      ]
+    },
+    {
+      "spriteId": 904,
+      "family": "traffic",
+      "sourceVariant": 5,
+      "view": "medium",
+      "file": "assets/world/motion/traffic/medium/traffic-05.png",
+      "sha256": "c84a004434657ae9ce39f922b640b4d92a4aacce2938eee90ba23d28615c5f6d",
+      "canvas": [
+        384,
+        384
+      ],
+      "anchor": [
+        192,
+        288
+      ],
+      "footprint": [
+        1,
+        1
+      ]
+    },
+    {
+      "spriteId": 404,
+      "family": "traffic",
+      "sourceVariant": 5,
+      "view": "small",
+      "file": "assets/world/motion/traffic/small/traffic-05.png",
+      "sha256": "6808cf553853194dae7d855b1d4981c001d254926bdfd7a4d9f55d97ed1c9eb4",
+      "canvas": [
+        192,
+        192
+      ],
+      "anchor": [
+        96,
+        144
+      ],
+      "footprint": [
+        1,
+        1
+      ]
+    },
+    {
+      "spriteId": 1405,
+      "family": "traffic",
+      "sourceVariant": 6,
+      "view": "large",
+      "file": "assets/world/motion/traffic/large/traffic-06.png",
+      "sha256": "96fc767f54c5848e23065f53d311be24226b048cbf687ff00e4dbb36bd2f0307",
+      "canvas": [
+        768,
+        768
+      ],
+      "anchor": [
+        384,
+        576
+      ],
+      "footprint": [
+        1,
+        1
+      ]
+    },
+    {
+      "spriteId": 905,
+      "family": "traffic",
+      "sourceVariant": 6,
+      "view": "medium",
+      "file": "assets/world/motion/traffic/medium/traffic-06.png",
+      "sha256": "590fbe2d47e809a183448f04bcb0abb24659bbcbaaed944c7a2faac2c54cde0d",
+      "canvas": [
+        384,
+        384
+      ],
+      "anchor": [
+        192,
+        288
+      ],
+      "footprint": [
+        1,
+        1
+      ]
+    },
+    {
+      "spriteId": 405,
+      "family": "traffic",
+      "sourceVariant": 6,
+      "view": "small",
+      "file": "assets/world/motion/traffic/small/traffic-06.png",
+      "sha256": "361d70cfc22eb04d625687655b91b90f3bf6fa60721a20cf3a476b7c5aa56a71",
+      "canvas": [
+        192,
+        192
+      ],
+      "anchor": [
+        96,
+        144
+      ],
+      "footprint": [
+        1,
+        1
+      ]
+    },
+    {
+      "spriteId": 1406,
+      "family": "traffic",
+      "sourceVariant": 7,
+      "view": "large",
+      "file": "assets/world/motion/traffic/large/traffic-07.png",
+      "sha256": "042a3d9c3d39da07a5e93c661ff1abcff2e5526f15fb27c30d43a30e37efb3c9",
+      "canvas": [
+        768,
+        768
+      ],
+      "anchor": [
+        384,
+        576
+      ],
+      "footprint": [
+        1,
+        1
+      ]
+    },
+    {
+      "spriteId": 906,
+      "family": "traffic",
+      "sourceVariant": 7,
+      "view": "medium",
+      "file": "assets/world/motion/traffic/medium/traffic-07.png",
+      "sha256": "f45257e3ede0a2b63148307f330e905fed88e97178b9e0a0f8836665b20a7eda",
+      "canvas": [
+        384,
+        384
+      ],
+      "anchor": [
+        192,
+        288
+      ],
+      "footprint": [
+        1,
+        1
+      ]
+    },
+    {
+      "spriteId": 406,
+      "family": "traffic",
+      "sourceVariant": 7,
+      "view": "small",
+      "file": "assets/world/motion/traffic/small/traffic-07.png",
+      "sha256": "397dd675ca3d37dd65b8b193cc2d1d685cb0df32de7dfe7eb48320c212b09544",
+      "canvas": [
+        192,
+        192
+      ],
+      "anchor": [
+        96,
+        144
+      ],
+      "footprint": [
+        1,
+        1
+      ]
+    },
+    {
+      "spriteId": 1407,
+      "family": "traffic",
+      "sourceVariant": 8,
+      "view": "large",
+      "file": "assets/world/motion/traffic/large/traffic-08.png",
+      "sha256": "4517363492753330ccd7cd0157f6324244c04837faa6f6fc0654ec31582ba214",
+      "canvas": [
+        768,
+        768
+      ],
+      "anchor": [
+        384,
+        576
+      ],
+      "footprint": [
+        1,
+        1
+      ]
+    },
+    {
+      "spriteId": 907,
+      "family": "traffic",
+      "sourceVariant": 8,
+      "view": "medium",
+      "file": "assets/world/motion/traffic/medium/traffic-08.png",
+      "sha256": "da6137a91a163172eecaeb9e813f30f4cc75f202d54dd439f1cf758bd704e7cb",
+      "canvas": [
+        384,
+        384
+      ],
+      "anchor": [
+        192,
+        288
+      ],
+      "footprint": [
+        1,
+        1
+      ]
+    },
+    {
+      "spriteId": 407,
+      "family": "traffic",
+      "sourceVariant": 8,
+      "view": "small",
+      "file": "assets/world/motion/traffic/small/traffic-08.png",
+      "sha256": "d891647856e083064f0414cbcbb294e2aa5b17911c691d73b122ed3288bc8879",
+      "canvas": [
+        192,
+        192
+      ],
+      "anchor": [
+        96,
+        144
+      ],
+      "footprint": [
+        1,
+        1
+      ]
+    },
+    {
+      "spriteId": 1408,
+      "family": "traffic",
+      "sourceVariant": 9,
+      "view": "large",
+      "file": "assets/world/motion/traffic/large/traffic-09.png",
+      "sha256": "1905ac12e960b2ebc30dc1112e2d97274e5ff7c12b859852bb8eaebb83751059",
+      "canvas": [
+        768,
+        768
+      ],
+      "anchor": [
+        384,
+        576
+      ],
+      "footprint": [
+        1,
+        1
+      ]
+    },
+    {
+      "spriteId": 908,
+      "family": "traffic",
+      "sourceVariant": 9,
+      "view": "medium",
+      "file": "assets/world/motion/traffic/medium/traffic-09.png",
+      "sha256": "0cab0c9dd2011f29f54370955cadb1172d8a48ae3590c59182f7e310460ebfd1",
+      "canvas": [
+        384,
+        384
+      ],
+      "anchor": [
+        192,
+        288
+      ],
+      "footprint": [
+        1,
+        1
+      ]
+    },
+    {
+      "spriteId": 408,
+      "family": "traffic",
+      "sourceVariant": 9,
+      "view": "small",
+      "file": "assets/world/motion/traffic/small/traffic-09.png",
+      "sha256": "9e8261a7dca1c842d143d33db30773c99eb23ab8f7dce215cd391142c00c40c3",
+      "canvas": [
+        192,
+        192
+      ],
+      "anchor": [
+        96,
+        144
+      ],
+      "footprint": [
+        1,
+        1
+      ]
+    },
+    {
+      "spriteId": 1409,
+      "family": "traffic",
+      "sourceVariant": 10,
+      "view": "large",
+      "file": "assets/world/motion/traffic/large/traffic-10.png",
+      "sha256": "cbf2317fa78c1081851a60ce76dbb02eb8ab3083341212468d9bbe84844af9d1",
+      "canvas": [
+        768,
+        768
+      ],
+      "anchor": [
+        384,
+        576
+      ],
+      "footprint": [
+        1,
+        1
+      ]
+    },
+    {
+      "spriteId": 909,
+      "family": "traffic",
+      "sourceVariant": 10,
+      "view": "medium",
+      "file": "assets/world/motion/traffic/medium/traffic-10.png",
+      "sha256": "ce6dc36d32203552143a326712397e2cc340d15f6828e09e214d310be7fbd411",
+      "canvas": [
+        384,
+        384
+      ],
+      "anchor": [
+        192,
+        288
+      ],
+      "footprint": [
+        1,
+        1
+      ]
+    },
+    {
+      "spriteId": 409,
+      "family": "traffic",
+      "sourceVariant": 10,
+      "view": "small",
+      "file": "assets/world/motion/traffic/small/traffic-10.png",
+      "sha256": "77287d5f1bc36bf0fc2ffc2d0b195fb4cf9928a46be6589b044c4359ffd8a93d",
+      "canvas": [
+        192,
+        192
+      ],
+      "anchor": [
+        96,
+        144
+      ],
+      "footprint": [
+        1,
+        1
+      ]
+    },
+    {
+      "spriteId": 1410,
+      "family": "traffic",
+      "sourceVariant": 11,
+      "view": "large",
+      "file": "assets/world/motion/traffic/large/traffic-11.png",
+      "sha256": "778c80163bb5ef23bb41ed8f58c4ad00a50bf5885ca6a8914c92a16f3ebddeae",
+      "canvas": [
+        768,
+        768
+      ],
+      "anchor": [
+        384,
+        576
+      ],
+      "footprint": [
+        1,
+        1
+      ]
+    },
+    {
+      "spriteId": 910,
+      "family": "traffic",
+      "sourceVariant": 11,
+      "view": "medium",
+      "file": "assets/world/motion/traffic/medium/traffic-11.png",
+      "sha256": "6da29f89e4193c1a31efb6804731edacd52bcfc62a3067415b83164d6722c2ae",
+      "canvas": [
+        384,
+        384
+      ],
+      "anchor": [
+        192,
+        288
+      ],
+      "footprint": [
+        1,
+        1
+      ]
+    },
+    {
+      "spriteId": 410,
+      "family": "traffic",
+      "sourceVariant": 11,
+      "view": "small",
+      "file": "assets/world/motion/traffic/small/traffic-11.png",
+      "sha256": "dffd64dfc908078dad0375c361614aac0fe05ad27493064fa90e5bc798326f5b",
+      "canvas": [
+        192,
+        192
+      ],
+      "anchor": [
+        96,
+        144
+      ],
+      "footprint": [
+        1,
+        1
+      ]
+    },
+    {
+      "spriteId": 1411,
+      "family": "traffic",
+      "sourceVariant": 12,
+      "view": "large",
+      "file": "assets/world/motion/traffic/large/traffic-12.png",
+      "sha256": "a6c3bb32fa535f13c8e0f86e79ebabda8425979596432d8068dfa7cf72fa3d30",
+      "canvas": [
+        768,
+        768
+      ],
+      "anchor": [
+        384,
+        576
+      ],
+      "footprint": [
+        1,
+        1
+      ]
+    },
+    {
+      "spriteId": 911,
+      "family": "traffic",
+      "sourceVariant": 12,
+      "view": "medium",
+      "file": "assets/world/motion/traffic/medium/traffic-12.png",
+      "sha256": "309fa2cc68f9dc7d22190736d66f3577ad2a5d9e550f20c025db1e7205302fbf",
+      "canvas": [
+        384,
+        384
+      ],
+      "anchor": [
+        192,
+        288
+      ],
+      "footprint": [
+        1,
+        1
+      ]
+    },
+    {
+      "spriteId": 411,
+      "family": "traffic",
+      "sourceVariant": 12,
+      "view": "small",
+      "file": "assets/world/motion/traffic/small/traffic-12.png",
+      "sha256": "138e0a4f4a0f315057ebd2059456b3445fcafb5cd0f8c2b0fd8f409d19566a0b",
+      "canvas": [
+        192,
+        192
+      ],
+      "anchor": [
+        96,
+        144
+      ],
+      "footprint": [
+        1,
+        1
+      ]
+    },
+    {
+      "spriteId": 1412,
+      "family": "traffic",
+      "sourceVariant": 13,
+      "view": "large",
+      "file": "assets/world/motion/traffic/large/traffic-13.png",
+      "sha256": "aca7c337a8a39f7e5305ae150e06ea0e61354d0bb723185f9eafd383747458fa",
+      "canvas": [
+        2048,
+        2048
+      ],
+      "anchor": [
+        1024,
+        1408
+      ],
+      "footprint": [
+        1,
+        1
+      ]
+    },
+    {
+      "spriteId": 912,
+      "family": "traffic",
+      "sourceVariant": 13,
+      "view": "medium",
+      "file": "assets/world/motion/traffic/medium/traffic-13.png",
+      "sha256": "597d6d6f15481efc1a654f0bb457806c52de1161e96df19273eb1a540f4df534",
+      "canvas": [
+        1024,
+        1024
+      ],
+      "anchor": [
+        512,
+        704
+      ],
+      "footprint": [
+        1,
+        1
+      ]
+    },
+    {
+      "spriteId": 412,
+      "family": "traffic",
+      "sourceVariant": 13,
+      "view": "small",
+      "file": "assets/world/motion/traffic/small/traffic-13.png",
+      "sha256": "e51c5678fdcbbcd2de38e4e93b3d80b79eed041a96308d8266141a20812e1967",
+      "canvas": [
+        512,
+        512
+      ],
+      "anchor": [
+        256,
+        352
+      ],
+      "footprint": [
+        1,
+        1
+      ]
+    },
+    {
+      "spriteId": 1414,
+      "family": "traffic",
+      "sourceVariant": 15,
+      "view": "large",
+      "file": "assets/world/motion/traffic/large/traffic-15.png",
+      "sha256": "063ff251719c94488fe972e9d587da7afffb0e0a4f6db7007150c6ebb3f39ca7",
+      "canvas": [
+        2048,
+        2048
+      ],
+      "anchor": [
+        1024,
+        1408
+      ],
+      "footprint": [
+        1,
+        1
+      ]
+    },
+    {
+      "spriteId": 914,
+      "family": "traffic",
+      "sourceVariant": 15,
+      "view": "medium",
+      "file": "assets/world/motion/traffic/medium/traffic-15.png",
+      "sha256": "2c5c72a860eb7f190439cc0fedb332668bcb715318a2d24bf7469a9e21305d52",
+      "canvas": [
+        1024,
+        1024
+      ],
+      "anchor": [
+        512,
+        704
+      ],
+      "footprint": [
+        1,
+        1
+      ]
+    },
+    {
+      "spriteId": 414,
+      "family": "traffic",
+      "sourceVariant": 15,
+      "view": "small",
+      "file": "assets/world/motion/traffic/small/traffic-15.png",
+      "sha256": "fe1e6a04dff570cbd845a8bc7dbf86f77aa88e96b3b183561afc6c3d949a3126",
+      "canvas": [
+        512,
+        512
+      ],
+      "anchor": [
+        256,
+        352
+      ],
+      "footprint": [
+        1,
+        1
+      ]
+    },
+    {
+      "spriteId": 1415,
+      "family": "traffic",
+      "sourceVariant": 16,
+      "view": "large",
+      "file": "assets/world/motion/traffic/large/traffic-16.png",
+      "sha256": "7161da232af147b043b72d88a933b24de9b8bfd8b0ebc64eae0cba41980296dc",
+      "canvas": [
+        2048,
+        2048
+      ],
+      "anchor": [
+        1024,
+        1408
+      ],
+      "footprint": [
+        1,
+        1
+      ]
+    },
+    {
+      "spriteId": 915,
+      "family": "traffic",
+      "sourceVariant": 16,
+      "view": "medium",
+      "file": "assets/world/motion/traffic/medium/traffic-16.png",
+      "sha256": "75135b35523965bf0fed2331f1241d4da860e9300b0741e477c3e927ab332f24",
+      "canvas": [
+        1024,
+        1024
+      ],
+      "anchor": [
+        512,
+        704
+      ],
+      "footprint": [
+        1,
+        1
+      ]
+    },
+    {
+      "spriteId": 415,
+      "family": "traffic",
+      "sourceVariant": 16,
+      "view": "small",
+      "file": "assets/world/motion/traffic/small/traffic-16.png",
+      "sha256": "8a3e97de08c428e21880068e38572e4cffafda7b4f45c2ae140bf8ebea278f35",
+      "canvas": [
+        512,
+        512
+      ],
+      "anchor": [
+        256,
+        352
+      ],
+      "footprint": [
+        1,
+        1
+      ]
+    },
+    {
+      "spriteId": 1416,
+      "family": "traffic",
+      "sourceVariant": 17,
+      "view": "large",
+      "file": "assets/world/motion/traffic/large/traffic-17.png",
+      "sha256": "cdac615ca02e4e8a8492352778d9004df09c52f8bc854a8a1dd01d5b54d6ffbe",
+      "canvas": [
+        2048,
+        2048
+      ],
+      "anchor": [
+        1024,
+        1408
+      ],
+      "footprint": [
+        1,
+        1
+      ]
+    },
+    {
+      "spriteId": 916,
+      "family": "traffic",
+      "sourceVariant": 17,
+      "view": "medium",
+      "file": "assets/world/motion/traffic/medium/traffic-17.png",
+      "sha256": "ba1fea42a57ea571f7df060528c695e9a5824553b1bc608624ef05401d961840",
+      "canvas": [
+        1024,
+        1024
+      ],
+      "anchor": [
+        512,
+        704
+      ],
+      "footprint": [
+        1,
+        1
+      ]
+    },
+    {
+      "spriteId": 416,
+      "family": "traffic",
+      "sourceVariant": 17,
+      "view": "small",
+      "file": "assets/world/motion/traffic/small/traffic-17.png",
+      "sha256": "f04a73f9ec0dc6107744e9af867ea63f6fbf64d7a062b25b40cc682264d65a42",
+      "canvas": [
+        512,
+        512
+      ],
+      "anchor": [
+        256,
+        352
+      ],
+      "footprint": [
+        1,
+        1
+      ]
+    },
+    {
+      "spriteId": 1417,
+      "family": "traffic",
+      "sourceVariant": 18,
+      "view": "large",
+      "file": "assets/world/motion/traffic/large/traffic-18.png",
+      "sha256": "e62b3a505cdc6d07db945081d55cf7971280c1d66203cd22abbfe370b5b3976a",
+      "canvas": [
+        2048,
+        2048
+      ],
+      "anchor": [
+        1024,
+        1408
+      ],
+      "footprint": [
+        1,
+        1
+      ]
+    },
+    {
+      "spriteId": 917,
+      "family": "traffic",
+      "sourceVariant": 18,
+      "view": "medium",
+      "file": "assets/world/motion/traffic/medium/traffic-18.png",
+      "sha256": "33c789734cec1f4f324a0e6ec8fba7b25d45d48cbedf8918d0e2993b0bb08e99",
+      "canvas": [
+        1024,
+        1024
+      ],
+      "anchor": [
+        512,
+        704
+      ],
+      "footprint": [
+        1,
+        1
+      ]
+    },
+    {
+      "spriteId": 417,
+      "family": "traffic",
+      "sourceVariant": 18,
+      "view": "small",
+      "file": "assets/world/motion/traffic/small/traffic-18.png",
+      "sha256": "2f3dfca690fee4acfcf456f5ac15e5b3318d9e6c382f96642d9ccf9c7cb3149d",
+      "canvas": [
+        512,
+        512
+      ],
+      "anchor": [
+        256,
+        352
+      ],
+      "footprint": [
+        1,
+        1
+      ]
+    },
+    {
+      "spriteId": 1418,
+      "family": "traffic",
+      "sourceVariant": 19,
+      "view": "large",
+      "file": "assets/world/motion/traffic/large/traffic-19.png",
+      "sha256": "a7bb18b347cde6c38287307fe03f8a9f2268429b8fc7bac655505f9b0152a3dd",
+      "canvas": [
+        2048,
+        2048
+      ],
+      "anchor": [
+        1024,
+        1408
+      ],
+      "footprint": [
+        2,
+        2
+      ]
+    },
+    {
+      "spriteId": 918,
+      "family": "traffic",
+      "sourceVariant": 19,
+      "view": "medium",
+      "file": "assets/world/motion/traffic/medium/traffic-19.png",
+      "sha256": "7c3e5f6e85cb73c36ff18badb22d76e7de959e292c174b5a5200d21a61e9b409",
+      "canvas": [
+        1024,
+        1024
+      ],
+      "anchor": [
+        512,
+        704
+      ],
+      "footprint": [
+        2,
+        2
+      ]
+    },
+    {
+      "spriteId": 418,
+      "family": "traffic",
+      "sourceVariant": 19,
+      "view": "small",
+      "file": "assets/world/motion/traffic/small/traffic-19.png",
+      "sha256": "216b5cce7e2192c030389b1a78ffd8003a2193116eb5f67a0cf0d1ffdfac451e",
+      "canvas": [
+        512,
+        512
+      ],
+      "anchor": [
+        256,
+        352
+      ],
+      "footprint": [
+        2,
+        2
+      ]
+    },
+    {
+      "spriteId": 1419,
+      "family": "traffic",
+      "sourceVariant": 20,
+      "view": "large",
+      "file": "assets/world/motion/traffic/large/traffic-20.png",
+      "sha256": "1cff1a68b50e697d008f14d2db70a147083f598ff9c8393a7c7d77067243c2a1",
+      "canvas": [
+        2048,
+        2048
+      ],
+      "anchor": [
+        1024,
+        1408
+      ],
+      "footprint": [
+        2,
+        2
+      ]
+    },
+    {
+      "spriteId": 919,
+      "family": "traffic",
+      "sourceVariant": 20,
+      "view": "medium",
+      "file": "assets/world/motion/traffic/medium/traffic-20.png",
+      "sha256": "d9f64dc9faa39ab7a0386ba691b11896efc448812abc0b08be9a98ff9e752812",
+      "canvas": [
+        1024,
+        1024
+      ],
+      "anchor": [
+        512,
+        704
+      ],
+      "footprint": [
+        2,
+        2
+      ]
+    },
+    {
+      "spriteId": 419,
+      "family": "traffic",
+      "sourceVariant": 20,
+      "view": "small",
+      "file": "assets/world/motion/traffic/small/traffic-20.png",
+      "sha256": "9a939bb3829b65792139728168491f4de0431fa457d673e490cd4089083c3c6e",
+      "canvas": [
+        512,
+        512
+      ],
+      "anchor": [
+        256,
+        352
+      ],
+      "footprint": [
+        2,
+        2
+      ]
+    },
+    {
+      "spriteId": 1420,
+      "family": "traffic",
+      "sourceVariant": 21,
+      "view": "large",
+      "file": "assets/world/motion/traffic/large/traffic-21.png",
+      "sha256": "d417793897bbb4b7ff9c924143114dbb16521180f8e21b79e8ddd5b918d3314f",
+      "canvas": [
+        2048,
+        2048
+      ],
+      "anchor": [
+        1024,
+        1408
+      ],
+      "footprint": [
+        2,
+        2
+      ]
+    },
+    {
+      "spriteId": 920,
+      "family": "traffic",
+      "sourceVariant": 21,
+      "view": "medium",
+      "file": "assets/world/motion/traffic/medium/traffic-21.png",
+      "sha256": "4ccbdbf5fe1102936e9fa5b0e03dfd565d294a0c9b2554a05cde2fe33325f735",
+      "canvas": [
+        1024,
+        1024
+      ],
+      "anchor": [
+        512,
+        704
+      ],
+      "footprint": [
+        2,
+        2
+      ]
+    },
+    {
+      "spriteId": 420,
+      "family": "traffic",
+      "sourceVariant": 21,
+      "view": "small",
+      "file": "assets/world/motion/traffic/small/traffic-21.png",
+      "sha256": "8e35b126cbd87ade8e9558cf08f9a7477e8b9ef46ca3bbd3fc6d136aa0e672e9",
+      "canvas": [
+        512,
+        512
+      ],
+      "anchor": [
+        256,
+        352
+      ],
+      "footprint": [
+        2,
+        2
+      ]
+    },
+    {
+      "spriteId": 1421,
+      "family": "traffic",
+      "sourceVariant": 22,
+      "view": "large",
+      "file": "assets/world/motion/traffic/large/traffic-22.png",
+      "sha256": "b100cf27e3baaa51ca63d4b02a91d3efdd22e6b6c9188bcb77bbdb0fa0e3e3ef",
+      "canvas": [
+        2048,
+        2048
+      ],
+      "anchor": [
+        1024,
+        1408
+      ],
+      "footprint": [
+        2,
+        2
+      ]
+    },
+    {
+      "spriteId": 921,
+      "family": "traffic",
+      "sourceVariant": 22,
+      "view": "medium",
+      "file": "assets/world/motion/traffic/medium/traffic-22.png",
+      "sha256": "dd0813cc4647e483d046b8bd1fe56dc84a42fcbcf8c30f4bd2205ce0943c25f8",
+      "canvas": [
+        1024,
+        1024
+      ],
+      "anchor": [
+        512,
+        704
+      ],
+      "footprint": [
+        2,
+        2
+      ]
+    },
+    {
+      "spriteId": 421,
+      "family": "traffic",
+      "sourceVariant": 22,
+      "view": "small",
+      "file": "assets/world/motion/traffic/small/traffic-22.png",
+      "sha256": "1158136e08fc3ab8dda7d0567044a68f98f13f67c6568022a6d8b5d41330f5a5",
+      "canvas": [
+        512,
+        512
+      ],
+      "anchor": [
+        256,
+        352
+      ],
+      "footprint": [
+        2,
+        2
+      ]
+    },
+    {
+      "spriteId": 1422,
+      "family": "traffic",
+      "sourceVariant": 23,
+      "view": "large",
+      "file": "assets/world/motion/traffic/large/traffic-23.png",
+      "sha256": "0d6cabd9e5f613e54a1782100e1a7bae97acd80077804234a6dc353d533e8afc",
+      "canvas": [
+        2048,
+        2048
+      ],
+      "anchor": [
+        1024,
+        1408
+      ],
+      "footprint": [
+        2,
+        2
+      ]
+    },
+    {
+      "spriteId": 922,
+      "family": "traffic",
+      "sourceVariant": 23,
+      "view": "medium",
+      "file": "assets/world/motion/traffic/medium/traffic-23.png",
+      "sha256": "04373c9b909398df02236989b33589ce35fe0fd8ac83a08fdc9bd4096a91840d",
+      "canvas": [
+        1024,
+        1024
+      ],
+      "anchor": [
+        512,
+        704
+      ],
+      "footprint": [
+        2,
+        2
+      ]
+    },
+    {
+      "spriteId": 422,
+      "family": "traffic",
+      "sourceVariant": 23,
+      "view": "small",
+      "file": "assets/world/motion/traffic/small/traffic-23.png",
+      "sha256": "288773ff7963b2f8405c6fd48d919548ee45cef2d25f4b5ddf9d6b6d4a4b56f4",
+      "canvas": [
+        512,
+        512
+      ],
+      "anchor": [
+        256,
+        352
+      ],
+      "footprint": [
+        2,
+        2
+      ]
+    },
+    {
+      "spriteId": 1423,
+      "family": "traffic",
+      "sourceVariant": 24,
+      "view": "large",
+      "file": "assets/world/motion/traffic/large/traffic-24.png",
+      "sha256": "4277f5d5a62d7f33e460fe186bbd7fa2d9b3f2009c7f1eda215f3c478c4d22f9",
+      "canvas": [
+        2048,
+        2048
+      ],
+      "anchor": [
+        1024,
+        1408
+      ],
+      "footprint": [
+        2,
+        2
+      ]
+    },
+    {
+      "spriteId": 923,
+      "family": "traffic",
+      "sourceVariant": 24,
+      "view": "medium",
+      "file": "assets/world/motion/traffic/medium/traffic-24.png",
+      "sha256": "eaac4994a6640bdc4f5f62173b0fd056715bf66ccf02efaf0e17d06b492f6746",
+      "canvas": [
+        1024,
+        1024
+      ],
+      "anchor": [
+        512,
+        704
+      ],
+      "footprint": [
+        2,
+        2
+      ]
+    },
+    {
+      "spriteId": 423,
+      "family": "traffic",
+      "sourceVariant": 24,
+      "view": "small",
+      "file": "assets/world/motion/traffic/small/traffic-24.png",
+      "sha256": "190fc3ad12418b21afd794a1c813b3284e7e724e3a9dd9fd30dbb8d9c440ec4d",
+      "canvas": [
+        512,
+        512
+      ],
+      "anchor": [
+        256,
+        352
+      ],
+      "footprint": [
+        2,
+        2
+      ]
+    },
+    {
+      "spriteId": 1424,
+      "family": "traffic",
+      "sourceVariant": 25,
+      "view": "large",
+      "file": "assets/world/motion/traffic/large/traffic-25.png",
+      "sha256": "93fb1e5f392b7c276d62bfe4d6a4b560a7cbbe0f9ef1ff2a3e943ec83246ecf4",
+      "canvas": [
+        2048,
+        2048
+      ],
+      "anchor": [
+        1024,
+        1408
+      ],
+      "footprint": [
+        2,
+        2
+      ]
+    },
+    {
+      "spriteId": 924,
+      "family": "traffic",
+      "sourceVariant": 25,
+      "view": "medium",
+      "file": "assets/world/motion/traffic/medium/traffic-25.png",
+      "sha256": "316cd490be606d21a420f066ccf85d4e91b55a414c5555dd0679853b62269304",
+      "canvas": [
+        1024,
+        1024
+      ],
+      "anchor": [
+        512,
+        704
+      ],
+      "footprint": [
+        2,
+        2
+      ]
+    },
+    {
+      "spriteId": 424,
+      "family": "traffic",
+      "sourceVariant": 25,
+      "view": "small",
+      "file": "assets/world/motion/traffic/small/traffic-25.png",
+      "sha256": "8ad7bc34496c999e087a07ed679e62db5e3c952fc3a5841d24f4d919a65b952e",
+      "canvas": [
+        512,
+        512
+      ],
+      "anchor": [
+        256,
+        352
+      ],
+      "footprint": [
+        2,
+        2
+      ]
+    },
+    {
+      "spriteId": 1425,
+      "family": "traffic",
+      "sourceVariant": 26,
+      "view": "large",
+      "file": "assets/world/motion/traffic/large/traffic-26.png",
+      "sha256": "297d9ac67da7097705f730961d23d7fe3bb2d7d2d9d5cdcccdb6bcda43dc55e4",
+      "canvas": [
+        2048,
+        2048
+      ],
+      "anchor": [
+        1024,
+        1408
+      ],
+      "footprint": [
+        2,
+        2
+      ]
+    },
+    {
+      "spriteId": 925,
+      "family": "traffic",
+      "sourceVariant": 26,
+      "view": "medium",
+      "file": "assets/world/motion/traffic/medium/traffic-26.png",
+      "sha256": "a49a4d7d72d2173dfb8d11d7617f5c5eb501183e64aa9a97c8737b43f32de9a9",
+      "canvas": [
+        1024,
+        1024
+      ],
+      "anchor": [
+        512,
+        704
+      ],
+      "footprint": [
+        2,
+        2
+      ]
+    },
+    {
+      "spriteId": 425,
+      "family": "traffic",
+      "sourceVariant": 26,
+      "view": "small",
+      "file": "assets/world/motion/traffic/small/traffic-26.png",
+      "sha256": "01837eaee9f1976adac7ef5f67854f23d4b35ecf2920e3bcffac3ee12392f3f3",
+      "canvas": [
+        512,
+        512
+      ],
+      "anchor": [
+        256,
+        352
+      ],
+      "footprint": [
+        2,
+        2
+      ]
+    },
+    {
+      "spriteId": 1426,
+      "family": "traffic",
+      "sourceVariant": 27,
+      "view": "large",
+      "file": "assets/world/motion/traffic/large/traffic-27.png",
+      "sha256": "5860b2a0df063cde3a7a9007641b3b1500693abcb7c6688d9bf2a7cb9ae06032",
+      "canvas": [
+        2048,
+        2048
+      ],
+      "anchor": [
+        1024,
+        1408
+      ],
+      "footprint": [
+        2,
+        2
+      ]
+    },
+    {
+      "spriteId": 926,
+      "family": "traffic",
+      "sourceVariant": 27,
+      "view": "medium",
+      "file": "assets/world/motion/traffic/medium/traffic-27.png",
+      "sha256": "c171e49887313e308cd84e5af8340307f377077ce9514afef0f3406888b201ff",
+      "canvas": [
+        1024,
+        1024
+      ],
+      "anchor": [
+        512,
+        704
+      ],
+      "footprint": [
+        2,
+        2
+      ]
+    },
+    {
+      "spriteId": 426,
+      "family": "traffic",
+      "sourceVariant": 27,
+      "view": "small",
+      "file": "assets/world/motion/traffic/small/traffic-27.png",
+      "sha256": "672613765f5f98d3095510ec57a41d2d2477d854a329ad1d377f97fc3e20b7f1",
+      "canvas": [
+        512,
+        512
+      ],
+      "anchor": [
+        256,
+        352
+      ],
+      "footprint": [
+        2,
+        2
+      ]
+    },
+    {
+      "spriteId": 1427,
+      "family": "traffic",
+      "sourceVariant": 28,
+      "view": "large",
+      "file": "assets/world/motion/traffic/large/traffic-28.png",
+      "sha256": "8446e7f86bf6dcd5e8e17bb7bba810afe8025445022b5a2abd4ed290e7647b86",
+      "canvas": [
+        768,
+        768
+      ],
+      "anchor": [
+        384,
+        576
+      ],
+      "footprint": [
+        1,
+        1
+      ]
+    },
+    {
+      "spriteId": 927,
+      "family": "traffic",
+      "sourceVariant": 28,
+      "view": "medium",
+      "file": "assets/world/motion/traffic/medium/traffic-28.png",
+      "sha256": "b507c95e8eaf69580fab94fa562fb63c37fe84c8afd2f850a23cb43581b3190b",
+      "canvas": [
+        384,
+        384
+      ],
+      "anchor": [
+        192,
+        288
+      ],
+      "footprint": [
+        1,
+        1
+      ]
+    },
+    {
+      "spriteId": 1428,
+      "family": "traffic",
+      "sourceVariant": 29,
+      "view": "large",
+      "file": "assets/world/motion/traffic/large/traffic-29.png",
+      "sha256": "5860bfcf043c342f8c156c27a9b6bab4d4bb1ef8236eab4dab46c5209de78b59",
+      "canvas": [
+        768,
+        768
+      ],
+      "anchor": [
+        384,
+        576
+      ],
+      "footprint": [
+        1,
+        1
+      ]
+    },
+    {
+      "spriteId": 928,
+      "family": "traffic",
+      "sourceVariant": 29,
+      "view": "medium",
+      "file": "assets/world/motion/traffic/medium/traffic-29.png",
+      "sha256": "13045231fb9fc8cde5a0143ee9a4ab2960248def48487dcc2cb163e86822c6de",
+      "canvas": [
+        384,
+        384
+      ],
+      "anchor": [
+        192,
+        288
+      ],
+      "footprint": [
+        1,
+        1
+      ]
+    },
+    {
+      "spriteId": 1429,
+      "family": "traffic",
+      "sourceVariant": 30,
+      "view": "large",
+      "file": "assets/world/motion/traffic/large/traffic-30.png",
+      "sha256": "7815f0b9bd89e0c7273c8736ac06ccc4cece798ba9469eafce5a17e3d00fac83",
+      "canvas": [
+        768,
+        768
+      ],
+      "anchor": [
+        384,
+        576
+      ],
+      "footprint": [
+        1,
+        1
+      ]
+    },
+    {
+      "spriteId": 929,
+      "family": "traffic",
+      "sourceVariant": 30,
+      "view": "medium",
+      "file": "assets/world/motion/traffic/medium/traffic-30.png",
+      "sha256": "bbff462378da42346199d7e021ec3d25609d91f7e1c5a76e6c9e7382dcc9a3fe",
+      "canvas": [
+        384,
+        384
+      ],
+      "anchor": [
+        192,
+        288
+      ],
+      "footprint": [
+        1,
+        1
+      ]
+    },
+    {
+      "spriteId": 1430,
+      "family": "traffic",
+      "sourceVariant": 31,
+      "view": "large",
+      "file": "assets/world/motion/traffic/large/traffic-31.png",
+      "sha256": "7359db8ffe1d77af65c5f5425380beebae1306d235ec7756801f205b48ece617",
+      "canvas": [
+        768,
+        768
+      ],
+      "anchor": [
+        384,
+        576
+      ],
+      "footprint": [
+        1,
+        1
+      ]
+    },
+    {
+      "spriteId": 930,
+      "family": "traffic",
+      "sourceVariant": 31,
+      "view": "medium",
+      "file": "assets/world/motion/traffic/medium/traffic-31.png",
+      "sha256": "b787ac17c2dc142dd3422f853270a38593b05bf4bcb6c776b089176f6ff39f3d",
+      "canvas": [
+        384,
+        384
+      ],
+      "anchor": [
+        192,
+        288
+      ],
+      "footprint": [
+        1,
+        1
+      ]
+    },
+    {
+      "spriteId": 1431,
+      "family": "traffic",
+      "sourceVariant": 32,
+      "view": "large",
+      "file": "assets/world/motion/traffic/large/traffic-32.png",
+      "sha256": "20db275ac84575d3cef1423f7da2711b4830a0a5c04d018791579636fc5b87e6",
+      "canvas": [
+        768,
+        768
+      ],
+      "anchor": [
+        384,
+        576
+      ],
+      "footprint": [
+        1,
+        1
+      ]
+    },
+    {
+      "spriteId": 931,
+      "family": "traffic",
+      "sourceVariant": 32,
+      "view": "medium",
+      "file": "assets/world/motion/traffic/medium/traffic-32.png",
+      "sha256": "0532ec92713cfb31fafe509321757da8a78adfc8eea93a255201ede42f119d0d",
+      "canvas": [
+        384,
+        384
+      ],
+      "anchor": [
+        192,
+        288
+      ],
+      "footprint": [
+        1,
+        1
+      ]
+    },
+    {
+      "spriteId": 1432,
+      "family": "traffic",
+      "sourceVariant": 33,
+      "view": "large",
+      "file": "assets/world/motion/traffic/large/traffic-33.png",
+      "sha256": "34f3573170f38eeeeb785d37b6c14e477c8f265fe28273486f97962cc69494cb",
+      "canvas": [
+        768,
+        768
+      ],
+      "anchor": [
+        384,
+        576
+      ],
+      "footprint": [
+        1,
+        1
+      ]
+    },
+    {
+      "spriteId": 932,
+      "family": "traffic",
+      "sourceVariant": 33,
+      "view": "medium",
+      "file": "assets/world/motion/traffic/medium/traffic-33.png",
+      "sha256": "27a1e690f8909f1967b69ca48549338454e227f381f4b11a23aef143a1f75275",
+      "canvas": [
+        384,
+        384
+      ],
+      "anchor": [
+        192,
+        288
+      ],
+      "footprint": [
+        1,
+        1
+      ]
+    },
+    {
+      "spriteId": 1433,
+      "family": "traffic",
+      "sourceVariant": 34,
+      "view": "large",
+      "file": "assets/world/motion/traffic/large/traffic-34.png",
+      "sha256": "55f4750a048d1c4a5ca2da5ffcb4544df3f7d4b4984e5da6a33c3ac4d5a6f3a4",
+      "canvas": [
+        768,
+        768
+      ],
+      "anchor": [
+        384,
+        576
+      ],
+      "footprint": [
+        1,
+        1
+      ]
+    },
+    {
+      "spriteId": 933,
+      "family": "traffic",
+      "sourceVariant": 34,
+      "view": "medium",
+      "file": "assets/world/motion/traffic/medium/traffic-34.png",
+      "sha256": "3c1cede8083aa7818b0e74b4921036e1ad374366955c1457c4c80bd0716a1ad4",
+      "canvas": [
+        384,
+        384
+      ],
+      "anchor": [
+        192,
+        288
+      ],
+      "footprint": [
+        1,
+        1
+      ]
+    },
+    {
+      "spriteId": 1434,
+      "family": "traffic",
+      "sourceVariant": 35,
+      "view": "large",
+      "file": "assets/world/motion/traffic/large/traffic-35.png",
+      "sha256": "95f4fb8fa634c44ba86e9f18607ee93c2087fdff075cf381aca1b156a2af64bb",
+      "canvas": [
+        768,
+        768
+      ],
+      "anchor": [
+        384,
+        576
+      ],
+      "footprint": [
+        1,
+        1
+      ]
+    },
+    {
+      "spriteId": 934,
+      "family": "traffic",
+      "sourceVariant": 35,
+      "view": "medium",
+      "file": "assets/world/motion/traffic/medium/traffic-35.png",
+      "sha256": "5d23bdba4c6df75bb59413210a7cd3e0897dafa9a0735bab84cf215ce1d871f8",
+      "canvas": [
+        384,
+        384
+      ],
+      "anchor": [
+        192,
+        288
+      ],
+      "footprint": [
+        1,
+        1
+      ]
+    },
+    {
+      "spriteId": 1435,
+      "family": "traffic",
+      "sourceVariant": 36,
+      "view": "large",
+      "file": "assets/world/motion/traffic/large/traffic-36.png",
+      "sha256": "f784f195004bc94850f9a45fe198c2ee02af75f426b7025ce48b46e8ac08c46a",
+      "canvas": [
+        768,
+        768
+      ],
+      "anchor": [
+        384,
+        576
+      ],
+      "footprint": [
+        1,
+        1
+      ]
+    },
+    {
+      "spriteId": 935,
+      "family": "traffic",
+      "sourceVariant": 36,
+      "view": "medium",
+      "file": "assets/world/motion/traffic/medium/traffic-36.png",
+      "sha256": "90c857e14f7fc5ca69cdb38560a907e300a3bbf071a7af90bd2f3328650c2b4a",
+      "canvas": [
+        384,
+        384
+      ],
+      "anchor": [
+        192,
+        288
+      ],
+      "footprint": [
+        1,
+        1
+      ]
+    },
+    {
+      "spriteId": 1436,
+      "family": "traffic",
+      "sourceVariant": 37,
+      "view": "large",
+      "file": "assets/world/motion/traffic/large/traffic-37.png",
+      "sha256": "655035668c9369fce94d0f0091c815214895bb74af0931e17f92657d34a245c4",
+      "canvas": [
+        768,
+        768
+      ],
+      "anchor": [
+        384,
+        576
+      ],
+      "footprint": [
+        1,
+        1
+      ]
+    },
+    {
+      "spriteId": 936,
+      "family": "traffic",
+      "sourceVariant": 37,
+      "view": "medium",
+      "file": "assets/world/motion/traffic/medium/traffic-37.png",
+      "sha256": "0c818e3732bb13abbb2646540ef8633a4cf5f0b289c6838a9b6f5afe71ea396e",
+      "canvas": [
+        384,
+        384
+      ],
+      "anchor": [
+        192,
+        288
+      ],
+      "footprint": [
+        1,
+        1
+      ]
+    },
+    {
+      "spriteId": 1437,
+      "family": "traffic",
+      "sourceVariant": 38,
+      "view": "large",
+      "file": "assets/world/motion/traffic/large/traffic-38.png",
+      "sha256": "bd4c141248abee1ddf541b9acbc426bb4dc82744b6256d5d13dc12ebc74389fa",
+      "canvas": [
+        768,
+        768
+      ],
+      "anchor": [
+        384,
+        576
+      ],
+      "footprint": [
+        1,
+        1
+      ]
+    },
+    {
+      "spriteId": 937,
+      "family": "traffic",
+      "sourceVariant": 38,
+      "view": "medium",
+      "file": "assets/world/motion/traffic/medium/traffic-38.png",
+      "sha256": "b636bd1a38e69fc9bb1c90f6f4498997d5b053dcf7e898d24c8359cb101261cd",
+      "canvas": [
+        384,
+        384
+      ],
+      "anchor": [
+        192,
+        288
+      ],
+      "footprint": [
+        1,
+        1
+      ]
+    },
+    {
+      "spriteId": 1438,
+      "family": "traffic",
+      "sourceVariant": 39,
+      "view": "large",
+      "file": "assets/world/motion/traffic/large/traffic-39.png",
+      "sha256": "ef272d4c843e1031230a4839516cde25a84d966761a5b452b44d10c858252976",
+      "canvas": [
+        768,
+        768
+      ],
+      "anchor": [
+        384,
+        576
+      ],
+      "footprint": [
+        1,
+        1
+      ]
+    },
+    {
+      "spriteId": 938,
+      "family": "traffic",
+      "sourceVariant": 39,
+      "view": "medium",
+      "file": "assets/world/motion/traffic/medium/traffic-39.png",
+      "sha256": "a533f634b53fb2cdfa1e92fe821108312bd7c0f062297eccfd298fed0b236dfb",
+      "canvas": [
+        384,
+        384
+      ],
+      "anchor": [
+        192,
+        288
+      ],
+      "footprint": [
+        1,
+        1
+      ]
+    },
+    {
+      "spriteId": 1439,
+      "family": "traffic",
+      "sourceVariant": 40,
+      "view": "large",
+      "file": "assets/world/motion/traffic/large/traffic-40.png",
+      "sha256": "f18f6f3147cf41081a81e231fff38a9afc0a1a6bf1a6ee54078e6754a62e4912",
+      "canvas": [
+        2048,
+        2048
+      ],
+      "anchor": [
+        1024,
+        1408
+      ],
+      "footprint": [
+        1,
+        1
+      ]
+    },
+    {
+      "spriteId": 939,
+      "family": "traffic",
+      "sourceVariant": 40,
+      "view": "medium",
+      "file": "assets/world/motion/traffic/medium/traffic-40.png",
+      "sha256": "0c6f6e262455172f086fd897eab5678dbf3877b2cad1740d7a76fc8812bc12fb",
+      "canvas": [
+        1024,
+        1024
+      ],
+      "anchor": [
+        512,
+        704
+      ],
+      "footprint": [
+        1,
+        1
+      ]
+    },
+    {
+      "spriteId": 1441,
+      "family": "traffic",
+      "sourceVariant": 42,
+      "view": "large",
+      "file": "assets/world/motion/traffic/large/traffic-42.png",
+      "sha256": "179ee1252c1024dd60ad50d924307c5cfe63043683f93a23c1e9297a0af2c09b",
+      "canvas": [
+        2048,
+        2048
+      ],
+      "anchor": [
+        1024,
+        1408
+      ],
+      "footprint": [
+        2,
+        2
+      ]
+    },
+    {
+      "spriteId": 941,
+      "family": "traffic",
+      "sourceVariant": 42,
+      "view": "medium",
+      "file": "assets/world/motion/traffic/medium/traffic-42.png",
+      "sha256": "92a3c26ea6014e1da5bb276b8fb861d262746083e33ba11cc2a62d8c04531505",
+      "canvas": [
+        1024,
+        1024
+      ],
+      "anchor": [
+        512,
+        704
+      ],
+      "footprint": [
+        2,
+        2
+      ]
+    },
+    {
+      "spriteId": 1442,
+      "family": "traffic",
+      "sourceVariant": 43,
+      "view": "large",
+      "file": "assets/world/motion/traffic/large/traffic-43.png",
+      "sha256": "a790d44681a4f54fc68cd6b6c3afba9e01a077f6c0d74ed8a23dc5e964754362",
+      "canvas": [
+        2048,
+        2048
+      ],
+      "anchor": [
+        1024,
+        1408
+      ],
+      "footprint": [
+        2,
+        2
+      ]
+    },
+    {
+      "spriteId": 942,
+      "family": "traffic",
+      "sourceVariant": 43,
+      "view": "medium",
+      "file": "assets/world/motion/traffic/medium/traffic-43.png",
+      "sha256": "fb9a172c31cdc95b92785f80f8780e5037b04380cc6a9934a6fac80afb2cad83",
+      "canvas": [
+        1024,
+        1024
+      ],
+      "anchor": [
+        512,
+        704
+      ],
+      "footprint": [
+        2,
+        2
+      ]
+    },
+    {
+      "spriteId": 1443,
+      "family": "traffic",
+      "sourceVariant": 44,
+      "view": "large",
+      "file": "assets/world/motion/traffic/large/traffic-44.png",
+      "sha256": "9287ce0d4b6b8b792446ec8773be98842ebba7b28b503831bc0d8951ccf5735a",
+      "canvas": [
+        2048,
+        2048
+      ],
+      "anchor": [
+        1024,
+        1408
+      ],
+      "footprint": [
+        2,
+        2
+      ]
+    },
+    {
+      "spriteId": 943,
+      "family": "traffic",
+      "sourceVariant": 44,
+      "view": "medium",
+      "file": "assets/world/motion/traffic/medium/traffic-44.png",
+      "sha256": "ba079ddaa8123406d2a34a25db55fc667cf13a3fac2bc214a84f5dbe97f2b1f6",
+      "canvas": [
+        1024,
+        1024
+      ],
+      "anchor": [
+        512,
+        704
+      ],
+      "footprint": [
+        2,
+        2
+      ]
+    },
+    {
+      "spriteId": 1444,
+      "family": "traffic",
+      "sourceVariant": 45,
+      "view": "large",
+      "file": "assets/world/motion/traffic/large/traffic-45.png",
+      "sha256": "34face8f8c25c2a619f7e9b87071bcde06e1d7d5faa1a4321161b494eae82980",
+      "canvas": [
+        2048,
+        2048
+      ],
+      "anchor": [
+        1024,
+        1408
+      ],
+      "footprint": [
+        2,
+        2
+      ]
+    },
+    {
+      "spriteId": 944,
+      "family": "traffic",
+      "sourceVariant": 45,
+      "view": "medium",
+      "file": "assets/world/motion/traffic/medium/traffic-45.png",
+      "sha256": "1b888428c598a8981097b317e3200b81a455c805e2a40f2e1ed31819f13e359e",
+      "canvas": [
+        1024,
+        1024
+      ],
+      "anchor": [
+        512,
+        704
+      ],
+      "footprint": [
+        2,
+        2
+      ]
+    },
+    {
+      "spriteId": 1445,
+      "family": "traffic",
+      "sourceVariant": 46,
+      "view": "large",
+      "file": "assets/world/motion/traffic/large/traffic-46.png",
+      "sha256": "5dc8ba406c8a6a6b3109dc9a8e9b3598cb6e2ce5eec49ac311557aac61559e99",
+      "canvas": [
+        2048,
+        2048
+      ],
+      "anchor": [
+        1024,
+        1408
+      ],
+      "footprint": [
+        2,
+        2
+      ]
+    },
+    {
+      "spriteId": 945,
+      "family": "traffic",
+      "sourceVariant": 46,
+      "view": "medium",
+      "file": "assets/world/motion/traffic/medium/traffic-46.png",
+      "sha256": "e5910f2d5cfca6506201215a89fdd0cf1364f50553814bee9fff1c6a17265d4c",
+      "canvas": [
+        1024,
+        1024
+      ],
+      "anchor": [
+        512,
+        704
+      ],
+      "footprint": [
+        2,
+        2
+      ]
+    },
+    {
+      "spriteId": 1446,
+      "family": "traffic",
+      "sourceVariant": 47,
+      "view": "large",
+      "file": "assets/world/motion/traffic/large/traffic-47.png",
+      "sha256": "2f80864dccae081892b580b4c8dcb3351cfc26974a85bef2230f2942e6a69ddb",
+      "canvas": [
+        2048,
+        2048
+      ],
+      "anchor": [
+        1024,
+        1408
+      ],
+      "footprint": [
+        2,
+        2
+      ]
+    },
+    {
+      "spriteId": 946,
+      "family": "traffic",
+      "sourceVariant": 47,
+      "view": "medium",
+      "file": "assets/world/motion/traffic/medium/traffic-47.png",
+      "sha256": "a4dab05b4eb07829f22472bffec0b3c9faae1115d2a9306751e86525306e6153",
+      "canvas": [
+        1024,
+        1024
+      ],
+      "anchor": [
+        512,
+        704
+      ],
+      "footprint": [
+        2,
+        2
+      ]
+    },
+    {
+      "spriteId": 1447,
+      "family": "traffic",
+      "sourceVariant": 48,
+      "view": "large",
+      "file": "assets/world/motion/traffic/large/traffic-48.png",
+      "sha256": "c0b7be5db1c57daa2a2deb0ad3d52c37f24eeabf1b525c3892ee96029afd9344",
+      "canvas": [
+        2048,
+        2048
+      ],
+      "anchor": [
+        1024,
+        1408
+      ],
+      "footprint": [
+        2,
+        2
+      ]
+    },
+    {
+      "spriteId": 947,
+      "family": "traffic",
+      "sourceVariant": 48,
+      "view": "medium",
+      "file": "assets/world/motion/traffic/medium/traffic-48.png",
+      "sha256": "dcca4e32c452a549e296652225184a3521f0b5469a02a792d989ad8e790ef5b5",
+      "canvas": [
+        1024,
+        1024
+      ],
+      "anchor": [
+        512,
+        704
+      ],
+      "footprint": [
+        2,
+        2
+      ]
+    },
+    {
+      "spriteId": 1448,
+      "family": "traffic",
+      "sourceVariant": 49,
+      "view": "large",
+      "file": "assets/world/motion/traffic/large/traffic-49.png",
+      "sha256": "b4107032b588814594f330a397b5540d1e7a517e9f608ea618bde22939e8c5c3",
+      "canvas": [
+        2048,
+        2048
+      ],
+      "anchor": [
+        1024,
+        1408
+      ],
+      "footprint": [
+        2,
+        2
+      ]
+    },
+    {
+      "spriteId": 948,
+      "family": "traffic",
+      "sourceVariant": 49,
+      "view": "medium",
+      "file": "assets/world/motion/traffic/medium/traffic-49.png",
+      "sha256": "64ee869debc5853daffd1a3373095ed4f3f8df04d7ac3ef8442d2bc47c32a0d2",
+      "canvas": [
+        1024,
+        1024
+      ],
+      "anchor": [
+        512,
+        704
+      ],
+      "footprint": [
+        2,
+        2
+      ]
+    },
+    {
+      "spriteId": 1449,
+      "family": "traffic",
+      "sourceVariant": 50,
+      "view": "large",
+      "file": "assets/world/motion/traffic/large/traffic-50.png",
+      "sha256": "18adc7c7a863f3a3677394a692d96a6551a85cffc195abd30386823d15689093",
+      "canvas": [
+        2048,
+        2048
+      ],
+      "anchor": [
+        1024,
+        1408
+      ],
+      "footprint": [
+        2,
+        2
+      ]
+    },
+    {
+      "spriteId": 949,
+      "family": "traffic",
+      "sourceVariant": 50,
+      "view": "medium",
+      "file": "assets/world/motion/traffic/medium/traffic-50.png",
+      "sha256": "f95b892c05d3f04304d76a843a81326579bbb9e1cc750a21f10e2818e1f47e39",
+      "canvas": [
+        1024,
+        1024
+      ],
+      "anchor": [
+        512,
+        704
+      ],
+      "footprint": [
+        2,
+        2
+      ]
+    }
+  ],
+  "minimumViewTablesApplied": true
+}

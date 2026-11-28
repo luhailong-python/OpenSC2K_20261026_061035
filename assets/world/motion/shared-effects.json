@@ -1,0 +1,2070 @@
+{
+  "schemaVersion": 1,
+  "createdAt": "2026-11-12T11:35:53.280520+00:00",
+  "sourceCommit": "7b38850dc0520279f60023e7ad41fc461c118f0a",
+  "sourceEvidence": [
+    {
+      "file": "reference/OpenSC2K/game/src/view/city_effect_timing.gd",
+      "sha256": "1bf90bfe823ee7b8a3338ff4f0aaf59a867e4ab27c52bfe3aac2c4045cb22d93",
+      "bytes": 7030
+    },
+    {
+      "file": "reference/OpenSC2K/game/src/application/effects_audio.gd",
+      "sha256": "b02377f03dda21e18b1e0c0bbf2f683ada5a23df1537bcb57e84e47d93f47cb6",
+      "bytes": 17086
+    },
+    {
+      "file": "reference/OpenSC2K/game/src/view/city_view_configurations.gd",
+      "sha256": "e2e5a5f681b201fc38c1896deed95cfa696626209da4730b916b4c16bc5d4bd3",
+      "bytes": 703
+    },
+    {
+      "file": "reference/OpenSC2K/native/core/view/src/effects.rs",
+      "sha256": "6204a8cc8a45bafdcb0794b2927d1e9c4491d9e623042f44d4bb6151137a44a2",
+      "bytes": 15564
+    },
+    {
+      "file": "reference/OpenSC2K/native/core/sim/src/sim/civic/annual.rs",
+      "sha256": "dc403b867c7af9d4da319fb822b5b3198d6d9073610e08d2b5537f9a0f69371d",
+      "bytes": 48827
+    }
+  ],
+  "sourceConstants": {
+    "EARTHQUAKE_FPS": 15,
+    "EARTHQUAKE_SECONDS": 4,
+    "EARTHQUAKE_RISE_SECONDS": 0.4,
+    "EARTHQUAKE_FADE_SECONDS": 1.5,
+    "EARTHQUAKE_DISTANCE": 8,
+    "LAUNCH_FPS": 30,
+    "LAUNCH_STILL_FRAMES": 15,
+    "LAUNCH_FLIGHT_FRAMES": 90,
+    "LAUNCH_ACCELERATION": 600,
+    "EXHAUST_FRAME_STEP": 2,
+    "FIRE_SPRITE": 1396,
+    "SMOKE_SPRITE": 1392,
+    "SMOKE_PERIOD": 6,
+    "SMOKE_FRAMES": 4,
+    "SMOKE_RISE": 8,
+    "EARTHQUAKE_PATTERN": [
+      [
+        1.0,
+        0.0
+      ],
+      [
+        -0.7,
+        0.25
+      ],
+      [
+        0.85,
+        -0.2
+      ],
+      [
+        -1.0,
+        0.0
+      ],
+      [
+        0.6,
+        0.3
+      ],
+      [
+        -0.9,
+        -0.25
+      ],
+      [
+        1.0,
+        0.15
+      ],
+      [
+        -0.65,
+        0.0
+      ],
+      [
+        0.8,
+        -0.3
+      ],
+      [
+        -0.95,
+        0.2
+      ]
+    ],
+    "EARTHQUAKE_RUMBLE_SECONDS": [
+      1.1,
+      2.2
+    ],
+    "LAUNCH_SHAKE": [
+      [
+        1.0,
+        0.0
+      ],
+      [
+        0.0,
+        0.0
+      ],
+      [
+        -1.0,
+        0.0
+      ],
+      [
+        0.0,
+        -1.0
+      ],
+      [
+        1.0,
+        -1.0
+      ],
+      [
+        -1.0,
+        0.0
+      ],
+      [
+        0.0,
+        0.0
+      ],
+      [
+        1.0,
+        0.0
+      ],
+      [
+        -1.0,
+        -1.0
+      ],
+      [
+        0.0,
+        0.0
+      ]
+    ],
+    "EXHAUST_TILES": [
+      [
+        0,
+        0
+      ],
+      [
+        1,
+        0
+      ],
+      [
+        2,
+        0
+      ],
+      [
+        3,
+        0
+      ],
+      [
+        3,
+        -1
+      ],
+      [
+        3,
+        -2
+      ],
+      [
+        3,
+        -3
+      ]
+    ],
+    "EXHAUST_REACH": 64,
+    "LAUNCH_MASK_REACH": 320,
+    "LAUNCH_LIFTOFF_FRAMES": 15,
+    "LAUNCH_FIRE_FRAMES": 30,
+    "LAUNCH_GROUND_OFFSET": [
+      0,
+      16
+    ]
+  },
+  "portableRuntime": "assets/world/motion/shared-effects-runtime.js",
+  "earthquake": {
+    "fps": 15,
+    "seconds": 4.0,
+    "riseSeconds": 0.4,
+    "fadeSeconds": 1.5,
+    "distanceViewPixels": 8.0,
+    "rumbleSeconds": [
+      1.1,
+      2.2
+    ],
+    "rumbleSoundIds": [
+      504
+    ],
+    "pattern": [
+      [
+        1.0,
+        0.0
+      ],
+      [
+        -0.7,
+        0.25
+      ],
+      [
+        0.85,
+        -0.2
+      ],
+      [
+        -1.0,
+        0.0
+      ],
+      [
+        0.6,
+        0.3
+      ],
+      [
+        -0.9,
+        -0.25
+      ],
+      [
+        1.0,
+        0.15
+      ],
+      [
+        -0.65,
+        0.0
+      ],
+      [
+        0.8,
+        -0.3
+      ],
+      [
+        -0.95,
+        0.2
+      ]
+    ],
+    "formula": [
+      "frames=round(seconds*fps)=60",
+      "for frame in0..59: t=frame/fps; rise=min(1,(t+1/fps)/riseSeconds); fade=clamp((seconds-t)/fadeSeconds,0,1)",
+      "normalizedOffset[frame]=pattern[frame%10]*rise*fade",
+      "append [0,0] after60offsets; total61",
+      "viewPixelOffset=normalizedOffset*distanceViewPixels*zoom; zoom affects camera translation only"
+    ],
+    "normalizedOffsets": [
+      [
+        0.16666666666666666,
+        0.0
+      ],
+      [
+        -0.2333333333333333,
+        0.08333333333333333
+      ],
+      [
+        0.425,
+        -0.1
+      ],
+      [
+        -0.6666666666666666,
+        0.0
+      ],
+      [
+        0.49999999999999994,
+        0.24999999999999997
+      ],
+      [
+        -0.8999999999999999,
+        -0.24999999999999997
+      ],
+      [
+        1.0,
+        0.15
+      ],
+      [
+        -0.65,
+        0.0
+      ],
+      [
+        0.8,
+        -0.3
+      ],
+      [
+        -0.95,
+        0.2
+      ],
+      [
+        1.0,
+        0.0
+      ],
+      [
+        -0.7,
+        0.25
+      ],
+      [
+        0.85,
+        -0.2
+      ],
+      [
+        -1.0,
+        0.0
+      ],
+      [
+        0.6,
+        0.3
+      ],
+      [
+        -0.9,
+        -0.25
+      ],
+      [
+        1.0,
+        0.15
+      ],
+      [
+        -0.65,
+        0.0
+      ],
+      [
+        0.8,
+        -0.3
+      ],
+      [
+        -0.95,
+        0.2
+      ],
+      [
+        1.0,
+        0.0
+      ],
+      [
+        -0.7,
+        0.25
+      ],
+      [
+        0.85,
+        -0.2
+      ],
+      [
+        -1.0,
+        0.0
+      ],
+      [
+        0.6,
+        0.3
+      ],
+      [
+        -0.9,
+        -0.25
+      ],
+      [
+        1.0,
+        0.15
+      ],
+      [
+        -0.65,
+        0.0
+      ],
+      [
+        0.8,
+        -0.3
+      ],
+      [
+        -0.95,
+        0.2
+      ],
+      [
+        1.0,
+        0.0
+      ],
+      [
+        -0.7,
+        0.25
+      ],
+      [
+        0.85,
+        -0.2
+      ],
+      [
+        -1.0,
+        0.0
+      ],
+      [
+        0.6,
+        0.3
+      ],
+      [
+        -0.9,
+        -0.25
+      ],
+      [
+        1.0,
+        0.15
+      ],
+      [
+        -0.65,
+        0.0
+      ],
+      [
+        0.7822222222222224,
+        -0.29333333333333333
+      ],
+      [
+        -0.8866666666666665,
+        0.18666666666666665
+      ],
+      [
+        0.888888888888889,
+        0.0
+      ],
+      [
+        -0.591111111111111,
+        0.2111111111111111
+      ],
+      [
+        0.6800000000000002,
+        -0.16000000000000003
+      ],
+      [
+        -0.7555555555555555,
+        0.0
+      ],
+      [
+        0.42666666666666675,
+        0.21333333333333337
+      ],
+      [
+        -0.6,
+        -0.16666666666666666
+      ],
+      [
+        0.6222222222222221,
+        0.09333333333333331
+      ],
+      [
+        -0.3755555555555556,
+        0.0
+      ],
+      [
+        0.4266666666666666,
+        -0.15999999999999995
+      ],
+      [
+        -0.46444444444444444,
+        0.0977777777777778
+      ],
+      [
+        0.44444444444444436,
+        0.0
+      ],
+      [
+        -0.28,
+        0.10000000000000002
+      ],
+      [
+        0.3022222222222221,
+        -0.0711111111111111
+      ],
+      [
+        -0.31111111111111117,
+        0.0
+      ],
+      [
+        0.15999999999999995,
+        0.07999999999999997
+      ],
+      [
+        -0.2000000000000001,
+        -0.05555555555555558
+      ],
+      [
+        0.17777777777777773,
+        0.026666666666666658
+      ],
+      [
+        -0.08666666666666674,
+        0.0
+      ],
+      [
+        0.0711111111111111,
+        -0.026666666666666658
+      ],
+      [
+        -0.042222222222222355,
+        0.008888888888888917
+      ],
+      [
+        0.0,
+        0.0
+      ]
+    ],
+    "viewPixelOffsetsAtZoom1": [
+      [
+        1.3333333333333333,
+        0.0
+      ],
+      [
+        -1.8666666666666665,
+        0.6666666666666666
+      ],
+      [
+        3.4,
+        -0.8
+      ],
+      [
+        -5.333333333333333,
+        0.0
+      ],
+      [
+        3.9999999999999996,
+        1.9999999999999998
+      ],
+      [
+        -7.199999999999999,
+        -1.9999999999999998
+      ],
+      [
+        8.0,
+        1.2
+      ],
+      [
+        -5.2,
+        0.0
+      ],
+      [
+        6.4,
+        -2.4
+      ],
+      [
+        -7.6,
+        1.6
+      ],
+      [
+        8.0,
+        0.0
+      ],
+      [
+        -5.6,
+        2.0
+      ],
+      [
+        6.8,
+        -1.6
+      ],
+      [
+        -8.0,
+        0.0
+      ],
+      [
+        4.8,
+        2.4
+      ],
+      [
+        -7.2,
+        -2.0
+      ],
+      [
+        8.0,
+        1.2
+      ],
+      [
+        -5.2,
+        0.0
+      ],
+      [
+        6.4,
+        -2.4
+      ],
+      [
+        -7.6,
+        1.6
+      ],
+      [
+        8.0,
+        0.0
+      ],
+      [
+        -5.6,
+        2.0
+      ],
+      [
+        6.8,
+        -1.6
+      ],
+      [
+        -8.0,
+        0.0
+      ],
+      [
+        4.8,
+        2.4
+      ],
+      [
+        -7.2,
+        -2.0
+      ],
+      [
+        8.0,
+        1.2
+      ],
+      [
+        -5.2,
+        0.0
+      ],
+      [
+        6.4,
+        -2.4
+      ],
+      [
+        -7.6,
+        1.6
+      ],
+      [
+        8.0,
+        0.0
+      ],
+      [
+        -5.6,
+        2.0
+      ],
+      [
+        6.8,
+        -1.6
+      ],
+      [
+        -8.0,
+        0.0
+      ],
+      [
+        4.8,
+        2.4
+      ],
+      [
+        -7.2,
+        -2.0
+      ],
+      [
+        8.0,
+        1.2
+      ],
+      [
+        -5.2,
+        0.0
+      ],
+      [
+        6.257777777777779,
+        -2.3466666666666667
+      ],
+      [
+        -7.093333333333332,
+        1.4933333333333332
+      ],
+      [
+        7.111111111111112,
+        0.0
+      ],
+      [
+        -4.728888888888888,
+        1.6888888888888889
+      ],
+      [
+        5.440000000000001,
+        -1.2800000000000002
+      ],
+      [
+        -6.044444444444444,
+        0.0
+      ],
+      [
+        3.413333333333334,
+        1.706666666666667
+      ],
+      [
+        -4.8,
+        -1.3333333333333333
+      ],
+      [
+        4.977777777777777,
+        0.7466666666666665
+      ],
+      [
+        -3.0044444444444447,
+        0.0
+      ],
+      [
+        3.4133333333333327,
+        -1.2799999999999996
+      ],
+      [
+        -3.7155555555555555,
+        0.7822222222222224
+      ],
+      [
+        3.555555555555555,
+        0.0
+      ],
+      [
+        -2.24,
+        0.8000000000000002
+      ],
+      [
+        2.417777777777777,
+        -0.5688888888888888
+      ],
+      [
+        -2.4888888888888894,
+        0.0
+      ],
+      [
+        1.2799999999999996,
+        0.6399999999999998
+      ],
+      [
+        -1.6000000000000008,
+        -0.44444444444444464
+      ],
+      [
+        1.4222222222222218,
+        0.21333333333333326
+      ],
+      [
+        -0.6933333333333339,
+        0.0
+      ],
+      [
+        0.5688888888888888,
+        -0.21333333333333326
+      ],
+      [
+        -0.33777777777777884,
+        0.07111111111111133
+      ],
+      [
+        0.0,
+        0.0
+      ]
+    ],
+    "offsetCount": 61,
+    "resetIndex": 60,
+    "resetTimeMsec": 4000
+  },
+  "launch": {
+    "fps": 30,
+    "stillFrames": 15,
+    "maxFlightFrames": 90,
+    "accelerationSourceLargePxPerSecondSquared": 600.0,
+    "shakePattern": [
+      [
+        1.0,
+        0.0
+      ],
+      [
+        0.0,
+        0.0
+      ],
+      [
+        -1.0,
+        0.0
+      ],
+      [
+        0.0,
+        -1.0
+      ],
+      [
+        1.0,
+        -1.0
+      ],
+      [
+        -1.0,
+        0.0
+      ],
+      [
+        0.0,
+        0.0
+      ],
+      [
+        1.0,
+        0.0
+      ],
+      [
+        -1.0,
+        -1.0
+      ],
+      [
+        0.0,
+        0.0
+      ]
+    ],
+    "inputs": {
+      "liftoff": "nonnegative integer event.frames at10frames/sec; actual simulation default15",
+      "divisor": "source view divisor: small4, medium2, large1; multiplies preflight shake only",
+      "origin_y": "source large-pixel Y of the full sprite origin",
+      "bottom": "source large-pixel height below origin; Godot caller=imageHeight+EXHAUST_REACH; native caller=spriteHeight*viewDivisor",
+      "top": "source large-pixel exit boundary, default0"
+    },
+    "algorithm": [
+      "preflightFrames=trunc(liftoff*fps/10); this is NOT always15",
+      "preflight frame0..preflightFrames-1: offset=[0,0] for frame<stillFrames; otherwise shakePattern[frame%10]*divisor",
+      "flight frame k=0..89: seconds=k/fps; riseY=-floor(acceleration*seconds*seconds/2+0.5); append [0,riseY]",
+      "AFTER appending each flight offset: stop if origin_y+riseY+bottom<top (strict inequality)",
+      "totalFrames=preflightFrames+actualFlightFrames; maximum=preflightFrames+90; not a fixed105",
+      "frame timestamps=globalFrame*1000/fps; launch fire event ticks remain100ms"
+    ]
+  },
+  "launchSamples": [
+    {
+      "parameters": {
+        "liftoff": 10,
+        "divisor": 1,
+        "origin_y": 0,
+        "bottom": 512,
+        "top": 0
+      },
+      "preflightFrames": 30,
+      "flightFrames": 41,
+      "frameCount": 71,
+      "offsets": [
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          -1,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          1,
+          0
+        ],
+        [
+          -1,
+          -1
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          1,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          -1,
+          0
+        ],
+        [
+          0,
+          -1
+        ],
+        [
+          1,
+          -1
+        ],
+        [
+          -1,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          1,
+          0
+        ],
+        [
+          -1,
+          -1
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          -1
+        ],
+        [
+          0,
+          -3
+        ],
+        [
+          0,
+          -5
+        ],
+        [
+          0,
+          -8
+        ],
+        [
+          0,
+          -12
+        ],
+        [
+          0,
+          -16
+        ],
+        [
+          0,
+          -21
+        ],
+        [
+          0,
+          -27
+        ],
+        [
+          0,
+          -33
+        ],
+        [
+          0,
+          -40
+        ],
+        [
+          0,
+          -48
+        ],
+        [
+          0,
+          -56
+        ],
+        [
+          0,
+          -65
+        ],
+        [
+          0,
+          -75
+        ],
+        [
+          0,
+          -85
+        ],
+        [
+          0,
+          -96
+        ],
+        [
+          0,
+          -108
+        ],
+        [
+          0,
+          -120
+        ],
+        [
+          0,
+          -133
+        ],
+        [
+          0,
+          -147
+        ],
+        [
+          0,
+          -161
+        ],
+        [
+          0,
+          -176
+        ],
+        [
+          0,
+          -192
+        ],
+        [
+          0,
+          -208
+        ],
+        [
+          0,
+          -225
+        ],
+        [
+          0,
+          -243
+        ],
+        [
+          0,
+          -261
+        ],
+        [
+          0,
+          -280
+        ],
+        [
+          0,
+          -300
+        ],
+        [
+          0,
+          -320
+        ],
+        [
+          0,
+          -341
+        ],
+        [
+          0,
+          -363
+        ],
+        [
+          0,
+          -385
+        ],
+        [
+          0,
+          -408
+        ],
+        [
+          0,
+          -432
+        ],
+        [
+          0,
+          -456
+        ],
+        [
+          0,
+          -481
+        ],
+        [
+          0,
+          -507
+        ],
+        [
+          0,
+          -533
+        ]
+      ],
+      "stoppedBeforeFlightCap": true
+    },
+    {
+      "parameters": {
+        "liftoff": 8,
+        "divisor": 2,
+        "origin_y": 0,
+        "bottom": 10000,
+        "top": 0
+      },
+      "preflightFrames": 24,
+      "flightFrames": 90,
+      "frameCount": 114,
+      "offsets": [
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          -2,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          2,
+          0
+        ],
+        [
+          -2,
+          -2
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          2,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          -2,
+          0
+        ],
+        [
+          0,
+          -2
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          -1
+        ],
+        [
+          0,
+          -3
+        ],
+        [
+          0,
+          -5
+        ],
+        [
+          0,
+          -8
+        ],
+        [
+          0,
+          -12
+        ],
+        [
+          0,
+          -16
+        ],
+        [
+          0,
+          -21
+        ],
+        [
+          0,
+          -27
+        ],
+        [
+          0,
+          -33
+        ],
+        [
+          0,
+          -40
+        ],
+        [
+          0,
+          -48
+        ],
+        [
+          0,
+          -56
+        ],
+        [
+          0,
+          -65
+        ],
+        [
+          0,
+          -75
+        ],
+        [
+          0,
+          -85
+        ],
+        [
+          0,
+          -96
+        ],
+        [
+          0,
+          -108
+        ],
+        [
+          0,
+          -120
+        ],
+        [
+          0,
+          -133
+        ],
+        [
+          0,
+          -147
+        ],
+        [
+          0,
+          -161
+        ],
+        [
+          0,
+          -176
+        ],
+        [
+          0,
+          -192
+        ],
+        [
+          0,
+          -208
+        ],
+        [
+          0,
+          -225
+        ],
+        [
+          0,
+          -243
+        ],
+        [
+          0,
+          -261
+        ],
+        [
+          0,
+          -280
+        ],
+        [
+          0,
+          -300
+        ],
+        [
+          0,
+          -320
+        ],
+        [
+          0,
+          -341
+        ],
+        [
+          0,
+          -363
+        ],
+        [
+          0,
+          -385
+        ],
+        [
+          0,
+          -408
+        ],
+        [
+          0,
+          -432
+        ],
+        [
+          0,
+          -456
+        ],
+        [
+          0,
+          -481
+        ],
+        [
+          0,
+          -507
+        ],
+        [
+          0,
+          -533
+        ],
+        [
+          0,
+          -560
+        ],
+        [
+          0,
+          -588
+        ],
+        [
+          0,
+          -616
+        ],
+        [
+          0,
+          -645
+        ],
+        [
+          0,
+          -675
+        ],
+        [
+          0,
+          -705
+        ],
+        [
+          0,
+          -736
+        ],
+        [
+          0,
+          -768
+        ],
+        [
+          0,
+          -800
+        ],
+        [
+          0,
+          -833
+        ],
+        [
+          0,
+          -867
+        ],
+        [
+          0,
+          -901
+        ],
+        [
+          0,
+          -936
+        ],
+        [
+          0,
+          -972
+        ],
+        [
+          0,
+          -1008
+        ],
+        [
+          0,
+          -1045
+        ],
+        [
+          0,
+          -1083
+        ],
+        [
+          0,
+          -1121
+        ],
+        [
+          0,
+          -1160
+        ],
+        [
+          0,
+          -1200
+        ],
+        [
+          0,
+          -1240
+        ],
+        [
+          0,
+          -1281
+        ],
+        [
+          0,
+          -1323
+        ],
+        [
+          0,
+          -1365
+        ],
+        [
+          0,
+          -1408
+        ],
+        [
+          0,
+          -1452
+        ],
+        [
+          0,
+          -1496
+        ],
+        [
+          0,
+          -1541
+        ],
+        [
+          0,
+          -1587
+        ],
+        [
+          0,
+          -1633
+        ],
+        [
+          0,
+          -1680
+        ],
+        [
+          0,
+          -1728
+        ],
+        [
+          0,
+          -1776
+        ],
+        [
+          0,
+          -1825
+        ],
+        [
+          0,
+          -1875
+        ],
+        [
+          0,
+          -1925
+        ],
+        [
+          0,
+          -1976
+        ],
+        [
+          0,
+          -2028
+        ],
+        [
+          0,
+          -2080
+        ],
+        [
+          0,
+          -2133
+        ],
+        [
+          0,
+          -2187
+        ],
+        [
+          0,
+          -2241
+        ],
+        [
+          0,
+          -2296
+        ],
+        [
+          0,
+          -2352
+        ],
+        [
+          0,
+          -2408
+        ],
+        [
+          0,
+          -2465
+        ],
+        [
+          0,
+          -2523
+        ],
+        [
+          0,
+          -2581
+        ],
+        [
+          0,
+          -2640
+        ]
+      ],
+      "stoppedBeforeFlightCap": false
+    },
+    {
+      "parameters": {
+        "liftoff": 15,
+        "divisor": 1,
+        "origin_y": -80,
+        "bottom": 256,
+        "top": 0
+      },
+      "preflightFrames": 45,
+      "flightFrames": 25,
+      "frameCount": 70,
+      "offsets": [
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          -1,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          1,
+          0
+        ],
+        [
+          -1,
+          -1
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          1,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          -1,
+          0
+        ],
+        [
+          0,
+          -1
+        ],
+        [
+          1,
+          -1
+        ],
+        [
+          -1,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          1,
+          0
+        ],
+        [
+          -1,
+          -1
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          1,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          -1,
+          0
+        ],
+        [
+          0,
+          -1
+        ],
+        [
+          1,
+          -1
+        ],
+        [
+          -1,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          1,
+          0
+        ],
+        [
+          -1,
+          -1
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          1,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          -1,
+          0
+        ],
+        [
+          0,
+          -1
+        ],
+        [
+          1,
+          -1
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          -1
+        ],
+        [
+          0,
+          -3
+        ],
+        [
+          0,
+          -5
+        ],
+        [
+          0,
+          -8
+        ],
+        [
+          0,
+          -12
+        ],
+        [
+          0,
+          -16
+        ],
+        [
+          0,
+          -21
+        ],
+        [
+          0,
+          -27
+        ],
+        [
+          0,
+          -33
+        ],
+        [
+          0,
+          -40
+        ],
+        [
+          0,
+          -48
+        ],
+        [
+          0,
+          -56
+        ],
+        [
+          0,
+          -65
+        ],
+        [
+          0,
+          -75
+        ],
+        [
+          0,
+          -85
+        ],
+        [
+          0,
+          -96
+        ],
+        [
+          0,
+          -108
+        ],
+        [
+          0,
+          -120
+        ],
+        [
+          0,
+          -133
+        ],
+        [
+          0,
+          -147
+        ],
+        [
+          0,
+          -161
+        ],
+        [
+          0,
+          -176
+        ],
+        [
+          0,
+          -192
+        ]
+      ],
+      "stoppedBeforeFlightCap": true
+    }
+  ],
+  "exhaust": {
+    "tiles": [
+      [
+        0,
+        0
+      ],
+      [
+        1,
+        0
+      ],
+      [
+        2,
+        0
+      ],
+      [
+        3,
+        0
+      ],
+      [
+        3,
+        -1
+      ],
+      [
+        3,
+        -2
+      ],
+      [
+        3,
+        -3
+      ]
+    ],
+    "frameStep": 2,
+    "phases": 4,
+    "fireSpriteBase": 1396,
+    "flipY": true,
+    "flipX": "tileIndex&1 !=0",
+    "spriteSelection": "FIRE_SPRITE+((floor(globalLaunchFrame/EXHAUST_FRAME_STEP)%4+tileIndex)&3)",
+    "active": "globalLaunchFrame>=preflightFrames while the building flight offset exists",
+    "positionFormula": [
+      "size=trunc(buildingSizePixels/divisor) componentwise",
+      "x=(tile.x-tile.y)*halfWidth*divisor",
+      "y=((tile.x+tile.y)*halfHeight+trunc(halfHeight*3/2)-tileHeight-trunc(size.x/4)+halfHeight+size.y)*divisor"
+    ],
+    "sourceViewConfigurations": {
+      "large": {
+        "divisor": 1,
+        "halfWidth": 16,
+        "halfHeight": 8,
+        "tileHeight": 17
+      },
+      "medium": {
+        "divisor": 2,
+        "halfWidth": 8,
+        "halfHeight": 4,
+        "tileHeight": 9
+      },
+      "small": {
+        "divisor": 4,
+        "halfWidth": 4,
+        "halfHeight": 2,
+        "tileHeight": 5
+      }
+    },
+    "exhaustReachSourceLargePixels": 64,
+    "launchMaskReachSourceLargePixels": 320,
+    "drawOrder": [
+      "building",
+      "fire",
+      "smoke"
+    ],
+    "mask": "Source application occludes both building and exhaust with foreground structure silhouettes; preview has no foreground occluders."
+  },
+  "groundFireAndSmoke": {
+    "eventTickMsec": 100,
+    "fireSpriteBase": 1396,
+    "smokeSpriteBase": 1392,
+    "period": 6,
+    "frames": 4,
+    "riseSourceLargePixels": 8,
+    "phaseFormula": "(((point.x*7+point.y*13)*0x45d9f3b)>>8)&0xffff; integer64/BigInt, not JavaScript32bit truncation",
+    "fireFormula": "for frame0..event.frames-1: sprite=1396+((frame+phase)&3), flipX=(phase&1)!=0, globalFrame=event.frame+frame",
+    "smokeFormula": "if(frame+phase)%6==0: for rise0..min(4,event.frames-frame)-1: sprite=1392+((rise+phase)&3), globalFrame=event.frame+frame+rise, offset=event.screen_offset+[0,-8*(rise+1)]",
+    "simulationDefaults": {
+      "arcologySpriteLarge": 1254,
+      "footprint": [
+        4,
+        4
+      ],
+      "liftoffEventFrames": 15,
+      "groundFireEventFrames": 30,
+      "groundOffsetSourceLargePixels": [
+        0,
+        16
+      ],
+      "anchor": "(site.x,site.y+3)",
+      "dustStartsAtEffectFrame": 15
+    },
+    "boundary": "Exhaust cycles every2launch frames at30fps; ground fire/smoke cycles at100ms. These clocks are distinct."
+  },
+  "artReferences": [
+    {
+      "role": "building-fe-existing-native-registered-pixels",
+      "file": "assets/world/facilities/unified-22/xbld-fe.png",
+      "sha256": "f7451f8d599c0f3a430b8eccc1d33c2da5a8887bfdbd01a20d5df119dc7e0593",
+      "nativeMaster": "assets/world/facilities/batch-22/xbld-fe-native-v2.png",
+      "nativeMasterSha256": "82082d19d4815b10fbcffb2437792776956379e4ce7705830ee2fc98efe438a1",
+      "derivedPreviewCrop": "assets/world/motion/shared/arcology-fe-crop.png",
+      "derivedSha256": "2676e1de306c34a48e1f94bd87fb483807d28bacd3047ef531e1a941d671e5e8",
+      "cropBox": [
+        813,
+        1598,
+        2259,
+        2585
+      ],
+      "originalCanvas": [
+        3072,
+        3072
+      ],
+      "nativePixelsPerSourceLargePixel": 16
+    },
+    {
+      "role": "existing-composed-native-city-viewport",
+      "file": "previews/world-standing-final-city.png",
+      "sha256": "477c49650c419b415cc6878377dad062b7089e02f532c79385a91e1b614000dd"
+    },
+    {
+      "role": "fx-fire",
+      "manifest": "assets/world/motion/runtime/fx-fire/manifest.json",
+      "frames": [
+        {
+          "file": "assets/world/motion/runtime/fx-fire/large/00.png",
+          "sha256": "b2577a5024d7f006d9c81477bc43f8506fe3f27e885638933a9007d258e9ae13"
+        },
+        {
+          "file": "assets/world/motion/runtime/fx-fire/large/01.png",
+          "sha256": "fcced9c996d7768b657df3b945a7de46aa0e3b3c61fc543731cbf0c2d3ff9429"
+        },
+        {
+          "file": "assets/world/motion/runtime/fx-fire/large/02.png",
+          "sha256": "969920fee4df47b1965885882192eb003140d9acba5261c6f5cdf240ef624217"
+        },
+        {
+          "file": "assets/world/motion/runtime/fx-fire/large/03.png",
+          "sha256": "0e219907fcfcf9c5e6ff9b322c6d667ae2c5200fa55453747832a47525daed74"
+        }
+      ]
+    },
+    {
+      "role": "fx-smoke",
+      "manifest": "assets/world/motion/runtime/fx-smoke/manifest.json",
+      "frames": [
+        {
+          "file": "assets/world/motion/runtime/fx-smoke/large/00.png",
+          "sha256": "e7d94e2533f5b1d71182aa574b5ef553562fca57a1352b1dd2f95e0046d395aa"
+        },
+        {
+          "file": "assets/world/motion/runtime/fx-smoke/large/01.png",
+          "sha256": "a5dbe069c1d888a7163aca59e71fa633b973fa22c5d79816bda23da48ef3ea25"
+        },
+        {
+          "file": "assets/world/motion/runtime/fx-smoke/large/02.png",
+          "sha256": "9bff680293631a3c027333c7fc352655db5d4a40995c37208d2d2613ba91bc9d"
+        },
+        {
+          "file": "assets/world/motion/runtime/fx-smoke/large/03.png",
+          "sha256": "d9c569f7b35b79817a0758800f7eba7daabff3ea13733a85ecdf738251148802"
+        }
+      ]
+    }
+  ],
+  "preview": {
+    "sourceLargeToCanvasScale": 6,
+    "nativePixelsPerSourceLargePixel": 16,
+    "sampleIndex": 2,
+    "buildingFullSourceSize": [
+      192,
+      192
+    ],
+    "buildingFullSourceOriginX": -21,
+    "buildingSourceCrop": [
+      50.8125,
+      99.875,
+      141.1875,
+      161.5625
+    ],
+    "canvas": [
+      900,
+      640
+    ],
+    "earthquakeZoom": 1,
+    "exhaustRegistration": {
+      "explanation": "Original tile order and per-tile phase/mirrors preserved. Replacement building has a registered transparent canvas and inset painted stone pad; uniform anchor fitting attaches exhaust to the actual painted front rim, without warping or repainting RGB.",
+      "nativePadPositionScale": 0.88,
+      "frontTileSourceOrigin": [
+        53.76,
+        137.4425
+      ],
+      "baseHangSourcePixels": 3
+    },
+    "noNewPhaseArt": true,
+    "noFixed105Frames": true
+  },
+  "rounding": "Nonnegative nearest integer = floor(x+0.5), matching Godot roundi and Rust round for acceleration; integer divisions truncate toward0.",
+  "scope": "Shared view/transform animation data and existing native sprite compositing; no Unity project and no60/90new illustrations.",
+  "artProductionAccepted": true,
+  "runtimeVerified": false
+}

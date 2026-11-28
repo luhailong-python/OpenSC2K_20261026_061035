@@ -1,0 +1,42 @@
+{
+  "schemaVersion": 1,
+  "assetId": "xbld-e6",
+  "file": "assets/world/infrastructure-final/large/xbld-e6.png",
+  "sha256": "f222d2660323819487fecf65416812dc585c176244a9357a9ac86089abc879a2",
+  "route": "actual-webgl-fixed-camera-mesh-render",
+  "newNativeAIOriginal": false,
+  "sourceMesh": {
+    "file": "assets/world/facilities/mesh-23/xbld-e6.mesh.json",
+    "sha256": "c11c5a0486e67b28b7300f2947eaae338a12d0edb024a102e93911ad6ed921f6",
+    "objFile": "assets/world/facilities/mesh-23/xbld-e6.obj",
+    "objSha256": "ca6feb57c9b7aa047338bb491fe40aa45b27793e380101c4a35c5791cdb0ef81",
+    "textures": [
+      {
+        "file": "assets/world/facilities/batch-23/xbld-e6-native.png",
+        "sha256": "f1b1d3f8c947b5ef8c3d3d2599cc6231264a611cf3e77316dbcf2c23c9f6d4a5",
+        "provenance": "assets/world/facilities/batch-23/xbld-e6-native.png.generation.json"
+      }
+    ]
+  },
+  "sourceReview": "assets/world/facilities/mesh-23/airport-pier-manifest.json",
+  "anchor": {
+    "topLeftXY": [
+      384,
+      576
+    ],
+    "unityBottomLeftUV": [
+      0.5,
+      0.25
+    ],
+    "meshOrigin": "source cell lower center at y0",
+    "pixelsPerUnit": 256,
+    "renderedCellPx": [
+      512,
+      256
+    ],
+    "sourceLevelRisePx": 192
+  },
+  "actualModel": null,
+  "actualQuality": null,
+  "operation": "Actual material sampling on saved true3D mesh; optional map-boundary skirts in isolated terrain PNGs. PNG is a fixed-camera render; runtime should use source mesh for neighbor-dependent terrain boundaries."
+}

@@ -1,0 +1,47 @@
+{
+  "schemaVersion": 1,
+  "assetId": "xbld-de",
+  "file": "assets/world/infrastructure-final/large/xbld-de.png",
+  "sha256": "5ab9ab3476b1543ab29780edf8ffdc9a8c3081436db63971c0995cbdd1bb10e7",
+  "route": "actual-webgl-fixed-camera-mesh-render",
+  "newNativeAIOriginal": false,
+  "sourceMesh": {
+    "file": "assets/world/facilities/mesh-23/xbld-de.mesh.json",
+    "sha256": "a1934928156da707742ea5697b68c5e6a9a2adff51c506b977efcecc9f019104",
+    "objFile": "assets/world/facilities/mesh-23/xbld-de.obj",
+    "objSha256": "ad0d8ba89b2084277104e80ed498dabf884a42a477c6e2179384155ec202e717",
+    "textures": [
+      {
+        "file": "assets/world/facilities/batch-23/xbld-dd-native.png",
+        "sha256": "ad3d041dc826437efe6ae6372d4cf7c80811ae0b1cedfd891ef7e7a0b396e01f",
+        "provenance": "assets/world/facilities/batch-23/xbld-dd-native.png.generation.json"
+      },
+      {
+        "file": "assets/world/terrain/mesh/grass-native-periodic.png",
+        "sha256": "b80d42e81b75d865d2669b825d7eef973387dd616c10357f3e178620e3a61409",
+        "provenance": "assets/world/terrain/mesh/grass-native-periodic.png.provenance.json"
+      }
+    ]
+  },
+  "sourceReview": "assets/world/facilities/mesh-23/airport-pier-manifest.json",
+  "anchor": {
+    "topLeftXY": [
+      384,
+      576
+    ],
+    "unityBottomLeftUV": [
+      0.5,
+      0.25
+    ],
+    "meshOrigin": "source cell lower center at y0",
+    "pixelsPerUnit": 256,
+    "renderedCellPx": [
+      512,
+      256
+    ],
+    "sourceLevelRisePx": 192
+  },
+  "actualModel": null,
+  "actualQuality": null,
+  "operation": "Actual material sampling on saved true3D mesh; optional map-boundary skirts in isolated terrain PNGs. PNG is a fixed-camera render; runtime should use source mesh for neighbor-dependent terrain boundaries."
+}

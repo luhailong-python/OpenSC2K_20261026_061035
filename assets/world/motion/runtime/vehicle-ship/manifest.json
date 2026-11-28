@@ -1,0 +1,338 @@
+{
+  "family": "vehicle-ship",
+  "batch": "37",
+  "nativeFile": "assets/world/motion/batch-37/vehicle-ship-native.png",
+  "nativeSha256": "f135cc63ed0b6724020fd04c0172225f33d4ceeba8ea0830685f65a96059d78e",
+  "nativeGeneration": "assets/world/motion/batch-37/vehicle-ship-native.png.generation.json",
+  "nativeSize": [
+    1536,
+    1024
+  ],
+  "nativeGrid": [
+    3,
+    2
+  ],
+  "frameCount": 5,
+  "canvas": [
+    224,
+    192
+  ],
+  "anchor": [
+    112,
+    184
+  ],
+  "strip": "assets/world/motion/runtime/vehicle-ship/source-phases.png",
+  "stripSha256": "2a9e49a2ed07a3cc59f4ea73b8a8fb8f96153a4953c125daca05758bf149db91",
+  "frames": [
+    {
+      "index": 0,
+      "nativeSourceFile": "assets/world/motion/batch-37/vehicle-ship-native.png",
+      "nativeSourceSha256": "f135cc63ed0b6724020fd04c0172225f33d4ceeba8ea0830685f65a96059d78e",
+      "nativeSourceGeneration": "assets/world/motion/batch-37/vehicle-ship-native.png.generation.json",
+      "sourceCell": 4,
+      "horizontalFlip": false,
+      "sourceCrop": [
+        512,
+        512,
+        1024,
+        1024
+      ],
+      "nativePixelCalibration": 1,
+      "sourceAlpha32BBox": [
+        136,
+        77,
+        381,
+        425
+      ],
+      "uniformFamilyScale": 0.48826291079812206,
+      "pixelPaste": [
+        52,
+        14
+      ],
+      "largeSpriteId": 1369,
+      "tiers": {
+        "large": {
+          "file": "assets/world/motion/runtime/vehicle-ship/large/00.png",
+          "sha256": "e0630de4b90b200eac10673d86a8226fe64d651bf46396435ac94899b01e913e",
+          "canvas": [
+            224,
+            192
+          ],
+          "spriteId": 1369,
+          "derived": true
+        },
+        "medium": {
+          "file": "assets/world/motion/runtime/vehicle-ship/medium/00.png",
+          "sha256": "1189de24fb95c710cb0cb2d6d6c08501e9590345d843e8451902a1eaaebadafb",
+          "canvas": [
+            112,
+            96
+          ],
+          "spriteId": 869,
+          "derived": true
+        },
+        "small": {
+          "file": "assets/world/motion/runtime/vehicle-ship/small/00.png",
+          "sha256": "5024efa3a4f4e1c0416ba506c237d4bcbab4d43b9a1e612e1df5db44cb0923e6",
+          "canvas": [
+            56,
+            48
+          ],
+          "spriteId": 369,
+          "derived": true
+        }
+      }
+    },
+    {
+      "index": 1,
+      "nativeSourceFile": "assets/world/motion/batch-37/vehicle-ship-native.png",
+      "nativeSourceSha256": "f135cc63ed0b6724020fd04c0172225f33d4ceeba8ea0830685f65a96059d78e",
+      "nativeSourceGeneration": "assets/world/motion/batch-37/vehicle-ship-native.png.generation.json",
+      "sourceCell": 3,
+      "horizontalFlip": true,
+      "sourceCrop": [
+        0,
+        512,
+        512,
+        1024
+      ],
+      "nativePixelCalibration": 1,
+      "sourceAlpha32BBox": [
+        84,
+        104,
+        408,
+        394
+      ],
+      "uniformFamilyScale": 0.48826291079812206,
+      "pixelPaste": [
+        33,
+        42
+      ],
+      "largeSpriteId": 1370,
+      "tiers": {
+        "large": {
+          "file": "assets/world/motion/runtime/vehicle-ship/large/01.png",
+          "sha256": "be5b98d34177e17ab4c91806fe9a0b47eafe0630aac811a9ca9956e5815228f9",
+          "canvas": [
+            224,
+            192
+          ],
+          "spriteId": 1370,
+          "derived": true
+        },
+        "medium": {
+          "file": "assets/world/motion/runtime/vehicle-ship/medium/01.png",
+          "sha256": "9beed996a72f4cc11a79f8f1f04eeafd981cb3e078c65766e1d809fa52db7b46",
+          "canvas": [
+            112,
+            96
+          ],
+          "spriteId": 870,
+          "derived": true
+        },
+        "small": {
+          "file": "assets/world/motion/runtime/vehicle-ship/small/01.png",
+          "sha256": "22f86e168f5908faedf4fdb54e8bcdde9be2f5e74d053c5cfc32ba8358fab063",
+          "canvas": [
+            56,
+            48
+          ],
+          "spriteId": 370,
+          "derived": true
+        }
+      }
+    },
+    {
+      "index": 2,
+      "nativeSourceFile": "assets/world/motion/batch-37/vehicle-ship-native.png",
+      "nativeSourceSha256": "f135cc63ed0b6724020fd04c0172225f33d4ceeba8ea0830685f65a96059d78e",
+      "nativeSourceGeneration": "assets/world/motion/batch-37/vehicle-ship-native.png.generation.json",
+      "sourceCell": 2,
+      "horizontalFlip": true,
+      "sourceCrop": [
+        1024,
+        0,
+        1536,
+        512
+      ],
+      "nativePixelCalibration": 1,
+      "sourceAlpha32BBox": [
+        58,
+        130,
+        484,
+        382
+      ],
+      "uniformFamilyScale": 0.48826291079812206,
+      "pixelPaste": [
+        8,
+        61
+      ],
+      "largeSpriteId": 1371,
+      "tiers": {
+        "large": {
+          "file": "assets/world/motion/runtime/vehicle-ship/large/02.png",
+          "sha256": "97e4670c2153557636f300aed1a7d2a019f9c4f6b6109b67ad36da6d3f863f17",
+          "canvas": [
+            224,
+            192
+          ],
+          "spriteId": 1371,
+          "derived": true
+        },
+        "medium": {
+          "file": "assets/world/motion/runtime/vehicle-ship/medium/02.png",
+          "sha256": "2fcd36279cf15e17f3d2c202efbf0c83987ff264fefeb7b503f0fc028c484c5a",
+          "canvas": [
+            112,
+            96
+          ],
+          "spriteId": 871,
+          "derived": true
+        },
+        "small": {
+          "file": "assets/world/motion/runtime/vehicle-ship/small/02.png",
+          "sha256": "5c07681f890265912587389b44f971613c342f6c3ae5c4e1a30628164784d6d8",
+          "canvas": [
+            56,
+            48
+          ],
+          "spriteId": 371,
+          "derived": true
+        }
+      }
+    },
+    {
+      "index": 3,
+      "nativeSourceFile": "assets/world/motion/batch-37/vehicle-ship-native.png",
+      "nativeSourceSha256": "f135cc63ed0b6724020fd04c0172225f33d4ceeba8ea0830685f65a96059d78e",
+      "nativeSourceGeneration": "assets/world/motion/batch-37/vehicle-ship-native.png.generation.json",
+      "sourceCell": 1,
+      "horizontalFlip": true,
+      "sourceCrop": [
+        512,
+        0,
+        1024,
+        512
+      ],
+      "nativePixelCalibration": 1,
+      "sourceAlpha32BBox": [
+        89,
+        84,
+        424,
+        419
+      ],
+      "uniformFamilyScale": 0.48826291079812206,
+      "pixelPaste": [
+        30,
+        20
+      ],
+      "largeSpriteId": 1372,
+      "tiers": {
+        "large": {
+          "file": "assets/world/motion/runtime/vehicle-ship/large/03.png",
+          "sha256": "dc688d317537cc37adb1e955c67710b9bdece4dd3d2c032f1b4f2116065a5002",
+          "canvas": [
+            224,
+            192
+          ],
+          "spriteId": 1372,
+          "derived": true
+        },
+        "medium": {
+          "file": "assets/world/motion/runtime/vehicle-ship/medium/03.png",
+          "sha256": "db72b776abf8c878d929c64fbdd13021a899ddb22a061aaa62435ab08c4c2846",
+          "canvas": [
+            112,
+            96
+          ],
+          "spriteId": 872,
+          "derived": true
+        },
+        "small": {
+          "file": "assets/world/motion/runtime/vehicle-ship/small/03.png",
+          "sha256": "45932f54d668123bd933309a072f0b1ef500e9f984a95be15220db4ab76e5855",
+          "canvas": [
+            56,
+            48
+          ],
+          "spriteId": 372,
+          "derived": true
+        }
+      }
+    },
+    {
+      "index": 4,
+      "nativeSourceFile": "assets/world/motion/batch-37/vehicle-ship-native.png",
+      "nativeSourceSha256": "f135cc63ed0b6724020fd04c0172225f33d4ceeba8ea0830685f65a96059d78e",
+      "nativeSourceGeneration": "assets/world/motion/batch-37/vehicle-ship-native.png.generation.json",
+      "sourceCell": 0,
+      "horizontalFlip": false,
+      "sourceCrop": [
+        0,
+        0,
+        512,
+        512
+      ],
+      "nativePixelCalibration": 1,
+      "sourceAlpha32BBox": [
+        142,
+        83,
+        383,
+        438
+      ],
+      "uniformFamilyScale": 0.48826291079812206,
+      "pixelPaste": [
+        53,
+        11
+      ],
+      "largeSpriteId": 1373,
+      "tiers": {
+        "large": {
+          "file": "assets/world/motion/runtime/vehicle-ship/large/04.png",
+          "sha256": "92dff64665936bcdb5c66bc6c73ae6e6acecbc8df7c976d4a8d38355fdedaca7",
+          "canvas": [
+            224,
+            192
+          ],
+          "spriteId": 1373,
+          "derived": true
+        },
+        "medium": {
+          "file": "assets/world/motion/runtime/vehicle-ship/medium/04.png",
+          "sha256": "5d008f0108f1aa487eae3e5c2366befe4b7e5dbb462045504068d136e90ecc46",
+          "canvas": [
+            112,
+            96
+          ],
+          "spriteId": 873,
+          "derived": true
+        },
+        "small": {
+          "file": "assets/world/motion/runtime/vehicle-ship/small/04.png",
+          "sha256": "64bd6110118293a9b0812b2e6237666dfb091bf16b27418093a6265f52f0a619",
+          "canvas": [
+            56,
+            48
+          ],
+          "spriteId": 373,
+          "derived": true
+        }
+      }
+    }
+  ],
+  "animation": {
+    "isSourcePhase": false,
+    "previewFrameMs": null,
+    "sourceFixedTickMs": null,
+    "kind": "static geometric source views / modular pieces"
+  },
+  "operations": "Rounded equal-cell crop; alpha<=32 set0; common uniform downscale; integer translation; optional disclosed horizontal pixel flip. No RGB repaint, warp, new AI generation or artificial character-action animation. Final resampling alpha<=4 cleared to remove Lanczos ringing; native masters retained unchanged.",
+  "sourceCoverage": "All numbered source slots exported; renderer minimum-view tables remain authoritative. Extra scaled derivatives do not enable unsupported source views.",
+  "status": "native static source art and source-phase runtime PNGs accepted after actual light/dark100%contacts; original source state formulas and registration disclosed",
+  "qaContact": "assets/world/motion/qa/vehicle-ship-light-dark.png",
+  "artProductionAccepted": true,
+  "qaRecords": [
+    "records/world-motion-native-export-qa.json",
+    "records/world-motion-browser-qa.json"
+  ]
+}

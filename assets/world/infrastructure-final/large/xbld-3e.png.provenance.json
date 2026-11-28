@@ -1,0 +1,52 @@
+{
+  "schemaVersion": 1,
+  "assetId": "xbld-3e",
+  "file": "assets/world/infrastructure-final/large/xbld-3e.png",
+  "sha256": "bda1fc139e7222a3b7523d569ad1b37f9eb6fff0bb396a1f7b97fff4c2bb8339",
+  "route": "actual-webgl-fixed-camera-mesh-render",
+  "newNativeAIOriginal": false,
+  "sourceMesh": {
+    "file": "assets/world/networks/rail-toes-29/xbld-3e.mesh.json",
+    "sha256": "da697cc19800f4941201af97d78da93b71ad0e42e56b9ab57d46565522891a01",
+    "objFile": "assets/world/networks/rail-toes-29/xbld-3e.obj",
+    "objSha256": "02be3ce5659c457bd2fcb76ef29a0be9677890851d392567c98d7c131b05cef0",
+    "textures": [
+      {
+        "file": "assets/world/rail/interface-refinement-26/xbld-2c-rail-layer.png",
+        "sha256": "8dd1dba6dc5da16a19889128ffa7f7b6074e0d6e29871d963beff1ea704eff38",
+        "provenance": "assets/world/rail/interface-refinement-26/xbld-2c-rail-layer.png.provenance.json"
+      },
+      {
+        "file": "assets/world/terrain/mesh/earth-native-crop.png",
+        "sha256": "80e82859da777d993d9ec9a4bde0fee6289564701c8c66539b417789bf46b0bb",
+        "provenance": "assets/world/terrain/mesh/earth-native-crop.png.provenance.json"
+      },
+      {
+        "file": "assets/world/terrain/mesh/grass-native-periodic.png",
+        "sha256": "b80d42e81b75d865d2669b825d7eef973387dd616c10357f3e178620e3a61409",
+        "provenance": "assets/world/terrain/mesh/grass-native-periodic.png.provenance.json"
+      }
+    ]
+  },
+  "sourceReview": "assets/world/networks/rail-toes-29/manifest.json",
+  "anchor": {
+    "topLeftXY": [
+      384,
+      576
+    ],
+    "unityBottomLeftUV": [
+      0.5,
+      0.25
+    ],
+    "meshOrigin": "source cell lower center at y0",
+    "pixelsPerUnit": 256,
+    "renderedCellPx": [
+      512,
+      256
+    ],
+    "sourceLevelRisePx": 192
+  },
+  "actualModel": null,
+  "actualQuality": null,
+  "operation": "Actual material sampling on saved true3D mesh; optional map-boundary skirts in isolated terrain PNGs. PNG is a fixed-camera render; runtime should use source mesh for neighbor-dependent terrain boundaries."
+}

@@ -1,0 +1,220 @@
+{
+  "family": "vehicle-dispatch",
+  "batch": "37",
+  "nativeFile": "assets/world/motion/batch-37/vehicle-dispatch-native.png",
+  "nativeSha256": "99a700b0279895aaf4275262103a526a1241b36ac6803184aab3b67bbc2082b5",
+  "nativeGeneration": "assets/world/motion/batch-37/vehicle-dispatch-native.png.generation.json",
+  "nativeSize": [
+    2172,
+    724
+  ],
+  "nativeGrid": [
+    3,
+    1
+  ],
+  "frameCount": 3,
+  "canvas": [
+    96,
+    128
+  ],
+  "anchor": [
+    48,
+    120
+  ],
+  "strip": "assets/world/motion/runtime/vehicle-dispatch/source-phases.png",
+  "stripSha256": "01a6c532cd8f948b7f7db0757026787bda16fdfe4eb19594d69662529e1669f1",
+  "frames": [
+    {
+      "index": 0,
+      "nativeSourceFile": "assets/world/motion/batch-37/vehicle-dispatch-native.png",
+      "nativeSourceSha256": "99a700b0279895aaf4275262103a526a1241b36ac6803184aab3b67bbc2082b5",
+      "nativeSourceGeneration": "assets/world/motion/batch-37/vehicle-dispatch-native.png.generation.json",
+      "sourceCell": 0,
+      "horizontalFlip": false,
+      "sourceCrop": [
+        0,
+        0,
+        724,
+        724
+      ],
+      "nativePixelCalibration": 1,
+      "sourceAlpha32BBox": [
+        139,
+        45,
+        646,
+        670
+      ],
+      "uniformFamilyScale": 0.15779092702169625,
+      "pixelPaste": [
+        8,
+        21
+      ],
+      "largeSpriteId": 1382,
+      "tiers": {
+        "large": {
+          "file": "assets/world/motion/runtime/vehicle-dispatch/large/00.png",
+          "sha256": "f83a0080d0ac08c1005311bbc60a9f0fb269045782d2c47d05f31484df7b1991",
+          "canvas": [
+            96,
+            128
+          ],
+          "spriteId": 1382,
+          "derived": true
+        },
+        "medium": {
+          "file": "assets/world/motion/runtime/vehicle-dispatch/medium/00.png",
+          "sha256": "bb470a2b26e26b1bf3b12c702cdec9bb20d74f25ca5b936c87ff9b279d267af8",
+          "canvas": [
+            48,
+            64
+          ],
+          "spriteId": 882,
+          "derived": true
+        },
+        "small": {
+          "file": "assets/world/motion/runtime/vehicle-dispatch/small/00.png",
+          "sha256": "1649513773169d672e6a5a224d9d041c3d0bba8ddab5f67d44e22e67e926df1e",
+          "canvas": [
+            24,
+            32
+          ],
+          "spriteId": 382,
+          "derived": true
+        }
+      }
+    },
+    {
+      "index": 1,
+      "nativeSourceFile": "assets/world/motion/batch-37/vehicle-dispatch-native.png",
+      "nativeSourceSha256": "99a700b0279895aaf4275262103a526a1241b36ac6803184aab3b67bbc2082b5",
+      "nativeSourceGeneration": "assets/world/motion/batch-37/vehicle-dispatch-native.png.generation.json",
+      "sourceCell": 1,
+      "horizontalFlip": false,
+      "sourceCrop": [
+        724,
+        0,
+        1448,
+        724
+      ],
+      "nativePixelCalibration": 1,
+      "sourceAlpha32BBox": [
+        124,
+        45,
+        616,
+        666
+      ],
+      "uniformFamilyScale": 0.15779092702169625,
+      "pixelPaste": [
+        9,
+        22
+      ],
+      "largeSpriteId": 1383,
+      "tiers": {
+        "large": {
+          "file": "assets/world/motion/runtime/vehicle-dispatch/large/01.png",
+          "sha256": "547eea5ce8bb4b3b344c2169b740c147847e53357ffdbfc38ae379643b46e6f8",
+          "canvas": [
+            96,
+            128
+          ],
+          "spriteId": 1383,
+          "derived": true
+        },
+        "medium": {
+          "file": "assets/world/motion/runtime/vehicle-dispatch/medium/01.png",
+          "sha256": "4003289c9c55b36646f56db5aa7548b70dade4a7a40fdd8f5c20b3a44167e02f",
+          "canvas": [
+            48,
+            64
+          ],
+          "spriteId": 883,
+          "derived": true
+        },
+        "small": {
+          "file": "assets/world/motion/runtime/vehicle-dispatch/small/01.png",
+          "sha256": "e9c73f6e9d660771df66cc8b98e5fbbfa76eacbf41090aa38cbe5d35e060444d",
+          "canvas": [
+            24,
+            32
+          ],
+          "spriteId": 383,
+          "derived": true
+        }
+      }
+    },
+    {
+      "index": 2,
+      "nativeSourceFile": "assets/world/motion/batch-37/vehicle-dispatch-native.png",
+      "nativeSourceSha256": "99a700b0279895aaf4275262103a526a1241b36ac6803184aab3b67bbc2082b5",
+      "nativeSourceGeneration": "assets/world/motion/batch-37/vehicle-dispatch-native.png.generation.json",
+      "sourceCell": 2,
+      "horizontalFlip": false,
+      "sourceCrop": [
+        1448,
+        0,
+        2172,
+        724
+      ],
+      "nativePixelCalibration": 1,
+      "sourceAlpha32BBox": [
+        108,
+        45,
+        607,
+        670
+      ],
+      "uniformFamilyScale": 0.15779092702169625,
+      "pixelPaste": [
+        8,
+        21
+      ],
+      "largeSpriteId": 1384,
+      "tiers": {
+        "large": {
+          "file": "assets/world/motion/runtime/vehicle-dispatch/large/02.png",
+          "sha256": "2f447dc49bcd9a0725ac3bc451727e57fb497d6c65b0717d2720c8e55b2947fb",
+          "canvas": [
+            96,
+            128
+          ],
+          "spriteId": 1384,
+          "derived": true
+        },
+        "medium": {
+          "file": "assets/world/motion/runtime/vehicle-dispatch/medium/02.png",
+          "sha256": "9845f1143525eb99a0bb31bed87c13763c020abe0c7bbaad1e123875a6d99649",
+          "canvas": [
+            48,
+            64
+          ],
+          "spriteId": 884,
+          "derived": true
+        },
+        "small": {
+          "file": "assets/world/motion/runtime/vehicle-dispatch/small/02.png",
+          "sha256": "343f041f0972506b06d4252c73dc3c9e4e450532fd0911424fa84e02301145f4",
+          "canvas": [
+            24,
+            32
+          ],
+          "spriteId": 384,
+          "derived": true
+        }
+      }
+    }
+  ],
+  "animation": {
+    "isSourcePhase": false,
+    "previewFrameMs": null,
+    "sourceFixedTickMs": null,
+    "kind": "static geometric source views / modular pieces"
+  },
+  "operations": "Rounded equal-cell crop; alpha<=32 set0; common uniform downscale; integer translation; optional disclosed horizontal pixel flip. No RGB repaint, warp, new AI generation or artificial character-action animation. Final resampling alpha<=4 cleared to remove Lanczos ringing; native masters retained unchanged.",
+  "sourceCoverage": "All numbered source slots exported; renderer minimum-view tables remain authoritative. Extra scaled derivatives do not enable unsupported source views.",
+  "status": "native static source art and source-phase runtime PNGs accepted after actual light/dark100%contacts; original source state formulas and registration disclosed",
+  "qaContact": "assets/world/motion/qa/vehicle-dispatch-light-dark.png",
+  "artProductionAccepted": true,
+  "qaRecords": [
+    "records/world-motion-native-export-qa.json",
+    "records/world-motion-browser-qa.json"
+  ]
+}

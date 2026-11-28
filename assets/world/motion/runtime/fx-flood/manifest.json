@@ -1,0 +1,102 @@
+{
+  "family": "fx-flood",
+  "batch": "38",
+  "nativeFile": "assets/world/motion/batch-38/fx-flood-native.png",
+  "nativeSha256": "5abd04d9a90610123dc8c8d4f5a7319aad8ed9aa297cbef77b4d7bd8d96672ca",
+  "nativeGeneration": "assets/world/motion/batch-38/fx-flood-native.png.generation.json",
+  "nativeSize": [
+    1774,
+    887
+  ],
+  "nativeGrid": [
+    1,
+    1
+  ],
+  "frameCount": 1,
+  "canvas": [
+    512,
+    256
+  ],
+  "anchor": [
+    256,
+    248
+  ],
+  "strip": "assets/world/motion/runtime/fx-flood/source-phases.png",
+  "stripSha256": "7e0fa9048ad8635d70ca4868b97a5c6789a569cae73ffcaaa68f12dc573228bf",
+  "frames": [
+    {
+      "index": 0,
+      "nativeSourceFile": "assets/world/motion/batch-38/fx-flood-native.png",
+      "nativeSourceSha256": "5abd04d9a90610123dc8c8d4f5a7319aad8ed9aa297cbef77b4d7bd8d96672ca",
+      "nativeSourceGeneration": "assets/world/motion/batch-38/fx-flood-native.png.generation.json",
+      "sourceCell": 0,
+      "horizontalFlip": false,
+      "sourceCrop": [
+        0,
+        0,
+        1774,
+        887
+      ],
+      "nativePixelCalibration": 1,
+      "sourceAlpha32BBox": [
+        120,
+        192,
+        1654,
+        700
+      ],
+      "uniformFamilyScale": 0.32333767926988266,
+      "pixelPaste": [
+        8,
+        84
+      ],
+      "largeSpriteId": 1492,
+      "tiers": {
+        "large": {
+          "file": "assets/world/motion/runtime/fx-flood/large/00.png",
+          "sha256": "947bb85ddc5da6b98344559c294a924914282012c71670dc46c0b4b78b81d983",
+          "canvas": [
+            512,
+            256
+          ],
+          "spriteId": 1492,
+          "derived": true
+        },
+        "medium": {
+          "file": "assets/world/motion/runtime/fx-flood/medium/00.png",
+          "sha256": "908262da5ba6ad47da15af9e98132725c7ea069a4c4be85f94a415888b775eb6",
+          "canvas": [
+            256,
+            128
+          ],
+          "spriteId": 992,
+          "derived": true
+        },
+        "small": {
+          "file": "assets/world/motion/runtime/fx-flood/small/00.png",
+          "sha256": "036f91bea8714af94f2146f6cb9cb50a24d8fe40dd08dfbcb475165699e191d3",
+          "canvas": [
+            128,
+            64
+          ],
+          "spriteId": 492,
+          "derived": true
+        }
+      }
+    }
+  ],
+  "animation": {
+    "isSourcePhase": false,
+    "previewFrameMs": null,
+    "sourceFixedTickMs": null,
+    "kind": "static geometric source views / modular pieces"
+  },
+  "operations": "Rounded equal-cell crop; alpha<=32 set0; common uniform downscale; integer translation; optional disclosed horizontal pixel flip. No RGB repaint, warp, new AI generation or artificial character-action animation. Final resampling alpha<=4 cleared to remove Lanczos ringing; native masters retained unchanged.",
+  "sourceCoverage": "All numbered source slots exported; renderer minimum-view tables remain authoritative. Extra scaled derivatives do not enable unsupported source views.",
+  "status": "native static source art and source-phase runtime PNGs accepted after actual light/dark100%contacts; original source state formulas and registration disclosed",
+  "qaContact": "assets/world/motion/qa/fx-flood-light-dark.png",
+  "artProductionAccepted": true,
+  "qaRecords": [
+    "records/world-motion-native-export-qa.json",
+    "records/world-motion-browser-qa.json"
+  ]
+}

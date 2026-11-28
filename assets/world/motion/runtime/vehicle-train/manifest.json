@@ -1,0 +1,338 @@
+{
+  "family": "vehicle-train",
+  "batch": "37",
+  "nativeFile": "assets/world/motion/batch-37/vehicle-train-native-v2.png",
+  "nativeSha256": "e164969b0d4cd6272f6ad4619f4e893a430466c80ca08b4c4563515bffaa82bf",
+  "nativeGeneration": "assets/world/motion/batch-37/vehicle-train-native-v2.png.generation.json",
+  "nativeSize": [
+    1536,
+    1024
+  ],
+  "nativeGrid": [
+    3,
+    2
+  ],
+  "frameCount": 5,
+  "canvas": [
+    160,
+    128
+  ],
+  "anchor": [
+    80,
+    120
+  ],
+  "strip": "assets/world/motion/runtime/vehicle-train/source-phases.png",
+  "stripSha256": "cbf91386b11c54c9e6b0c2bb353e1b9673e7781217b2c4af78075cdfdc05aed1",
+  "frames": [
+    {
+      "index": 0,
+      "nativeSourceFile": "assets/world/motion/batch-37/vehicle-train-native-v2.png",
+      "nativeSourceSha256": "e164969b0d4cd6272f6ad4619f4e893a430466c80ca08b4c4563515bffaa82bf",
+      "nativeSourceGeneration": "assets/world/motion/batch-37/vehicle-train-native-v2.png.generation.json",
+      "sourceCell": 0,
+      "horizontalFlip": false,
+      "sourceCrop": [
+        0,
+        0,
+        512,
+        512
+      ],
+      "nativePixelCalibration": 1,
+      "sourceAlpha32BBox": [
+        86,
+        74,
+        425,
+        423
+      ],
+      "uniformFamilyScale": 0.28717948717948716,
+      "pixelPaste": [
+        32,
+        20
+      ],
+      "largeSpriteId": 1374,
+      "tiers": {
+        "large": {
+          "file": "assets/world/motion/runtime/vehicle-train/large/00.png",
+          "sha256": "526ec18219bc2966a376df91117aaf2a7529f74bf6f121a138812db21b2a9c2a",
+          "canvas": [
+            160,
+            128
+          ],
+          "spriteId": 1374,
+          "derived": true
+        },
+        "medium": {
+          "file": "assets/world/motion/runtime/vehicle-train/medium/00.png",
+          "sha256": "b7fa19af604df6dd2241c8f574b263127c7fe7cb25188332e2e2544d062ffc57",
+          "canvas": [
+            80,
+            64
+          ],
+          "spriteId": 874,
+          "derived": true
+        },
+        "small": {
+          "file": "assets/world/motion/runtime/vehicle-train/small/00.png",
+          "sha256": "5890a3a5a8bdb93ca82baf6e35aa17ef29108251248fd8b14087447273a39a0f",
+          "canvas": [
+            40,
+            32
+          ],
+          "spriteId": 374,
+          "derived": true
+        }
+      }
+    },
+    {
+      "index": 1,
+      "nativeSourceFile": "assets/world/motion/batch-37/vehicle-train-native-v2.png",
+      "nativeSourceSha256": "e164969b0d4cd6272f6ad4619f4e893a430466c80ca08b4c4563515bffaa82bf",
+      "nativeSourceGeneration": "assets/world/motion/batch-37/vehicle-train-native-v2.png.generation.json",
+      "sourceCell": 1,
+      "horizontalFlip": false,
+      "sourceCrop": [
+        512,
+        0,
+        1024,
+        512
+      ],
+      "nativePixelCalibration": 1,
+      "sourceAlpha32BBox": [
+        62,
+        75,
+        475,
+        401
+      ],
+      "uniformFamilyScale": 0.28717948717948716,
+      "pixelPaste": [
+        20,
+        26
+      ],
+      "largeSpriteId": 1375,
+      "tiers": {
+        "large": {
+          "file": "assets/world/motion/runtime/vehicle-train/large/01.png",
+          "sha256": "e7fb4b913815a09ffe34d2e9f88c982692fba4ab77491a09b67d51b6a8328efb",
+          "canvas": [
+            160,
+            128
+          ],
+          "spriteId": 1375,
+          "derived": true
+        },
+        "medium": {
+          "file": "assets/world/motion/runtime/vehicle-train/medium/01.png",
+          "sha256": "c0e07608a466f705495a60eeef1de6570bb402fd5ae445831fe5c14963105751",
+          "canvas": [
+            80,
+            64
+          ],
+          "spriteId": 875,
+          "derived": true
+        },
+        "small": {
+          "file": "assets/world/motion/runtime/vehicle-train/small/01.png",
+          "sha256": "8324ae57b72fff5a8a8e48e042225637669e136f4ca249f83ef67a4710361a66",
+          "canvas": [
+            40,
+            32
+          ],
+          "spriteId": 375,
+          "derived": true
+        }
+      }
+    },
+    {
+      "index": 2,
+      "nativeSourceFile": "assets/world/motion/batch-37/vehicle-train-native-v2.png",
+      "nativeSourceSha256": "e164969b0d4cd6272f6ad4619f4e893a430466c80ca08b4c4563515bffaa82bf",
+      "nativeSourceGeneration": "assets/world/motion/batch-37/vehicle-train-native-v2.png.generation.json",
+      "sourceCell": 2,
+      "horizontalFlip": false,
+      "sourceCrop": [
+        1024,
+        0,
+        1536,
+        512
+      ],
+      "nativePixelCalibration": 1,
+      "sourceAlpha32BBox": [
+        156,
+        70,
+        363,
+        437
+      ],
+      "uniformFamilyScale": 0.28717948717948716,
+      "pixelPaste": [
+        50,
+        15
+      ],
+      "largeSpriteId": 1376,
+      "tiers": {
+        "large": {
+          "file": "assets/world/motion/runtime/vehicle-train/large/02.png",
+          "sha256": "3eb18e57ee4dfcf0421ea2831ace785c4d76f16be2abec134d922da875e9321d",
+          "canvas": [
+            160,
+            128
+          ],
+          "spriteId": 1376,
+          "derived": true
+        },
+        "medium": {
+          "file": "assets/world/motion/runtime/vehicle-train/medium/02.png",
+          "sha256": "a08b000c273c94fa343a9a5c8b0f713f06fc48192e460421a8bf92bdb25bded1",
+          "canvas": [
+            80,
+            64
+          ],
+          "spriteId": 876,
+          "derived": true
+        },
+        "small": {
+          "file": "assets/world/motion/runtime/vehicle-train/small/02.png",
+          "sha256": "d49e5be93972fae521922af8fcf047050720437aa74c7a616387c5a2251393ff",
+          "canvas": [
+            40,
+            32
+          ],
+          "spriteId": 376,
+          "derived": true
+        }
+      }
+    },
+    {
+      "index": 3,
+      "nativeSourceFile": "assets/world/motion/batch-37/vehicle-train-native-uphill03.png",
+      "nativeSourceSha256": "e85d1229e9bcaa0bfde7b20b9ce78fa6c4a34de4a3292dd71e869ec637ac2a03",
+      "nativeSourceGeneration": "assets/world/motion/batch-37/vehicle-train-native-uphill03.png.generation.json",
+      "sourceCell": 3,
+      "horizontalFlip": false,
+      "sourceCrop": [
+        0,
+        0,
+        1312,
+        1199
+      ],
+      "nativePixelCalibration": 0.36,
+      "sourceAlpha32BBox": [
+        72,
+        30,
+        390,
+        393
+      ],
+      "uniformFamilyScale": 0.28717948717948716,
+      "pixelPaste": [
+        34,
+        16
+      ],
+      "largeSpriteId": 1377,
+      "tiers": {
+        "large": {
+          "file": "assets/world/motion/runtime/vehicle-train/large/03.png",
+          "sha256": "890f3e40c52cd645e6a5741ab136e6e0eb5a40a6c75bf8f663823d3402396e5c",
+          "canvas": [
+            160,
+            128
+          ],
+          "spriteId": 1377,
+          "derived": true
+        },
+        "medium": {
+          "file": "assets/world/motion/runtime/vehicle-train/medium/03.png",
+          "sha256": "00008b9fe1d4001675ea3bb7743bf2ea4591f811364d54d52db7b3b0dc389075",
+          "canvas": [
+            80,
+            64
+          ],
+          "spriteId": 877,
+          "derived": true
+        },
+        "small": {
+          "file": "assets/world/motion/runtime/vehicle-train/small/03.png",
+          "sha256": "e6f52fd11500a2bb09f27dfa1387d7896bbb88a783145656bffe2b0237786de2",
+          "canvas": [
+            40,
+            32
+          ],
+          "spriteId": 377,
+          "derived": true
+        }
+      }
+    },
+    {
+      "index": 4,
+      "nativeSourceFile": "assets/world/motion/batch-37/vehicle-train-native-downhill04.png",
+      "nativeSourceSha256": "916bc5cebdef2d1620ee45f99de21f9cf86d51da10fa9354c17959add3948fd4",
+      "nativeSourceGeneration": "assets/world/motion/batch-37/vehicle-train-native-downhill04.png.generation.json",
+      "sourceCell": 4,
+      "horizontalFlip": false,
+      "sourceCrop": [
+        0,
+        0,
+        1312,
+        1199
+      ],
+      "nativePixelCalibration": 0.36,
+      "sourceAlpha32BBox": [
+        69,
+        19,
+        388,
+        409
+      ],
+      "uniformFamilyScale": 0.28717948717948716,
+      "pixelPaste": [
+        34,
+        8
+      ],
+      "largeSpriteId": 1378,
+      "tiers": {
+        "large": {
+          "file": "assets/world/motion/runtime/vehicle-train/large/04.png",
+          "sha256": "769a874726d8225215d3df323b4d09530305b22ee5baa8f9f01e83ca4a31f242",
+          "canvas": [
+            160,
+            128
+          ],
+          "spriteId": 1378,
+          "derived": true
+        },
+        "medium": {
+          "file": "assets/world/motion/runtime/vehicle-train/medium/04.png",
+          "sha256": "227651ba41b1b2c66481ff1e144c86a47c10b5829e1b7e2e473458531b69b7e1",
+          "canvas": [
+            80,
+            64
+          ],
+          "spriteId": 878,
+          "derived": true
+        },
+        "small": {
+          "file": "assets/world/motion/runtime/vehicle-train/small/04.png",
+          "sha256": "8605de77f11560e7a59650610cfbf3471841e03e8bb3b1c76475e5ebe5d28aaa",
+          "canvas": [
+            40,
+            32
+          ],
+          "spriteId": 378,
+          "derived": true
+        }
+      }
+    }
+  ],
+  "animation": {
+    "isSourcePhase": false,
+    "previewFrameMs": null,
+    "sourceFixedTickMs": null,
+    "kind": "static geometric source views / modular pieces"
+  },
+  "operations": "Rounded equal-cell crop; alpha<=32 set0; common uniform downscale; integer translation; optional disclosed horizontal pixel flip. No RGB repaint, warp, new AI generation or artificial character-action animation. Final resampling alpha<=4 cleared to remove Lanczos ringing; native masters retained unchanged.",
+  "sourceCoverage": "All numbered source slots exported; renderer minimum-view tables remain authoritative. Extra scaled derivatives do not enable unsupported source views.",
+  "status": "native static source art and source-phase runtime PNGs accepted after actual light/dark100%contacts; original source state formulas and registration disclosed",
+  "qaContact": "assets/world/motion/qa/vehicle-train-light-dark.png",
+  "artProductionAccepted": true,
+  "qaRecords": [
+    "records/world-motion-native-export-qa.json",
+    "records/world-motion-browser-qa.json"
+  ]
+}

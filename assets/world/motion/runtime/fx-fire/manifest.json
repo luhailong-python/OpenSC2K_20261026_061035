@@ -1,0 +1,279 @@
+{
+  "family": "fx-fire",
+  "batch": "38",
+  "nativeFile": "assets/world/motion/batch-38/fx-fire-native-v2.png",
+  "nativeSha256": "17bea3e14d20876de303e2211bb025707208b0621bb58ba77d9267d43a82fc2e",
+  "nativeGeneration": "assets/world/motion/batch-38/fx-fire-native-v2.png.generation.json",
+  "nativeSize": [
+    1388,
+    1133
+  ],
+  "nativeGrid": [
+    2,
+    2
+  ],
+  "frameCount": 4,
+  "canvas": [
+    256,
+    320
+  ],
+  "anchor": [
+    128,
+    312
+  ],
+  "strip": "assets/world/motion/runtime/fx-fire/source-phases.png",
+  "stripSha256": "380af701a3aad1bb7bbe6a09660fc10f85241bad94e9f762ef8ddc8a422df101",
+  "frames": [
+    {
+      "index": 0,
+      "nativeSourceFile": "assets/world/motion/batch-38/fx-fire-native-v2.png",
+      "nativeSourceSha256": "17bea3e14d20876de303e2211bb025707208b0621bb58ba77d9267d43a82fc2e",
+      "nativeSourceGeneration": "assets/world/motion/batch-38/fx-fire-native-v2.png.generation.json",
+      "sourceCell": 0,
+      "horizontalFlip": false,
+      "sourceCrop": [
+        0,
+        0,
+        694,
+        566
+      ],
+      "nativePixelCalibration": 1,
+      "sourceAlpha32BBox": [
+        232,
+        202,
+        524,
+        468
+      ],
+      "uniformFamilyScale": 0.5911330049261084,
+      "pixelPaste": [
+        42,
+        155
+      ],
+      "largeSpriteId": 1396,
+      "tiers": {
+        "large": {
+          "file": "assets/world/motion/runtime/fx-fire/large/00.png",
+          "sha256": "b2577a5024d7f006d9c81477bc43f8506fe3f27e885638933a9007d258e9ae13",
+          "canvas": [
+            256,
+            320
+          ],
+          "spriteId": 1396,
+          "derived": true
+        },
+        "medium": {
+          "file": "assets/world/motion/runtime/fx-fire/medium/00.png",
+          "sha256": "edc3432d201a508598e81cb0ac330bed8489a982bc12e5dd1b1fd504406be862",
+          "canvas": [
+            128,
+            160
+          ],
+          "spriteId": 896,
+          "derived": true
+        },
+        "small": {
+          "file": "assets/world/motion/runtime/fx-fire/small/00.png",
+          "sha256": "c18076be81532ff2fa48010d013b0d5fe564ee3347ec126e03b1886b55d58722",
+          "canvas": [
+            64,
+            80
+          ],
+          "spriteId": 396,
+          "derived": true
+        }
+      }
+    },
+    {
+      "index": 1,
+      "nativeSourceFile": "assets/world/motion/batch-38/fx-fire-native-v2.png",
+      "nativeSourceSha256": "17bea3e14d20876de303e2211bb025707208b0621bb58ba77d9267d43a82fc2e",
+      "nativeSourceGeneration": "assets/world/motion/batch-38/fx-fire-native-v2.png.generation.json",
+      "sourceCell": 1,
+      "horizontalFlip": false,
+      "sourceCrop": [
+        694,
+        0,
+        1388,
+        566
+      ],
+      "nativePixelCalibration": 1,
+      "sourceAlpha32BBox": [
+        90,
+        85,
+        467,
+        468
+      ],
+      "uniformFamilyScale": 0.5911330049261084,
+      "pixelPaste": [
+        16,
+        86
+      ],
+      "largeSpriteId": 1397,
+      "tiers": {
+        "large": {
+          "file": "assets/world/motion/runtime/fx-fire/large/01.png",
+          "sha256": "fcced9c996d7768b657df3b945a7de46aa0e3b3c61fc543731cbf0c2d3ff9429",
+          "canvas": [
+            256,
+            320
+          ],
+          "spriteId": 1397,
+          "derived": true
+        },
+        "medium": {
+          "file": "assets/world/motion/runtime/fx-fire/medium/01.png",
+          "sha256": "c21108112de90b5b1aabe161a18993dd148b824d3a27b30835b43b761f0918c4",
+          "canvas": [
+            128,
+            160
+          ],
+          "spriteId": 897,
+          "derived": true
+        },
+        "small": {
+          "file": "assets/world/motion/runtime/fx-fire/small/01.png",
+          "sha256": "d9ab9f4f47424dfb639aad44f528ec1a4552753a9da9da05087cc6ff21d1f143",
+          "canvas": [
+            64,
+            80
+          ],
+          "spriteId": 397,
+          "derived": true
+        }
+      }
+    },
+    {
+      "index": 2,
+      "nativeSourceFile": "assets/world/motion/batch-38/fx-fire-native-v2.png",
+      "nativeSourceSha256": "17bea3e14d20876de303e2211bb025707208b0621bb58ba77d9267d43a82fc2e",
+      "nativeSourceGeneration": "assets/world/motion/batch-38/fx-fire-native-v2.png.generation.json",
+      "sourceCell": 2,
+      "horizontalFlip": false,
+      "sourceCrop": [
+        0,
+        566,
+        694,
+        1133
+      ],
+      "nativePixelCalibration": 1,
+      "sourceAlpha32BBox": [
+        208,
+        3,
+        614,
+        444
+      ],
+      "uniformFamilyScale": 0.5911330049261084,
+      "pixelPaste": [
+        8,
+        51
+      ],
+      "largeSpriteId": 1398,
+      "tiers": {
+        "large": {
+          "file": "assets/world/motion/runtime/fx-fire/large/02.png",
+          "sha256": "969920fee4df47b1965885882192eb003140d9acba5261c6f5cdf240ef624217",
+          "canvas": [
+            256,
+            320
+          ],
+          "spriteId": 1398,
+          "derived": true
+        },
+        "medium": {
+          "file": "assets/world/motion/runtime/fx-fire/medium/02.png",
+          "sha256": "626a05783e50acdd8cfef8b51dea3f9e2dacd6ef6dd8a03f1ba88e536aedad3a",
+          "canvas": [
+            128,
+            160
+          ],
+          "spriteId": 898,
+          "derived": true
+        },
+        "small": {
+          "file": "assets/world/motion/runtime/fx-fire/small/02.png",
+          "sha256": "7d7dcf869263ec3868f8a2ff23a2f089e8d19275e5509939d2635984cc188ea3",
+          "canvas": [
+            64,
+            80
+          ],
+          "spriteId": 398,
+          "derived": true
+        }
+      }
+    },
+    {
+      "index": 3,
+      "nativeSourceFile": "assets/world/motion/batch-38/fx-fire-native-v2.png",
+      "nativeSourceSha256": "17bea3e14d20876de303e2211bb025707208b0621bb58ba77d9267d43a82fc2e",
+      "nativeSourceGeneration": "assets/world/motion/batch-38/fx-fire-native-v2.png.generation.json",
+      "sourceCell": 3,
+      "horizontalFlip": false,
+      "sourceCrop": [
+        694,
+        566,
+        1388,
+        1133
+      ],
+      "nativePixelCalibration": 1,
+      "sourceAlpha32BBox": [
+        84,
+        229,
+        435,
+        448
+      ],
+      "uniformFamilyScale": 0.5911330049261084,
+      "pixelPaste": [
+        24,
+        183
+      ],
+      "largeSpriteId": 1399,
+      "tiers": {
+        "large": {
+          "file": "assets/world/motion/runtime/fx-fire/large/03.png",
+          "sha256": "0e219907fcfcf9c5e6ff9b322c6d667ae2c5200fa55453747832a47525daed74",
+          "canvas": [
+            256,
+            320
+          ],
+          "spriteId": 1399,
+          "derived": true
+        },
+        "medium": {
+          "file": "assets/world/motion/runtime/fx-fire/medium/03.png",
+          "sha256": "4a8ea8233b66a2b6aca9cbf63ce8dead0f8392da7b63d958b8d73279cc0c01af",
+          "canvas": [
+            128,
+            160
+          ],
+          "spriteId": 899,
+          "derived": true
+        },
+        "small": {
+          "file": "assets/world/motion/runtime/fx-fire/small/03.png",
+          "sha256": "71ce15e4afd9c8765d90d46f07868063e058a3102670b14f9512fbbe79bf6e7a",
+          "canvas": [
+            64,
+            80
+          ],
+          "spriteId": 399,
+          "derived": true
+        }
+      }
+    }
+  ],
+  "animation": {
+    "isSourcePhase": true,
+    "previewFrameMs": 100,
+    "sourceFixedTickMs": 100,
+    "kind": "source phase FX"
+  },
+  "operations": "Rounded equal-cell crop; alpha<=32 set0; common uniform downscale; integer translation; optional disclosed horizontal pixel flip. No RGB repaint, warp, new AI generation or artificial character-action animation. Final resampling alpha<=4 cleared to remove Lanczos ringing; native masters retained unchanged.",
+  "sourceCoverage": "All numbered source slots exported; renderer minimum-view tables remain authoritative. Extra scaled derivatives do not enable unsupported source views.",
+  "status": "native static source art and source-phase runtime PNGs accepted after actual light/dark100%contacts; original source state formulas and registration disclosed",
+  "qaContact": "assets/world/motion/qa/fx-fire-light-dark.png",
+  "artProductionAccepted": true,
+  "qaRecords": [
+    "records/world-motion-native-export-qa.json",
+    "records/world-motion-browser-qa.json"
+  ]
+}

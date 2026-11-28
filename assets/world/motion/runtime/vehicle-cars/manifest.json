@@ -1,0 +1,515 @@
+{
+  "family": "vehicle-cars",
+  "batch": "39",
+  "nativeFile": "assets/world/motion/batch-39/vehicle-cars-native.png",
+  "nativeSha256": "ea02f39fc52db1ab2278676028a858e13a3148ae9ab690ce1092fec86cc54470",
+  "nativeGeneration": "assets/world/motion/batch-39/vehicle-cars-native.png.generation.json",
+  "nativeSize": [
+    1774,
+    887
+  ],
+  "nativeGrid": [
+    4,
+    2
+  ],
+  "frameCount": 8,
+  "canvas": [
+    96,
+    64
+  ],
+  "anchor": [
+    48,
+    56
+  ],
+  "strip": "assets/world/motion/runtime/vehicle-cars/source-phases.png",
+  "stripSha256": "c21ad8d0f3d2634fdfc94a69c355128798580f9272edae3694307663c68215d2",
+  "frames": [
+    {
+      "index": 0,
+      "nativeSourceFile": "assets/world/motion/batch-39/vehicle-cars-native.png",
+      "nativeSourceSha256": "ea02f39fc52db1ab2278676028a858e13a3148ae9ab690ce1092fec86cc54470",
+      "nativeSourceGeneration": "assets/world/motion/batch-39/vehicle-cars-native.png.generation.json",
+      "sourceCell": 2,
+      "horizontalFlip": false,
+      "sourceCrop": [
+        887,
+        0,
+        1330,
+        444
+      ],
+      "nativePixelCalibration": 1,
+      "sourceAlpha32BBox": [
+        96,
+        118,
+        361,
+        341
+      ],
+      "uniformFamilyScale": 0.16326530612244897,
+      "pixelPaste": [
+        26,
+        20
+      ],
+      "largeSpriteId": null,
+      "tiers": {
+        "large": {
+          "file": "assets/world/motion/runtime/vehicle-cars/large/00.png",
+          "sha256": "556a96d81aff0c8a205ec6ec1d28b14ef9641db01e16ee02885f8a0de98a8001",
+          "canvas": [
+            96,
+            64
+          ],
+          "spriteId": null,
+          "derived": true
+        },
+        "medium": {
+          "file": "assets/world/motion/runtime/vehicle-cars/medium/00.png",
+          "sha256": "05cb8ed046a96c39d0debe067e4d1c6620a9eded479ee92ce80f790d736285d0",
+          "canvas": [
+            48,
+            32
+          ],
+          "spriteId": null,
+          "derived": true
+        },
+        "small": {
+          "file": "assets/world/motion/runtime/vehicle-cars/small/00.png",
+          "sha256": "6e40bfb4db27ffb2fb7de8011a9af1e7f444b6f43881117cebc7a6d71e3c5b53",
+          "canvas": [
+            24,
+            16
+          ],
+          "spriteId": null,
+          "derived": true
+        }
+      }
+    },
+    {
+      "index": 1,
+      "nativeSourceFile": "assets/world/motion/batch-39/vehicle-cars-native.png",
+      "nativeSourceSha256": "ea02f39fc52db1ab2278676028a858e13a3148ae9ab690ce1092fec86cc54470",
+      "nativeSourceGeneration": "assets/world/motion/batch-39/vehicle-cars-native.png.generation.json",
+      "sourceCell": 1,
+      "horizontalFlip": false,
+      "sourceCrop": [
+        444,
+        0,
+        887,
+        444
+      ],
+      "nativePixelCalibration": 1,
+      "sourceAlpha32BBox": [
+        97,
+        106,
+        366,
+        349
+      ],
+      "uniformFamilyScale": 0.16326530612244897,
+      "pixelPaste": [
+        26,
+        16
+      ],
+      "largeSpriteId": null,
+      "tiers": {
+        "large": {
+          "file": "assets/world/motion/runtime/vehicle-cars/large/01.png",
+          "sha256": "e0f36698266517c11ed2473449d485b980ca0c79d8dfdac3e3b884094d6cfcf1",
+          "canvas": [
+            96,
+            64
+          ],
+          "spriteId": null,
+          "derived": true
+        },
+        "medium": {
+          "file": "assets/world/motion/runtime/vehicle-cars/medium/01.png",
+          "sha256": "51b35009a9a77c4160e7376f48d8395cfd5e90e16dc4bc2d3975668407db2f6a",
+          "canvas": [
+            48,
+            32
+          ],
+          "spriteId": null,
+          "derived": true
+        },
+        "small": {
+          "file": "assets/world/motion/runtime/vehicle-cars/small/01.png",
+          "sha256": "ae4d4ab130adaca1c136b21273eb4166a06eef30acd4082319739d05af0fb42c",
+          "canvas": [
+            24,
+            16
+          ],
+          "spriteId": null,
+          "derived": true
+        }
+      }
+    },
+    {
+      "index": 2,
+      "nativeSourceFile": "assets/world/motion/batch-39/vehicle-cars-native.png",
+      "nativeSourceSha256": "ea02f39fc52db1ab2278676028a858e13a3148ae9ab690ce1092fec86cc54470",
+      "nativeSourceGeneration": "assets/world/motion/batch-39/vehicle-cars-native.png.generation.json",
+      "sourceCell": 0,
+      "horizontalFlip": false,
+      "sourceCrop": [
+        0,
+        0,
+        444,
+        444
+      ],
+      "nativePixelCalibration": 1,
+      "sourceAlpha32BBox": [
+        105,
+        106,
+        384,
+        349
+      ],
+      "uniformFamilyScale": 0.16326530612244897,
+      "pixelPaste": [
+        25,
+        16
+      ],
+      "largeSpriteId": null,
+      "tiers": {
+        "large": {
+          "file": "assets/world/motion/runtime/vehicle-cars/large/02.png",
+          "sha256": "28c6cfea2c2243ec7b0fa26ee209f197913c53e76840324165b66f2e06672bb4",
+          "canvas": [
+            96,
+            64
+          ],
+          "spriteId": null,
+          "derived": true
+        },
+        "medium": {
+          "file": "assets/world/motion/runtime/vehicle-cars/medium/02.png",
+          "sha256": "f7a0ce5cb90f8a285019ad0457931f4f9d764e32f2769b1d81136f76f12559ca",
+          "canvas": [
+            48,
+            32
+          ],
+          "spriteId": null,
+          "derived": true
+        },
+        "small": {
+          "file": "assets/world/motion/runtime/vehicle-cars/small/02.png",
+          "sha256": "82927e8a484ddbfc9a8e41758230d4fb9996792df82f73feaee37d07fb97e67d",
+          "canvas": [
+            24,
+            16
+          ],
+          "spriteId": null,
+          "derived": true
+        }
+      }
+    },
+    {
+      "index": 3,
+      "nativeSourceFile": "assets/world/motion/batch-39/vehicle-cars-native.png",
+      "nativeSourceSha256": "ea02f39fc52db1ab2278676028a858e13a3148ae9ab690ce1092fec86cc54470",
+      "nativeSourceGeneration": "assets/world/motion/batch-39/vehicle-cars-native.png.generation.json",
+      "sourceCell": 3,
+      "horizontalFlip": false,
+      "sourceCrop": [
+        1330,
+        0,
+        1774,
+        444
+      ],
+      "nativePixelCalibration": 1,
+      "sourceAlpha32BBox": [
+        76,
+        120,
+        349,
+        346
+      ],
+      "uniformFamilyScale": 0.16326530612244897,
+      "pixelPaste": [
+        26,
+        19
+      ],
+      "largeSpriteId": null,
+      "tiers": {
+        "large": {
+          "file": "assets/world/motion/runtime/vehicle-cars/large/03.png",
+          "sha256": "7e6f9d649e1f3b89d1bf2d9e1eb641f127774f809583cafbe2708c339ced054a",
+          "canvas": [
+            96,
+            64
+          ],
+          "spriteId": null,
+          "derived": true
+        },
+        "medium": {
+          "file": "assets/world/motion/runtime/vehicle-cars/medium/03.png",
+          "sha256": "4cad59cbebdbb342237bed85fe40ec61cb8ac421ffa38801252e0887b3bd621a",
+          "canvas": [
+            48,
+            32
+          ],
+          "spriteId": null,
+          "derived": true
+        },
+        "small": {
+          "file": "assets/world/motion/runtime/vehicle-cars/small/03.png",
+          "sha256": "f9f80d1d06864a3e8c657c69864860f722fa39473c5de187a2d73cb77a7e1779",
+          "canvas": [
+            24,
+            16
+          ],
+          "spriteId": null,
+          "derived": true
+        }
+      }
+    },
+    {
+      "index": 4,
+      "nativeSourceFile": "assets/world/motion/batch-39/vehicle-cars-native.png",
+      "nativeSourceSha256": "ea02f39fc52db1ab2278676028a858e13a3148ae9ab690ce1092fec86cc54470",
+      "nativeSourceGeneration": "assets/world/motion/batch-39/vehicle-cars-native.png.generation.json",
+      "sourceCell": 6,
+      "horizontalFlip": false,
+      "sourceCrop": [
+        887,
+        444,
+        1330,
+        887
+      ],
+      "nativePixelCalibration": 1,
+      "sourceAlpha32BBox": [
+        94,
+        75,
+        359,
+        336
+      ],
+      "uniformFamilyScale": 0.16326530612244897,
+      "pixelPaste": [
+        26,
+        13
+      ],
+      "largeSpriteId": null,
+      "tiers": {
+        "large": {
+          "file": "assets/world/motion/runtime/vehicle-cars/large/04.png",
+          "sha256": "80ca003dc6ee3763835ac6d36bc4f52dcfc4de92b83c349e7d7de2663456669d",
+          "canvas": [
+            96,
+            64
+          ],
+          "spriteId": null,
+          "derived": true
+        },
+        "medium": {
+          "file": "assets/world/motion/runtime/vehicle-cars/medium/04.png",
+          "sha256": "b5aeeb72627216770841e9e5be6aacce93af69685cda1eed6016cf2ae3547566",
+          "canvas": [
+            48,
+            32
+          ],
+          "spriteId": null,
+          "derived": true
+        },
+        "small": {
+          "file": "assets/world/motion/runtime/vehicle-cars/small/04.png",
+          "sha256": "aece2cdcdd7b5626dd06afb171574d7cfac343bfcfbbd0782aecace78d9324bb",
+          "canvas": [
+            24,
+            16
+          ],
+          "spriteId": null,
+          "derived": true
+        }
+      }
+    },
+    {
+      "index": 5,
+      "nativeSourceFile": "assets/world/motion/batch-39/vehicle-cars-native.png",
+      "nativeSourceSha256": "ea02f39fc52db1ab2278676028a858e13a3148ae9ab690ce1092fec86cc54470",
+      "nativeSourceGeneration": "assets/world/motion/batch-39/vehicle-cars-native.png.generation.json",
+      "sourceCell": 5,
+      "horizontalFlip": false,
+      "sourceCrop": [
+        444,
+        444,
+        887,
+        887
+      ],
+      "nativePixelCalibration": 1,
+      "sourceAlpha32BBox": [
+        101,
+        55,
+        367,
+        346
+      ],
+      "uniformFamilyScale": 0.16326530612244897,
+      "pixelPaste": [
+        26,
+        8
+      ],
+      "largeSpriteId": null,
+      "tiers": {
+        "large": {
+          "file": "assets/world/motion/runtime/vehicle-cars/large/05.png",
+          "sha256": "179536675e4d9e584268177dbf195ad4dcac870238b12ca3e53f66485263400d",
+          "canvas": [
+            96,
+            64
+          ],
+          "spriteId": null,
+          "derived": true
+        },
+        "medium": {
+          "file": "assets/world/motion/runtime/vehicle-cars/medium/05.png",
+          "sha256": "8a31dfb4897c91292c6e2c875cafa1385d1a074e04589829cd3db22463ecf649",
+          "canvas": [
+            48,
+            32
+          ],
+          "spriteId": null,
+          "derived": true
+        },
+        "small": {
+          "file": "assets/world/motion/runtime/vehicle-cars/small/05.png",
+          "sha256": "b61750a247819eeac5c1c2ddb628a11fbd07d49c62c117275ef37380ac5dc2bc",
+          "canvas": [
+            24,
+            16
+          ],
+          "spriteId": null,
+          "derived": true
+        }
+      }
+    },
+    {
+      "index": 6,
+      "nativeSourceFile": "assets/world/motion/batch-39/vehicle-cars-native.png",
+      "nativeSourceSha256": "ea02f39fc52db1ab2278676028a858e13a3148ae9ab690ce1092fec86cc54470",
+      "nativeSourceGeneration": "assets/world/motion/batch-39/vehicle-cars-native.png.generation.json",
+      "sourceCell": 4,
+      "horizontalFlip": false,
+      "sourceCrop": [
+        0,
+        444,
+        444,
+        887
+      ],
+      "nativePixelCalibration": 1,
+      "sourceAlpha32BBox": [
+        101,
+        56,
+        371,
+        350
+      ],
+      "uniformFamilyScale": 0.16326530612244897,
+      "pixelPaste": [
+        26,
+        8
+      ],
+      "largeSpriteId": null,
+      "tiers": {
+        "large": {
+          "file": "assets/world/motion/runtime/vehicle-cars/large/06.png",
+          "sha256": "5c3dc223cb29da99fe87803e6c13e0ed1d093dd9776d112dcd0d5b2639802b39",
+          "canvas": [
+            96,
+            64
+          ],
+          "spriteId": null,
+          "derived": true
+        },
+        "medium": {
+          "file": "assets/world/motion/runtime/vehicle-cars/medium/06.png",
+          "sha256": "5cd45221f1528afc11e9015fb69b77f0d1e5cc3abd87f208c1ec0770d79f60c8",
+          "canvas": [
+            48,
+            32
+          ],
+          "spriteId": null,
+          "derived": true
+        },
+        "small": {
+          "file": "assets/world/motion/runtime/vehicle-cars/small/06.png",
+          "sha256": "abf5fd0d3e44ee3808316b5fc6366c4a65a5f1e0399c03df5e2b98e98dfa053d",
+          "canvas": [
+            24,
+            16
+          ],
+          "spriteId": null,
+          "derived": true
+        }
+      }
+    },
+    {
+      "index": 7,
+      "nativeSourceFile": "assets/world/motion/batch-39/vehicle-cars-native.png",
+      "nativeSourceSha256": "ea02f39fc52db1ab2278676028a858e13a3148ae9ab690ce1092fec86cc54470",
+      "nativeSourceGeneration": "assets/world/motion/batch-39/vehicle-cars-native.png.generation.json",
+      "sourceCell": 7,
+      "horizontalFlip": false,
+      "sourceCrop": [
+        1330,
+        444,
+        1774,
+        887
+      ],
+      "nativePixelCalibration": 1,
+      "sourceAlpha32BBox": [
+        78,
+        70,
+        340,
+        333
+      ],
+      "uniformFamilyScale": 0.16326530612244897,
+      "pixelPaste": [
+        26,
+        13
+      ],
+      "largeSpriteId": null,
+      "tiers": {
+        "large": {
+          "file": "assets/world/motion/runtime/vehicle-cars/large/07.png",
+          "sha256": "248dbef358222c6edaff8c571f1a4dc09a57cfd8f673e784d3dac978bc403af5",
+          "canvas": [
+            96,
+            64
+          ],
+          "spriteId": null,
+          "derived": true
+        },
+        "medium": {
+          "file": "assets/world/motion/runtime/vehicle-cars/medium/07.png",
+          "sha256": "0a30e716b1889bfa7d56f56fbca32cca28686ba75acfdc009d1e2fa8a8e5a9ce",
+          "canvas": [
+            48,
+            32
+          ],
+          "spriteId": null,
+          "derived": true
+        },
+        "small": {
+          "file": "assets/world/motion/runtime/vehicle-cars/small/07.png",
+          "sha256": "0d491ee7e64440afdc6c7249866df24ac9959102be25040310ff4a0136fde64a",
+          "canvas": [
+            24,
+            16
+          ],
+          "spriteId": null,
+          "derived": true
+        }
+      }
+    }
+  ],
+  "animation": {
+    "isSourcePhase": false,
+    "previewFrameMs": null,
+    "sourceFixedTickMs": null,
+    "kind": "static geometric source views / modular pieces"
+  },
+  "operations": "Rounded equal-cell crop; alpha<=32 set0; common uniform downscale; integer translation; optional disclosed horizontal pixel flip. No RGB repaint, warp, new AI generation or artificial character-action animation. Final resampling alpha<=4 cleared to remove Lanczos ringing; native masters retained unchanged.",
+  "sourceCoverage": "All numbered source slots exported; renderer minimum-view tables remain authoritative. Extra scaled derivatives do not enable unsupported source views.",
+  "status": "native static source art and source-phase runtime PNGs accepted after actual light/dark100%contacts; original source state formulas and registration disclosed",
+  "qaContact": "assets/world/motion/qa/vehicle-cars-light-dark.png",
+  "artProductionAccepted": true,
+  "qaRecords": [
+    "records/world-motion-native-export-qa.json",
+    "records/world-motion-browser-qa.json"
+  ]
+}

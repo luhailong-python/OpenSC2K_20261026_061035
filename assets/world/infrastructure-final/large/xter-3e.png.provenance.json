@@ -1,0 +1,57 @@
+{
+  "schemaVersion": 1,
+  "assetId": "xter-3e",
+  "file": "assets/world/infrastructure-final/large/xter-3e.png",
+  "sha256": "64a55db55da8a5ab838f8a1a6a4110406cdb106339707fa4c9e36d762e8276c3",
+  "route": "actual-webgl-fixed-camera-mesh-render",
+  "newNativeAIOriginal": false,
+  "sourceMesh": {
+    "file": "assets/world/terrain/mesh/xter-3e.mesh.json",
+    "sha256": "a5b06f255be6fe62541698f5a3cfba47ff3399b3fbeca12923c8fdbb8982929f",
+    "objFile": null,
+    "objSha256": null,
+    "textures": [
+      {
+        "file": "assets/world/terrain/mesh/../stitched-water/xter-40.png",
+        "sha256": "fe9c9ae95327f1f24cfababf061f68b1d7b3655ce375b2c5483df9a3484661ab",
+        "provenance": "assets/world/terrain/mesh/../stitched-water/xter-40.png.provenance.json"
+      },
+      {
+        "file": "assets/world/terrain/mesh/earth-native-crop.png",
+        "sha256": "80e82859da777d993d9ec9a4bde0fee6289564701c8c66539b417789bf46b0bb",
+        "provenance": "assets/world/terrain/mesh/earth-native-crop.png.provenance.json"
+      },
+      {
+        "file": "assets/world/terrain/mesh/waterfall-native-flow-crop.png",
+        "sha256": "eb5c148ecac667a6a2f3808d401d3ceac2b3a4333101bb904228da809629b99a",
+        "provenance": "assets/world/terrain/mesh/waterfall-native-flow-crop.png.provenance.json"
+      },
+      {
+        "file": "assets/world/terrain/stitched-water/xter-40-native-water-alpha-layer.png",
+        "sha256": "d7fb59cd4113f608dea1145e189110290660de8371228df4e8c84c0208215f44",
+        "provenance": "assets/world/terrain/stitched-water/xter-40-native-water-alpha-layer.png.provenance.json"
+      }
+    ]
+  },
+  "sourceReview": "records/world-waterfall-mesh-review.json",
+  "anchor": {
+    "topLeftXY": [
+      384,
+      576
+    ],
+    "unityBottomLeftUV": [
+      0.5,
+      0.25
+    ],
+    "meshOrigin": "source cell lower center at y0",
+    "pixelsPerUnit": 256,
+    "renderedCellPx": [
+      512,
+      256
+    ],
+    "sourceLevelRisePx": 192
+  },
+  "actualModel": null,
+  "actualQuality": null,
+  "operation": "Actual material sampling on saved true3D mesh; optional map-boundary skirts in isolated terrain PNGs. PNG is a fixed-camera render; runtime should use source mesh for neighbor-dependent terrain boundaries."
+}

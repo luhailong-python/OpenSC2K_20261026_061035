@@ -1,0 +1,42 @@
+{
+  "schemaVersion": 1,
+  "assetId": "xbld-46",
+  "file": "assets/world/infrastructure-final/large/xbld-46.png",
+  "sha256": "13a68e35fde21bea01b61a601917c9bfa8d9bcce618a9a163b4db7061fce4b64",
+  "route": "actual-webgl-fixed-camera-mesh-render",
+  "newNativeAIOriginal": false,
+  "sourceMesh": {
+    "file": "assets/world/networks/mesh-30/xbld-46.mesh.json",
+    "sha256": "68290e7b20b139ad0ee71af586b5999e5aeee701243bbe4327b3c317707aecef",
+    "objFile": "assets/world/networks/mesh-30/xbld-46.obj",
+    "objSha256": "dc61fde5308bb843c227382ba23602be3af255a200e42ded407777a89b284a5b",
+    "textures": [
+      {
+        "file": "assets/world/networks/mesh-30/xbld-46-native-component-crossing.png",
+        "sha256": "b44146b790a8b862fbb8c92ed9f17ac9a0f2fd24d75a92a3df67800a643d23d8",
+        "provenance": "assets/world/networks/mesh-30/xbld-46-native-component-crossing.png.provenance.json"
+      }
+    ]
+  },
+  "sourceReview": "assets/world/networks/mesh-30/manifest.json",
+  "anchor": {
+    "topLeftXY": [
+      384,
+      576
+    ],
+    "unityBottomLeftUV": [
+      0.5,
+      0.25
+    ],
+    "meshOrigin": "source cell lower center at y0",
+    "pixelsPerUnit": 256,
+    "renderedCellPx": [
+      512,
+      256
+    ],
+    "sourceLevelRisePx": 192
+  },
+  "actualModel": null,
+  "actualQuality": null,
+  "operation": "Actual material sampling on saved true3D mesh; optional map-boundary skirts in isolated terrain PNGs. PNG is a fixed-camera render; runtime should use source mesh for neighbor-dependent terrain boundaries."
+}

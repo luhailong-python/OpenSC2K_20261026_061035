@@ -1,0 +1,57 @@
+{
+  "schemaVersion": 1,
+  "assetId": "xbld-df",
+  "file": "assets/world/infrastructure-final/large/xbld-df.png",
+  "sha256": "28663b7b2fd0282fbc6c80b305137fe186733636733157f7cdb22a9e56c4e040",
+  "route": "actual-webgl-fixed-camera-mesh-render",
+  "newNativeAIOriginal": false,
+  "sourceMesh": {
+    "file": "assets/world/facilities/mesh-23/xbld-df.mesh.json",
+    "sha256": "c564e40c247a2f754096c6bec411d3e7a13a46327c9cf2ffe7321eecb39d3e42",
+    "objFile": "assets/world/facilities/mesh-23/xbld-df.obj",
+    "objSha256": "a8c7d932eb96da51ad33db1d54d68d29504435218796cb7566fbf9055c9210fa",
+    "textures": [
+      {
+        "file": "assets/world/facilities/batch-23/xbld-df-native.png",
+        "sha256": "210a43bd68688cc7c0773a0df364335d8d2fb8f53fb2c4f37916bab3fbd07cdf",
+        "provenance": "assets/world/facilities/batch-23/xbld-df-native.png.generation.json"
+      },
+      {
+        "file": "assets/world/facilities/mesh-23/pierBrass-native-crop.png",
+        "sha256": "0e1d7adf46a6662e5e8d03954a06084260c974c3f970465f059b2ea45d6a7a46",
+        "provenance": "assets/world/facilities/mesh-23/pierBrass-native-crop.png.provenance.json"
+      },
+      {
+        "file": "assets/world/facilities/mesh-23/pierPile-native-crop.png",
+        "sha256": "d8ffc3f3f045fef2c916ee16137850edb981550bcb3e3cc5d19ffd166bc5617d",
+        "provenance": "assets/world/facilities/mesh-23/pierPile-native-crop.png.provenance.json"
+      },
+      {
+        "file": "assets/world/facilities/mesh-23/pierWood-native-crop.png",
+        "sha256": "85eb03f39aee4cab4b32ed130cfcc5fce2cf84b96e85c0c1203d889cf5ba0db3",
+        "provenance": "assets/world/facilities/mesh-23/pierWood-native-crop.png.provenance.json"
+      }
+    ]
+  },
+  "sourceReview": "assets/world/facilities/mesh-23/airport-pier-manifest.json",
+  "anchor": {
+    "topLeftXY": [
+      384,
+      576
+    ],
+    "unityBottomLeftUV": [
+      0.5,
+      0.25
+    ],
+    "meshOrigin": "source cell lower center at y0",
+    "pixelsPerUnit": 256,
+    "renderedCellPx": [
+      512,
+      256
+    ],
+    "sourceLevelRisePx": 192
+  },
+  "actualModel": null,
+  "actualQuality": null,
+  "operation": "Actual material sampling on saved true3D mesh; optional map-boundary skirts in isolated terrain PNGs. PNG is a fixed-camera render; runtime should use source mesh for neighbor-dependent terrain boundaries."
+}
