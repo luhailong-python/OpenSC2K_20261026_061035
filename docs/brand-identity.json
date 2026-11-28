@@ -1,0 +1,16 @@
+{
+  "schemaVersion": 1,
+  "gameName": "云间城记",
+  "nameStatus": "formal",
+  "selectedDate": "2026-10-28",
+  "timezone": "America/New_York",
+  "historicalNames": ["云岫城记（暂定）"],
+  "logoPrimary": "assets/branding/yunjian-chengji/logo-primary.png",
+  "menuDescriptor": "山水营城 · 一城烟火",
+  "menuLogoBox": [159, 100, 516, 215],
+  "notes": [
+    "本文件保存当前显示品牌；旧报告和已确认原图来源保留当时的暂名。",
+    "示例城市云岫城不是品牌名，维持原有存档与状态文案。",
+    "Logo为独立栅格资产；菜单为确定性图片装配，非新的模型整屏输出。"
+  ]
+}

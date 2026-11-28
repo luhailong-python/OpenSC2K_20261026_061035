@@ -1,0 +1,2202 @@
+{
+  "schemaVersion": 1,
+  "createdAt": "2026-11-12T06:06:05.790080+00:00",
+  "scope": "18 original bitmap scenes;12legacy-compatible aliases;68explicit original news routes;five source use families including three original scenario briefings. Unknown external commercial scenarios are not claimed.",
+  "production": "records/ui-illustration-36-production.json",
+  "policy": {
+    "file": "assets/illustrations/news-picture-policy.json",
+    "sha256": "e80000278ad751409a211f778ecd5553c6ed6ddc167408903c379f921de1a7d3"
+  },
+  "assets": [
+    {
+      "assetId": "illustration-400",
+      "compatibilityPictureId": 400,
+      "nameZh": "雨后防汛",
+      "prompt": "records/ui-illustration-36-400.prompt.txt",
+      "references": [
+        "E:\\work\\image\\OpenSC2K_20261026_061035\\reference\\art-style\\mail-ui-style.png",
+        "E:\\work\\image\\OpenSC2K_20261026_061035\\reference\\art-style\\team-ui-style.png"
+      ],
+      "transparentBackground": false,
+      "status": "native-generated; visual-topic-and-UI-review-pending",
+      "nativeFile": "assets/illustrations/batch-36/illustration-400-native.png",
+      "sha256": "bc8ec28b14925ad429502424180e0ba35b5f56b2efdf74da174f1f8c1f198bfe",
+      "nativeSize": [
+        1122,
+        1402
+      ],
+      "preferredUiFile": "assets/illustrations/batch-36/illustration-400-390.png",
+      "preferredUiSha256": "86216075d7671bb0b939e4c5fb52fd81cd36a184edc43536226891e23fa0f2fb"
+    },
+    {
+      "assetId": "illustration-401",
+      "compatibilityPictureId": 401,
+      "nameZh": "交通出行",
+      "prompt": "records/ui-illustration-36-401.prompt.txt",
+      "references": [
+        "E:\\work\\image\\OpenSC2K_20261026_061035\\reference\\art-style\\mail-ui-style.png",
+        "E:\\work\\image\\OpenSC2K_20261026_061035\\reference\\art-style\\team-ui-style.png"
+      ],
+      "transparentBackground": false,
+      "status": "native-generated; visual-topic-and-UI-review-pending",
+      "nativeFile": "assets/illustrations/batch-36/illustration-401-native.png",
+      "sha256": "125f1dfa42dbfd531a04048f7dcd6d09f1f69d88928f021e841574b3db679bd4",
+      "nativeSize": [
+        1122,
+        1402
+      ],
+      "preferredUiFile": "assets/illustrations/batch-36/illustration-401-390.png",
+      "preferredUiSha256": "6f1eb734f20a686da3d5aecaaa35a3a83952ef733bf77dba6f722c2de249e916"
+    },
+    {
+      "assetId": "illustration-402",
+      "compatibilityPictureId": 402,
+      "nameZh": "教育与学习",
+      "prompt": "records/ui-illustration-36-402.prompt.txt",
+      "references": [
+        "E:\\work\\image\\OpenSC2K_20261026_061035\\reference\\art-style\\mail-ui-style.png",
+        "E:\\work\\image\\OpenSC2K_20261026_061035\\reference\\art-style\\team-ui-style.png"
+      ],
+      "transparentBackground": false,
+      "status": "native-generated; visual-topic-and-UI-review-pending",
+      "nativeFile": "assets/illustrations/batch-36/illustration-402-native.png",
+      "sha256": "ea552376d35713acb46a6939f4f9aba43c28dc6520c6b03468767bbf030a4817",
+      "nativeSize": [
+        1122,
+        1402
+      ],
+      "preferredUiFile": "assets/illustrations/batch-36/illustration-402-390.png",
+      "preferredUiSha256": "cd55a8290ef7111d0597711f6f1f065672988f97f5e1d5e42853a51f8d0f6f1c"
+    },
+    {
+      "assetId": "illustration-403",
+      "compatibilityPictureId": 403,
+      "nameZh": "桥梁养护",
+      "prompt": "records/ui-illustration-36-403.prompt.txt",
+      "references": [
+        "E:\\work\\image\\OpenSC2K_20261026_061035\\reference\\art-style\\mail-ui-style.png",
+        "E:\\work\\image\\OpenSC2K_20261026_061035\\reference\\art-style\\team-ui-style.png"
+      ],
+      "transparentBackground": false,
+      "status": "native-generated; visual-topic-and-UI-review-pending",
+      "nativeFile": "assets/illustrations/batch-36/illustration-403-native.png",
+      "sha256": "b9df71a74dbb8d21fba679c970be45f5321f0ceb895efa8a6dd73de874cff0cc",
+      "nativeSize": [
+        1122,
+        1402
+      ],
+      "preferredUiFile": "assets/illustrations/batch-36/illustration-403-390.png",
+      "preferredUiSha256": "929f9a6129dc982cba5515851772d10fa5101cb1ba1d549c6cfaaacebfa6e251"
+    },
+    {
+      "assetId": "illustration-404",
+      "compatibilityPictureId": 404,
+      "nameZh": "山城初建与城市成长",
+      "prompt": "records/ui-illustration-36-404.prompt.txt",
+      "references": [
+        "E:\\work\\image\\OpenSC2K_20261026_061035\\reference\\art-style\\mail-ui-style.png",
+        "E:\\work\\image\\OpenSC2K_20261026_061035\\reference\\art-style\\team-ui-style.png"
+      ],
+      "transparentBackground": false,
+      "status": "native-generated; visual-topic-and-UI-review-pending",
+      "nativeFile": "assets/illustrations/batch-36/illustration-404-native.png",
+      "sha256": "d0b9595b6fe145f6df2cd864dd96f79a837f92d9d28fa8de1422122de772802a",
+      "nativeSize": [
+        1122,
+        1402
+      ],
+      "preferredUiFile": "assets/illustrations/batch-36/illustration-404-390.png",
+      "preferredUiSha256": "3b5fcce1bc8c0772175d41939c42c9b771407f43287fbee5e9dbcb533c87308d"
+    },
+    {
+      "assetId": "illustration-405",
+      "compatibilityPictureId": 405,
+      "nameZh": "技术发明",
+      "prompt": "records/ui-illustration-36-405.prompt.txt",
+      "references": [
+        "E:\\work\\image\\OpenSC2K_20261026_061035\\reference\\art-style\\mail-ui-style.png",
+        "E:\\work\\image\\OpenSC2K_20261026_061035\\reference\\art-style\\team-ui-style.png"
+      ],
+      "transparentBackground": false,
+      "status": "native-generated; visual-topic-and-UI-review-pending",
+      "nativeFile": "assets/illustrations/batch-36/illustration-405-native.png",
+      "sha256": "154fba043d2d8ca4ccbbe1862d602b667f85483fd117d74836fe741523a9b5ee",
+      "nativeSize": [
+        1122,
+        1402
+      ],
+      "preferredUiFile": "assets/illustrations/batch-36/illustration-405-390.png",
+      "preferredUiSha256": "e0ac58192c9bb1aa3eb206a49babaf4bb4c529ce012da4172aa3b77169295262"
+    },
+    {
+      "assetId": "illustration-406",
+      "compatibilityPictureId": 406,
+      "nameZh": "国民警卫队支援",
+      "prompt": "records/ui-illustration-36-406.prompt.txt",
+      "references": [
+        "E:\\work\\image\\OpenSC2K_20261026_061035\\reference\\art-style\\mail-ui-style.png",
+        "E:\\work\\image\\OpenSC2K_20261026_061035\\reference\\art-style\\team-ui-style.png"
+      ],
+      "transparentBackground": false,
+      "status": "native-generated; visual-topic-and-UI-review-pending",
+      "nativeFile": "assets/illustrations/batch-36/illustration-406-native.png",
+      "sha256": "458285868263fedfcdd1b3494de5402c3515b26c5d847377e6ec7cbb6fe4b19d",
+      "nativeSize": [
+        1122,
+        1402
+      ],
+      "preferredUiFile": "assets/illustrations/batch-36/illustration-406-390.png",
+      "preferredUiSha256": "ddf81b49a1b10747d4596adc440c64ee4fd21cc3885b6570b4740ce193fe0875"
+    },
+    {
+      "assetId": "illustration-407",
+      "compatibilityPictureId": 407,
+      "nameZh": "市民庆典游行",
+      "prompt": "records/ui-illustration-36-407.prompt.txt",
+      "references": [
+        "E:\\work\\image\\OpenSC2K_20261026_061035\\reference\\art-style\\mail-ui-style.png",
+        "E:\\work\\image\\OpenSC2K_20261026_061035\\reference\\art-style\\team-ui-style.png"
+      ],
+      "transparentBackground": false,
+      "status": "native-generated; visual-topic-and-UI-review-pending",
+      "nativeFile": "assets/illustrations/batch-36/illustration-407-native.png",
+      "sha256": "ece1597e309b6d554bd1d1cd832142bebdc52c78bfcf6db367ca3d18f3863e04",
+      "nativeSize": [
+        1122,
+        1402
+      ],
+      "preferredUiFile": "assets/illustrations/batch-36/illustration-407-390.png",
+      "preferredUiSha256": "3c3414181945177b2b5312e8ea0c7569d4459480c45ee9e71648143d49b6ad0b"
+    },
+    {
+      "assetId": "illustration-408",
+      "compatibilityPictureId": 408,
+      "nameZh": "供水与公共建设",
+      "prompt": "records/ui-illustration-36-408.prompt.txt",
+      "references": [
+        "E:\\work\\image\\OpenSC2K_20261026_061035\\reference\\art-style\\mail-ui-style.png",
+        "E:\\work\\image\\OpenSC2K_20261026_061035\\reference\\art-style\\team-ui-style.png"
+      ],
+      "transparentBackground": false,
+      "status": "native-generated; visual-topic-and-UI-review-pending",
+      "nativeFile": "assets/illustrations/batch-36/illustration-408-native.png",
+      "sha256": "c734bd4eae1f0f10b79c87768ba8a336612cb4781239f21c69b5d25ea68182e0",
+      "nativeSize": [
+        1122,
+        1402
+      ],
+      "preferredUiFile": "assets/illustrations/batch-36/illustration-408-390.png",
+      "preferredUiSha256": "3269da4b24741a3c9bda06e785d4950572c774ad2dd4aeb84028bb1938bc20ff"
+    },
+    {
+      "assetId": "illustration-409",
+      "compatibilityPictureId": 409,
+      "nameZh": "市场与就业",
+      "prompt": "records/ui-illustration-36-409.prompt.txt",
+      "references": [
+        "E:\\work\\image\\OpenSC2K_20261026_061035\\reference\\art-style\\mail-ui-style.png",
+        "E:\\work\\image\\OpenSC2K_20261026_061035\\reference\\art-style\\team-ui-style.png"
+      ],
+      "transparentBackground": false,
+      "status": "native-generated; visual-topic-and-UI-review-pending",
+      "nativeFile": "assets/illustrations/batch-36/illustration-409-native.png",
+      "sha256": "80bec15eaa4615c64b2b545288971258d9037f29eb1f757e658713ed8ad5928d",
+      "nativeSize": [
+        1122,
+        1402
+      ],
+      "preferredUiFile": "assets/illustrations/batch-36/illustration-409-390.png",
+      "preferredUiSha256": "4caa63585b16e11b2701c7b57a6b68a3fd1d82665d2b14881f3783a61cd6ca68"
+    },
+    {
+      "assetId": "illustration-410",
+      "compatibilityPictureId": 410,
+      "nameZh": "社区治安",
+      "prompt": "records/ui-illustration-36-410.prompt.txt",
+      "references": [
+        "E:\\work\\image\\OpenSC2K_20261026_061035\\reference\\art-style\\mail-ui-style.png",
+        "E:\\work\\image\\OpenSC2K_20261026_061035\\reference\\art-style\\team-ui-style.png"
+      ],
+      "transparentBackground": false,
+      "status": "native-generated; visual-topic-and-UI-review-pending",
+      "nativeFile": "assets/illustrations/batch-36/illustration-410-native.png",
+      "sha256": "86b021ef4a7e17f5807478205c27a2e84a0053ba766c62254bcb17310c725946",
+      "nativeSize": [
+        1122,
+        1402
+      ],
+      "preferredUiFile": "assets/illustrations/batch-36/illustration-410-390.png",
+      "preferredUiSha256": "10719b939a70143b6020b6aa6426f1486070caeb5254fa683c2d04fdd1f9b052"
+    },
+    {
+      "assetId": "illustration-411",
+      "compatibilityPictureId": 411,
+      "nameZh": "环境与公共健康",
+      "prompt": "records/ui-illustration-36-411.prompt.txt",
+      "references": [
+        "E:\\work\\image\\OpenSC2K_20261026_061035\\reference\\art-style\\mail-ui-style.png",
+        "E:\\work\\image\\OpenSC2K_20261026_061035\\reference\\art-style\\team-ui-style.png"
+      ],
+      "transparentBackground": false,
+      "status": "native-generated; visual-topic-and-UI-review-pending",
+      "nativeFile": "assets/illustrations/batch-36/illustration-411-native.png",
+      "sha256": "0c71db43b54b1089b70f98b11f9eafc480aa91b5a8624556c164208d249a8896",
+      "nativeSize": [
+        1122,
+        1402
+      ],
+      "preferredUiFile": "assets/illustrations/batch-36/illustration-411-390.png",
+      "preferredUiSha256": "62bff1826f13b17771141de32e3d43c974606896d83466184c8c3f3b8542296b"
+    },
+    {
+      "assetId": "illustration-protest",
+      "compatibilityPictureId": null,
+      "nameZh": "居民异议与森林保护",
+      "prompt": "records/ui-illustration-36-protest.prompt.txt",
+      "references": [
+        "E:\\work\\image\\OpenSC2K_20261026_061035\\reference\\art-style\\mail-ui-style.png",
+        "E:\\work\\image\\OpenSC2K_20261026_061035\\reference\\art-style\\team-ui-style.png"
+      ],
+      "transparentBackground": false,
+      "status": "native-generated; visual-topic-and-UI-review-pending",
+      "nativeFile": "assets/illustrations/batch-36/illustration-protest-native.png",
+      "sha256": "7979164a02ef411f786cd612155a37b81dcc01fbb6e69dfc331a7cd0c3ac7ddc",
+      "nativeSize": [
+        1122,
+        1402
+      ],
+      "preferredUiFile": "assets/illustrations/batch-36/illustration-protest-390.png",
+      "preferredUiSha256": "1a2fbd601cba748f73c9c49d13fbe19b4c62b57aadc051be4505eee91f1f57ea"
+    },
+    {
+      "assetId": "illustration-recovery",
+      "compatibilityPictureId": null,
+      "nameZh": "灾后恢复",
+      "prompt": "records/ui-illustration-36-recovery.prompt.txt",
+      "references": [
+        "E:\\work\\image\\OpenSC2K_20261026_061035\\reference\\art-style\\mail-ui-style.png",
+        "E:\\work\\image\\OpenSC2K_20261026_061035\\reference\\art-style\\team-ui-style.png"
+      ],
+      "transparentBackground": false,
+      "status": "native-generated; visual-topic-and-UI-review-pending",
+      "nativeFile": "assets/illustrations/batch-36/illustration-recovery-native.png",
+      "generationConfigSnapshot": {
+        "schema_version": 1,
+        "model": "gpt-image-2.6-sunburst",
+        "quality": "max",
+        "builtin_product": "ChatGPT Images 2.6",
+        "selection": "latest_verified",
+        "preferred_route": "builtin",
+        "verified_on": "2026-11-08",
+        "sources": {
+          "release": "https://openai.com/index/introducing-images-2-6/",
+          "model": "https://developers.openai.com/api/docs/models/gpt-image-2.6-sunburst",
+          "quality": "https://developers.openai.com/api/docs/guides/image-prompting"
+        },
+        "task_overrides": {
+          "maps": {
+            "quality": "max",
+            "production_side": 1254,
+            "minimum_new_native_side": 1254,
+            "scope": "compact_whole_map_preview_then_complete_formal_blocks",
+            "authority": "direct_human_compact_preview_recreation_and_start_work",
+            "rule": "docs/MAP_UNIFIED_COORDINATION_20261028/whole-tile-production-rule-20261030-v008.json",
+            "native_size_policy": "observed_builtin_square_target_preserve_actual_return_no_upscale",
+            "grid_axis_scale": null,
+            "world_extent_axis_scale": null,
+            "art_acceptance_policy": "docs/MAP_UNIFIED_COORDINATION_20261028/human-map-detail-and-guiyuan-scale-20261031-v001.json",
+            "map_specific_world_overrides": {
+              "current-main-city": {
+                "normal_grid": null,
+                "basis": "Latest author grid pending under40sec and eachappearance<=128; PC4K nearabout1.5;11x11 mathematical candidate only",
+                "policy": "D:/work/image/docs/MAP_UNIFIED_COORDINATION_20261028/human-all16-wendao-scene-reference-preview-resume-20261102-v001.json",
+                "layout_revision_policy": "docs/MAP_UNIFIED_COORDINATION_20261028/guiyuan-preview-river-and-grass-20261031-v001.json"
+              }
+            },
+            "vegetation_building_and_walkable_open_space_policy": "docs/MAP_UNIFIED_COORDINATION_20261028/human-all16-vegetation-building-paths-20261101-v001.json",
+            "world_extent_axis_scale_status": "Per-author latest valid plan, max40sec; former50/900/1200 withdrawn",
+            "world_scale_and_movement_policy": "docs/MAP_UNIFIED_COORDINATION_20261028/human-all16-max40s-native1254-cap128-per-appearance-latest-counts-20261101-v001.json",
+            "scenery_reference_policy": "docs/MAP_UNIFIED_COORDINATION_20261028/human-all16-wendao-video-daoist-chibi-four-appearances-runtime1024-20261101-v001.json",
+            "runtime_delivery_side": 1024,
+            "native_source_preserved": true,
+            "runtime_delivery_is_derived_not_new_generation": true,
+            "all_appearances_daylight_only": true,
+            "daylight_policy": "docs/MAP_UNIFIED_COORDINATION_20261028/human-all16-pause-and-all-daylight-20261101-v001.json",
+            "human_production_paused": false,
+            "production_phase": "all16_distinct_scene_preview_recreation_then_continuous_complete_formal_blocks",
+            "preview_first_resume_policy": "docs/MAP_UNIFIED_COORDINATION_20261028/human-all16-preview-revision-first-resume-20261101-v001.json",
+            "per_map_continuation_policy": "docs/MAP_UNIFIED_COORDINATION_20261028/human-preview-first-per-map-immediate-continuation-20261101-v001.json",
+            "light_pollution_correction_policy": "docs/MAP_UNIFIED_COORDINATION_20261028/human-all16-reduce-glare-daylight-materials-20261101-v001.json",
+            "daylight_material_lighting_target": "soft_diffuse_daylight_matte_materials_restrained_highlights_no_HDR_bloom",
+            "primary_delivery": "highest_actual_native_png_plus_1024_derived_runtime_tiles",
+            "compatibility_runtime_delivery_side": 1024,
+            "latest_world_grid_count_policy": "docs/MAP_UNIFIED_COORDINATION_20261028/human-all16-max40s-native1254-cap128-per-appearance-latest-counts-20261101-v001.json",
+            "max_travel_diameter_seconds": 40,
+            "tile_cap_per_appearance": 128,
+            "grid_axis_scale_status": "per_map_latest_manifest_under40seconds_and128cap_not_fixed_half_grid",
+            "latest_complete_reference_search_policy": "D:/work/image/docs/MAP_UNIFIED_COORDINATION_20261028/human-whole-map-search-show-first-all16-keep-paused-20261102-v001.json",
+            "reference_source_scope": "Wendao mobile or PC, official or nonofficial; actual full-map coverage separately verified",
+            "latest_human_preview_resume_policy": "D:/work/image/docs/MAP_UNIFIED_COORDINATION_20261028/human-all16-wendao-scene-reference-preview-resume-20261102-v001.json",
+            "complete_reference_asset_is_required": false,
+            "latest_complete_reference_search_policy_status": "historical_superseded_as_production_gate_by_direct_human_resume",
+            "historical_guiyuan_world_override_before_latest40s_and_4k": {
+              "normal_grid": [
+                8,
+                8
+              ],
+              "world_extent_axis_scale": null,
+              "basis": "Main north-south actual route >=50s at2x movement; provisional world1200/route>=900, integration pending",
+              "policy": "docs/MAP_UNIFIED_COORDINATION_20261028/human-all16-world-expansion-speed2x-main50s-20261101-v001.json",
+              "layout_revision_policy": "docs/MAP_UNIFIED_COORDINATION_20261028/guiyuan-preview-river-and-grass-20261031-v001.json"
+            },
+            "latest_human_client_reference_density_policy": "D:/work/image/docs/MAP_UNIFIED_COORDINATION_20261028/human-client-map-original-proportion-8x8-1024-20261102/policy-issued-v002.json",
+            "target_runtime_total_pixel_ratio_to_actual_reference": 2.0,
+            "preserve_each_reference_scene_aspect": true,
+            "human_approved_preview_directions": {
+              "tingzhu-village": "e6c88a74c9317d02b1a1f79cc15ed580546e061b89d6598ad9775c21c36083cb",
+              "xuanchao-marsh": "b47db21c03969c1b692debeb4ea3af6368d8474b09a60b1ff29e50f197f7b004"
+            },
+            "actual_builtin_submission_runtime_guard": {
+              "path": "D:/work/image/docs/MAP_UNIFIED_COORDINATION_20261028/human-client-map-original-proportion-8x8-1024-20261102/builtin-quota-block-v001.json",
+              "sha256": "220ade598c9627a41b8829855da0dadf4342460be1b8620d7cff3eab50290961",
+              "bytes": 1483
+            },
+            "actual_builtin_submission_blocked_until_utc": "2026-11-03T03:34:57Z",
+            "active_appearance_ids": [
+              "normal",
+              "spring",
+              "midautumn"
+            ],
+            "active_appearance_count": 3,
+            "standalone_lantern_new_production_allowed": false,
+            "latest_human_appearance_and_resumption_policy": {
+              "path": "D:/work/image/docs/MAP_UNIFIED_COORDINATION_20261028/human-three-appearances-strong-festivals-resume-20261102-v001.json",
+              "sha256": "a9b3e00a66a3ec6b7ff524b221b382585384767af2ef53ead9d50005b9ae3d0f",
+              "bytes": 4704
+            },
+            "actual_builtin_safe_reset_time_reached": true,
+            "actual_builtin_post_reset_success_evidence": {
+              "path": "D:/work/image/docs/MAP_UNIFIED_COORDINATION_20261028/post-reset-preview-returns-root-freeze-20261102-v004.json",
+              "sha256": "01d949f2beabb6f180c4f18fea2b6617069e325cebf491b4a466d330d698fdde",
+              "bytes": 3850
+            },
+            "complete_festival_element_library": {
+              "path": "D:/work/image/docs/MAP_UNIFIED_COORDINATION_20261028/FESTIVAL_ART_ELEMENTS_20261102.md",
+              "sha256": "02dc05cf3d194060aed60a2b0e80a7052684372b653d45e71314bbe193ece8fc",
+              "bytes": 10315
+            }
+          }
+        }
+      },
+      "continuationAt": "2026-11-12T05:43:36.430723+00:00",
+      "sha256": "01e0afde65afa44d95404f72066edeca9f25db865fe48a18eaad68b9c6c3bbfe",
+      "nativeSize": [
+        1122,
+        1402
+      ],
+      "preferredUiFile": "assets/illustrations/batch-36/illustration-recovery-390.png",
+      "preferredUiSha256": "6e0527b2ec688811c8460d792843b54fe157481f3937dcbcc90e14d3ee676e60"
+    },
+    {
+      "assetId": "illustration-planning",
+      "compatibilityPictureId": null,
+      "nameZh": "公共设施需求与市政规划",
+      "prompt": "records/ui-illustration-36-planning.prompt.txt",
+      "references": [
+        "E:\\work\\image\\OpenSC2K_20261026_061035\\reference\\art-style\\mail-ui-style.png",
+        "E:\\work\\image\\OpenSC2K_20261026_061035\\reference\\art-style\\team-ui-style.png"
+      ],
+      "transparentBackground": false,
+      "status": "native-generated; visual-topic-and-UI-review-pending",
+      "nativeFile": "assets/illustrations/batch-36/illustration-planning-native.png",
+      "generationConfigSnapshot": {
+        "schema_version": 1,
+        "model": "gpt-image-2.6-sunburst",
+        "quality": "max",
+        "builtin_product": "ChatGPT Images 2.6",
+        "selection": "latest_verified",
+        "preferred_route": "builtin",
+        "verified_on": "2026-11-08",
+        "sources": {
+          "release": "https://openai.com/index/introducing-images-2-6/",
+          "model": "https://developers.openai.com/api/docs/models/gpt-image-2.6-sunburst",
+          "quality": "https://developers.openai.com/api/docs/guides/image-prompting"
+        },
+        "task_overrides": {
+          "maps": {
+            "quality": "max",
+            "production_side": 1254,
+            "minimum_new_native_side": 1254,
+            "scope": "compact_whole_map_preview_then_complete_formal_blocks",
+            "authority": "direct_human_compact_preview_recreation_and_start_work",
+            "rule": "docs/MAP_UNIFIED_COORDINATION_20261028/whole-tile-production-rule-20261030-v008.json",
+            "native_size_policy": "observed_builtin_square_target_preserve_actual_return_no_upscale",
+            "grid_axis_scale": null,
+            "world_extent_axis_scale": null,
+            "art_acceptance_policy": "docs/MAP_UNIFIED_COORDINATION_20261028/human-map-detail-and-guiyuan-scale-20261031-v001.json",
+            "map_specific_world_overrides": {
+              "current-main-city": {
+                "normal_grid": null,
+                "basis": "Latest author grid pending under40sec and eachappearance<=128; PC4K nearabout1.5;11x11 mathematical candidate only",
+                "policy": "D:/work/image/docs/MAP_UNIFIED_COORDINATION_20261028/human-all16-wendao-scene-reference-preview-resume-20261102-v001.json",
+                "layout_revision_policy": "docs/MAP_UNIFIED_COORDINATION_20261028/guiyuan-preview-river-and-grass-20261031-v001.json"
+              }
+            },
+            "vegetation_building_and_walkable_open_space_policy": "docs/MAP_UNIFIED_COORDINATION_20261028/human-all16-vegetation-building-paths-20261101-v001.json",
+            "world_extent_axis_scale_status": "Per-author latest valid plan, max40sec; former50/900/1200 withdrawn",
+            "world_scale_and_movement_policy": "docs/MAP_UNIFIED_COORDINATION_20261028/human-all16-max40s-native1254-cap128-per-appearance-latest-counts-20261101-v001.json",
+            "scenery_reference_policy": "docs/MAP_UNIFIED_COORDINATION_20261028/human-all16-wendao-video-daoist-chibi-four-appearances-runtime1024-20261101-v001.json",
+            "runtime_delivery_side": 1024,
+            "native_source_preserved": true,
+            "runtime_delivery_is_derived_not_new_generation": true,
+            "all_appearances_daylight_only": true,
+            "daylight_policy": "docs/MAP_UNIFIED_COORDINATION_20261028/human-all16-pause-and-all-daylight-20261101-v001.json",
+            "human_production_paused": false,
+            "production_phase": "all16_distinct_scene_preview_recreation_then_continuous_complete_formal_blocks",
+            "preview_first_resume_policy": "docs/MAP_UNIFIED_COORDINATION_20261028/human-all16-preview-revision-first-resume-20261101-v001.json",
+            "per_map_continuation_policy": "docs/MAP_UNIFIED_COORDINATION_20261028/human-preview-first-per-map-immediate-continuation-20261101-v001.json",
+            "light_pollution_correction_policy": "docs/MAP_UNIFIED_COORDINATION_20261028/human-all16-reduce-glare-daylight-materials-20261101-v001.json",
+            "daylight_material_lighting_target": "soft_diffuse_daylight_matte_materials_restrained_highlights_no_HDR_bloom",
+            "primary_delivery": "highest_actual_native_png_plus_1024_derived_runtime_tiles",
+            "compatibility_runtime_delivery_side": 1024,
+            "latest_world_grid_count_policy": "docs/MAP_UNIFIED_COORDINATION_20261028/human-all16-max40s-native1254-cap128-per-appearance-latest-counts-20261101-v001.json",
+            "max_travel_diameter_seconds": 40,
+            "tile_cap_per_appearance": 128,
+            "grid_axis_scale_status": "per_map_latest_manifest_under40seconds_and128cap_not_fixed_half_grid",
+            "latest_complete_reference_search_policy": "D:/work/image/docs/MAP_UNIFIED_COORDINATION_20261028/human-whole-map-search-show-first-all16-keep-paused-20261102-v001.json",
+            "reference_source_scope": "Wendao mobile or PC, official or nonofficial; actual full-map coverage separately verified",
+            "latest_human_preview_resume_policy": "D:/work/image/docs/MAP_UNIFIED_COORDINATION_20261028/human-all16-wendao-scene-reference-preview-resume-20261102-v001.json",
+            "complete_reference_asset_is_required": false,
+            "latest_complete_reference_search_policy_status": "historical_superseded_as_production_gate_by_direct_human_resume",
+            "historical_guiyuan_world_override_before_latest40s_and_4k": {
+              "normal_grid": [
+                8,
+                8
+              ],
+              "world_extent_axis_scale": null,
+              "basis": "Main north-south actual route >=50s at2x movement; provisional world1200/route>=900, integration pending",
+              "policy": "docs/MAP_UNIFIED_COORDINATION_20261028/human-all16-world-expansion-speed2x-main50s-20261101-v001.json",
+              "layout_revision_policy": "docs/MAP_UNIFIED_COORDINATION_20261028/guiyuan-preview-river-and-grass-20261031-v001.json"
+            },
+            "latest_human_client_reference_density_policy": "D:/work/image/docs/MAP_UNIFIED_COORDINATION_20261028/human-client-map-original-proportion-8x8-1024-20261102/policy-issued-v002.json",
+            "target_runtime_total_pixel_ratio_to_actual_reference": 2.0,
+            "preserve_each_reference_scene_aspect": true,
+            "human_approved_preview_directions": {
+              "tingzhu-village": "e6c88a74c9317d02b1a1f79cc15ed580546e061b89d6598ad9775c21c36083cb",
+              "xuanchao-marsh": "b47db21c03969c1b692debeb4ea3af6368d8474b09a60b1ff29e50f197f7b004"
+            },
+            "actual_builtin_submission_runtime_guard": {
+              "path": "D:/work/image/docs/MAP_UNIFIED_COORDINATION_20261028/human-client-map-original-proportion-8x8-1024-20261102/builtin-quota-block-v001.json",
+              "sha256": "220ade598c9627a41b8829855da0dadf4342460be1b8620d7cff3eab50290961",
+              "bytes": 1483
+            },
+            "actual_builtin_submission_blocked_until_utc": "2026-11-03T03:34:57Z",
+            "active_appearance_ids": [
+              "normal",
+              "spring",
+              "midautumn"
+            ],
+            "active_appearance_count": 3,
+            "standalone_lantern_new_production_allowed": false,
+            "latest_human_appearance_and_resumption_policy": {
+              "path": "D:/work/image/docs/MAP_UNIFIED_COORDINATION_20261028/human-three-appearances-strong-festivals-resume-20261102-v001.json",
+              "sha256": "a9b3e00a66a3ec6b7ff524b221b382585384767af2ef53ead9d50005b9ae3d0f",
+              "bytes": 4704
+            },
+            "actual_builtin_safe_reset_time_reached": true,
+            "actual_builtin_post_reset_success_evidence": {
+              "path": "D:/work/image/docs/MAP_UNIFIED_COORDINATION_20261028/post-reset-preview-returns-root-freeze-20261102-v004.json",
+              "sha256": "01d949f2beabb6f180c4f18fea2b6617069e325cebf491b4a466d330d698fdde",
+              "bytes": 3850
+            },
+            "complete_festival_element_library": {
+              "path": "D:/work/image/docs/MAP_UNIFIED_COORDINATION_20261028/FESTIVAL_ART_ELEMENTS_20261102.md",
+              "sha256": "02dc05cf3d194060aed60a2b0e80a7052684372b653d45e71314bbe193ece8fc",
+              "bytes": 10315
+            }
+          }
+        }
+      },
+      "continuationAt": "2026-11-12T05:43:36.430855+00:00",
+      "sha256": "4e996380ca007ff23f03757aaf212722d758a27ac7b304b62919d049fb00eee6",
+      "nativeSize": [
+        1122,
+        1402
+      ],
+      "preferredUiFile": "assets/illustrations/batch-36/illustration-planning-390.png",
+      "preferredUiSha256": "849a8a59c5863e93dd62156ea52a7bdbcf4457b976535555993b4a77e26aa12a"
+    },
+    {
+      "assetId": "illustration-worldnews",
+      "compatibilityPictureId": null,
+      "nameZh": "综合新闻与市民评论",
+      "prompt": "records/ui-illustration-36-worldnews.prompt.txt",
+      "references": [
+        "E:\\work\\image\\OpenSC2K_20261026_061035\\reference\\art-style\\mail-ui-style.png",
+        "E:\\work\\image\\OpenSC2K_20261026_061035\\reference\\art-style\\team-ui-style.png"
+      ],
+      "transparentBackground": false,
+      "status": "native-generated; visual-topic-and-UI-review-pending",
+      "nativeFile": "assets/illustrations/batch-36/illustration-worldnews-native.png",
+      "generationConfigSnapshot": {
+        "schema_version": 1,
+        "model": "gpt-image-2.6-sunburst",
+        "quality": "max",
+        "builtin_product": "ChatGPT Images 2.6",
+        "selection": "latest_verified",
+        "preferred_route": "builtin",
+        "verified_on": "2026-11-08",
+        "sources": {
+          "release": "https://openai.com/index/introducing-images-2-6/",
+          "model": "https://developers.openai.com/api/docs/models/gpt-image-2.6-sunburst",
+          "quality": "https://developers.openai.com/api/docs/guides/image-prompting"
+        },
+        "task_overrides": {
+          "maps": {
+            "quality": "max",
+            "production_side": 1254,
+            "minimum_new_native_side": 1254,
+            "scope": "compact_whole_map_preview_then_complete_formal_blocks",
+            "authority": "direct_human_compact_preview_recreation_and_start_work",
+            "rule": "docs/MAP_UNIFIED_COORDINATION_20261028/whole-tile-production-rule-20261030-v008.json",
+            "native_size_policy": "observed_builtin_square_target_preserve_actual_return_no_upscale",
+            "grid_axis_scale": null,
+            "world_extent_axis_scale": null,
+            "art_acceptance_policy": "docs/MAP_UNIFIED_COORDINATION_20261028/human-map-detail-and-guiyuan-scale-20261031-v001.json",
+            "map_specific_world_overrides": {
+              "current-main-city": {
+                "normal_grid": null,
+                "basis": "Latest author grid pending under40sec and eachappearance<=128; PC4K nearabout1.5;11x11 mathematical candidate only",
+                "policy": "D:/work/image/docs/MAP_UNIFIED_COORDINATION_20261028/human-all16-wendao-scene-reference-preview-resume-20261102-v001.json",
+                "layout_revision_policy": "docs/MAP_UNIFIED_COORDINATION_20261028/guiyuan-preview-river-and-grass-20261031-v001.json"
+              }
+            },
+            "vegetation_building_and_walkable_open_space_policy": "docs/MAP_UNIFIED_COORDINATION_20261028/human-all16-vegetation-building-paths-20261101-v001.json",
+            "world_extent_axis_scale_status": "Per-author latest valid plan, max40sec; former50/900/1200 withdrawn",
+            "world_scale_and_movement_policy": "docs/MAP_UNIFIED_COORDINATION_20261028/human-all16-max40s-native1254-cap128-per-appearance-latest-counts-20261101-v001.json",
+            "scenery_reference_policy": "docs/MAP_UNIFIED_COORDINATION_20261028/human-all16-wendao-video-daoist-chibi-four-appearances-runtime1024-20261101-v001.json",
+            "runtime_delivery_side": 1024,
+            "native_source_preserved": true,
+            "runtime_delivery_is_derived_not_new_generation": true,
+            "all_appearances_daylight_only": true,
+            "daylight_policy": "docs/MAP_UNIFIED_COORDINATION_20261028/human-all16-pause-and-all-daylight-20261101-v001.json",
+            "human_production_paused": false,
+            "production_phase": "all16_distinct_scene_preview_recreation_then_continuous_complete_formal_blocks",
+            "preview_first_resume_policy": "docs/MAP_UNIFIED_COORDINATION_20261028/human-all16-preview-revision-first-resume-20261101-v001.json",
+            "per_map_continuation_policy": "docs/MAP_UNIFIED_COORDINATION_20261028/human-preview-first-per-map-immediate-continuation-20261101-v001.json",
+            "light_pollution_correction_policy": "docs/MAP_UNIFIED_COORDINATION_20261028/human-all16-reduce-glare-daylight-materials-20261101-v001.json",
+            "daylight_material_lighting_target": "soft_diffuse_daylight_matte_materials_restrained_highlights_no_HDR_bloom",
+            "primary_delivery": "highest_actual_native_png_plus_1024_derived_runtime_tiles",
+            "compatibility_runtime_delivery_side": 1024,
+            "latest_world_grid_count_policy": "docs/MAP_UNIFIED_COORDINATION_20261028/human-all16-max40s-native1254-cap128-per-appearance-latest-counts-20261101-v001.json",
+            "max_travel_diameter_seconds": 40,
+            "tile_cap_per_appearance": 128,
+            "grid_axis_scale_status": "per_map_latest_manifest_under40seconds_and128cap_not_fixed_half_grid",
+            "latest_complete_reference_search_policy": "D:/work/image/docs/MAP_UNIFIED_COORDINATION_20261028/human-whole-map-search-show-first-all16-keep-paused-20261102-v001.json",
+            "reference_source_scope": "Wendao mobile or PC, official or nonofficial; actual full-map coverage separately verified",
+            "latest_human_preview_resume_policy": "D:/work/image/docs/MAP_UNIFIED_COORDINATION_20261028/human-all16-wendao-scene-reference-preview-resume-20261102-v001.json",
+            "complete_reference_asset_is_required": false,
+            "latest_complete_reference_search_policy_status": "historical_superseded_as_production_gate_by_direct_human_resume",
+            "historical_guiyuan_world_override_before_latest40s_and_4k": {
+              "normal_grid": [
+                8,
+                8
+              ],
+              "world_extent_axis_scale": null,
+              "basis": "Main north-south actual route >=50s at2x movement; provisional world1200/route>=900, integration pending",
+              "policy": "docs/MAP_UNIFIED_COORDINATION_20261028/human-all16-world-expansion-speed2x-main50s-20261101-v001.json",
+              "layout_revision_policy": "docs/MAP_UNIFIED_COORDINATION_20261028/guiyuan-preview-river-and-grass-20261031-v001.json"
+            },
+            "latest_human_client_reference_density_policy": "D:/work/image/docs/MAP_UNIFIED_COORDINATION_20261028/human-client-map-original-proportion-8x8-1024-20261102/policy-issued-v002.json",
+            "target_runtime_total_pixel_ratio_to_actual_reference": 2.0,
+            "preserve_each_reference_scene_aspect": true,
+            "human_approved_preview_directions": {
+              "tingzhu-village": "e6c88a74c9317d02b1a1f79cc15ed580546e061b89d6598ad9775c21c36083cb",
+              "xuanchao-marsh": "b47db21c03969c1b692debeb4ea3af6368d8474b09a60b1ff29e50f197f7b004"
+            },
+            "actual_builtin_submission_runtime_guard": {
+              "path": "D:/work/image/docs/MAP_UNIFIED_COORDINATION_20261028/human-client-map-original-proportion-8x8-1024-20261102/builtin-quota-block-v001.json",
+              "sha256": "220ade598c9627a41b8829855da0dadf4342460be1b8620d7cff3eab50290961",
+              "bytes": 1483
+            },
+            "actual_builtin_submission_blocked_until_utc": "2026-11-03T03:34:57Z",
+            "active_appearance_ids": [
+              "normal",
+              "spring",
+              "midautumn"
+            ],
+            "active_appearance_count": 3,
+            "standalone_lantern_new_production_allowed": false,
+            "latest_human_appearance_and_resumption_policy": {
+              "path": "D:/work/image/docs/MAP_UNIFIED_COORDINATION_20261028/human-three-appearances-strong-festivals-resume-20261102-v001.json",
+              "sha256": "a9b3e00a66a3ec6b7ff524b221b382585384767af2ef53ead9d50005b9ae3d0f",
+              "bytes": 4704
+            },
+            "actual_builtin_safe_reset_time_reached": true,
+            "actual_builtin_post_reset_success_evidence": {
+              "path": "D:/work/image/docs/MAP_UNIFIED_COORDINATION_20261028/post-reset-preview-returns-root-freeze-20261102-v004.json",
+              "sha256": "01d949f2beabb6f180c4f18fea2b6617069e325cebf491b4a466d330d698fdde",
+              "bytes": 3850
+            },
+            "complete_festival_element_library": {
+              "path": "D:/work/image/docs/MAP_UNIFIED_COORDINATION_20261028/FESTIVAL_ART_ELEMENTS_20261102.md",
+              "sha256": "02dc05cf3d194060aed60a2b0e80a7052684372b653d45e71314bbe193ece8fc",
+              "bytes": 10315
+            }
+          }
+        }
+      },
+      "continuationAt": "2026-11-12T05:43:36.435976+00:00",
+      "sha256": "79460725d462a509735414b098362a49c4e0a48adfef4d4dca2caf8293dbdc1f",
+      "nativeSize": [
+        1122,
+        1402
+      ],
+      "preferredUiFile": "assets/illustrations/batch-36/illustration-worldnews-390.png",
+      "preferredUiSha256": "cd0f068c1624d0d1971eac0f43db08234b36dd14f54087e32311d9c05098e01d"
+    },
+    {
+      "assetId": "illustration-sports",
+      "compatibilityPictureId": null,
+      "nameZh": "城市体育",
+      "prompt": "records/ui-illustration-36-sports.prompt.txt",
+      "references": [
+        "E:\\work\\image\\OpenSC2K_20261026_061035\\reference\\art-style\\mail-ui-style.png",
+        "E:\\work\\image\\OpenSC2K_20261026_061035\\reference\\art-style\\team-ui-style.png"
+      ],
+      "transparentBackground": false,
+      "status": "native-generated; visual-topic-and-UI-review-pending",
+      "nativeFile": "assets/illustrations/batch-36/illustration-sports-native.png",
+      "generationConfigSnapshot": {
+        "schema_version": 1,
+        "model": "gpt-image-2.6-sunburst",
+        "quality": "max",
+        "builtin_product": "ChatGPT Images 2.6",
+        "selection": "latest_verified",
+        "preferred_route": "builtin",
+        "verified_on": "2026-11-08",
+        "sources": {
+          "release": "https://openai.com/index/introducing-images-2-6/",
+          "model": "https://developers.openai.com/api/docs/models/gpt-image-2.6-sunburst",
+          "quality": "https://developers.openai.com/api/docs/guides/image-prompting"
+        },
+        "task_overrides": {
+          "maps": {
+            "quality": "max",
+            "production_side": 1254,
+            "minimum_new_native_side": 1254,
+            "scope": "compact_whole_map_preview_then_complete_formal_blocks",
+            "authority": "direct_human_compact_preview_recreation_and_start_work",
+            "rule": "docs/MAP_UNIFIED_COORDINATION_20261028/whole-tile-production-rule-20261030-v008.json",
+            "native_size_policy": "observed_builtin_square_target_preserve_actual_return_no_upscale",
+            "grid_axis_scale": null,
+            "world_extent_axis_scale": null,
+            "art_acceptance_policy": "docs/MAP_UNIFIED_COORDINATION_20261028/human-map-detail-and-guiyuan-scale-20261031-v001.json",
+            "map_specific_world_overrides": {
+              "current-main-city": {
+                "normal_grid": null,
+                "basis": "Latest author grid pending under40sec and eachappearance<=128; PC4K nearabout1.5;11x11 mathematical candidate only",
+                "policy": "D:/work/image/docs/MAP_UNIFIED_COORDINATION_20261028/human-all16-wendao-scene-reference-preview-resume-20261102-v001.json",
+                "layout_revision_policy": "docs/MAP_UNIFIED_COORDINATION_20261028/guiyuan-preview-river-and-grass-20261031-v001.json"
+              }
+            },
+            "vegetation_building_and_walkable_open_space_policy": "docs/MAP_UNIFIED_COORDINATION_20261028/human-all16-vegetation-building-paths-20261101-v001.json",
+            "world_extent_axis_scale_status": "Per-author latest valid plan, max40sec; former50/900/1200 withdrawn",
+            "world_scale_and_movement_policy": "docs/MAP_UNIFIED_COORDINATION_20261028/human-all16-max40s-native1254-cap128-per-appearance-latest-counts-20261101-v001.json",
+            "scenery_reference_policy": "docs/MAP_UNIFIED_COORDINATION_20261028/human-all16-wendao-video-daoist-chibi-four-appearances-runtime1024-20261101-v001.json",
+            "runtime_delivery_side": 1024,
+            "native_source_preserved": true,
+            "runtime_delivery_is_derived_not_new_generation": true,
+            "all_appearances_daylight_only": true,
+            "daylight_policy": "docs/MAP_UNIFIED_COORDINATION_20261028/human-all16-pause-and-all-daylight-20261101-v001.json",
+            "human_production_paused": false,
+            "production_phase": "all16_distinct_scene_preview_recreation_then_continuous_complete_formal_blocks",
+            "preview_first_resume_policy": "docs/MAP_UNIFIED_COORDINATION_20261028/human-all16-preview-revision-first-resume-20261101-v001.json",
+            "per_map_continuation_policy": "docs/MAP_UNIFIED_COORDINATION_20261028/human-preview-first-per-map-immediate-continuation-20261101-v001.json",
+            "light_pollution_correction_policy": "docs/MAP_UNIFIED_COORDINATION_20261028/human-all16-reduce-glare-daylight-materials-20261101-v001.json",
+            "daylight_material_lighting_target": "soft_diffuse_daylight_matte_materials_restrained_highlights_no_HDR_bloom",
+            "primary_delivery": "highest_actual_native_png_plus_1024_derived_runtime_tiles",
+            "compatibility_runtime_delivery_side": 1024,
+            "latest_world_grid_count_policy": "docs/MAP_UNIFIED_COORDINATION_20261028/human-all16-max40s-native1254-cap128-per-appearance-latest-counts-20261101-v001.json",
+            "max_travel_diameter_seconds": 40,
+            "tile_cap_per_appearance": 128,
+            "grid_axis_scale_status": "per_map_latest_manifest_under40seconds_and128cap_not_fixed_half_grid",
+            "latest_complete_reference_search_policy": "D:/work/image/docs/MAP_UNIFIED_COORDINATION_20261028/human-whole-map-search-show-first-all16-keep-paused-20261102-v001.json",
+            "reference_source_scope": "Wendao mobile or PC, official or nonofficial; actual full-map coverage separately verified",
+            "latest_human_preview_resume_policy": "D:/work/image/docs/MAP_UNIFIED_COORDINATION_20261028/human-all16-wendao-scene-reference-preview-resume-20261102-v001.json",
+            "complete_reference_asset_is_required": false,
+            "latest_complete_reference_search_policy_status": "historical_superseded_as_production_gate_by_direct_human_resume",
+            "historical_guiyuan_world_override_before_latest40s_and_4k": {
+              "normal_grid": [
+                8,
+                8
+              ],
+              "world_extent_axis_scale": null,
+              "basis": "Main north-south actual route >=50s at2x movement; provisional world1200/route>=900, integration pending",
+              "policy": "docs/MAP_UNIFIED_COORDINATION_20261028/human-all16-world-expansion-speed2x-main50s-20261101-v001.json",
+              "layout_revision_policy": "docs/MAP_UNIFIED_COORDINATION_20261028/guiyuan-preview-river-and-grass-20261031-v001.json"
+            },
+            "latest_human_client_reference_density_policy": "D:/work/image/docs/MAP_UNIFIED_COORDINATION_20261028/human-client-map-original-proportion-8x8-1024-20261102/policy-issued-v002.json",
+            "target_runtime_total_pixel_ratio_to_actual_reference": 2.0,
+            "preserve_each_reference_scene_aspect": true,
+            "human_approved_preview_directions": {
+              "tingzhu-village": "e6c88a74c9317d02b1a1f79cc15ed580546e061b89d6598ad9775c21c36083cb",
+              "xuanchao-marsh": "b47db21c03969c1b692debeb4ea3af6368d8474b09a60b1ff29e50f197f7b004"
+            },
+            "actual_builtin_submission_runtime_guard": {
+              "path": "D:/work/image/docs/MAP_UNIFIED_COORDINATION_20261028/human-client-map-original-proportion-8x8-1024-20261102/builtin-quota-block-v001.json",
+              "sha256": "220ade598c9627a41b8829855da0dadf4342460be1b8620d7cff3eab50290961",
+              "bytes": 1483
+            },
+            "actual_builtin_submission_blocked_until_utc": "2026-11-03T03:34:57Z",
+            "active_appearance_ids": [
+              "normal",
+              "spring",
+              "midautumn"
+            ],
+            "active_appearance_count": 3,
+            "standalone_lantern_new_production_allowed": false,
+            "latest_human_appearance_and_resumption_policy": {
+              "path": "D:/work/image/docs/MAP_UNIFIED_COORDINATION_20261028/human-three-appearances-strong-festivals-resume-20261102-v001.json",
+              "sha256": "a9b3e00a66a3ec6b7ff524b221b382585384767af2ef53ead9d50005b9ae3d0f",
+              "bytes": 4704
+            },
+            "actual_builtin_safe_reset_time_reached": true,
+            "actual_builtin_post_reset_success_evidence": {
+              "path": "D:/work/image/docs/MAP_UNIFIED_COORDINATION_20261028/post-reset-preview-returns-root-freeze-20261102-v004.json",
+              "sha256": "01d949f2beabb6f180c4f18fea2b6617069e325cebf491b4a466d330d698fdde",
+              "bytes": 3850
+            },
+            "complete_festival_element_library": {
+              "path": "D:/work/image/docs/MAP_UNIFIED_COORDINATION_20261028/FESTIVAL_ART_ELEMENTS_20261102.md",
+              "sha256": "02dc05cf3d194060aed60a2b0e80a7052684372b653d45e71314bbe193ece8fc",
+              "bytes": 10315
+            }
+          }
+        }
+      },
+      "continuationAt": "2026-11-12T05:43:36.436419+00:00",
+      "sha256": "e231db79224f93f187e491dfcc67986e8bbfd1e921122e1f7a8e23a7ae61c101",
+      "nativeSize": [
+        1122,
+        1402
+      ],
+      "preferredUiFile": "assets/illustrations/batch-36/illustration-sports-390.png",
+      "preferredUiSha256": "31439c9081d7025e2c287ff11b7e047aaeff03cd345071a0b3baeafb5f677300"
+    },
+    {
+      "assetId": "illustration-islands",
+      "compatibilityPictureId": null,
+      "nameZh": "群岛新生原创演示",
+      "prompt": "records/ui-illustration-36-islands.prompt.txt",
+      "references": [
+        "E:\\work\\image\\OpenSC2K_20261026_061035\\reference\\art-style\\mail-ui-style.png",
+        "E:\\work\\image\\OpenSC2K_20261026_061035\\reference\\art-style\\team-ui-style.png"
+      ],
+      "transparentBackground": false,
+      "status": "native-generated; visual-topic-and-UI-review-pending",
+      "nativeFile": "assets/illustrations/batch-36/illustration-islands-native.png",
+      "sha256": "376206474223ac73ccc05bf1b692956bba1f43a5427a6c13a392eb2967f7f608",
+      "nativeSize": [
+        1122,
+        1402
+      ],
+      "preferredUiFile": "assets/illustrations/batch-36/illustration-islands-390.png",
+      "preferredUiSha256": "2f49e8d0807b842795dacfed89c2032b395cc3ce58e84d629c2f24b0386dab6b"
+    }
+  ],
+  "pendingNativeAssets": [],
+  "useFamilyPreviews": [
+    {
+      "file": "previews/illustrations/news-400.png",
+      "sha256": "db15a461e27e940ad5e388e542aac146be212582b723c64dd5abec0eae7c240c",
+      "illustrationPicture": "400",
+      "usedAssets": [
+        {
+          "file": "assets/backgrounds/city-day.png",
+          "sha256": "dedf23f70c1f9613f31e534bd52c6bfc1d48816bdb4b80949bf36f8ae0ab9256"
+        },
+        {
+          "file": "assets/common/button_primary.png",
+          "sha256": "e9e5ada2210d1f57741a3955b7166002c0a41142a92a40f089125678c1c5a24e"
+        },
+        {
+          "file": "assets/common/button_secondary.png",
+          "sha256": "96fe5fe53fb30def6e5ee8931179911cfd6a21be1d092359f69d5941cb2999f5"
+        },
+        {
+          "file": "assets/common/close_button.png",
+          "sha256": "7194b5d71bf37d999e16f28b5ed7da55ecd9d674b438254ea134a9283b498339"
+        },
+        {
+          "file": "assets/common/field_value.png",
+          "sha256": "c175e6e627776393cb7371df797ebe88bdfa0916769829269089ee22ac9b8c46"
+        },
+        {
+          "file": "assets/common/list_card_normal.png",
+          "sha256": "ad58f542cacdea60ef0e9bbae2d40819c7fa39a8a4ebedc1fc46d8d675ee27fa"
+        },
+        {
+          "file": "assets/common/panel_main.png",
+          "sha256": "7aba0f0d6834a5f70eeb29c4308d57f171594e3e9894921569fdd6a602720663"
+        },
+        {
+          "file": "assets/common/tab_normal.png",
+          "sha256": "739afbf15673e6818831744e3d17223597a5340db81f758f769dbca5ad834c50"
+        },
+        {
+          "file": "assets/common/tab_selected.png",
+          "sha256": "e6a73b3841ba899b9599ce7790b52edbfb5993a0e63897afc8b61742b1f49e5a"
+        },
+        {
+          "file": "assets/common/title_plate.png",
+          "sha256": "b9a01536ef28813328ea538341925106c0b7fe84fe910af49e9b93abef8c96a8"
+        },
+        {
+          "file": "assets/illustrations/batch-36/illustration-400-native.png",
+          "sha256": "bc8ec28b14925ad429502424180e0ba35b5f56b2efdf74da174f1f8c1f198bfe"
+        }
+      ],
+      "layoutWarnings": [],
+      "operation": "Static original-raster scene and native UI text composition, not game-runtime execution."
+    },
+    {
+      "file": "previews/illustrations/news-401.png",
+      "sha256": "66709e5b9cbf44f6b70215a8380e1c5a7c0973838da96f2b1f8d88c1ea94cc01",
+      "illustrationPicture": "401",
+      "usedAssets": [
+        {
+          "file": "assets/backgrounds/city-day.png",
+          "sha256": "dedf23f70c1f9613f31e534bd52c6bfc1d48816bdb4b80949bf36f8ae0ab9256"
+        },
+        {
+          "file": "assets/common/button_primary.png",
+          "sha256": "e9e5ada2210d1f57741a3955b7166002c0a41142a92a40f089125678c1c5a24e"
+        },
+        {
+          "file": "assets/common/button_secondary.png",
+          "sha256": "96fe5fe53fb30def6e5ee8931179911cfd6a21be1d092359f69d5941cb2999f5"
+        },
+        {
+          "file": "assets/common/close_button.png",
+          "sha256": "7194b5d71bf37d999e16f28b5ed7da55ecd9d674b438254ea134a9283b498339"
+        },
+        {
+          "file": "assets/common/field_value.png",
+          "sha256": "c175e6e627776393cb7371df797ebe88bdfa0916769829269089ee22ac9b8c46"
+        },
+        {
+          "file": "assets/common/list_card_normal.png",
+          "sha256": "ad58f542cacdea60ef0e9bbae2d40819c7fa39a8a4ebedc1fc46d8d675ee27fa"
+        },
+        {
+          "file": "assets/common/panel_main.png",
+          "sha256": "7aba0f0d6834a5f70eeb29c4308d57f171594e3e9894921569fdd6a602720663"
+        },
+        {
+          "file": "assets/common/tab_normal.png",
+          "sha256": "739afbf15673e6818831744e3d17223597a5340db81f758f769dbca5ad834c50"
+        },
+        {
+          "file": "assets/common/tab_selected.png",
+          "sha256": "e6a73b3841ba899b9599ce7790b52edbfb5993a0e63897afc8b61742b1f49e5a"
+        },
+        {
+          "file": "assets/common/title_plate.png",
+          "sha256": "b9a01536ef28813328ea538341925106c0b7fe84fe910af49e9b93abef8c96a8"
+        },
+        {
+          "file": "assets/illustrations/batch-36/illustration-401-native.png",
+          "sha256": "125f1dfa42dbfd531a04048f7dcd6d09f1f69d88928f021e841574b3db679bd4"
+        }
+      ],
+      "layoutWarnings": [],
+      "operation": "Static original-raster scene and native UI text composition, not game-runtime execution."
+    },
+    {
+      "file": "previews/illustrations/news-402.png",
+      "sha256": "c645542c5976da6d8404a04891ce58255a12b017a6a540888a7c2a3ec5668b54",
+      "illustrationPicture": "402",
+      "usedAssets": [
+        {
+          "file": "assets/backgrounds/city-day.png",
+          "sha256": "dedf23f70c1f9613f31e534bd52c6bfc1d48816bdb4b80949bf36f8ae0ab9256"
+        },
+        {
+          "file": "assets/common/button_primary.png",
+          "sha256": "e9e5ada2210d1f57741a3955b7166002c0a41142a92a40f089125678c1c5a24e"
+        },
+        {
+          "file": "assets/common/button_secondary.png",
+          "sha256": "96fe5fe53fb30def6e5ee8931179911cfd6a21be1d092359f69d5941cb2999f5"
+        },
+        {
+          "file": "assets/common/close_button.png",
+          "sha256": "7194b5d71bf37d999e16f28b5ed7da55ecd9d674b438254ea134a9283b498339"
+        },
+        {
+          "file": "assets/common/field_value.png",
+          "sha256": "c175e6e627776393cb7371df797ebe88bdfa0916769829269089ee22ac9b8c46"
+        },
+        {
+          "file": "assets/common/list_card_normal.png",
+          "sha256": "ad58f542cacdea60ef0e9bbae2d40819c7fa39a8a4ebedc1fc46d8d675ee27fa"
+        },
+        {
+          "file": "assets/common/panel_main.png",
+          "sha256": "7aba0f0d6834a5f70eeb29c4308d57f171594e3e9894921569fdd6a602720663"
+        },
+        {
+          "file": "assets/common/tab_normal.png",
+          "sha256": "739afbf15673e6818831744e3d17223597a5340db81f758f769dbca5ad834c50"
+        },
+        {
+          "file": "assets/common/tab_selected.png",
+          "sha256": "e6a73b3841ba899b9599ce7790b52edbfb5993a0e63897afc8b61742b1f49e5a"
+        },
+        {
+          "file": "assets/common/title_plate.png",
+          "sha256": "b9a01536ef28813328ea538341925106c0b7fe84fe910af49e9b93abef8c96a8"
+        },
+        {
+          "file": "assets/illustrations/batch-36/illustration-402-native.png",
+          "sha256": "ea552376d35713acb46a6939f4f9aba43c28dc6520c6b03468767bbf030a4817"
+        }
+      ],
+      "layoutWarnings": [],
+      "operation": "Static original-raster scene and native UI text composition, not game-runtime execution."
+    },
+    {
+      "file": "previews/illustrations/news-403.png",
+      "sha256": "b1351b442cad58dce21be4ba94815662b9869a28fa78f37244d0f20c78172c67",
+      "illustrationPicture": "403",
+      "usedAssets": [
+        {
+          "file": "assets/backgrounds/city-day.png",
+          "sha256": "dedf23f70c1f9613f31e534bd52c6bfc1d48816bdb4b80949bf36f8ae0ab9256"
+        },
+        {
+          "file": "assets/common/button_primary.png",
+          "sha256": "e9e5ada2210d1f57741a3955b7166002c0a41142a92a40f089125678c1c5a24e"
+        },
+        {
+          "file": "assets/common/button_secondary.png",
+          "sha256": "96fe5fe53fb30def6e5ee8931179911cfd6a21be1d092359f69d5941cb2999f5"
+        },
+        {
+          "file": "assets/common/close_button.png",
+          "sha256": "7194b5d71bf37d999e16f28b5ed7da55ecd9d674b438254ea134a9283b498339"
+        },
+        {
+          "file": "assets/common/field_value.png",
+          "sha256": "c175e6e627776393cb7371df797ebe88bdfa0916769829269089ee22ac9b8c46"
+        },
+        {
+          "file": "assets/common/list_card_normal.png",
+          "sha256": "ad58f542cacdea60ef0e9bbae2d40819c7fa39a8a4ebedc1fc46d8d675ee27fa"
+        },
+        {
+          "file": "assets/common/panel_main.png",
+          "sha256": "7aba0f0d6834a5f70eeb29c4308d57f171594e3e9894921569fdd6a602720663"
+        },
+        {
+          "file": "assets/common/tab_normal.png",
+          "sha256": "739afbf15673e6818831744e3d17223597a5340db81f758f769dbca5ad834c50"
+        },
+        {
+          "file": "assets/common/tab_selected.png",
+          "sha256": "e6a73b3841ba899b9599ce7790b52edbfb5993a0e63897afc8b61742b1f49e5a"
+        },
+        {
+          "file": "assets/common/title_plate.png",
+          "sha256": "b9a01536ef28813328ea538341925106c0b7fe84fe910af49e9b93abef8c96a8"
+        },
+        {
+          "file": "assets/illustrations/batch-36/illustration-403-native.png",
+          "sha256": "b9df71a74dbb8d21fba679c970be45f5321f0ceb895efa8a6dd73de874cff0cc"
+        }
+      ],
+      "layoutWarnings": [],
+      "operation": "Static original-raster scene and native UI text composition, not game-runtime execution."
+    },
+    {
+      "file": "previews/illustrations/news-404.png",
+      "sha256": "b2446600907796e789a89e4787cb385ad32ff82e7209dbdfe6f0b4acaadb0dc3",
+      "illustrationPicture": "404",
+      "usedAssets": [
+        {
+          "file": "assets/backgrounds/city-day.png",
+          "sha256": "dedf23f70c1f9613f31e534bd52c6bfc1d48816bdb4b80949bf36f8ae0ab9256"
+        },
+        {
+          "file": "assets/common/button_primary.png",
+          "sha256": "e9e5ada2210d1f57741a3955b7166002c0a41142a92a40f089125678c1c5a24e"
+        },
+        {
+          "file": "assets/common/button_secondary.png",
+          "sha256": "96fe5fe53fb30def6e5ee8931179911cfd6a21be1d092359f69d5941cb2999f5"
+        },
+        {
+          "file": "assets/common/close_button.png",
+          "sha256": "7194b5d71bf37d999e16f28b5ed7da55ecd9d674b438254ea134a9283b498339"
+        },
+        {
+          "file": "assets/common/field_value.png",
+          "sha256": "c175e6e627776393cb7371df797ebe88bdfa0916769829269089ee22ac9b8c46"
+        },
+        {
+          "file": "assets/common/list_card_normal.png",
+          "sha256": "ad58f542cacdea60ef0e9bbae2d40819c7fa39a8a4ebedc1fc46d8d675ee27fa"
+        },
+        {
+          "file": "assets/common/panel_main.png",
+          "sha256": "7aba0f0d6834a5f70eeb29c4308d57f171594e3e9894921569fdd6a602720663"
+        },
+        {
+          "file": "assets/common/tab_normal.png",
+          "sha256": "739afbf15673e6818831744e3d17223597a5340db81f758f769dbca5ad834c50"
+        },
+        {
+          "file": "assets/common/tab_selected.png",
+          "sha256": "e6a73b3841ba899b9599ce7790b52edbfb5993a0e63897afc8b61742b1f49e5a"
+        },
+        {
+          "file": "assets/common/title_plate.png",
+          "sha256": "b9a01536ef28813328ea538341925106c0b7fe84fe910af49e9b93abef8c96a8"
+        },
+        {
+          "file": "assets/illustrations/batch-36/illustration-404-native.png",
+          "sha256": "d0b9595b6fe145f6df2cd864dd96f79a837f92d9d28fa8de1422122de772802a"
+        }
+      ],
+      "layoutWarnings": [],
+      "operation": "Static original-raster scene and native UI text composition, not game-runtime execution."
+    },
+    {
+      "file": "previews/illustrations/news-405.png",
+      "sha256": "d4ffa49e0d650e1ca7a6290677bdd467b43b2c588d29319328492058647609ab",
+      "illustrationPicture": "405",
+      "usedAssets": [
+        {
+          "file": "assets/backgrounds/city-day.png",
+          "sha256": "dedf23f70c1f9613f31e534bd52c6bfc1d48816bdb4b80949bf36f8ae0ab9256"
+        },
+        {
+          "file": "assets/common/button_primary.png",
+          "sha256": "e9e5ada2210d1f57741a3955b7166002c0a41142a92a40f089125678c1c5a24e"
+        },
+        {
+          "file": "assets/common/button_secondary.png",
+          "sha256": "96fe5fe53fb30def6e5ee8931179911cfd6a21be1d092359f69d5941cb2999f5"
+        },
+        {
+          "file": "assets/common/close_button.png",
+          "sha256": "7194b5d71bf37d999e16f28b5ed7da55ecd9d674b438254ea134a9283b498339"
+        },
+        {
+          "file": "assets/common/field_value.png",
+          "sha256": "c175e6e627776393cb7371df797ebe88bdfa0916769829269089ee22ac9b8c46"
+        },
+        {
+          "file": "assets/common/list_card_normal.png",
+          "sha256": "ad58f542cacdea60ef0e9bbae2d40819c7fa39a8a4ebedc1fc46d8d675ee27fa"
+        },
+        {
+          "file": "assets/common/panel_main.png",
+          "sha256": "7aba0f0d6834a5f70eeb29c4308d57f171594e3e9894921569fdd6a602720663"
+        },
+        {
+          "file": "assets/common/tab_normal.png",
+          "sha256": "739afbf15673e6818831744e3d17223597a5340db81f758f769dbca5ad834c50"
+        },
+        {
+          "file": "assets/common/tab_selected.png",
+          "sha256": "e6a73b3841ba899b9599ce7790b52edbfb5993a0e63897afc8b61742b1f49e5a"
+        },
+        {
+          "file": "assets/common/title_plate.png",
+          "sha256": "b9a01536ef28813328ea538341925106c0b7fe84fe910af49e9b93abef8c96a8"
+        },
+        {
+          "file": "assets/illustrations/batch-36/illustration-405-native.png",
+          "sha256": "154fba043d2d8ca4ccbbe1862d602b667f85483fd117d74836fe741523a9b5ee"
+        }
+      ],
+      "layoutWarnings": [],
+      "operation": "Static original-raster scene and native UI text composition, not game-runtime execution."
+    },
+    {
+      "file": "previews/illustrations/news-406.png",
+      "sha256": "a378f3748648593343fe1f03bc714d384d9aa92171b25a7b4ef0814f82a38160",
+      "illustrationPicture": "406",
+      "usedAssets": [
+        {
+          "file": "assets/backgrounds/city-day.png",
+          "sha256": "dedf23f70c1f9613f31e534bd52c6bfc1d48816bdb4b80949bf36f8ae0ab9256"
+        },
+        {
+          "file": "assets/common/button_primary.png",
+          "sha256": "e9e5ada2210d1f57741a3955b7166002c0a41142a92a40f089125678c1c5a24e"
+        },
+        {
+          "file": "assets/common/button_secondary.png",
+          "sha256": "96fe5fe53fb30def6e5ee8931179911cfd6a21be1d092359f69d5941cb2999f5"
+        },
+        {
+          "file": "assets/common/close_button.png",
+          "sha256": "7194b5d71bf37d999e16f28b5ed7da55ecd9d674b438254ea134a9283b498339"
+        },
+        {
+          "file": "assets/common/field_value.png",
+          "sha256": "c175e6e627776393cb7371df797ebe88bdfa0916769829269089ee22ac9b8c46"
+        },
+        {
+          "file": "assets/common/list_card_normal.png",
+          "sha256": "ad58f542cacdea60ef0e9bbae2d40819c7fa39a8a4ebedc1fc46d8d675ee27fa"
+        },
+        {
+          "file": "assets/common/panel_main.png",
+          "sha256": "7aba0f0d6834a5f70eeb29c4308d57f171594e3e9894921569fdd6a602720663"
+        },
+        {
+          "file": "assets/common/tab_normal.png",
+          "sha256": "739afbf15673e6818831744e3d17223597a5340db81f758f769dbca5ad834c50"
+        },
+        {
+          "file": "assets/common/tab_selected.png",
+          "sha256": "e6a73b3841ba899b9599ce7790b52edbfb5993a0e63897afc8b61742b1f49e5a"
+        },
+        {
+          "file": "assets/common/title_plate.png",
+          "sha256": "b9a01536ef28813328ea538341925106c0b7fe84fe910af49e9b93abef8c96a8"
+        },
+        {
+          "file": "assets/illustrations/batch-36/illustration-406-native.png",
+          "sha256": "458285868263fedfcdd1b3494de5402c3515b26c5d847377e6ec7cbb6fe4b19d"
+        }
+      ],
+      "layoutWarnings": [],
+      "operation": "Static original-raster scene and native UI text composition, not game-runtime execution."
+    },
+    {
+      "file": "previews/illustrations/news-407.png",
+      "sha256": "0f14b364c932e3e7d0da2e12ff76236078d976fed5e4d7c5aea9055d2bc55997",
+      "illustrationPicture": "407",
+      "usedAssets": [
+        {
+          "file": "assets/backgrounds/city-day.png",
+          "sha256": "dedf23f70c1f9613f31e534bd52c6bfc1d48816bdb4b80949bf36f8ae0ab9256"
+        },
+        {
+          "file": "assets/common/button_primary.png",
+          "sha256": "e9e5ada2210d1f57741a3955b7166002c0a41142a92a40f089125678c1c5a24e"
+        },
+        {
+          "file": "assets/common/button_secondary.png",
+          "sha256": "96fe5fe53fb30def6e5ee8931179911cfd6a21be1d092359f69d5941cb2999f5"
+        },
+        {
+          "file": "assets/common/close_button.png",
+          "sha256": "7194b5d71bf37d999e16f28b5ed7da55ecd9d674b438254ea134a9283b498339"
+        },
+        {
+          "file": "assets/common/field_value.png",
+          "sha256": "c175e6e627776393cb7371df797ebe88bdfa0916769829269089ee22ac9b8c46"
+        },
+        {
+          "file": "assets/common/list_card_normal.png",
+          "sha256": "ad58f542cacdea60ef0e9bbae2d40819c7fa39a8a4ebedc1fc46d8d675ee27fa"
+        },
+        {
+          "file": "assets/common/panel_main.png",
+          "sha256": "7aba0f0d6834a5f70eeb29c4308d57f171594e3e9894921569fdd6a602720663"
+        },
+        {
+          "file": "assets/common/tab_normal.png",
+          "sha256": "739afbf15673e6818831744e3d17223597a5340db81f758f769dbca5ad834c50"
+        },
+        {
+          "file": "assets/common/tab_selected.png",
+          "sha256": "e6a73b3841ba899b9599ce7790b52edbfb5993a0e63897afc8b61742b1f49e5a"
+        },
+        {
+          "file": "assets/common/title_plate.png",
+          "sha256": "b9a01536ef28813328ea538341925106c0b7fe84fe910af49e9b93abef8c96a8"
+        },
+        {
+          "file": "assets/illustrations/batch-36/illustration-407-native.png",
+          "sha256": "ece1597e309b6d554bd1d1cd832142bebdc52c78bfcf6db367ca3d18f3863e04"
+        }
+      ],
+      "layoutWarnings": [],
+      "operation": "Static original-raster scene and native UI text composition, not game-runtime execution."
+    },
+    {
+      "file": "previews/illustrations/news-408.png",
+      "sha256": "8685d20b8cc802dc1e838052115c8d68874c6a630525f42d269063b2e124caa8",
+      "illustrationPicture": "408",
+      "usedAssets": [
+        {
+          "file": "assets/backgrounds/city-day.png",
+          "sha256": "dedf23f70c1f9613f31e534bd52c6bfc1d48816bdb4b80949bf36f8ae0ab9256"
+        },
+        {
+          "file": "assets/common/button_primary.png",
+          "sha256": "e9e5ada2210d1f57741a3955b7166002c0a41142a92a40f089125678c1c5a24e"
+        },
+        {
+          "file": "assets/common/button_secondary.png",
+          "sha256": "96fe5fe53fb30def6e5ee8931179911cfd6a21be1d092359f69d5941cb2999f5"
+        },
+        {
+          "file": "assets/common/close_button.png",
+          "sha256": "7194b5d71bf37d999e16f28b5ed7da55ecd9d674b438254ea134a9283b498339"
+        },
+        {
+          "file": "assets/common/field_value.png",
+          "sha256": "c175e6e627776393cb7371df797ebe88bdfa0916769829269089ee22ac9b8c46"
+        },
+        {
+          "file": "assets/common/list_card_normal.png",
+          "sha256": "ad58f542cacdea60ef0e9bbae2d40819c7fa39a8a4ebedc1fc46d8d675ee27fa"
+        },
+        {
+          "file": "assets/common/panel_main.png",
+          "sha256": "7aba0f0d6834a5f70eeb29c4308d57f171594e3e9894921569fdd6a602720663"
+        },
+        {
+          "file": "assets/common/tab_normal.png",
+          "sha256": "739afbf15673e6818831744e3d17223597a5340db81f758f769dbca5ad834c50"
+        },
+        {
+          "file": "assets/common/tab_selected.png",
+          "sha256": "e6a73b3841ba899b9599ce7790b52edbfb5993a0e63897afc8b61742b1f49e5a"
+        },
+        {
+          "file": "assets/common/title_plate.png",
+          "sha256": "b9a01536ef28813328ea538341925106c0b7fe84fe910af49e9b93abef8c96a8"
+        },
+        {
+          "file": "assets/illustrations/batch-36/illustration-408-native.png",
+          "sha256": "c734bd4eae1f0f10b79c87768ba8a336612cb4781239f21c69b5d25ea68182e0"
+        }
+      ],
+      "layoutWarnings": [],
+      "operation": "Static original-raster scene and native UI text composition, not game-runtime execution."
+    },
+    {
+      "file": "previews/illustrations/news-409.png",
+      "sha256": "b5b938cbe57fd8294489c6c3c2cc28a5c797557275ce58d6f2222ac7716740a0",
+      "illustrationPicture": "409",
+      "usedAssets": [
+        {
+          "file": "assets/backgrounds/city-day.png",
+          "sha256": "dedf23f70c1f9613f31e534bd52c6bfc1d48816bdb4b80949bf36f8ae0ab9256"
+        },
+        {
+          "file": "assets/common/button_primary.png",
+          "sha256": "e9e5ada2210d1f57741a3955b7166002c0a41142a92a40f089125678c1c5a24e"
+        },
+        {
+          "file": "assets/common/button_secondary.png",
+          "sha256": "96fe5fe53fb30def6e5ee8931179911cfd6a21be1d092359f69d5941cb2999f5"
+        },
+        {
+          "file": "assets/common/close_button.png",
+          "sha256": "7194b5d71bf37d999e16f28b5ed7da55ecd9d674b438254ea134a9283b498339"
+        },
+        {
+          "file": "assets/common/field_value.png",
+          "sha256": "c175e6e627776393cb7371df797ebe88bdfa0916769829269089ee22ac9b8c46"
+        },
+        {
+          "file": "assets/common/list_card_normal.png",
+          "sha256": "ad58f542cacdea60ef0e9bbae2d40819c7fa39a8a4ebedc1fc46d8d675ee27fa"
+        },
+        {
+          "file": "assets/common/panel_main.png",
+          "sha256": "7aba0f0d6834a5f70eeb29c4308d57f171594e3e9894921569fdd6a602720663"
+        },
+        {
+          "file": "assets/common/tab_normal.png",
+          "sha256": "739afbf15673e6818831744e3d17223597a5340db81f758f769dbca5ad834c50"
+        },
+        {
+          "file": "assets/common/tab_selected.png",
+          "sha256": "e6a73b3841ba899b9599ce7790b52edbfb5993a0e63897afc8b61742b1f49e5a"
+        },
+        {
+          "file": "assets/common/title_plate.png",
+          "sha256": "b9a01536ef28813328ea538341925106c0b7fe84fe910af49e9b93abef8c96a8"
+        },
+        {
+          "file": "assets/illustrations/batch-36/illustration-409-native.png",
+          "sha256": "80bec15eaa4615c64b2b545288971258d9037f29eb1f757e658713ed8ad5928d"
+        }
+      ],
+      "layoutWarnings": [],
+      "operation": "Static original-raster scene and native UI text composition, not game-runtime execution."
+    },
+    {
+      "file": "previews/illustrations/news-410.png",
+      "sha256": "514ea01e17da62103b6c86e31db910542abbd6d7188bb38478dffd26086027f0",
+      "illustrationPicture": "410",
+      "usedAssets": [
+        {
+          "file": "assets/backgrounds/city-day.png",
+          "sha256": "dedf23f70c1f9613f31e534bd52c6bfc1d48816bdb4b80949bf36f8ae0ab9256"
+        },
+        {
+          "file": "assets/common/button_primary.png",
+          "sha256": "e9e5ada2210d1f57741a3955b7166002c0a41142a92a40f089125678c1c5a24e"
+        },
+        {
+          "file": "assets/common/button_secondary.png",
+          "sha256": "96fe5fe53fb30def6e5ee8931179911cfd6a21be1d092359f69d5941cb2999f5"
+        },
+        {
+          "file": "assets/common/close_button.png",
+          "sha256": "7194b5d71bf37d999e16f28b5ed7da55ecd9d674b438254ea134a9283b498339"
+        },
+        {
+          "file": "assets/common/field_value.png",
+          "sha256": "c175e6e627776393cb7371df797ebe88bdfa0916769829269089ee22ac9b8c46"
+        },
+        {
+          "file": "assets/common/list_card_normal.png",
+          "sha256": "ad58f542cacdea60ef0e9bbae2d40819c7fa39a8a4ebedc1fc46d8d675ee27fa"
+        },
+        {
+          "file": "assets/common/panel_main.png",
+          "sha256": "7aba0f0d6834a5f70eeb29c4308d57f171594e3e9894921569fdd6a602720663"
+        },
+        {
+          "file": "assets/common/tab_normal.png",
+          "sha256": "739afbf15673e6818831744e3d17223597a5340db81f758f769dbca5ad834c50"
+        },
+        {
+          "file": "assets/common/tab_selected.png",
+          "sha256": "e6a73b3841ba899b9599ce7790b52edbfb5993a0e63897afc8b61742b1f49e5a"
+        },
+        {
+          "file": "assets/common/title_plate.png",
+          "sha256": "b9a01536ef28813328ea538341925106c0b7fe84fe910af49e9b93abef8c96a8"
+        },
+        {
+          "file": "assets/illustrations/batch-36/illustration-410-native.png",
+          "sha256": "86b021ef4a7e17f5807478205c27a2e84a0053ba766c62254bcb17310c725946"
+        }
+      ],
+      "layoutWarnings": [],
+      "operation": "Static original-raster scene and native UI text composition, not game-runtime execution."
+    },
+    {
+      "file": "previews/illustrations/news-411.png",
+      "sha256": "0d7f9858265a567d03c6d43a077c38b74f301bc037c207bdf07b6472d2c4883e",
+      "illustrationPicture": "411",
+      "usedAssets": [
+        {
+          "file": "assets/backgrounds/city-day.png",
+          "sha256": "dedf23f70c1f9613f31e534bd52c6bfc1d48816bdb4b80949bf36f8ae0ab9256"
+        },
+        {
+          "file": "assets/common/button_primary.png",
+          "sha256": "e9e5ada2210d1f57741a3955b7166002c0a41142a92a40f089125678c1c5a24e"
+        },
+        {
+          "file": "assets/common/button_secondary.png",
+          "sha256": "96fe5fe53fb30def6e5ee8931179911cfd6a21be1d092359f69d5941cb2999f5"
+        },
+        {
+          "file": "assets/common/close_button.png",
+          "sha256": "7194b5d71bf37d999e16f28b5ed7da55ecd9d674b438254ea134a9283b498339"
+        },
+        {
+          "file": "assets/common/field_value.png",
+          "sha256": "c175e6e627776393cb7371df797ebe88bdfa0916769829269089ee22ac9b8c46"
+        },
+        {
+          "file": "assets/common/list_card_normal.png",
+          "sha256": "ad58f542cacdea60ef0e9bbae2d40819c7fa39a8a4ebedc1fc46d8d675ee27fa"
+        },
+        {
+          "file": "assets/common/panel_main.png",
+          "sha256": "7aba0f0d6834a5f70eeb29c4308d57f171594e3e9894921569fdd6a602720663"
+        },
+        {
+          "file": "assets/common/tab_normal.png",
+          "sha256": "739afbf15673e6818831744e3d17223597a5340db81f758f769dbca5ad834c50"
+        },
+        {
+          "file": "assets/common/tab_selected.png",
+          "sha256": "e6a73b3841ba899b9599ce7790b52edbfb5993a0e63897afc8b61742b1f49e5a"
+        },
+        {
+          "file": "assets/common/title_plate.png",
+          "sha256": "b9a01536ef28813328ea538341925106c0b7fe84fe910af49e9b93abef8c96a8"
+        },
+        {
+          "file": "assets/illustrations/batch-36/illustration-411-native.png",
+          "sha256": "0c71db43b54b1089b70f98b11f9eafc480aa91b5a8624556c164208d249a8896"
+        }
+      ],
+      "layoutWarnings": [],
+      "operation": "Static original-raster scene and native UI text composition, not game-runtime execution."
+    },
+    {
+      "file": "previews/illustrations/news-protest.png",
+      "sha256": "d53aca25170b9c0194a2b880496521d3a82877e2ce176932fe713b81db1aaed0",
+      "illustrationPicture": "protest",
+      "usedAssets": [
+        {
+          "file": "assets/backgrounds/city-day.png",
+          "sha256": "dedf23f70c1f9613f31e534bd52c6bfc1d48816bdb4b80949bf36f8ae0ab9256"
+        },
+        {
+          "file": "assets/common/button_primary.png",
+          "sha256": "e9e5ada2210d1f57741a3955b7166002c0a41142a92a40f089125678c1c5a24e"
+        },
+        {
+          "file": "assets/common/button_secondary.png",
+          "sha256": "96fe5fe53fb30def6e5ee8931179911cfd6a21be1d092359f69d5941cb2999f5"
+        },
+        {
+          "file": "assets/common/close_button.png",
+          "sha256": "7194b5d71bf37d999e16f28b5ed7da55ecd9d674b438254ea134a9283b498339"
+        },
+        {
+          "file": "assets/common/field_value.png",
+          "sha256": "c175e6e627776393cb7371df797ebe88bdfa0916769829269089ee22ac9b8c46"
+        },
+        {
+          "file": "assets/common/list_card_normal.png",
+          "sha256": "ad58f542cacdea60ef0e9bbae2d40819c7fa39a8a4ebedc1fc46d8d675ee27fa"
+        },
+        {
+          "file": "assets/common/panel_main.png",
+          "sha256": "7aba0f0d6834a5f70eeb29c4308d57f171594e3e9894921569fdd6a602720663"
+        },
+        {
+          "file": "assets/common/tab_normal.png",
+          "sha256": "739afbf15673e6818831744e3d17223597a5340db81f758f769dbca5ad834c50"
+        },
+        {
+          "file": "assets/common/tab_selected.png",
+          "sha256": "e6a73b3841ba899b9599ce7790b52edbfb5993a0e63897afc8b61742b1f49e5a"
+        },
+        {
+          "file": "assets/common/title_plate.png",
+          "sha256": "b9a01536ef28813328ea538341925106c0b7fe84fe910af49e9b93abef8c96a8"
+        },
+        {
+          "file": "assets/illustrations/batch-36/illustration-protest-native.png",
+          "sha256": "7979164a02ef411f786cd612155a37b81dcc01fbb6e69dfc331a7cd0c3ac7ddc"
+        }
+      ],
+      "layoutWarnings": [],
+      "operation": "Static original-raster scene and native UI text composition, not game-runtime execution."
+    },
+    {
+      "file": "previews/illustrations/news-recovery.png",
+      "sha256": "cc73f7f07eb2fbf8b1be8cba69abeb24927981d46d25abd5eaba341dd243c3d6",
+      "illustrationPicture": "recovery",
+      "usedAssets": [
+        {
+          "file": "assets/backgrounds/city-day.png",
+          "sha256": "dedf23f70c1f9613f31e534bd52c6bfc1d48816bdb4b80949bf36f8ae0ab9256"
+        },
+        {
+          "file": "assets/common/button_primary.png",
+          "sha256": "e9e5ada2210d1f57741a3955b7166002c0a41142a92a40f089125678c1c5a24e"
+        },
+        {
+          "file": "assets/common/button_secondary.png",
+          "sha256": "96fe5fe53fb30def6e5ee8931179911cfd6a21be1d092359f69d5941cb2999f5"
+        },
+        {
+          "file": "assets/common/close_button.png",
+          "sha256": "7194b5d71bf37d999e16f28b5ed7da55ecd9d674b438254ea134a9283b498339"
+        },
+        {
+          "file": "assets/common/field_value.png",
+          "sha256": "c175e6e627776393cb7371df797ebe88bdfa0916769829269089ee22ac9b8c46"
+        },
+        {
+          "file": "assets/common/list_card_normal.png",
+          "sha256": "ad58f542cacdea60ef0e9bbae2d40819c7fa39a8a4ebedc1fc46d8d675ee27fa"
+        },
+        {
+          "file": "assets/common/panel_main.png",
+          "sha256": "7aba0f0d6834a5f70eeb29c4308d57f171594e3e9894921569fdd6a602720663"
+        },
+        {
+          "file": "assets/common/tab_normal.png",
+          "sha256": "739afbf15673e6818831744e3d17223597a5340db81f758f769dbca5ad834c50"
+        },
+        {
+          "file": "assets/common/tab_selected.png",
+          "sha256": "e6a73b3841ba899b9599ce7790b52edbfb5993a0e63897afc8b61742b1f49e5a"
+        },
+        {
+          "file": "assets/common/title_plate.png",
+          "sha256": "b9a01536ef28813328ea538341925106c0b7fe84fe910af49e9b93abef8c96a8"
+        },
+        {
+          "file": "assets/illustrations/batch-36/illustration-recovery-native.png",
+          "sha256": "01e0afde65afa44d95404f72066edeca9f25db865fe48a18eaad68b9c6c3bbfe"
+        }
+      ],
+      "layoutWarnings": [],
+      "operation": "Static original-raster scene and native UI text composition, not game-runtime execution."
+    },
+    {
+      "file": "previews/illustrations/news-planning.png",
+      "sha256": "592dd3c1277b1a077bc6b15c8445a52a98d61a52cdc6f3a9b076b13bc43ea22b",
+      "illustrationPicture": "planning",
+      "usedAssets": [
+        {
+          "file": "assets/backgrounds/city-day.png",
+          "sha256": "dedf23f70c1f9613f31e534bd52c6bfc1d48816bdb4b80949bf36f8ae0ab9256"
+        },
+        {
+          "file": "assets/common/button_primary.png",
+          "sha256": "e9e5ada2210d1f57741a3955b7166002c0a41142a92a40f089125678c1c5a24e"
+        },
+        {
+          "file": "assets/common/button_secondary.png",
+          "sha256": "96fe5fe53fb30def6e5ee8931179911cfd6a21be1d092359f69d5941cb2999f5"
+        },
+        {
+          "file": "assets/common/close_button.png",
+          "sha256": "7194b5d71bf37d999e16f28b5ed7da55ecd9d674b438254ea134a9283b498339"
+        },
+        {
+          "file": "assets/common/field_value.png",
+          "sha256": "c175e6e627776393cb7371df797ebe88bdfa0916769829269089ee22ac9b8c46"
+        },
+        {
+          "file": "assets/common/list_card_normal.png",
+          "sha256": "ad58f542cacdea60ef0e9bbae2d40819c7fa39a8a4ebedc1fc46d8d675ee27fa"
+        },
+        {
+          "file": "assets/common/panel_main.png",
+          "sha256": "7aba0f0d6834a5f70eeb29c4308d57f171594e3e9894921569fdd6a602720663"
+        },
+        {
+          "file": "assets/common/tab_normal.png",
+          "sha256": "739afbf15673e6818831744e3d17223597a5340db81f758f769dbca5ad834c50"
+        },
+        {
+          "file": "assets/common/tab_selected.png",
+          "sha256": "e6a73b3841ba899b9599ce7790b52edbfb5993a0e63897afc8b61742b1f49e5a"
+        },
+        {
+          "file": "assets/common/title_plate.png",
+          "sha256": "b9a01536ef28813328ea538341925106c0b7fe84fe910af49e9b93abef8c96a8"
+        },
+        {
+          "file": "assets/illustrations/batch-36/illustration-planning-native.png",
+          "sha256": "4e996380ca007ff23f03757aaf212722d758a27ac7b304b62919d049fb00eee6"
+        }
+      ],
+      "layoutWarnings": [],
+      "operation": "Static original-raster scene and native UI text composition, not game-runtime execution."
+    },
+    {
+      "file": "previews/illustrations/news-worldnews.png",
+      "sha256": "b1c0ea66e05ef946b080a2e85e5b1a5ae73712cebcd71e3c736a693d11514024",
+      "illustrationPicture": "worldnews",
+      "usedAssets": [
+        {
+          "file": "assets/backgrounds/city-day.png",
+          "sha256": "dedf23f70c1f9613f31e534bd52c6bfc1d48816bdb4b80949bf36f8ae0ab9256"
+        },
+        {
+          "file": "assets/common/button_primary.png",
+          "sha256": "e9e5ada2210d1f57741a3955b7166002c0a41142a92a40f089125678c1c5a24e"
+        },
+        {
+          "file": "assets/common/button_secondary.png",
+          "sha256": "96fe5fe53fb30def6e5ee8931179911cfd6a21be1d092359f69d5941cb2999f5"
+        },
+        {
+          "file": "assets/common/close_button.png",
+          "sha256": "7194b5d71bf37d999e16f28b5ed7da55ecd9d674b438254ea134a9283b498339"
+        },
+        {
+          "file": "assets/common/field_value.png",
+          "sha256": "c175e6e627776393cb7371df797ebe88bdfa0916769829269089ee22ac9b8c46"
+        },
+        {
+          "file": "assets/common/list_card_normal.png",
+          "sha256": "ad58f542cacdea60ef0e9bbae2d40819c7fa39a8a4ebedc1fc46d8d675ee27fa"
+        },
+        {
+          "file": "assets/common/panel_main.png",
+          "sha256": "7aba0f0d6834a5f70eeb29c4308d57f171594e3e9894921569fdd6a602720663"
+        },
+        {
+          "file": "assets/common/tab_normal.png",
+          "sha256": "739afbf15673e6818831744e3d17223597a5340db81f758f769dbca5ad834c50"
+        },
+        {
+          "file": "assets/common/tab_selected.png",
+          "sha256": "e6a73b3841ba899b9599ce7790b52edbfb5993a0e63897afc8b61742b1f49e5a"
+        },
+        {
+          "file": "assets/common/title_plate.png",
+          "sha256": "b9a01536ef28813328ea538341925106c0b7fe84fe910af49e9b93abef8c96a8"
+        },
+        {
+          "file": "assets/illustrations/batch-36/illustration-worldnews-native.png",
+          "sha256": "79460725d462a509735414b098362a49c4e0a48adfef4d4dca2caf8293dbdc1f"
+        }
+      ],
+      "layoutWarnings": [],
+      "operation": "Static original-raster scene and native UI text composition, not game-runtime execution."
+    },
+    {
+      "file": "previews/illustrations/news-sports.png",
+      "sha256": "d37054077596d31a66b11dad6593e8b90d904da23f9e80dbdf05294f5c93ba2d",
+      "illustrationPicture": "sports",
+      "usedAssets": [
+        {
+          "file": "assets/backgrounds/city-day.png",
+          "sha256": "dedf23f70c1f9613f31e534bd52c6bfc1d48816bdb4b80949bf36f8ae0ab9256"
+        },
+        {
+          "file": "assets/common/button_primary.png",
+          "sha256": "e9e5ada2210d1f57741a3955b7166002c0a41142a92a40f089125678c1c5a24e"
+        },
+        {
+          "file": "assets/common/button_secondary.png",
+          "sha256": "96fe5fe53fb30def6e5ee8931179911cfd6a21be1d092359f69d5941cb2999f5"
+        },
+        {
+          "file": "assets/common/close_button.png",
+          "sha256": "7194b5d71bf37d999e16f28b5ed7da55ecd9d674b438254ea134a9283b498339"
+        },
+        {
+          "file": "assets/common/field_value.png",
+          "sha256": "c175e6e627776393cb7371df797ebe88bdfa0916769829269089ee22ac9b8c46"
+        },
+        {
+          "file": "assets/common/list_card_normal.png",
+          "sha256": "ad58f542cacdea60ef0e9bbae2d40819c7fa39a8a4ebedc1fc46d8d675ee27fa"
+        },
+        {
+          "file": "assets/common/panel_main.png",
+          "sha256": "7aba0f0d6834a5f70eeb29c4308d57f171594e3e9894921569fdd6a602720663"
+        },
+        {
+          "file": "assets/common/tab_normal.png",
+          "sha256": "739afbf15673e6818831744e3d17223597a5340db81f758f769dbca5ad834c50"
+        },
+        {
+          "file": "assets/common/tab_selected.png",
+          "sha256": "e6a73b3841ba899b9599ce7790b52edbfb5993a0e63897afc8b61742b1f49e5a"
+        },
+        {
+          "file": "assets/common/title_plate.png",
+          "sha256": "b9a01536ef28813328ea538341925106c0b7fe84fe910af49e9b93abef8c96a8"
+        },
+        {
+          "file": "assets/illustrations/batch-36/illustration-sports-native.png",
+          "sha256": "e231db79224f93f187e491dfcc67986e8bbfd1e921122e1f7a8e23a7ae61c101"
+        }
+      ],
+      "layoutWarnings": [],
+      "operation": "Static original-raster scene and native UI text composition, not game-runtime execution."
+    },
+    {
+      "file": "previews/illustrations/news-islands.png",
+      "sha256": "5555830a4694cfd3ec3145f8706ed9c01701a72d6bfc96131099a48fe6757ca6",
+      "illustrationPicture": "islands",
+      "usedAssets": [
+        {
+          "file": "assets/backgrounds/city-day.png",
+          "sha256": "dedf23f70c1f9613f31e534bd52c6bfc1d48816bdb4b80949bf36f8ae0ab9256"
+        },
+        {
+          "file": "assets/common/button_primary.png",
+          "sha256": "e9e5ada2210d1f57741a3955b7166002c0a41142a92a40f089125678c1c5a24e"
+        },
+        {
+          "file": "assets/common/button_secondary.png",
+          "sha256": "96fe5fe53fb30def6e5ee8931179911cfd6a21be1d092359f69d5941cb2999f5"
+        },
+        {
+          "file": "assets/common/close_button.png",
+          "sha256": "7194b5d71bf37d999e16f28b5ed7da55ecd9d674b438254ea134a9283b498339"
+        },
+        {
+          "file": "assets/common/field_value.png",
+          "sha256": "c175e6e627776393cb7371df797ebe88bdfa0916769829269089ee22ac9b8c46"
+        },
+        {
+          "file": "assets/common/list_card_normal.png",
+          "sha256": "ad58f542cacdea60ef0e9bbae2d40819c7fa39a8a4ebedc1fc46d8d675ee27fa"
+        },
+        {
+          "file": "assets/common/panel_main.png",
+          "sha256": "7aba0f0d6834a5f70eeb29c4308d57f171594e3e9894921569fdd6a602720663"
+        },
+        {
+          "file": "assets/common/tab_normal.png",
+          "sha256": "739afbf15673e6818831744e3d17223597a5340db81f758f769dbca5ad834c50"
+        },
+        {
+          "file": "assets/common/tab_selected.png",
+          "sha256": "e6a73b3841ba899b9599ce7790b52edbfb5993a0e63897afc8b61742b1f49e5a"
+        },
+        {
+          "file": "assets/common/title_plate.png",
+          "sha256": "b9a01536ef28813328ea538341925106c0b7fe84fe910af49e9b93abef8c96a8"
+        },
+        {
+          "file": "assets/illustrations/batch-36/illustration-islands-native.png",
+          "sha256": "376206474223ac73ccc05bf1b692956bba1f43a5427a6c13a392eb2967f7f608"
+        }
+      ],
+      "layoutWarnings": [],
+      "operation": "Static original-raster scene and native UI text composition, not game-runtime execution."
+    },
+    {
+      "file": "previews/illustrations/notice-119.png",
+      "sha256": "9ab607b612f75d7d8e3ef18d3e70836aee5b2a9c2574193f41bc32300fd253be",
+      "illustrationPicture": "406",
+      "usedAssets": [
+        {
+          "file": "assets/backgrounds/city-day.png",
+          "sha256": "dedf23f70c1f9613f31e534bd52c6bfc1d48816bdb4b80949bf36f8ae0ab9256"
+        },
+        {
+          "file": "assets/common/button_primary.png",
+          "sha256": "e9e5ada2210d1f57741a3955b7166002c0a41142a92a40f089125678c1c5a24e"
+        },
+        {
+          "file": "assets/common/close_button.png",
+          "sha256": "7194b5d71bf37d999e16f28b5ed7da55ecd9d674b438254ea134a9283b498339"
+        },
+        {
+          "file": "assets/common/panel_main.png",
+          "sha256": "7aba0f0d6834a5f70eeb29c4308d57f171594e3e9894921569fdd6a602720663"
+        },
+        {
+          "file": "assets/common/title_plate.png",
+          "sha256": "b9a01536ef28813328ea538341925106c0b7fe84fe910af49e9b93abef8c96a8"
+        },
+        {
+          "file": "assets/illustrations/batch-36/illustration-406-native.png",
+          "sha256": "458285868263fedfcdd1b3494de5402c3515b26c5d847377e6ec7cbb6fe4b19d"
+        }
+      ],
+      "layoutWarnings": [],
+      "operation": "Static original-raster scene and native UI text composition, not game-runtime execution."
+    },
+    {
+      "file": "previews/illustrations/notice-284.png",
+      "sha256": "278088422635fdddb6cca1c250f32c508c4d5166852dba643ec0d15a9be3a867",
+      "illustrationPicture": "407",
+      "usedAssets": [
+        {
+          "file": "assets/backgrounds/city-day.png",
+          "sha256": "dedf23f70c1f9613f31e534bd52c6bfc1d48816bdb4b80949bf36f8ae0ab9256"
+        },
+        {
+          "file": "assets/common/button_primary.png",
+          "sha256": "e9e5ada2210d1f57741a3955b7166002c0a41142a92a40f089125678c1c5a24e"
+        },
+        {
+          "file": "assets/common/close_button.png",
+          "sha256": "7194b5d71bf37d999e16f28b5ed7da55ecd9d674b438254ea134a9283b498339"
+        },
+        {
+          "file": "assets/common/panel_main.png",
+          "sha256": "7aba0f0d6834a5f70eeb29c4308d57f171594e3e9894921569fdd6a602720663"
+        },
+        {
+          "file": "assets/common/title_plate.png",
+          "sha256": "b9a01536ef28813328ea538341925106c0b7fe84fe910af49e9b93abef8c96a8"
+        },
+        {
+          "file": "assets/illustrations/batch-36/illustration-407-native.png",
+          "sha256": "ece1597e309b6d554bd1d1cd832142bebdc52c78bfcf6db367ca3d18f3863e04"
+        }
+      ],
+      "layoutWarnings": [],
+      "operation": "Static original-raster scene and native UI text composition, not game-runtime execution."
+    },
+    {
+      "file": "previews/illustrations/scenario-404.png",
+      "sha256": "e2cef56a382ed314f0769a6c61f248b03d7ca75f2f3e2b0ffcce0f8c1b2305f3",
+      "illustrationPicture": "404",
+      "usedAssets": [
+        {
+          "file": "assets/backgrounds/city-day.png",
+          "sha256": "dedf23f70c1f9613f31e534bd52c6bfc1d48816bdb4b80949bf36f8ae0ab9256"
+        },
+        {
+          "file": "assets/common/button_primary.png",
+          "sha256": "e9e5ada2210d1f57741a3955b7166002c0a41142a92a40f089125678c1c5a24e"
+        },
+        {
+          "file": "assets/common/button_secondary.png",
+          "sha256": "96fe5fe53fb30def6e5ee8931179911cfd6a21be1d092359f69d5941cb2999f5"
+        },
+        {
+          "file": "assets/common/close_button.png",
+          "sha256": "7194b5d71bf37d999e16f28b5ed7da55ecd9d674b438254ea134a9283b498339"
+        },
+        {
+          "file": "assets/common/field_value.png",
+          "sha256": "c175e6e627776393cb7371df797ebe88bdfa0916769829269089ee22ac9b8c46"
+        },
+        {
+          "file": "assets/common/list_card_normal.png",
+          "sha256": "ad58f542cacdea60ef0e9bbae2d40819c7fa39a8a4ebedc1fc46d8d675ee27fa"
+        },
+        {
+          "file": "assets/common/panel_main.png",
+          "sha256": "7aba0f0d6834a5f70eeb29c4308d57f171594e3e9894921569fdd6a602720663"
+        },
+        {
+          "file": "assets/common/title_plate.png",
+          "sha256": "b9a01536ef28813328ea538341925106c0b7fe84fe910af49e9b93abef8c96a8"
+        },
+        {
+          "file": "assets/illustrations/batch-36/illustration-404-native.png",
+          "sha256": "d0b9595b6fe145f6df2cd864dd96f79a837f92d9d28fa8de1422122de772802a"
+        }
+      ],
+      "layoutWarnings": [],
+      "operation": "Static original-raster scene and native UI text composition, not game-runtime execution."
+    },
+    {
+      "file": "previews/illustrations/scenario-recovery.png",
+      "sha256": "af908e481f95fe2a6fad5d2eea1de9e848a1fd5b06f4570df095e8adfc292eb8",
+      "illustrationPicture": "recovery",
+      "usedAssets": [
+        {
+          "file": "assets/backgrounds/city-day.png",
+          "sha256": "dedf23f70c1f9613f31e534bd52c6bfc1d48816bdb4b80949bf36f8ae0ab9256"
+        },
+        {
+          "file": "assets/common/button_primary.png",
+          "sha256": "e9e5ada2210d1f57741a3955b7166002c0a41142a92a40f089125678c1c5a24e"
+        },
+        {
+          "file": "assets/common/button_secondary.png",
+          "sha256": "96fe5fe53fb30def6e5ee8931179911cfd6a21be1d092359f69d5941cb2999f5"
+        },
+        {
+          "file": "assets/common/close_button.png",
+          "sha256": "7194b5d71bf37d999e16f28b5ed7da55ecd9d674b438254ea134a9283b498339"
+        },
+        {
+          "file": "assets/common/field_value.png",
+          "sha256": "c175e6e627776393cb7371df797ebe88bdfa0916769829269089ee22ac9b8c46"
+        },
+        {
+          "file": "assets/common/list_card_normal.png",
+          "sha256": "ad58f542cacdea60ef0e9bbae2d40819c7fa39a8a4ebedc1fc46d8d675ee27fa"
+        },
+        {
+          "file": "assets/common/panel_main.png",
+          "sha256": "7aba0f0d6834a5f70eeb29c4308d57f171594e3e9894921569fdd6a602720663"
+        },
+        {
+          "file": "assets/common/title_plate.png",
+          "sha256": "b9a01536ef28813328ea538341925106c0b7fe84fe910af49e9b93abef8c96a8"
+        },
+        {
+          "file": "assets/illustrations/batch-36/illustration-recovery-native.png",
+          "sha256": "01e0afde65afa44d95404f72066edeca9f25db865fe48a18eaad68b9c6c3bbfe"
+        }
+      ],
+      "layoutWarnings": [],
+      "operation": "Static original-raster scene and native UI text composition, not game-runtime execution."
+    },
+    {
+      "file": "previews/illustrations/scenario-islands.png",
+      "sha256": "f1c60ee203c60e1aedd5cb2ddd3633dbdf45b339c1232310a345a3e7ddf3f1e2",
+      "illustrationPicture": "islands",
+      "usedAssets": [
+        {
+          "file": "assets/backgrounds/city-day.png",
+          "sha256": "dedf23f70c1f9613f31e534bd52c6bfc1d48816bdb4b80949bf36f8ae0ab9256"
+        },
+        {
+          "file": "assets/common/button_primary.png",
+          "sha256": "e9e5ada2210d1f57741a3955b7166002c0a41142a92a40f089125678c1c5a24e"
+        },
+        {
+          "file": "assets/common/button_secondary.png",
+          "sha256": "96fe5fe53fb30def6e5ee8931179911cfd6a21be1d092359f69d5941cb2999f5"
+        },
+        {
+          "file": "assets/common/close_button.png",
+          "sha256": "7194b5d71bf37d999e16f28b5ed7da55ecd9d674b438254ea134a9283b498339"
+        },
+        {
+          "file": "assets/common/field_value.png",
+          "sha256": "c175e6e627776393cb7371df797ebe88bdfa0916769829269089ee22ac9b8c46"
+        },
+        {
+          "file": "assets/common/list_card_normal.png",
+          "sha256": "ad58f542cacdea60ef0e9bbae2d40819c7fa39a8a4ebedc1fc46d8d675ee27fa"
+        },
+        {
+          "file": "assets/common/panel_main.png",
+          "sha256": "7aba0f0d6834a5f70eeb29c4308d57f171594e3e9894921569fdd6a602720663"
+        },
+        {
+          "file": "assets/common/title_plate.png",
+          "sha256": "b9a01536ef28813328ea538341925106c0b7fe84fe910af49e9b93abef8c96a8"
+        },
+        {
+          "file": "assets/illustrations/batch-36/illustration-islands-native.png",
+          "sha256": "376206474223ac73ccc05bf1b692956bba1f43a5427a6c13a392eb2967f7f608"
+        }
+      ],
+      "layoutWarnings": [],
+      "operation": "Static original-raster scene and native UI text composition, not game-runtime execution."
+    }
+  ],
+  "contact": {
+    "file": "previews/ui-illustration-36-contact.png",
+    "sha256": "e9b5c726ff66db806fdc9cd7d391b1aa652d306c1f60f821dc00850a4cb5b909"
+  },
+  "sourceUseFamiliesWithAtLeastOneOriginalScene": 5,
+  "allSourceUseFamiliesFullyCovered": true,
+  "newsRoutesWithArt": 68,
+  "newsRoutesMissingArt": [],
+  "actualSourceArticleBodiesVerified": false,
+  "allExternalScenarioArtComplete": false,
+  "runtimeUnityIntegrationVerified": false,
+  "visualReview": {
+    "completed": true,
+    "reviewedAt": "2026-11-12T06:13:45.966445+00:00",
+    "reviewer": "root",
+    "method": "Actual returned four native images;18scene contact;five current UI contact sheets;recovery scenario and sports newspaper at full1920x1080 inspected. Contact-scale approval is not falsely labeled individual full-resolution inspection.",
+    "actuallyViewed": [
+      {
+        "file": "previews/ui-illustration-36-contact.png",
+        "sha256": "e9b5c726ff66db806fdc9cd7d391b1aa652d306c1f60f821dc00850a4cb5b909"
+      },
+      {
+        "file": "previews/illustrations/scenario-recovery.png",
+        "sha256": "af908e481f95fe2a6fad5d2eea1de9e848a1fd5b06f4570df095e8adfc292eb8"
+      },
+      {
+        "file": "previews/illustrations/news-sports.png",
+        "sha256": "d37054077596d31a66b11dad6593e8b90d904da23f9e80dbdf05294f5c93ba2d"
+      },
+      {
+        "file": "previews/ui-illustration-36-integration-contact-01.png",
+        "sha256": "791c62ff8c506a4a0d0bbe664e6da3eeff341767c1878983afa97e39c17ed6bb",
+        "inputs": [
+          {
+            "file": "designs/08-scenario-intro.png",
+            "sha256": "12b1df89a01a2fbaa9c65b7d79f0a423a6dc6c95b80451f6d799e6a2686f2908"
+          },
+          {
+            "file": "designs/43-newspaper.png",
+            "sha256": "c5d1f464bdd9a4d76415a548b39070dd4dd05aae1b712356cad85eeb9b241963"
+          },
+          {
+            "file": "designs/56-citizen-objection.png",
+            "sha256": "c5f4b33316b6547d2afd1e5b06ade68374f29f3cfa72d037278c03427c5db784"
+          },
+          {
+            "file": "previews/full-states/08-scenario-intro/01.png",
+            "sha256": "65c69acc50d1301f10a65d54574a9ebd5e88eebfe99a330660c313797809028e"
+          },
+          {
+            "file": "previews/full-states/08-scenario-intro/02.png",
+            "sha256": "d593853cc65acd1c1b53eadfac55667a430f503c20ea1bbbf041379871dba645"
+          },
+          {
+            "file": "previews/full-states/08-scenario-intro/03.png",
+            "sha256": "dcfe0bea8c53b03c78741f1949ffcaf2e74ab1af1d5348b6605e19935e49bf46"
+          },
+          {
+            "file": "previews/full-states/43-newspaper/01.png",
+            "sha256": "2858441abe57a6c48b7b2c80362c4f454368c65ebc8a7a4397bf070561afdb9c"
+          },
+          {
+            "file": "previews/full-states/43-newspaper/02.png",
+            "sha256": "aecefdc61ca19ef859c0d2dfe5d09bb84dd4f55d2386c430da3a36a94e949fa8"
+          },
+          {
+            "file": "previews/full-states/43-newspaper/03.png",
+            "sha256": "ff15fe04d6682da1c0710763c21e7e6af1ccab4e1d400db7d2e9e8487de3bb7b"
+          }
+        ],
+        "thumbnailSize": [
+          640,
+          360
+        ]
+      },
+      {
+        "file": "previews/ui-illustration-36-integration-contact-02.png",
+        "sha256": "88d54f7bab2a48fb93e5f43f8d92839a6ed30aa771742ed275480dae18e6d1bd",
+        "inputs": [
+          {
+            "file": "previews/full-states/43-newspaper/04.png",
+            "sha256": "2cf22d53b95c5c2c5401eae4f04be293aa2737e900a1a751500e62d4d481fca3"
+          },
+          {
+            "file": "previews/full-states/56-citizen-objection/01.png",
+            "sha256": "96d1a821730a3698a22d790c5d455a0aa6969a2119eb43a9588a6ada7b0cd314"
+          },
+          {
+            "file": "previews/full-states/56-citizen-objection/02.png",
+            "sha256": "a5d54d0209ae1da3079b075c936ffff90bc9a541f319ea9a9c9a6f062fdc0457"
+          },
+          {
+            "file": "previews/full-states/56-citizen-objection/03.png",
+            "sha256": "e3b00957d784a796c419fb4ac521d26801c4fbea87d79d805b63fbd9c9776214"
+          }
+        ],
+        "thumbnailSize": [
+          640,
+          360
+        ]
+      },
+      {
+        "file": "previews/ui-illustration-36-scenes-contact-01.png",
+        "sha256": "452ad7464bd6c0b3cd6cf502e4074943eb756e8bde21e4cf98afd5de432efec3",
+        "inputs": [
+          {
+            "file": "previews/illustrations/news-400.png",
+            "sha256": "db15a461e27e940ad5e388e542aac146be212582b723c64dd5abec0eae7c240c"
+          },
+          {
+            "file": "previews/illustrations/news-401.png",
+            "sha256": "66709e5b9cbf44f6b70215a8380e1c5a7c0973838da96f2b1f8d88c1ea94cc01"
+          },
+          {
+            "file": "previews/illustrations/news-402.png",
+            "sha256": "c645542c5976da6d8404a04891ce58255a12b017a6a540888a7c2a3ec5668b54"
+          },
+          {
+            "file": "previews/illustrations/news-403.png",
+            "sha256": "b1351b442cad58dce21be4ba94815662b9869a28fa78f37244d0f20c78172c67"
+          },
+          {
+            "file": "previews/illustrations/news-404.png",
+            "sha256": "b2446600907796e789a89e4787cb385ad32ff82e7209dbdfe6f0b4acaadb0dc3"
+          },
+          {
+            "file": "previews/illustrations/news-405.png",
+            "sha256": "d4ffa49e0d650e1ca7a6290677bdd467b43b2c588d29319328492058647609ab"
+          },
+          {
+            "file": "previews/illustrations/news-406.png",
+            "sha256": "a378f3748648593343fe1f03bc714d384d9aa92171b25a7b4ef0814f82a38160"
+          },
+          {
+            "file": "previews/illustrations/news-407.png",
+            "sha256": "0f14b364c932e3e7d0da2e12ff76236078d976fed5e4d7c5aea9055d2bc55997"
+          },
+          {
+            "file": "previews/illustrations/news-408.png",
+            "sha256": "8685d20b8cc802dc1e838052115c8d68874c6a630525f42d269063b2e124caa8"
+          }
+        ],
+        "thumbnailSize": [
+          640,
+          360
+        ]
+      },
+      {
+        "file": "previews/ui-illustration-36-scenes-contact-02.png",
+        "sha256": "095990cb18b224cac965c24c7dd6612832878ba15120b86a2f16a8d0a23ec24a",
+        "inputs": [
+          {
+            "file": "previews/illustrations/news-409.png",
+            "sha256": "b5b938cbe57fd8294489c6c3c2cc28a5c797557275ce58d6f2222ac7716740a0"
+          },
+          {
+            "file": "previews/illustrations/news-410.png",
+            "sha256": "514ea01e17da62103b6c86e31db910542abbd6d7188bb38478dffd26086027f0"
+          },
+          {
+            "file": "previews/illustrations/news-411.png",
+            "sha256": "0d7f9858265a567d03c6d43a077c38b74f301bc037c207bdf07b6472d2c4883e"
+          },
+          {
+            "file": "previews/illustrations/news-protest.png",
+            "sha256": "d53aca25170b9c0194a2b880496521d3a82877e2ce176932fe713b81db1aaed0"
+          },
+          {
+            "file": "previews/illustrations/news-recovery.png",
+            "sha256": "cc73f7f07eb2fbf8b1be8cba69abeb24927981d46d25abd5eaba341dd243c3d6"
+          },
+          {
+            "file": "previews/illustrations/news-planning.png",
+            "sha256": "592dd3c1277b1a077bc6b15c8445a52a98d61a52cdc6f3a9b076b13bc43ea22b"
+          },
+          {
+            "file": "previews/illustrations/news-worldnews.png",
+            "sha256": "b1c0ea66e05ef946b080a2e85e5b1a5ae73712cebcd71e3c736a693d11514024"
+          },
+          {
+            "file": "previews/illustrations/news-sports.png",
+            "sha256": "d37054077596d31a66b11dad6593e8b90d904da23f9e80dbdf05294f5c93ba2d"
+          },
+          {
+            "file": "previews/illustrations/news-islands.png",
+            "sha256": "5555830a4694cfd3ec3145f8706ed9c01701a72d6bfc96131099a48fe6757ca6"
+          }
+        ],
+        "thumbnailSize": [
+          640,
+          360
+        ]
+      },
+      {
+        "file": "previews/ui-illustration-36-scenes-contact-03.png",
+        "sha256": "be8dc709e46ae2ee7ef3ebbe4511862e93f6af7cb0ff815bd98ad06113b0adde",
+        "inputs": [
+          {
+            "file": "previews/illustrations/notice-119.png",
+            "sha256": "9ab607b612f75d7d8e3ef18d3e70836aee5b2a9c2574193f41bc32300fd253be"
+          },
+          {
+            "file": "previews/illustrations/notice-284.png",
+            "sha256": "278088422635fdddb6cca1c250f32c508c4d5166852dba643ec0d15a9be3a867"
+          },
+          {
+            "file": "previews/illustrations/scenario-404.png",
+            "sha256": "e2cef56a382ed314f0769a6c61f248b03d7ca75f2f3e2b0ffcce0f8c1b2305f3"
+          },
+          {
+            "file": "previews/illustrations/scenario-recovery.png",
+            "sha256": "af908e481f95fe2a6fad5d2eea1de9e848a1fd5b06f4570df095e8adfc292eb8"
+          },
+          {
+            "file": "previews/illustrations/scenario-islands.png",
+            "sha256": "f1c60ee203c60e1aedd5cb2ddd3633dbdf45b339c1232310a345a3e7ddf3f1e2"
+          }
+        ],
+        "thumbnailSize": [
+          640,
+          360
+        ]
+      }
+    ],
+    "findings": [
+      "All18 original scenes are distinct, in the established Daoist chibi palette, and contain no baked business text.",
+      "News68 routes and notice119/284 load actual pictures; local browser reports zero errors.",
+      "Three project-original scenario briefings have matching art. Recovery depicts repair after disaster; sports depicts ball play; planning and editorial have their own original scenes.",
+      "All23 scene-use previews and13 changed UI default/state images have no observed overlap or missing picture at inspected scales; renderer layout warnings0."
+    ],
+    "openFindings": [],
+    "artProductionAcceptedForOriginalProjectScope": true,
+    "runtimeUnityVerified": false,
+    "externalCommercialArticleBodiesVerified": false
+  },
+  "wholeGameArtComplete": false
+}

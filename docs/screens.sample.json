@@ -1,0 +1,51 @@
+{
+  "screens": [
+    {
+      "id": "01-main-menu",
+      "title": "云岫城记（暂定）",
+      "subtitle": "城市经营 · 主菜单",
+      "system": "启动与文件",
+      "layout": "menu",
+      "scope": "implemented",
+      "cards": [
+        {"title": "继续城市", "description": "恢复最近打开的城市", "meta": "演示城市：云岫城", "icon": "save"},
+        {"title": "新建城市", "description": "设置城市、难度和地形", "meta": "地形预览与重新生成", "icon": "terrain"},
+        {"title": "打开城市", "description": "读取 SC2 或 SC2X 文件", "meta": "本地存档", "icon": "housing"},
+        {"title": "挑战剧本", "description": "阅读情境与目标后开始", "meta": "随导入数据提供", "icon": "map"},
+        {"title": "SCURK", "description": "编辑图块与放置打印", "meta": "独立创作工具", "icon": "industry"},
+        {"title": "设置与关于", "description": "界面、音频、画面和操作", "meta": "七类设置", "icon": "settings"}
+      ],
+      "actions": ["新建城市", "设置", "退出"],
+      "states": [
+        {"name": "无最近城市", "message": "尚未打开城市，隐藏继续入口。", "action": "新建城市"},
+        {"name": "素材未就绪", "message": "先导入自有游戏数据，城市入口暂不可用。", "action": "导入资源"},
+        {"name": "返回", "message": "从城市返回前处理未保存的更改。", "action": "保存并返回"}
+      ],
+      "evidence": ["reference/OpenSC2K/game/src/ui/startup/main_menu_control.gd:15", "reference/OpenSC2K/game/src/ui/startup/main_menu_control.gd:112"]
+    },
+    {
+      "id": "44-settings-general",
+      "title": "设置 · 通用",
+      "subtitle": "更改后即时生效；示例值仅用于排版",
+      "system": "设置",
+      "layout": "settings",
+      "scope": "implemented",
+      "tabs": ["通用", "界面", "音频", "画面", "操作", "导入数据", "模组"],
+      "active_tab": 0,
+      "fields": [
+        {"label": "默认市长名", "value": "云岫"},
+        {"label": "语言", "value": "简体中文（本套美术示意）"},
+        {"label": "最近自动存档", "value": "开启 · 保留最近十分钟"},
+        {"label": "定期检查更新", "value": "开启"},
+        {"label": "最近检查", "value": "尚未检查"}
+      ],
+      "actions": ["立即检查", "关闭"],
+      "states": [
+        {"name": "已更改", "message": "选项立即应用；文字在离开输入框时保存。", "action": "关闭"},
+        {"name": "检查中", "message": "正在取得版本信息，请稍候。", "action": "等待"},
+        {"name": "检查失败", "message": "未取得更新信息，请重试。", "action": "重新检查"}
+      ],
+      "evidence": ["reference/OpenSC2K/game/src/ui/settings/app_settings_dialog.gd:3", "reference/OpenSC2K/game/src/ui/settings/app_settings_dialog.tscn:34"]
+    }
+  ]
+}

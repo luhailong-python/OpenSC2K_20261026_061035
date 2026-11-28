@@ -1,0 +1,7371 @@
+{
+  "schemaVersion": 1,
+  "auditStage": "70-screen baseline before supplement",
+  "auditedAt": "2026-10-26T10:33:10.387393+00:00",
+  "inputs": {
+    "screens": {
+      "file": "docs/screens.json",
+      "sha256": "a8dc6886ec859c834d0490ed8f439e47418b61f2cf308259883d648812edc61e",
+      "screenCount": 70,
+      "feedbackStateCount": 260
+    },
+    "sourceInventory": {
+      "file": "docs/ui-feature-inventory.json",
+      "sha256": "4ab20353822361fecfa0a8eaaf0baeb7876d997529c3342aba0a2750b0be9a38",
+      "featureCount": 77
+    },
+    "renderer": {
+      "file": "tools/render_ui.py",
+      "sha256": "b7d3196cc55f4d4168f2a53afb50f63d696dd3576c0e3a6102d920c50bf3f094"
+    }
+  },
+  "auditPolicy": {
+    "baseLayoutCoverage": "具体字段/控件/内容在关联整屏中可呈现才可计；实际绘制完成仍须主流程像素复验。",
+    "tabs": "名称可见不等于页签内容已画。",
+    "feedbackCards": "state_sheet只复用同一base缩略与说明，不计独立业务状态布局。",
+    "renderLimits": "本次审查renderer静态规则：grid忽略fields/paragraphs；table仅前3fields；chart仅前2fields且示例曲线；detail前5fields；所有mapmode曾共用静态底图与随机覆盖。root后续修订应重新核对。",
+    "pixelReview": "抽样实际查看31-budget、59-scurk-editor、22-city-map；其余依据spec+renderer分析，未声称逐屏视觉验收。",
+    "productionFields": "本工具不修改源inventory制作或验收字段；本时点未覆盖不代表后续补图后仍缺失。"
+  },
+  "features": [
+    {
+      "sourceFeatureId": "SRC-001",
+      "system": "启动",
+      "sourceScreen": "主菜单与继续城市",
+      "screenIds": [
+        "01-main-menu",
+        "02-assets-required",
+        "69-confirmation"
+      ],
+      "screenTitles": [
+        "云间城记",
+        "首次启动 · 资源未就绪",
+        "通用确认 · 未保存更改"
+      ],
+      "renderFiles": [
+        {
+          "screenId": "01-main-menu",
+          "file": "designs/01-main-menu.png",
+          "existsAtAudit": true
+        },
+        {
+          "screenId": "02-assets-required",
+          "file": "designs/02-assets-required.png",
+          "existsAtAudit": true
+        },
+        {
+          "screenId": "69-confirmation",
+          "file": "designs/69-confirmation.png",
+          "existsAtAudit": true
+        }
+      ],
+      "sourceStates": [
+        "有上次城市",
+        "无上次城市",
+        "原作资源未就绪导致禁用",
+        "返回主菜单"
+      ],
+      "coveredStates": [
+        "有上次城市"
+      ],
+      "partialStates": [
+        "无上次城市",
+        "原作资源未就绪导致禁用",
+        "返回主菜单"
+      ],
+      "missingStates": [
+        "无上次城市",
+        "原作资源未就绪导致禁用",
+        "返回主菜单"
+      ],
+      "stateAssessments": [
+        {
+          "sourceState": "有上次城市",
+          "status": "base_layout_present",
+          "note": ""
+        },
+        {
+          "sourceState": "无上次城市",
+          "status": "partial_layout",
+          "note": "主菜单状态卡描述隐藏继续，但没有删除继续项的独立整屏。"
+        },
+        {
+          "sourceState": "原作资源未就绪导致禁用",
+          "status": "partial_layout",
+          "note": "02有缺资源说明，未展示主菜单各按钮实际禁用。"
+        },
+        {
+          "sourceState": "返回主菜单",
+          "status": "partial_layout",
+          "note": "69有离开保存反馈，缺回主菜单后的实际变化。"
+        }
+      ],
+      "missingScreenOrResource": [],
+      "feedbackStoryboards": [
+        {
+          "screenId": "01-main-menu",
+          "stateNames": [
+            "无最近城市",
+            "素材未就绪",
+            "继续"
+          ],
+          "file": "previews/states/01-main-menu-states.png",
+          "note": "同一base缩略图加文字/动作卡，只是反馈说明；不计作底层内容变化图。"
+        },
+        {
+          "screenId": "02-assets-required",
+          "stateNames": [
+            "未导入",
+            "部分资源",
+            "资源可用"
+          ],
+          "file": "previews/states/02-assets-required-states.png",
+          "note": "同一base缩略图加文字/动作卡，只是反馈说明；不计作底层内容变化图。"
+        },
+        {
+          "screenId": "69-confirmation",
+          "stateNames": [
+            "保存",
+            "放弃",
+            "取消",
+            "保存失败"
+          ],
+          "file": "previews/states/69-confirmation-states.png",
+          "note": "同一base缩略图加文字/动作卡，只是反馈说明；不计作底层内容变化图。"
+        }
+      ],
+      "coverageStatus": "partial_or_missing",
+      "acceptanceStatus": "not_granted_by_this_audit",
+      "notes": "本记录审计布局/字段覆盖，不确认游戏逻辑/Unity接入；页签名称、清单文字与反馈卡不等于实际内容变体。"
+    },
+    {
+      "sourceFeatureId": "SRC-002",
+      "system": "启动",
+      "sourceScreen": "资源导入入口与选择",
+      "screenIds": [
+        "02-assets-required",
+        "49-settings-data",
+        "51-import-assets"
+      ],
+      "screenTitles": [
+        "首次启动 · 资源未就绪",
+        "设置 · 导入数据",
+        "资源导入 · 进度与结果"
+      ],
+      "renderFiles": [
+        {
+          "screenId": "02-assets-required",
+          "file": "designs/02-assets-required.png",
+          "existsAtAudit": true
+        },
+        {
+          "screenId": "49-settings-data",
+          "file": "designs/49-settings-data.png",
+          "existsAtAudit": true
+        },
+        {
+          "screenId": "51-import-assets",
+          "file": "designs/51-import-assets.png",
+          "existsAtAudit": true
+        }
+      ],
+      "sourceStates": [
+        "选择文件夹/文件",
+        "四类资源勾选",
+        "无源路径/未选分类禁用"
+      ],
+      "coveredStates": [],
+      "partialStates": [
+        "选择文件夹/文件",
+        "四类资源勾选"
+      ],
+      "missingStates": [
+        "选择文件夹/文件",
+        "四类资源勾选",
+        "无源路径/未选分类禁用"
+      ],
+      "stateAssessments": [
+        {
+          "sourceState": "选择文件夹/文件",
+          "status": "partial_layout",
+          "note": "来源字段与浏览按钮存在，未展示文件/目录两入口和选择器。"
+        },
+        {
+          "sourceState": "四类资源勾选",
+          "status": "partial_layout",
+          "note": "表中四类别已选文字存在，缺逐类勾选控件。"
+        },
+        {
+          "sourceState": "无源路径/未选分类禁用",
+          "status": "not_covered",
+          "note": ""
+        }
+      ],
+      "missingScreenOrResource": [
+        "资源导入来源选择/四类别可勾选的专属表单；空路径/全不选时按钮禁用图。"
+      ],
+      "feedbackStoryboards": [
+        {
+          "screenId": "02-assets-required",
+          "stateNames": [
+            "未导入",
+            "部分资源",
+            "资源可用"
+          ],
+          "file": "previews/states/02-assets-required-states.png",
+          "note": "同一base缩略图加文字/动作卡，只是反馈说明；不计作底层内容变化图。"
+        },
+        {
+          "screenId": "49-settings-data",
+          "stateNames": [
+            "未加载",
+            "包无效",
+            "部分成功",
+            "已加载"
+          ],
+          "file": "previews/states/49-settings-data-states.png",
+          "note": "同一base缩略图加文字/动作卡，只是反馈说明；不计作底层内容变化图。"
+        },
+        {
+          "screenId": "51-import-assets",
+          "stateNames": [
+            "无有效输入",
+            "导入中",
+            "部分完成",
+            "导入失败",
+            "成功"
+          ],
+          "file": "previews/states/51-import-assets-states.png",
+          "note": "同一base缩略图加文字/动作卡，只是反馈说明；不计作底层内容变化图。"
+        }
+      ],
+      "coverageStatus": "partial_or_missing",
+      "acceptanceStatus": "not_granted_by_this_audit",
+      "notes": "本记录审计布局/字段覆盖，不确认游戏逻辑/Unity接入；页签名称、清单文字与反馈卡不等于实际内容变体。"
+    },
+    {
+      "sourceFeatureId": "SRC-003",
+      "system": "启动",
+      "sourceScreen": "资源导入进度与结果",
+      "screenIds": [
+        "51-import-assets"
+      ],
+      "screenTitles": [
+        "资源导入 · 进度与结果"
+      ],
+      "renderFiles": [
+        {
+          "screenId": "51-import-assets",
+          "file": "designs/51-import-assets.png",
+          "existsAtAudit": true
+        }
+      ],
+      "sourceStates": [
+        "忙碌禁止重复操作",
+        "完成",
+        "部分缺失",
+        "失败",
+        "激活提示"
+      ],
+      "coveredStates": [
+        "完成"
+      ],
+      "partialStates": [
+        "忙碌禁止重复操作",
+        "部分缺失",
+        "失败",
+        "激活提示"
+      ],
+      "missingStates": [
+        "忙碌禁止重复操作",
+        "部分缺失",
+        "失败",
+        "激活提示"
+      ],
+      "stateAssessments": [
+        {
+          "sourceState": "忙碌禁止重复操作",
+          "status": "partial_layout",
+          "note": "仅状态卡说明锁定，base仍有开始导入按钮。"
+        },
+        {
+          "sourceState": "完成",
+          "status": "base_layout_present",
+          "note": ""
+        },
+        {
+          "sourceState": "部分缺失",
+          "status": "partial_layout",
+          "note": "base混合完成/读取/等待，部分缺失报告未真实排版。"
+        },
+        {
+          "sourceState": "失败",
+          "status": "partial_layout",
+          "note": "失败为卡片文字。"
+        },
+        {
+          "sourceState": "激活提示",
+          "status": "partial_layout",
+          "note": "成功激活结果为卡片文字。"
+        }
+      ],
+      "missingScreenOrResource": [
+        "导入忙碌/部分缺失/失败/成功激活报告的不同内容图。"
+      ],
+      "feedbackStoryboards": [
+        {
+          "screenId": "51-import-assets",
+          "stateNames": [
+            "无有效输入",
+            "导入中",
+            "部分完成",
+            "导入失败",
+            "成功"
+          ],
+          "file": "previews/states/51-import-assets-states.png",
+          "note": "同一base缩略图加文字/动作卡，只是反馈说明；不计作底层内容变化图。"
+        }
+      ],
+      "coverageStatus": "partial_or_missing",
+      "acceptanceStatus": "not_granted_by_this_audit",
+      "notes": "本记录审计布局/字段覆盖，不确认游戏逻辑/Unity接入；页签名称、清单文字与反馈卡不等于实际内容变体。"
+    },
+    {
+      "sourceFeatureId": "SRC-004",
+      "system": "启动",
+      "sourceScreen": "新城市资料",
+      "screenIds": [
+        "03-new-city"
+      ],
+      "screenTitles": [
+        "新建城市 · 城市资料"
+      ],
+      "renderFiles": [
+        {
+          "screenId": "03-new-city",
+          "file": "designs/03-new-city.png",
+          "existsAtAudit": true
+        }
+      ],
+      "sourceStates": [
+        "城市名",
+        "随机名称",
+        "市长名",
+        "三档难度",
+        "1900/1950/2000/2050起始年",
+        "16至4096地图边长",
+        "SC2兼容选项"
+      ],
+      "coveredStates": [
+        "城市名",
+        "市长名",
+        "SC2兼容选项"
+      ],
+      "partialStates": [
+        "随机名称",
+        "三档难度",
+        "1900/1950/2000/2050起始年",
+        "16至4096地图边长"
+      ],
+      "missingStates": [
+        "随机名称",
+        "三档难度",
+        "1900/1950/2000/2050起始年",
+        "16至4096地图边长"
+      ],
+      "stateAssessments": [
+        {
+          "sourceState": "城市名",
+          "status": "base_layout_present",
+          "note": ""
+        },
+        {
+          "sourceState": "随机名称",
+          "status": "partial_layout",
+          "note": "随机名称按钮存在但无结果变体。"
+        },
+        {
+          "sourceState": "市长名",
+          "status": "base_layout_present",
+          "note": ""
+        },
+        {
+          "sourceState": "三档难度",
+          "status": "partial_layout",
+          "note": "仅简单档当前值，三档选择展开未画。"
+        },
+        {
+          "sourceState": "1900/1950/2000/2050起始年",
+          "status": "partial_layout",
+          "note": "仅1950当前值，四年份选项未画。"
+        },
+        {
+          "sourceState": "16至4096地图边长",
+          "status": "partial_layout",
+          "note": "仅128当前值，11地图尺寸选项未画。"
+        },
+        {
+          "sourceState": "SC2兼容选项",
+          "status": "base_layout_present",
+          "note": ""
+        }
+      ],
+      "missingScreenOrResource": [
+        "难度/年份/地图尺寸选择展开及兼容约束变化图。"
+      ],
+      "feedbackStoryboards": [
+        {
+          "screenId": "03-new-city",
+          "stateNames": [
+            "未填写",
+            "兼容约束",
+            "下一步",
+            "取消"
+          ],
+          "file": "previews/states/03-new-city-states.png",
+          "note": "同一base缩略图加文字/动作卡，只是反馈说明；不计作底层内容变化图。"
+        }
+      ],
+      "coverageStatus": "partial_or_missing",
+      "acceptanceStatus": "not_granted_by_this_audit",
+      "notes": "本记录审计布局/字段覆盖，不确认游戏逻辑/Unity接入；页签名称、清单文字与反馈卡不等于实际内容变体。"
+    },
+    {
+      "sourceFeatureId": "SRC-005",
+      "system": "启动",
+      "sourceScreen": "地形生成配置",
+      "screenIds": [
+        "04-terrain-preview"
+      ],
+      "screenTitles": [
+        "新建城市 · 地形预览"
+      ],
+      "renderFiles": [
+        {
+          "screenId": "04-terrain-preview",
+          "file": "designs/04-terrain-preview.png",
+          "existsAtAudit": true
+        }
+      ],
+      "sourceStates": [
+        "山丘/水域/树林滑条",
+        "海洋/河流",
+        "特色地形条件冲突",
+        "设置已变更需重新生成",
+        "生成中",
+        "预览完成"
+      ],
+      "coveredStates": [
+        "海洋/河流",
+        "预览完成"
+      ],
+      "partialStates": [
+        "山丘/水域/树林滑条",
+        "特色地形条件冲突",
+        "设置已变更需重新生成",
+        "生成中"
+      ],
+      "missingStates": [
+        "山丘/水域/树林滑条",
+        "特色地形条件冲突",
+        "设置已变更需重新生成",
+        "生成中"
+      ],
+      "stateAssessments": [
+        {
+          "sourceState": "山丘/水域/树林滑条",
+          "status": "partial_layout",
+          "note": "数值字段列出丘陵/水量/树木，未画三滑条。"
+        },
+        {
+          "sourceState": "海洋/河流",
+          "status": "base_layout_present",
+          "note": ""
+        },
+        {
+          "sourceState": "特色地形条件冲突",
+          "status": "partial_layout",
+          "note": "互斥为卡片说明。"
+        },
+        {
+          "sourceState": "设置已变更需重新生成",
+          "status": "partial_layout",
+          "note": "变更为卡片说明。"
+        },
+        {
+          "sourceState": "生成中",
+          "status": "partial_layout",
+          "note": "生成中为卡片说明。"
+        },
+        {
+          "sourceState": "预览完成",
+          "status": "base_layout_present",
+          "note": ""
+        }
+      ],
+      "missingScreenOrResource": [
+        "三滑条、完整特征选择及互斥禁用、生成中/待重新生成的专属图。"
+      ],
+      "feedbackStoryboards": [
+        {
+          "screenId": "04-terrain-preview",
+          "stateNames": [
+            "参数变化",
+            "生成中",
+            "互斥特征",
+            "生成失败"
+          ],
+          "file": "previews/states/04-terrain-preview-states.png",
+          "note": "同一base缩略图加文字/动作卡，只是反馈说明；不计作底层内容变化图。"
+        }
+      ],
+      "coverageStatus": "partial_or_missing",
+      "acceptanceStatus": "not_granted_by_this_audit",
+      "notes": "本记录审计布局/字段覆盖，不确认游戏逻辑/Unity接入；页签名称、清单文字与反馈卡不等于实际内容变体。"
+    },
+    {
+      "sourceFeatureId": "SRC-006",
+      "system": "启动",
+      "sourceScreen": "地形编辑工作区",
+      "screenIds": [
+        "04-terrain-preview",
+        "17-landscape-tools"
+      ],
+      "screenTitles": [
+        "新建城市 · 地形预览",
+        "地形与拆除"
+      ],
+      "renderFiles": [
+        {
+          "screenId": "04-terrain-preview",
+          "file": "designs/04-terrain-preview.png",
+          "existsAtAudit": true
+        },
+        {
+          "screenId": "17-landscape-tools",
+          "file": "designs/17-landscape-tools.png",
+          "existsAtAudit": true
+        }
+      ],
+      "sourceStates": [
+        "整地/抬升/降低/拉伸",
+        "海平面升降",
+        "河流/树林",
+        "再生成",
+        "完成开始城市"
+      ],
+      "coveredStates": [],
+      "partialStates": [
+        "整地/抬升/降低/拉伸",
+        "海平面升降",
+        "河流/树林",
+        "再生成",
+        "完成开始城市"
+      ],
+      "missingStates": [
+        "整地/抬升/降低/拉伸",
+        "海平面升降",
+        "河流/树林",
+        "再生成",
+        "完成开始城市"
+      ],
+      "stateAssessments": [
+        {
+          "sourceState": "整地/抬升/降低/拉伸",
+          "status": "partial_layout",
+          "note": "17有整地/抬升/降低卡，缺拉伸与编辑专用工作区。"
+        },
+        {
+          "sourceState": "海平面升降",
+          "status": "partial_layout",
+          "note": "没有海平面升降控件。"
+        },
+        {
+          "sourceState": "河流/树林",
+          "status": "partial_layout",
+          "note": "有树木/水体卡，缺溪流/森林刷。"
+        },
+        {
+          "sourceState": "再生成",
+          "status": "partial_layout",
+          "note": "04有重生按钮，但无完整编辑工作区。"
+        },
+        {
+          "sourceState": "完成开始城市",
+          "status": "partial_layout",
+          "note": "04有建立城市按钮。"
+        }
+      ],
+      "missingScreenOrResource": [
+        "地形编辑器专屏，含12个编辑工具、海平面、刷形/尺寸和完成按钮。"
+      ],
+      "feedbackStoryboards": [
+        {
+          "screenId": "04-terrain-preview",
+          "stateNames": [
+            "参数变化",
+            "生成中",
+            "互斥特征",
+            "生成失败"
+          ],
+          "file": "previews/states/04-terrain-preview-states.png",
+          "note": "同一base缩略图加文字/动作卡，只是反馈说明；不计作底层内容变化图。"
+        },
+        {
+          "screenId": "17-landscape-tools",
+          "stateNames": [
+            "预览",
+            "受保护对象",
+            "不足",
+            "取消"
+          ],
+          "file": "previews/states/17-landscape-tools-states.png",
+          "note": "同一base缩略图加文字/动作卡，只是反馈说明；不计作底层内容变化图。"
+        }
+      ],
+      "coverageStatus": "partial_or_missing",
+      "acceptanceStatus": "not_granted_by_this_audit",
+      "notes": "本记录审计布局/字段覆盖，不确认游戏逻辑/Unity接入；页签名称、清单文字与反馈卡不等于实际内容变体。"
+    },
+    {
+      "sourceFeatureId": "SRC-007",
+      "system": "存档",
+      "sourceScreen": "打开城市与剧本文件",
+      "screenIds": [
+        "05-open-city",
+        "07-scenario-select",
+        "11-loading"
+      ],
+      "screenTitles": [
+        "打开城市",
+        "挑战剧本 · 选择",
+        "正在进入城市"
+      ],
+      "renderFiles": [
+        {
+          "screenId": "05-open-city",
+          "file": "designs/05-open-city.png",
+          "existsAtAudit": true
+        },
+        {
+          "screenId": "07-scenario-select",
+          "file": "designs/07-scenario-select.png",
+          "existsAtAudit": true
+        },
+        {
+          "screenId": "11-loading",
+          "file": "designs/11-loading.png",
+          "existsAtAudit": true
+        }
+      ],
+      "sourceStates": [
+        "文件列表",
+        "过滤SC2/SC2X",
+        "读取中",
+        "损坏/不兼容文件错误",
+        "取消返回"
+      ],
+      "coveredStates": [
+        "文件列表",
+        "过滤SC2/SC2X"
+      ],
+      "partialStates": [
+        "读取中",
+        "损坏/不兼容文件错误",
+        "取消返回"
+      ],
+      "missingStates": [
+        "读取中",
+        "损坏/不兼容文件错误",
+        "取消返回"
+      ],
+      "stateAssessments": [
+        {
+          "sourceState": "文件列表",
+          "status": "base_layout_present",
+          "note": ""
+        },
+        {
+          "sourceState": "过滤SC2/SC2X",
+          "status": "base_layout_present",
+          "note": ""
+        },
+        {
+          "sourceState": "读取中",
+          "status": "partial_layout",
+          "note": "11为独立加载概念图；打开文件读取中只在说明卡。"
+        },
+        {
+          "sourceState": "损坏/不兼容文件错误",
+          "status": "partial_layout",
+          "note": "损坏文件为卡片。"
+        },
+        {
+          "sourceState": "取消返回",
+          "status": "partial_layout",
+          "note": "取消操作存在，无关闭后的整屏。"
+        }
+      ],
+      "missingScreenOrResource": [],
+      "feedbackStoryboards": [
+        {
+          "screenId": "05-open-city",
+          "stateNames": [
+            "空目录",
+            "损坏文件",
+            "旧扩展存档",
+            "已选择"
+          ],
+          "file": "previews/states/05-open-city-states.png",
+          "note": "同一base缩略图加文字/动作卡，只是反馈说明；不计作底层内容变化图。"
+        },
+        {
+          "screenId": "07-scenario-select",
+          "stateNames": [
+            "无剧本",
+            "资源缺失",
+            "已选择"
+          ],
+          "file": "previews/states/07-scenario-select-states.png",
+          "note": "同一base缩略图加文字/动作卡，只是反馈说明；不计作底层内容变化图。"
+        },
+        {
+          "screenId": "11-loading",
+          "stateNames": [
+            "进行中",
+            "已完成",
+            "失败"
+          ],
+          "file": "previews/states/11-loading-states.png",
+          "note": "同一base缩略图加文字/动作卡，只是反馈说明；不计作底层内容变化图。"
+        }
+      ],
+      "coverageStatus": "partial_or_missing",
+      "acceptanceStatus": "not_granted_by_this_audit",
+      "notes": "本记录审计布局/字段覆盖，不确认游戏逻辑/Unity接入；页签名称、清单文字与反馈卡不等于实际内容变体。"
+    },
+    {
+      "sourceFeatureId": "SRC-008",
+      "system": "存档",
+      "sourceScreen": "保存与另存",
+      "screenIds": [
+        "06-autosaves",
+        "68-file-operations",
+        "69-confirmation"
+      ],
+      "screenTitles": [
+        "最近自动存档",
+        "保存、重命名与导出",
+        "通用确认 · 未保存更改"
+      ],
+      "renderFiles": [
+        {
+          "screenId": "06-autosaves",
+          "file": "designs/06-autosaves.png",
+          "existsAtAudit": true
+        },
+        {
+          "screenId": "68-file-operations",
+          "file": "designs/68-file-operations.png",
+          "existsAtAudit": true
+        },
+        {
+          "screenId": "69-confirmation",
+          "file": "designs/69-confirmation.png",
+          "existsAtAudit": true
+        }
+      ],
+      "sourceStates": [
+        "保存",
+        "另存路径",
+        "覆盖确认",
+        "写入失败",
+        "自动保存目录"
+      ],
+      "coveredStates": [
+        "保存",
+        "另存路径"
+      ],
+      "partialStates": [
+        "覆盖确认",
+        "写入失败",
+        "自动保存目录"
+      ],
+      "missingStates": [
+        "覆盖确认",
+        "写入失败",
+        "自动保存目录"
+      ],
+      "stateAssessments": [
+        {
+          "sourceState": "保存",
+          "status": "base_layout_present",
+          "note": ""
+        },
+        {
+          "sourceState": "另存路径",
+          "status": "base_layout_present",
+          "note": ""
+        },
+        {
+          "sourceState": "覆盖确认",
+          "status": "partial_layout",
+          "note": "覆盖为卡片说明。"
+        },
+        {
+          "sourceState": "写入失败",
+          "status": "partial_layout",
+          "note": "写入失败为卡片说明。"
+        },
+        {
+          "sourceState": "自动保存目录",
+          "status": "partial_layout",
+          "note": "06为美术化备份浏览假设，不是源码目录面板。"
+        }
+      ],
+      "missingScreenOrResource": [
+        "文件保存选择器、覆盖/写入错误专用确认图；自动存档目录打开按产品假设标识。"
+      ],
+      "feedbackStoryboards": [
+        {
+          "screenId": "06-autosaves",
+          "stateNames": [
+            "没有备份",
+            "恢复确认",
+            "读取失败"
+          ],
+          "file": "previews/states/06-autosaves-states.png",
+          "note": "同一base缩略图加文字/动作卡，只是反馈说明；不计作底层内容变化图。"
+        },
+        {
+          "screenId": "68-file-operations",
+          "stateNames": [
+            "首次保存",
+            "覆盖确认",
+            "升级确认",
+            "保存失败",
+            "保存成功"
+          ],
+          "file": "previews/states/68-file-operations-states.png",
+          "note": "同一base缩略图加文字/动作卡，只是反馈说明；不计作底层内容变化图。"
+        },
+        {
+          "screenId": "69-confirmation",
+          "stateNames": [
+            "保存",
+            "放弃",
+            "取消",
+            "保存失败"
+          ],
+          "file": "previews/states/69-confirmation-states.png",
+          "note": "同一base缩略图加文字/动作卡，只是反馈说明；不计作底层内容变化图。"
+        }
+      ],
+      "coverageStatus": "partial_or_missing",
+      "acceptanceStatus": "not_granted_by_this_audit",
+      "notes": "本记录审计布局/字段覆盖，不确认游戏逻辑/Unity接入；页签名称、清单文字与反馈卡不等于实际内容变体。"
+    },
+    {
+      "sourceFeatureId": "SRC-009",
+      "system": "存档",
+      "sourceScreen": "离开前保存变更",
+      "screenIds": [
+        "69-confirmation"
+      ],
+      "screenTitles": [
+        "通用确认 · 未保存更改"
+      ],
+      "renderFiles": [
+        {
+          "screenId": "69-confirmation",
+          "file": "designs/69-confirmation.png",
+          "existsAtAudit": true
+        }
+      ],
+      "sourceStates": [
+        "保存",
+        "不保存",
+        "取消"
+      ],
+      "coveredStates": [
+        "保存",
+        "不保存",
+        "取消"
+      ],
+      "partialStates": [],
+      "missingStates": [],
+      "stateAssessments": [
+        {
+          "sourceState": "保存",
+          "status": "base_layout_present",
+          "note": ""
+        },
+        {
+          "sourceState": "不保存",
+          "status": "base_layout_present",
+          "note": ""
+        },
+        {
+          "sourceState": "取消",
+          "status": "base_layout_present",
+          "note": ""
+        }
+      ],
+      "missingScreenOrResource": [
+        "按钮反馈卡展示三路径，但未切换实际保存成功/失败后的底层画面。"
+      ],
+      "feedbackStoryboards": [
+        {
+          "screenId": "69-confirmation",
+          "stateNames": [
+            "保存",
+            "放弃",
+            "取消",
+            "保存失败"
+          ],
+          "file": "previews/states/69-confirmation-states.png",
+          "note": "同一base缩略图加文字/动作卡，只是反馈说明；不计作底层内容变化图。"
+        }
+      ],
+      "coverageStatus": "partial_or_missing",
+      "acceptanceStatus": "not_granted_by_this_audit",
+      "notes": "本记录审计布局/字段覆盖，不确认游戏逻辑/Unity接入；页签名称、清单文字与反馈卡不等于实际内容变体。"
+    },
+    {
+      "sourceFeatureId": "SRC-010",
+      "system": "存档",
+      "sourceScreen": "城市重命名",
+      "screenIds": [
+        "68-file-operations"
+      ],
+      "screenTitles": [
+        "保存、重命名与导出"
+      ],
+      "renderFiles": [
+        {
+          "screenId": "68-file-operations",
+          "file": "designs/68-file-operations.png",
+          "existsAtAudit": true
+        }
+      ],
+      "sourceStates": [
+        "输入",
+        "确认",
+        "取消",
+        "名称校验"
+      ],
+      "coveredStates": [],
+      "partialStates": [
+        "输入",
+        "确认",
+        "取消"
+      ],
+      "missingStates": [
+        "输入",
+        "确认",
+        "取消",
+        "名称校验"
+      ],
+      "stateAssessments": [
+        {
+          "sourceState": "输入",
+          "status": "partial_layout",
+          "note": "68有城市名字段，激活页签却是保存，缺纯重命名对话。"
+        },
+        {
+          "sourceState": "确认",
+          "status": "partial_layout",
+          "note": "base操作是保存，缺重命名确认。"
+        },
+        {
+          "sourceState": "取消",
+          "status": "partial_layout",
+          "note": "取消通用按钮存在。"
+        },
+        {
+          "sourceState": "名称校验",
+          "status": "not_covered",
+          "note": ""
+        }
+      ],
+      "missingScreenOrResource": [
+        "重命名专属对话及名称校验错误图。"
+      ],
+      "feedbackStoryboards": [
+        {
+          "screenId": "68-file-operations",
+          "stateNames": [
+            "首次保存",
+            "覆盖确认",
+            "升级确认",
+            "保存失败",
+            "保存成功"
+          ],
+          "file": "previews/states/68-file-operations-states.png",
+          "note": "同一base缩略图加文字/动作卡，只是反馈说明；不计作底层内容变化图。"
+        }
+      ],
+      "coverageStatus": "partial_or_missing",
+      "acceptanceStatus": "not_granted_by_this_audit",
+      "notes": "本记录审计布局/字段覆盖，不确认游戏逻辑/Unity接入；页签名称、清单文字与反馈卡不等于实际内容变体。"
+    },
+    {
+      "sourceFeatureId": "SRC-011",
+      "system": "存档",
+      "sourceScreen": "升级SC2X",
+      "screenIds": [
+        "68-file-operations",
+        "70-errors"
+      ],
+      "screenTitles": [
+        "保存、重命名与导出",
+        "异常、空态与条件不足"
+      ],
+      "renderFiles": [
+        {
+          "screenId": "68-file-operations",
+          "file": "designs/68-file-operations.png",
+          "existsAtAudit": true
+        },
+        {
+          "screenId": "70-errors",
+          "file": "designs/70-errors.png",
+          "existsAtAudit": true
+        }
+      ],
+      "sourceStates": [
+        "可升级SC2",
+        "已SC2X隐藏入口",
+        "不可逆转换说明",
+        "另存副本",
+        "转换失败"
+      ],
+      "coveredStates": [],
+      "partialStates": [
+        "可升级SC2",
+        "已SC2X隐藏入口",
+        "不可逆转换说明",
+        "另存副本",
+        "转换失败"
+      ],
+      "missingStates": [
+        "可升级SC2",
+        "已SC2X隐藏入口",
+        "不可逆转换说明",
+        "另存副本",
+        "转换失败"
+      ],
+      "stateAssessments": [
+        {
+          "sourceState": "可升级SC2",
+          "status": "partial_layout",
+          "note": "升级只为68页签名。"
+        },
+        {
+          "sourceState": "已SC2X隐藏入口",
+          "status": "partial_layout",
+          "note": "未展示已SC2X时移除入口。"
+        },
+        {
+          "sourceState": "不可逆转换说明",
+          "status": "partial_layout",
+          "note": "base仅说明SC2X原作不可开，缺不可逆/独立副本完整确认。"
+        },
+        {
+          "sourceState": "另存副本",
+          "status": "partial_layout",
+          "note": "另存为按钮存在但升级流程未展开。"
+        },
+        {
+          "sourceState": "转换失败",
+          "status": "partial_layout",
+          "note": "通用错误卡不能替代转换失败。"
+        }
+      ],
+      "missingScreenOrResource": [
+        "SC2X不可逆转换专属确认与另存副本说明；可升级/已升级/转换失败状态。"
+      ],
+      "feedbackStoryboards": [
+        {
+          "screenId": "68-file-operations",
+          "stateNames": [
+            "首次保存",
+            "覆盖确认",
+            "升级确认",
+            "保存失败",
+            "保存成功"
+          ],
+          "file": "previews/states/68-file-operations-states.png",
+          "note": "同一base缩略图加文字/动作卡，只是反馈说明；不计作底层内容变化图。"
+        },
+        {
+          "screenId": "70-errors",
+          "stateNames": [
+            "空状态",
+            "未解锁",
+            "资金不足",
+            "不可恢复错误"
+          ],
+          "file": "previews/states/70-errors-states.png",
+          "note": "同一base缩略图加文字/动作卡，只是反馈说明；不计作底层内容变化图。"
+        }
+      ],
+      "coverageStatus": "partial_or_missing",
+      "acceptanceStatus": "not_granted_by_this_audit",
+      "notes": "本记录审计布局/字段覆盖，不确认游戏逻辑/Unity接入；页签名称、清单文字与反馈卡不等于实际内容变体。"
+    },
+    {
+      "sourceFeatureId": "SRC-012",
+      "system": "存档",
+      "sourceScreen": "导出城市PNG",
+      "screenIds": [
+        "68-file-operations"
+      ],
+      "screenTitles": [
+        "保存、重命名与导出"
+      ],
+      "renderFiles": [
+        {
+          "screenId": "68-file-operations",
+          "file": "designs/68-file-operations.png",
+          "existsAtAudit": true
+        }
+      ],
+      "sourceStates": [
+        "文件位置",
+        "detail档位",
+        "导出进度",
+        "完成",
+        "失败"
+      ],
+      "coveredStates": [],
+      "partialStates": [
+        "文件位置"
+      ],
+      "missingStates": [
+        "文件位置",
+        "detail档位",
+        "导出进度",
+        "完成",
+        "失败"
+      ],
+      "stateAssessments": [
+        {
+          "sourceState": "文件位置",
+          "status": "partial_layout",
+          "note": "68保存目录字段不是PNG导出路径面板。"
+        },
+        {
+          "sourceState": "detail档位",
+          "status": "not_covered",
+          "note": ""
+        },
+        {
+          "sourceState": "导出进度",
+          "status": "not_covered",
+          "note": ""
+        },
+        {
+          "sourceState": "完成",
+          "status": "not_covered",
+          "note": ""
+        },
+        {
+          "sourceState": "失败",
+          "status": "not_covered",
+          "note": ""
+        }
+      ],
+      "missingScreenOrResource": [
+        "城市PNG导出专屏：detail档位、输出路径、导出进度及成功/失败图。"
+      ],
+      "feedbackStoryboards": [
+        {
+          "screenId": "68-file-operations",
+          "stateNames": [
+            "首次保存",
+            "覆盖确认",
+            "升级确认",
+            "保存失败",
+            "保存成功"
+          ],
+          "file": "previews/states/68-file-operations-states.png",
+          "note": "同一base缩略图加文字/动作卡，只是反馈说明；不计作底层内容变化图。"
+        }
+      ],
+      "coverageStatus": "partial_or_missing",
+      "acceptanceStatus": "not_granted_by_this_audit",
+      "notes": "本记录审计布局/字段覆盖，不确认游戏逻辑/Unity接入；页签名称、清单文字与反馈卡不等于实际内容变体。"
+    },
+    {
+      "sourceFeatureId": "SRC-013",
+      "system": "资源",
+      "sourceScreen": "载入与还原Tile Set",
+      "screenIds": [],
+      "screenTitles": [],
+      "renderFiles": [],
+      "sourceStates": [
+        "载入自定义图集",
+        "恢复原作图集",
+        "载入失败"
+      ],
+      "coveredStates": [],
+      "partialStates": [],
+      "missingStates": [
+        "载入自定义图集",
+        "恢复原作图集",
+        "载入失败"
+      ],
+      "stateAssessments": [
+        {
+          "sourceState": "载入自定义图集",
+          "status": "not_covered",
+          "note": ""
+        },
+        {
+          "sourceState": "恢复原作图集",
+          "status": "not_covered",
+          "note": ""
+        },
+        {
+          "sourceState": "载入失败",
+          "status": "not_covered",
+          "note": ""
+        }
+      ],
+      "missingScreenOrResource": [
+        "完整缺屏：TileSet加载选择、恢复原作图集确认、加载错误反馈。"
+      ],
+      "feedbackStoryboards": [],
+      "coverageStatus": "partial_or_missing",
+      "acceptanceStatus": "not_granted_by_this_audit",
+      "notes": "本记录审计布局/字段覆盖，不确认游戏逻辑/Unity接入；页签名称、清单文字与反馈卡不等于实际内容变体。"
+    },
+    {
+      "sourceFeatureId": "SRC-014",
+      "system": "剧本",
+      "sourceScreen": "剧本选择与说明",
+      "screenIds": [
+        "07-scenario-select",
+        "08-scenario-intro"
+      ],
+      "screenTitles": [
+        "挑战剧本 · 选择",
+        "剧本简报"
+      ],
+      "renderFiles": [
+        {
+          "screenId": "07-scenario-select",
+          "file": "designs/07-scenario-select.png",
+          "existsAtAudit": true
+        },
+        {
+          "screenId": "08-scenario-intro",
+          "file": "designs/08-scenario-intro.png",
+          "existsAtAudit": true
+        }
+      ],
+      "sourceStates": [
+        "选择剧本",
+        "说明与插图",
+        "开始剧本",
+        "缺少数据包"
+      ],
+      "coveredStates": [
+        "选择剧本",
+        "开始剧本"
+      ],
+      "partialStates": [
+        "说明与插图",
+        "缺少数据包"
+      ],
+      "missingStates": [
+        "说明与插图",
+        "缺少数据包"
+      ],
+      "stateAssessments": [
+        {
+          "sourceState": "选择剧本",
+          "status": "base_layout_present",
+          "note": ""
+        },
+        {
+          "sourceState": "说明与插图",
+          "status": "partial_layout",
+          "note": "说明文字已有排版，但配图只用通用地图分类图标。"
+        },
+        {
+          "sourceState": "开始剧本",
+          "status": "base_layout_present",
+          "note": ""
+        },
+        {
+          "sourceState": "缺少数据包",
+          "status": "partial_layout",
+          "note": "资源缺失为反馈卡。"
+        }
+      ],
+      "missingScreenOrResource": [
+        "可替换的原创剧本情境图与简报图片区域。"
+      ],
+      "feedbackStoryboards": [
+        {
+          "screenId": "07-scenario-select",
+          "stateNames": [
+            "无剧本",
+            "资源缺失",
+            "已选择"
+          ],
+          "file": "previews/states/07-scenario-select-states.png",
+          "note": "同一base缩略图加文字/动作卡，只是反馈说明；不计作底层内容变化图。"
+        },
+        {
+          "screenId": "08-scenario-intro",
+          "stateNames": [
+            "开始前",
+            "正文缺失",
+            "取消"
+          ],
+          "file": "previews/states/08-scenario-intro-states.png",
+          "note": "同一base缩略图加文字/动作卡，只是反馈说明；不计作底层内容变化图。"
+        }
+      ],
+      "coverageStatus": "partial_or_missing",
+      "acceptanceStatus": "not_granted_by_this_audit",
+      "notes": "本记录审计布局/字段覆盖，不确认游戏逻辑/Unity接入；页签名称、清单文字与反馈卡不等于实际内容变体。"
+    },
+    {
+      "sourceFeatureId": "SRC-015",
+      "system": "剧本",
+      "sourceScreen": "目标进度",
+      "screenIds": [
+        "09-scenario-goals"
+      ],
+      "screenTitles": [
+        "剧本目标 · 进度"
+      ],
+      "renderFiles": [
+        {
+          "screenId": "09-scenario-goals",
+          "file": "designs/09-scenario-goals.png",
+          "existsAtAudit": true
+        }
+      ],
+      "sourceStates": [
+        "目标",
+        "要求",
+        "当前值",
+        "达成",
+        "未达成",
+        "剩余期限"
+      ],
+      "coveredStates": [
+        "目标",
+        "要求",
+        "当前值",
+        "剩余期限"
+      ],
+      "partialStates": [
+        "达成",
+        "未达成"
+      ],
+      "missingStates": [
+        "达成",
+        "未达成"
+      ],
+      "stateAssessments": [
+        {
+          "sourceState": "目标",
+          "status": "base_layout_present",
+          "note": ""
+        },
+        {
+          "sourceState": "要求",
+          "status": "base_layout_present",
+          "note": ""
+        },
+        {
+          "sourceState": "当前值",
+          "status": "base_layout_present",
+          "note": ""
+        },
+        {
+          "sourceState": "达成",
+          "status": "partial_layout",
+          "note": "表中已达成文字可见，但无完成全部目标变体。"
+        },
+        {
+          "sourceState": "未达成",
+          "status": "partial_layout",
+          "note": "表中进行中，未达标/超期项的详细视觉区分未画。"
+        },
+        {
+          "sourceState": "剩余期限",
+          "status": "base_layout_present",
+          "note": ""
+        }
+      ],
+      "missingScreenOrResource": [],
+      "feedbackStoryboards": [
+        {
+          "screenId": "09-scenario-goals",
+          "stateNames": [
+            "无剧本",
+            "进行中",
+            "已达成",
+            "期限结束"
+          ],
+          "file": "previews/states/09-scenario-goals-states.png",
+          "note": "同一base缩略图加文字/动作卡，只是反馈说明；不计作底层内容变化图。"
+        }
+      ],
+      "coverageStatus": "partial_or_missing",
+      "acceptanceStatus": "not_granted_by_this_audit",
+      "notes": "本记录审计布局/字段覆盖，不确认游戏逻辑/Unity接入；页签名称、清单文字与反馈卡不等于实际内容变体。"
+    },
+    {
+      "sourceFeatureId": "SRC-016",
+      "system": "城市工作区",
+      "sourceScreen": "主HUD",
+      "screenIds": [
+        "12-city-hud"
+      ],
+      "screenTitles": [
+        "云岫城 · 城市主界面"
+      ],
+      "renderFiles": [
+        {
+          "screenId": "12-city-hud",
+          "file": "designs/12-city-hud.png",
+          "existsAtAudit": true
+        }
+      ],
+      "sourceStates": [
+        "城市名",
+        "人口",
+        "日期",
+        "资金",
+        "天气",
+        "RCI需求",
+        "速度",
+        "缩放",
+        "方向",
+        "工具提示"
+      ],
+      "coveredStates": [
+        "城市名",
+        "人口",
+        "日期",
+        "资金",
+        "工具提示"
+      ],
+      "partialStates": [
+        "速度"
+      ],
+      "missingStates": [
+        "天气",
+        "RCI需求",
+        "速度",
+        "缩放",
+        "方向"
+      ],
+      "stateAssessments": [
+        {
+          "sourceState": "城市名",
+          "status": "base_layout_present",
+          "note": ""
+        },
+        {
+          "sourceState": "人口",
+          "status": "base_layout_present",
+          "note": ""
+        },
+        {
+          "sourceState": "日期",
+          "status": "base_layout_present",
+          "note": ""
+        },
+        {
+          "sourceState": "资金",
+          "status": "base_layout_present",
+          "note": ""
+        },
+        {
+          "sourceState": "天气",
+          "status": "not_covered",
+          "note": ""
+        },
+        {
+          "sourceState": "RCI需求",
+          "status": "not_covered",
+          "note": ""
+        },
+        {
+          "sourceState": "速度",
+          "status": "partial_layout",
+          "note": "HUD只画暂停/×1/×2/×3，未对应全部5档源速度。"
+        },
+        {
+          "sourceState": "缩放",
+          "status": "not_covered",
+          "note": ""
+        },
+        {
+          "sourceState": "方向",
+          "status": "not_covered",
+          "note": ""
+        },
+        {
+          "sourceState": "工具提示",
+          "status": "base_layout_present",
+          "note": ""
+        }
+      ],
+      "missingScreenOrResource": [
+        "HUD天气、RCI需求条、缩放数值与按钮、方位/旋转/居中控件未真实绘出。"
+      ],
+      "feedbackStoryboards": [
+        {
+          "screenId": "12-city-hud",
+          "stateNames": [
+            "暂停",
+            "施工中",
+            "通知",
+            "资金不足"
+          ],
+          "file": "previews/states/12-city-hud-states.png",
+          "note": "同一base缩略图加文字/动作卡，只是反馈说明；不计作底层内容变化图。"
+        }
+      ],
+      "coverageStatus": "partial_or_missing",
+      "acceptanceStatus": "not_granted_by_this_audit",
+      "notes": "本记录审计布局/字段覆盖，不确认游戏逻辑/Unity接入；页签名称、清单文字与反馈卡不等于实际内容变体。"
+    },
+    {
+      "sourceFeatureId": "SRC-017",
+      "system": "城市工作区",
+      "sourceScreen": "模拟速度与暂停",
+      "screenIds": [
+        "12-city-hud"
+      ],
+      "screenTitles": [
+        "云岫城 · 城市主界面"
+      ],
+      "renderFiles": [
+        {
+          "screenId": "12-city-hud",
+          "file": "designs/12-city-hud.png",
+          "existsAtAudit": true
+        }
+      ],
+      "sourceStates": [
+        "暂停",
+        "Turtle",
+        "Llama",
+        "Cheetah",
+        "African Swallow",
+        "模态窗口阻止模拟"
+      ],
+      "coveredStates": [],
+      "partialStates": [
+        "暂停",
+        "Turtle",
+        "Llama",
+        "Cheetah"
+      ],
+      "missingStates": [
+        "暂停",
+        "Turtle",
+        "Llama",
+        "Cheetah",
+        "African Swallow",
+        "模态窗口阻止模拟"
+      ],
+      "stateAssessments": [
+        {
+          "sourceState": "暂停",
+          "status": "partial_layout",
+          "note": "有暂停按钮和状态卡，但无暂停HUD变化。"
+        },
+        {
+          "sourceState": "Turtle",
+          "status": "partial_layout",
+          "note": "×1不能证明Turtle对应。"
+        },
+        {
+          "sourceState": "Llama",
+          "status": "partial_layout",
+          "note": "×2不能证明Llama对应。"
+        },
+        {
+          "sourceState": "Cheetah",
+          "status": "partial_layout",
+          "note": "×3不能证明Cheetah对应。"
+        },
+        {
+          "sourceState": "African Swallow",
+          "status": "not_covered",
+          "note": ""
+        },
+        {
+          "sourceState": "模态窗口阻止模拟",
+          "status": "not_covered",
+          "note": ""
+        }
+      ],
+      "missingScreenOrResource": [
+        "全部5档速度选择专面板；African Swallow缺失；模态阻止模拟/暂停指示图。"
+      ],
+      "feedbackStoryboards": [
+        {
+          "screenId": "12-city-hud",
+          "stateNames": [
+            "暂停",
+            "施工中",
+            "通知",
+            "资金不足"
+          ],
+          "file": "previews/states/12-city-hud-states.png",
+          "note": "同一base缩略图加文字/动作卡，只是反馈说明；不计作底层内容变化图。"
+        }
+      ],
+      "coverageStatus": "partial_or_missing",
+      "acceptanceStatus": "not_granted_by_this_audit",
+      "notes": "本记录审计布局/字段覆盖，不确认游戏逻辑/Unity接入；页签名称、清单文字与反馈卡不等于实际内容变体。"
+    },
+    {
+      "sourceFeatureId": "SRC-018",
+      "system": "城市工作区",
+      "sourceScreen": "旋转缩放与居中",
+      "screenIds": [
+        "12-city-hud",
+        "22-city-map"
+      ],
+      "screenTitles": [
+        "云岫城 · 城市主界面",
+        "城市地图"
+      ],
+      "renderFiles": [
+        {
+          "screenId": "12-city-hud",
+          "file": "designs/12-city-hud.png",
+          "existsAtAudit": true
+        },
+        {
+          "screenId": "22-city-map",
+          "file": "designs/22-city-map.png",
+          "existsAtAudit": true
+        }
+      ],
+      "sourceStates": [
+        "顺/逆时针旋转",
+        "放大",
+        "缩小",
+        "居中",
+        "缩放边界"
+      ],
+      "coveredStates": [],
+      "partialStates": [
+        "居中"
+      ],
+      "missingStates": [
+        "顺/逆时针旋转",
+        "放大",
+        "缩小",
+        "居中",
+        "缩放边界"
+      ],
+      "stateAssessments": [
+        {
+          "sourceState": "顺/逆时针旋转",
+          "status": "not_covered",
+          "note": ""
+        },
+        {
+          "sourceState": "放大",
+          "status": "not_covered",
+          "note": ""
+        },
+        {
+          "sourceState": "缩小",
+          "status": "not_covered",
+          "note": ""
+        },
+        {
+          "sourceState": "居中",
+          "status": "partial_layout",
+          "note": "22定位所选不能代替主HUD居中工具。"
+        },
+        {
+          "sourceState": "缩放边界",
+          "status": "not_covered",
+          "note": ""
+        }
+      ],
+      "missingScreenOrResource": [
+        "旋转顺逆、放大缩小、居中与缩放边界按钮状态专面板。"
+      ],
+      "feedbackStoryboards": [
+        {
+          "screenId": "12-city-hud",
+          "stateNames": [
+            "暂停",
+            "施工中",
+            "通知",
+            "资金不足"
+          ],
+          "file": "previews/states/12-city-hud-states.png",
+          "note": "同一base缩略图加文字/动作卡，只是反馈说明；不计作底层内容变化图。"
+        },
+        {
+          "screenId": "22-city-map",
+          "stateNames": [
+            "点击定位",
+            "图层切换",
+            "无数据",
+            "关闭"
+          ],
+          "file": "previews/states/22-city-map-states.png",
+          "note": "同一base缩略图加文字/动作卡，只是反馈说明；不计作底层内容变化图。"
+        }
+      ],
+      "coverageStatus": "partial_or_missing",
+      "acceptanceStatus": "not_granted_by_this_audit",
+      "notes": "本记录审计布局/字段覆盖，不确认游戏逻辑/Unity接入；页签名称、清单文字与反馈卡不等于实际内容变体。"
+    },
+    {
+      "sourceFeatureId": "SRC-019",
+      "system": "城市工作区",
+      "sourceScreen": "工具组与子工具",
+      "screenIds": [
+        "12-city-hud",
+        "13-construction-zones",
+        "14-construction-transport",
+        "15-construction-utilities",
+        "16-construction-services",
+        "17-landscape-tools",
+        "18-rewards-arcologies",
+        "55-disasters"
+      ],
+      "screenTitles": [
+        "云岫城 · 城市主界面",
+        "施工目录 · 分区",
+        "施工目录 · 交通",
+        "施工目录 · 电力与供水",
+        "施工目录 · 公共服务",
+        "地形与拆除",
+        "奖励与生态城",
+        "灾害与应急调度"
+      ],
+      "renderFiles": [
+        {
+          "screenId": "12-city-hud",
+          "file": "designs/12-city-hud.png",
+          "existsAtAudit": true
+        },
+        {
+          "screenId": "13-construction-zones",
+          "file": "designs/13-construction-zones.png",
+          "existsAtAudit": true
+        },
+        {
+          "screenId": "14-construction-transport",
+          "file": "designs/14-construction-transport.png",
+          "existsAtAudit": true
+        },
+        {
+          "screenId": "15-construction-utilities",
+          "file": "designs/15-construction-utilities.png",
+          "existsAtAudit": true
+        },
+        {
+          "screenId": "16-construction-services",
+          "file": "designs/16-construction-services.png",
+          "existsAtAudit": true
+        },
+        {
+          "screenId": "17-landscape-tools",
+          "file": "designs/17-landscape-tools.png",
+          "existsAtAudit": true
+        },
+        {
+          "screenId": "18-rewards-arcologies",
+          "file": "designs/18-rewards-arcologies.png",
+          "existsAtAudit": true
+        },
+        {
+          "screenId": "55-disasters",
+          "file": "designs/55-disasters.png",
+          "existsAtAudit": true
+        }
+      ],
+      "sourceStates": [
+        "18组",
+        "77工具项",
+        "选中",
+        "长按展开",
+        "条件不可用"
+      ],
+      "coveredStates": [],
+      "partialStates": [
+        "18组",
+        "77工具项",
+        "选中",
+        "长按展开",
+        "条件不可用"
+      ],
+      "missingStates": [
+        "18组",
+        "77工具项",
+        "选中",
+        "长按展开",
+        "条件不可用"
+      ],
+      "stateAssessments": [
+        {
+          "sourceState": "18组",
+          "status": "partial_layout",
+          "note": "仅聚合为6类，未真实显示18组。"
+        },
+        {
+          "sourceState": "77工具项",
+          "status": "partial_layout",
+          "note": "77项只在tool-catalog文档，整屏卡未全部展开。"
+        },
+        {
+          "sourceState": "选中",
+          "status": "partial_layout",
+          "note": "cards固定第一卡选中，未按真实工具/禁用变化。"
+        },
+        {
+          "sourceState": "长按展开",
+          "status": "partial_layout",
+          "note": "缺长按子菜单。"
+        },
+        {
+          "sourceState": "条件不可用",
+          "status": "partial_layout",
+          "note": "不可用为通用卡说明。"
+        }
+      ],
+      "missingScreenOrResource": [
+        "18组77项目录分页（root拟从catalog补）；工具长按展开/选中/禁用具体排版。"
+      ],
+      "feedbackStoryboards": [
+        {
+          "screenId": "12-city-hud",
+          "stateNames": [
+            "暂停",
+            "施工中",
+            "通知",
+            "资金不足"
+          ],
+          "file": "previews/states/12-city-hud-states.png",
+          "note": "同一base缩略图加文字/动作卡，只是反馈说明；不计作底层内容变化图。"
+        },
+        {
+          "screenId": "13-construction-zones",
+          "stateNames": [
+            "已选中",
+            "不适用地块",
+            "资金不足",
+            "完成"
+          ],
+          "file": "previews/states/13-construction-zones-states.png",
+          "note": "同一base缩略图加文字/动作卡，只是反馈说明；不计作底层内容变化图。"
+        },
+        {
+          "screenId": "14-construction-transport",
+          "stateNames": [
+            "预览",
+            "跨水域",
+            "连接邻城",
+            "受阻"
+          ],
+          "file": "previews/states/14-construction-transport-states.png",
+          "note": "同一base缩略图加文字/动作卡，只是反馈说明；不计作底层内容变化图。"
+        },
+        {
+          "screenId": "15-construction-utilities",
+          "stateNames": [
+            "未解锁",
+            "类型可用",
+            "无可用类型",
+            "施工成功"
+          ],
+          "file": "previews/states/15-construction-utilities-states.png",
+          "note": "同一base缩略图加文字/动作卡，只是反馈说明；不计作底层内容变化图。"
+        },
+        {
+          "screenId": "16-construction-services",
+          "stateNames": [
+            "选中",
+            "占地受阻",
+            "未解锁",
+            "体育场队名"
+          ],
+          "file": "previews/states/16-construction-services-states.png",
+          "note": "同一base缩略图加文字/动作卡，只是反馈说明；不计作底层内容变化图。"
+        },
+        {
+          "screenId": "17-landscape-tools",
+          "stateNames": [
+            "预览",
+            "受保护对象",
+            "不足",
+            "取消"
+          ],
+          "file": "previews/states/17-landscape-tools-states.png",
+          "note": "同一base缩略图加文字/动作卡，只是反馈说明；不计作底层内容变化图。"
+        },
+        {
+          "screenId": "18-rewards-arcologies",
+          "stateNames": [
+            "未解锁",
+            "可建造",
+            "资金不足",
+            "奖励通知"
+          ],
+          "file": "previews/states/18-rewards-arcologies-states.png",
+          "note": "同一base缩略图加文字/动作卡，只是反馈说明；不计作底层内容变化图。"
+        },
+        {
+          "screenId": "55-disasters",
+          "stateNames": [
+            "事件开始",
+            "应急调度",
+            "禁止灾害",
+            "调试灾害"
+          ],
+          "file": "previews/states/55-disasters-states.png",
+          "note": "同一base缩略图加文字/动作卡，只是反馈说明；不计作底层内容变化图。"
+        }
+      ],
+      "coverageStatus": "partial_or_missing",
+      "acceptanceStatus": "not_granted_by_this_audit",
+      "notes": "本记录审计布局/字段覆盖，不确认游戏逻辑/Unity接入；页签名称、清单文字与反馈卡不等于实际内容变体。"
+    },
+    {
+      "sourceFeatureId": "SRC-020",
+      "system": "城市工作区",
+      "sourceScreen": "设施建造预览",
+      "screenIds": [
+        "12-city-hud",
+        "13-construction-zones",
+        "14-construction-transport",
+        "15-construction-utilities",
+        "16-construction-services",
+        "17-landscape-tools",
+        "18-rewards-arcologies",
+        "56-citizen-objection",
+        "70-errors"
+      ],
+      "screenTitles": [
+        "云岫城 · 城市主界面",
+        "施工目录 · 分区",
+        "施工目录 · 交通",
+        "施工目录 · 电力与供水",
+        "施工目录 · 公共服务",
+        "地形与拆除",
+        "奖励与生态城",
+        "市民异议与森林保护抗议",
+        "异常、空态与条件不足"
+      ],
+      "renderFiles": [
+        {
+          "screenId": "12-city-hud",
+          "file": "designs/12-city-hud.png",
+          "existsAtAudit": true
+        },
+        {
+          "screenId": "13-construction-zones",
+          "file": "designs/13-construction-zones.png",
+          "existsAtAudit": true
+        },
+        {
+          "screenId": "14-construction-transport",
+          "file": "designs/14-construction-transport.png",
+          "existsAtAudit": true
+        },
+        {
+          "screenId": "15-construction-utilities",
+          "file": "designs/15-construction-utilities.png",
+          "existsAtAudit": true
+        },
+        {
+          "screenId": "16-construction-services",
+          "file": "designs/16-construction-services.png",
+          "existsAtAudit": true
+        },
+        {
+          "screenId": "17-landscape-tools",
+          "file": "designs/17-landscape-tools.png",
+          "existsAtAudit": true
+        },
+        {
+          "screenId": "18-rewards-arcologies",
+          "file": "designs/18-rewards-arcologies.png",
+          "existsAtAudit": true
+        },
+        {
+          "screenId": "56-citizen-objection",
+          "file": "designs/56-citizen-objection.png",
+          "existsAtAudit": true
+        },
+        {
+          "screenId": "70-errors",
+          "file": "designs/70-errors.png",
+          "existsAtAudit": true
+        }
+      ],
+      "sourceStates": [
+        "可建造",
+        "资金不足",
+        "占地超界",
+        "需清除结构",
+        "地形不符",
+        "技术/奖励未解锁",
+        "居民反对"
+      ],
+      "coveredStates": [],
+      "partialStates": [
+        "可建造",
+        "资金不足",
+        "地形不符",
+        "技术/奖励未解锁",
+        "居民反对"
+      ],
+      "missingStates": [
+        "可建造",
+        "资金不足",
+        "占地超界",
+        "需清除结构",
+        "地形不符",
+        "技术/奖励未解锁",
+        "居民反对"
+      ],
+      "stateAssessments": [
+        {
+          "sourceState": "可建造",
+          "status": "partial_layout",
+          "note": "有目录卡，无有效落点画面。"
+        },
+        {
+          "sourceState": "资金不足",
+          "status": "partial_layout",
+          "note": "资金不足为说明卡。"
+        },
+        {
+          "sourceState": "占地超界",
+          "status": "not_covered",
+          "note": ""
+        },
+        {
+          "sourceState": "需清除结构",
+          "status": "not_covered",
+          "note": ""
+        },
+        {
+          "sourceState": "地形不符",
+          "status": "partial_layout",
+          "note": "受阻为说明卡。"
+        },
+        {
+          "sourceState": "技术/奖励未解锁",
+          "status": "partial_layout",
+          "note": "未解锁为说明卡。"
+        },
+        {
+          "sourceState": "居民反对",
+          "status": "partial_layout",
+          "note": "56反对对话有文字但缺专属抗议插图。"
+        }
+      ],
+      "missingScreenOrResource": [
+        "有效/无效占地、超界、已占用、地形错误的真实施工覆盖图；条件文案。"
+      ],
+      "feedbackStoryboards": [
+        {
+          "screenId": "12-city-hud",
+          "stateNames": [
+            "暂停",
+            "施工中",
+            "通知",
+            "资金不足"
+          ],
+          "file": "previews/states/12-city-hud-states.png",
+          "note": "同一base缩略图加文字/动作卡，只是反馈说明；不计作底层内容变化图。"
+        },
+        {
+          "screenId": "13-construction-zones",
+          "stateNames": [
+            "已选中",
+            "不适用地块",
+            "资金不足",
+            "完成"
+          ],
+          "file": "previews/states/13-construction-zones-states.png",
+          "note": "同一base缩略图加文字/动作卡，只是反馈说明；不计作底层内容变化图。"
+        },
+        {
+          "screenId": "14-construction-transport",
+          "stateNames": [
+            "预览",
+            "跨水域",
+            "连接邻城",
+            "受阻"
+          ],
+          "file": "previews/states/14-construction-transport-states.png",
+          "note": "同一base缩略图加文字/动作卡，只是反馈说明；不计作底层内容变化图。"
+        },
+        {
+          "screenId": "15-construction-utilities",
+          "stateNames": [
+            "未解锁",
+            "类型可用",
+            "无可用类型",
+            "施工成功"
+          ],
+          "file": "previews/states/15-construction-utilities-states.png",
+          "note": "同一base缩略图加文字/动作卡，只是反馈说明；不计作底层内容变化图。"
+        },
+        {
+          "screenId": "16-construction-services",
+          "stateNames": [
+            "选中",
+            "占地受阻",
+            "未解锁",
+            "体育场队名"
+          ],
+          "file": "previews/states/16-construction-services-states.png",
+          "note": "同一base缩略图加文字/动作卡，只是反馈说明；不计作底层内容变化图。"
+        },
+        {
+          "screenId": "17-landscape-tools",
+          "stateNames": [
+            "预览",
+            "受保护对象",
+            "不足",
+            "取消"
+          ],
+          "file": "previews/states/17-landscape-tools-states.png",
+          "note": "同一base缩略图加文字/动作卡，只是反馈说明；不计作底层内容变化图。"
+        },
+        {
+          "screenId": "18-rewards-arcologies",
+          "stateNames": [
+            "未解锁",
+            "可建造",
+            "资金不足",
+            "奖励通知"
+          ],
+          "file": "previews/states/18-rewards-arcologies-states.png",
+          "note": "同一base缩略图加文字/动作卡，只是反馈说明；不计作底层内容变化图。"
+        },
+        {
+          "screenId": "56-citizen-objection",
+          "stateNames": [
+            "建筑异议",
+            "森林抗议",
+            "资源缺失"
+          ],
+          "file": "previews/states/56-citizen-objection-states.png",
+          "note": "同一base缩略图加文字/动作卡，只是反馈说明；不计作底层内容变化图。"
+        },
+        {
+          "screenId": "70-errors",
+          "stateNames": [
+            "空状态",
+            "未解锁",
+            "资金不足",
+            "不可恢复错误"
+          ],
+          "file": "previews/states/70-errors-states.png",
+          "note": "同一base缩略图加文字/动作卡，只是反馈说明；不计作底层内容变化图。"
+        }
+      ],
+      "coverageStatus": "partial_or_missing",
+      "acceptanceStatus": "not_granted_by_this_audit",
+      "notes": "本记录审计布局/字段覆盖，不确认游戏逻辑/Unity接入；页签名称、清单文字与反馈卡不等于实际内容变体。"
+    },
+    {
+      "sourceFeatureId": "SRC-021",
+      "system": "城市工作区",
+      "sourceScreen": "分区与拆除",
+      "screenIds": [
+        "13-construction-zones",
+        "17-landscape-tools"
+      ],
+      "screenTitles": [
+        "施工目录 · 分区",
+        "地形与拆除"
+      ],
+      "renderFiles": [
+        {
+          "screenId": "13-construction-zones",
+          "file": "designs/13-construction-zones.png",
+          "existsAtAudit": true
+        },
+        {
+          "screenId": "17-landscape-tools",
+          "file": "designs/17-landscape-tools.png",
+          "existsAtAudit": true
+        }
+      ],
+      "sourceStates": [
+        "轻/密住宅",
+        "轻/密商业",
+        "轻/密工业",
+        "拆除",
+        "去分区",
+        "费用反馈"
+      ],
+      "coveredStates": [
+        "轻/密住宅",
+        "轻/密商业",
+        "轻/密工业",
+        "拆除"
+      ],
+      "partialStates": [
+        "费用反馈"
+      ],
+      "missingStates": [
+        "去分区",
+        "费用反馈"
+      ],
+      "stateAssessments": [
+        {
+          "sourceState": "轻/密住宅",
+          "status": "base_layout_present",
+          "note": ""
+        },
+        {
+          "sourceState": "轻/密商业",
+          "status": "base_layout_present",
+          "note": ""
+        },
+        {
+          "sourceState": "轻/密工业",
+          "status": "base_layout_present",
+          "note": ""
+        },
+        {
+          "sourceState": "拆除",
+          "status": "base_layout_present",
+          "note": ""
+        },
+        {
+          "sourceState": "去分区",
+          "status": "not_covered",
+          "note": ""
+        },
+        {
+          "sourceState": "费用反馈",
+          "status": "partial_layout",
+          "note": "费用只在反馈文字，目录未显示全部基准费。"
+        }
+      ],
+      "missingScreenOrResource": [
+        "去分区工具缺失；分区拖拽与费用预览图缺失。"
+      ],
+      "feedbackStoryboards": [
+        {
+          "screenId": "13-construction-zones",
+          "stateNames": [
+            "已选中",
+            "不适用地块",
+            "资金不足",
+            "完成"
+          ],
+          "file": "previews/states/13-construction-zones-states.png",
+          "note": "同一base缩略图加文字/动作卡，只是反馈说明；不计作底层内容变化图。"
+        },
+        {
+          "screenId": "17-landscape-tools",
+          "stateNames": [
+            "预览",
+            "受保护对象",
+            "不足",
+            "取消"
+          ],
+          "file": "previews/states/17-landscape-tools-states.png",
+          "note": "同一base缩略图加文字/动作卡，只是反馈说明；不计作底层内容变化图。"
+        }
+      ],
+      "coverageStatus": "partial_or_missing",
+      "acceptanceStatus": "not_granted_by_this_audit",
+      "notes": "本记录审计布局/字段覆盖，不确认游戏逻辑/Unity接入；页签名称、清单文字与反馈卡不等于实际内容变体。"
+    },
+    {
+      "sourceFeatureId": "SRC-022",
+      "system": "城市工作区",
+      "sourceScreen": "电厂选择与详情",
+      "screenIds": [
+        "15-construction-utilities"
+      ],
+      "screenTitles": [
+        "施工目录 · 电力与供水"
+      ],
+      "renderFiles": [
+        {
+          "screenId": "15-construction-utilities",
+          "file": "designs/15-construction-utilities.png",
+          "existsAtAudit": true
+        }
+      ],
+      "sourceStates": [
+        "九类电厂",
+        "成本",
+        "输出MW",
+        "供给格数",
+        "污染",
+        "寿命",
+        "发明前不可用",
+        "禁核条例"
+      ],
+      "coveredStates": [],
+      "partialStates": [
+        "九类电厂",
+        "发明前不可用"
+      ],
+      "missingStates": [
+        "九类电厂",
+        "成本",
+        "输出MW",
+        "供给格数",
+        "污染",
+        "寿命",
+        "发明前不可用",
+        "禁核条例"
+      ],
+      "stateAssessments": [
+        {
+          "sourceState": "九类电厂",
+          "status": "partial_layout",
+          "note": "只有发电厂汇总卡与九种类型文字。"
+        },
+        {
+          "sourceState": "成本",
+          "status": "not_covered",
+          "note": ""
+        },
+        {
+          "sourceState": "输出MW",
+          "status": "not_covered",
+          "note": ""
+        },
+        {
+          "sourceState": "供给格数",
+          "status": "not_covered",
+          "note": ""
+        },
+        {
+          "sourceState": "污染",
+          "status": "not_covered",
+          "note": ""
+        },
+        {
+          "sourceState": "寿命",
+          "status": "not_covered",
+          "note": ""
+        },
+        {
+          "sourceState": "发明前不可用",
+          "status": "partial_layout",
+          "note": "只有未解锁反馈卡。"
+        },
+        {
+          "sourceState": "禁核条例",
+          "status": "not_covered",
+          "note": ""
+        }
+      ],
+      "missingScreenOrResource": [
+        "九种电厂独立详情/选择图；成本、MW、供给格数、污染、寿命、条件与禁核状态。"
+      ],
+      "feedbackStoryboards": [
+        {
+          "screenId": "15-construction-utilities",
+          "stateNames": [
+            "未解锁",
+            "类型可用",
+            "无可用类型",
+            "施工成功"
+          ],
+          "file": "previews/states/15-construction-utilities-states.png",
+          "note": "同一base缩略图加文字/动作卡，只是反馈说明；不计作底层内容变化图。"
+        }
+      ],
+      "coverageStatus": "partial_or_missing",
+      "acceptanceStatus": "not_granted_by_this_audit",
+      "notes": "本记录审计布局/字段覆盖，不确认游戏逻辑/Unity接入；页签名称、清单文字与反馈卡不等于实际内容变体。"
+    },
+    {
+      "sourceFeatureId": "SRC-023",
+      "system": "城市工作区",
+      "sourceScreen": "生态城选择",
+      "screenIds": [
+        "18-rewards-arcologies"
+      ],
+      "screenTitles": [
+        "奖励与生态城"
+      ],
+      "renderFiles": [
+        {
+          "screenId": "18-rewards-arcologies",
+          "file": "designs/18-rewards-arcologies.png",
+          "existsAtAudit": true
+        }
+      ],
+      "sourceStates": [
+        "四类Arcology",
+        "成本",
+        "奖励/年代条件",
+        "选择后落地"
+      ],
+      "coveredStates": [
+        "四类Arcology"
+      ],
+      "partialStates": [
+        "奖励/年代条件",
+        "选择后落地"
+      ],
+      "missingStates": [
+        "成本",
+        "奖励/年代条件",
+        "选择后落地"
+      ],
+      "stateAssessments": [
+        {
+          "sourceState": "四类Arcology",
+          "status": "base_layout_present",
+          "note": ""
+        },
+        {
+          "sourceState": "成本",
+          "status": "not_covered",
+          "note": ""
+        },
+        {
+          "sourceState": "奖励/年代条件",
+          "status": "partial_layout",
+          "note": "条件由模拟读取文字，未列真实PROGRESSION/发明/奖励规则。"
+        },
+        {
+          "sourceState": "选择后落地",
+          "status": "partial_layout",
+          "note": "选择建筑按钮存在，缺落地点画面。"
+        }
+      ],
+      "missingScreenOrResource": [
+        "四类生态城成本/占地/解锁详情图；独立地图建筑PNG仍属世界缺口。"
+      ],
+      "feedbackStoryboards": [
+        {
+          "screenId": "18-rewards-arcologies",
+          "stateNames": [
+            "未解锁",
+            "可建造",
+            "资金不足",
+            "奖励通知"
+          ],
+          "file": "previews/states/18-rewards-arcologies-states.png",
+          "note": "同一base缩略图加文字/动作卡，只是反馈说明；不计作底层内容变化图。"
+        }
+      ],
+      "coverageStatus": "partial_or_missing",
+      "acceptanceStatus": "not_granted_by_this_audit",
+      "notes": "本记录审计布局/字段覆盖，不确认游戏逻辑/Unity接入；页签名称、清单文字与反馈卡不等于实际内容变体。"
+    },
+    {
+      "sourceFeatureId": "SRC-024",
+      "system": "城市工作区",
+      "sourceScreen": "桥型选择",
+      "screenIds": [
+        "19-bridge-choice"
+      ],
+      "screenTitles": [
+        "选择桥梁"
+      ],
+      "renderFiles": [
+        {
+          "screenId": "19-bridge-choice",
+          "file": "designs/19-bridge-choice.png",
+          "existsAtAudit": true
+        }
+      ],
+      "sourceStates": [
+        "道路/铁路/供电/高速桥",
+        "跨度",
+        "总价",
+        "单价",
+        "选择",
+        "取消",
+        "Place&Print免费"
+      ],
+      "coveredStates": [],
+      "partialStates": [
+        "道路/铁路/供电/高速桥",
+        "选择",
+        "取消"
+      ],
+      "missingStates": [
+        "道路/铁路/供电/高速桥",
+        "跨度",
+        "总价",
+        "单价",
+        "选择",
+        "取消",
+        "Place&Print免费"
+      ],
+      "stateAssessments": [
+        {
+          "sourceState": "道路/铁路/供电/高速桥",
+          "status": "partial_layout",
+          "note": "三张卡为桥型一/二/三占位，没有道路/铁路/供电/高速具体变体。"
+        },
+        {
+          "sourceState": "跨度",
+          "status": "not_covered",
+          "note": ""
+        },
+        {
+          "sourceState": "总价",
+          "status": "not_covered",
+          "note": ""
+        },
+        {
+          "sourceState": "单价",
+          "status": "not_covered",
+          "note": ""
+        },
+        {
+          "sourceState": "选择",
+          "status": "partial_layout",
+          "note": "选择按钮存在。"
+        },
+        {
+          "sourceState": "取消",
+          "status": "partial_layout",
+          "note": "取消按钮存在。"
+        },
+        {
+          "sourceState": "Place&Print免费",
+          "status": "not_covered",
+          "note": ""
+        }
+      ],
+      "missingScreenOrResource": [
+        "跨度fields被grid渲染器忽略；总价/单价/免费模式缺字段；三种桥型比较所需独立缩图未提供。"
+      ],
+      "feedbackStoryboards": [
+        {
+          "screenId": "19-bridge-choice",
+          "stateNames": [
+            "可用桥型",
+            "资金不足",
+            "无可用桥型",
+            "取消"
+          ],
+          "file": "previews/states/19-bridge-choice-states.png",
+          "note": "同一base缩略图加文字/动作卡，只是反馈说明；不计作底层内容变化图。"
+        }
+      ],
+      "coverageStatus": "partial_or_missing",
+      "acceptanceStatus": "not_granted_by_this_audit",
+      "notes": "本记录审计布局/字段覆盖，不确认游戏逻辑/Unity接入；页签名称、清单文字与反馈卡不等于实际内容变体。"
+    },
+    {
+      "sourceFeatureId": "SRC-025",
+      "system": "城市工作区",
+      "sourceScreen": "邻城道路与高速连接确认",
+      "screenIds": [
+        "20-route-confirm"
+      ],
+      "screenTitles": [
+        "路线施工确认"
+      ],
+      "renderFiles": [
+        {
+          "screenId": "20-route-confirm",
+          "file": "designs/20-route-confirm.png",
+          "existsAtAudit": true
+        }
+      ],
+      "sourceStates": [
+        "费用1000/1500",
+        "建造连接",
+        "保留路线",
+        "取消"
+      ],
+      "coveredStates": [],
+      "partialStates": [
+        "费用1000/1500",
+        "建造连接",
+        "取消"
+      ],
+      "missingStates": [
+        "费用1000/1500",
+        "建造连接",
+        "保留路线",
+        "取消"
+      ],
+      "stateAssessments": [
+        {
+          "sourceState": "费用1000/1500",
+          "status": "partial_layout",
+          "note": "base只写由施工结果计算，无1000/1500具体差异。"
+        },
+        {
+          "sourceState": "建造连接",
+          "status": "partial_layout",
+          "note": "确认施工按钮存在但未分道路/高速。"
+        },
+        {
+          "sourceState": "保留路线",
+          "status": "not_covered",
+          "note": ""
+        },
+        {
+          "sourceState": "取消",
+          "status": "partial_layout",
+          "note": "取消存在。"
+        }
+      ],
+      "missingScreenOrResource": [
+        "道路邻城连接与高速连接两份真实文案/费用/保留路线按钮变体。"
+      ],
+      "feedbackStoryboards": [
+        {
+          "screenId": "20-route-confirm",
+          "stateNames": [
+            "待确认",
+            "条件不足",
+            "失败",
+            "完成"
+          ],
+          "file": "previews/states/20-route-confirm-states.png",
+          "note": "同一base缩略图加文字/动作卡，只是反馈说明；不计作底层内容变化图。"
+        }
+      ],
+      "coverageStatus": "partial_or_missing",
+      "acceptanceStatus": "not_granted_by_this_audit",
+      "notes": "本记录审计布局/字段覆盖，不确认游戏逻辑/Unity接入；页签名称、清单文字与反馈卡不等于实际内容变体。"
+    },
+    {
+      "sourceFeatureId": "SRC-026",
+      "system": "城市工作区",
+      "sourceScreen": "隧道确认",
+      "screenIds": [
+        "20-route-confirm"
+      ],
+      "screenTitles": [
+        "路线施工确认"
+      ],
+      "renderFiles": [
+        {
+          "screenId": "20-route-confirm",
+          "file": "designs/20-route-confirm.png",
+          "existsAtAudit": true
+        }
+      ],
+      "sourceStates": [
+        "可施工",
+        "费用",
+        "确认",
+        "取消",
+        "资金不足",
+        "地形错误"
+      ],
+      "coveredStates": [],
+      "partialStates": [
+        "可施工",
+        "费用",
+        "确认",
+        "取消",
+        "资金不足",
+        "地形错误"
+      ],
+      "missingStates": [
+        "可施工",
+        "费用",
+        "确认",
+        "取消",
+        "资金不足",
+        "地形错误"
+      ],
+      "stateAssessments": [
+        {
+          "sourceState": "可施工",
+          "status": "partial_layout",
+          "note": "邻城/隧道合并在类型字段中，无实际隧道专属内容图。"
+        },
+        {
+          "sourceState": "费用",
+          "status": "partial_layout",
+          "note": "预计费用字段存在。"
+        },
+        {
+          "sourceState": "确认",
+          "status": "partial_layout",
+          "note": "确认按钮存在。"
+        },
+        {
+          "sourceState": "取消",
+          "status": "partial_layout",
+          "note": "取消按钮存在。"
+        },
+        {
+          "sourceState": "资金不足",
+          "status": "partial_layout",
+          "note": "条件不足为反馈卡。"
+        },
+        {
+          "sourceState": "地形错误",
+          "status": "partial_layout",
+          "note": "条件不足为反馈卡。"
+        }
+      ],
+      "missingScreenOrResource": [
+        "隧道专用确认图与资金/地形错误变化。"
+      ],
+      "feedbackStoryboards": [
+        {
+          "screenId": "20-route-confirm",
+          "stateNames": [
+            "待确认",
+            "条件不足",
+            "失败",
+            "完成"
+          ],
+          "file": "previews/states/20-route-confirm-states.png",
+          "note": "同一base缩略图加文字/动作卡，只是反馈说明；不计作底层内容变化图。"
+        }
+      ],
+      "coverageStatus": "partial_or_missing",
+      "acceptanceStatus": "not_granted_by_this_audit",
+      "notes": "本记录审计布局/字段覆盖，不确认游戏逻辑/Unity接入；页签名称、清单文字与反馈卡不等于实际内容变体。"
+    },
+    {
+      "sourceFeatureId": "SRC-027",
+      "system": "城市工作区",
+      "sourceScreen": "救灾派遣",
+      "screenIds": [
+        "55-disasters"
+      ],
+      "screenTitles": [
+        "灾害与应急调度"
+      ],
+      "renderFiles": [
+        {
+          "screenId": "55-disasters",
+          "file": "designs/55-disasters.png",
+          "existsAtAudit": true
+        }
+      ],
+      "sourceStates": [
+        "警察",
+        "消防",
+        "军队",
+        "撤回",
+        "无可用单位"
+      ],
+      "coveredStates": [],
+      "partialStates": [
+        "警察",
+        "消防",
+        "军队"
+      ],
+      "missingStates": [
+        "警察",
+        "消防",
+        "军队",
+        "撤回",
+        "无可用单位"
+      ],
+      "stateAssessments": [
+        {
+          "sourceState": "警察",
+          "status": "partial_layout",
+          "note": "警务只在应急说明。"
+        },
+        {
+          "sourceState": "消防",
+          "status": "partial_layout",
+          "note": "消防为火灾卡。"
+        },
+        {
+          "sourceState": "军队",
+          "status": "partial_layout",
+          "note": "没有军队选项。"
+        },
+        {
+          "sourceState": "撤回",
+          "status": "not_covered",
+          "note": ""
+        },
+        {
+          "sourceState": "无可用单位",
+          "status": "not_covered",
+          "note": ""
+        }
+      ],
+      "missingScreenOrResource": [
+        "警/消/军/撤回四项派遣专面板；无可用单位禁用/说明。"
+      ],
+      "feedbackStoryboards": [
+        {
+          "screenId": "55-disasters",
+          "stateNames": [
+            "事件开始",
+            "应急调度",
+            "禁止灾害",
+            "调试灾害"
+          ],
+          "file": "previews/states/55-disasters-states.png",
+          "note": "同一base缩略图加文字/动作卡，只是反馈说明；不计作底层内容变化图。"
+        }
+      ],
+      "coverageStatus": "partial_or_missing",
+      "acceptanceStatus": "not_granted_by_this_audit",
+      "notes": "本记录审计布局/字段覆盖，不确认游戏逻辑/Unity接入；页签名称、清单文字与反馈卡不等于实际内容变体。"
+    },
+    {
+      "sourceFeatureId": "SRC-028",
+      "system": "城市工作区",
+      "sourceScreen": "建筑/格子查询",
+      "screenIds": [
+        "27-query"
+      ],
+      "screenTitles": [
+        "建筑与地块查询"
+      ],
+      "renderFiles": [
+        {
+          "screenId": "27-query",
+          "file": "designs/27-query.png",
+          "existsAtAudit": true
+        }
+      ],
+      "sourceStates": [
+        "概览",
+        "容量/状态",
+        "名称",
+        "技术字段",
+        "移动对象详情",
+        "重命名",
+        "上下文动作"
+      ],
+      "coveredStates": [
+        "概览"
+      ],
+      "partialStates": [
+        "容量/状态",
+        "名称",
+        "技术字段",
+        "移动对象详情",
+        "重命名",
+        "上下文动作"
+      ],
+      "missingStates": [
+        "容量/状态",
+        "名称",
+        "技术字段",
+        "移动对象详情",
+        "重命名",
+        "上下文动作"
+      ],
+      "stateAssessments": [
+        {
+          "sourceState": "概览",
+          "status": "base_layout_present",
+          "note": ""
+        },
+        {
+          "sourceState": "容量/状态",
+          "status": "partial_layout",
+          "note": "base住宅概览有供电供水，缺容量与其他设施差异。"
+        },
+        {
+          "sourceState": "名称",
+          "status": "partial_layout",
+          "note": "名称为第6field，被detail渲染器fields[:5]忽略。"
+        },
+        {
+          "sourceState": "技术字段",
+          "status": "partial_layout",
+          "note": "只有页签名。"
+        },
+        {
+          "sourceState": "移动对象详情",
+          "status": "partial_layout",
+          "note": "只有页签名。"
+        },
+        {
+          "sourceState": "重命名",
+          "status": "partial_layout",
+          "note": "有保存名称按钮但输入框未绘出。"
+        },
+        {
+          "sourceState": "上下文动作",
+          "status": "partial_layout",
+          "note": "有通用对象操作按钮。"
+        }
+      ],
+      "missingScreenOrResource": [
+        "查询技术字段表、移动对象详情表、可命名对象输入与专属动作变体。"
+      ],
+      "feedbackStoryboards": [
+        {
+          "screenId": "27-query",
+          "stateNames": [
+            "普通地块",
+            "可命名设施",
+            "专属操作",
+            "提交失败"
+          ],
+          "file": "previews/states/27-query-states.png",
+          "note": "同一base缩略图加文字/动作卡，只是反馈说明；不计作底层内容变化图。"
+        }
+      ],
+      "coverageStatus": "partial_or_missing",
+      "acceptanceStatus": "not_granted_by_this_audit",
+      "notes": "本记录审计布局/字段覆盖，不确认游戏逻辑/Unity接入；页签名称、清单文字与反馈卡不等于实际内容变体。"
+    },
+    {
+      "sourceFeatureId": "SRC-029",
+      "system": "城市工作区",
+      "sourceScreen": "标牌编辑",
+      "screenIds": [
+        "28-naming"
+      ],
+      "screenTitles": [
+        "标牌与体育场命名"
+      ],
+      "renderFiles": [
+        {
+          "screenId": "28-naming",
+          "file": "designs/28-naming.png",
+          "existsAtAudit": true
+        }
+      ],
+      "sourceStates": [
+        "添加",
+        "更改",
+        "删除",
+        "取消",
+        "文本输入"
+      ],
+      "coveredStates": [
+        "添加",
+        "文本输入"
+      ],
+      "partialStates": [
+        "更改",
+        "删除",
+        "取消"
+      ],
+      "missingStates": [
+        "更改",
+        "删除",
+        "取消"
+      ],
+      "stateAssessments": [
+        {
+          "sourceState": "添加",
+          "status": "base_layout_present",
+          "note": ""
+        },
+        {
+          "sourceState": "更改",
+          "status": "partial_layout",
+          "note": "保存按钮存在，无原有标牌更改状态。"
+        },
+        {
+          "sourceState": "删除",
+          "status": "partial_layout",
+          "note": "删除按钮存在，结果为说明卡。"
+        },
+        {
+          "sourceState": "取消",
+          "status": "partial_layout",
+          "note": "取消按钮存在。"
+        },
+        {
+          "sourceState": "文本输入",
+          "status": "base_layout_present",
+          "note": ""
+        }
+      ],
+      "missingScreenOrResource": [
+        "标牌新建/编辑/清空的独立内容变化图。"
+      ],
+      "feedbackStoryboards": [
+        {
+          "screenId": "28-naming",
+          "stateNames": [
+            "新标牌",
+            "清空标牌",
+            "球队空态",
+            "取消队名"
+          ],
+          "file": "previews/states/28-naming-states.png",
+          "note": "同一base缩略图加文字/动作卡，只是反馈说明；不计作底层内容变化图。"
+        }
+      ],
+      "coverageStatus": "partial_or_missing",
+      "acceptanceStatus": "not_granted_by_this_audit",
+      "notes": "本记录审计布局/字段覆盖，不确认游戏逻辑/Unity接入；页签名称、清单文字与反馈卡不等于实际内容变体。"
+    },
+    {
+      "sourceFeatureId": "SRC-030",
+      "system": "城市工作区",
+      "sourceScreen": "球场队名",
+      "screenIds": [
+        "28-naming"
+      ],
+      "screenTitles": [
+        "标牌与体育场命名"
+      ],
+      "renderFiles": [
+        {
+          "screenId": "28-naming",
+          "file": "designs/28-naming.png",
+          "existsAtAudit": true
+        }
+      ],
+      "sourceStates": [
+        "队名输入",
+        "确认",
+        "取消"
+      ],
+      "coveredStates": [],
+      "partialStates": [
+        "队名输入",
+        "确认",
+        "取消"
+      ],
+      "missingStates": [
+        "队名输入",
+        "确认",
+        "取消"
+      ],
+      "stateAssessments": [
+        {
+          "sourceState": "队名输入",
+          "status": "partial_layout",
+          "note": "28混合标牌内容与球队字段，detail只绘前5field可见队名但页签未切换。"
+        },
+        {
+          "sourceState": "确认",
+          "status": "partial_layout",
+          "note": "保存是标牌操作，未给体育场专用确认。"
+        },
+        {
+          "sourceState": "取消",
+          "status": "partial_layout",
+          "note": "仅卡片说明取消队名。"
+        }
+      ],
+      "missingScreenOrResource": [
+        "体育场球队选择/命名专属对话与空球队状态。"
+      ],
+      "feedbackStoryboards": [
+        {
+          "screenId": "28-naming",
+          "stateNames": [
+            "新标牌",
+            "清空标牌",
+            "球队空态",
+            "取消队名"
+          ],
+          "file": "previews/states/28-naming-states.png",
+          "note": "同一base缩略图加文字/动作卡，只是反馈说明；不计作底层内容变化图。"
+        }
+      ],
+      "coverageStatus": "partial_or_missing",
+      "acceptanceStatus": "not_granted_by_this_audit",
+      "notes": "本记录审计布局/字段覆盖，不确认游戏逻辑/Unity接入；页签名称、清单文字与反馈卡不等于实际内容变体。"
+    },
+    {
+      "sourceFeatureId": "SRC-031",
+      "system": "视图",
+      "sourceScreen": "城市/地下视图与图层",
+      "screenIds": [
+        "12-city-hud",
+        "21-underground"
+      ],
+      "screenTitles": [
+        "云岫城 · 城市主界面",
+        "地下视图"
+      ],
+      "renderFiles": [
+        {
+          "screenId": "12-city-hud",
+          "file": "designs/12-city-hud.png",
+          "existsAtAudit": true
+        },
+        {
+          "screenId": "21-underground",
+          "file": "designs/21-underground.png",
+          "existsAtAudit": true
+        }
+      ],
+      "sourceStates": [
+        "城市",
+        "地下",
+        "深色地下",
+        "建筑/路网/水/树/标牌/车辆显隐",
+        "管道/干管/地铁/隧道"
+      ],
+      "coveredStates": [
+        "城市"
+      ],
+      "partialStates": [
+        "地下",
+        "深色地下",
+        "管道/干管/地铁/隧道"
+      ],
+      "missingStates": [
+        "地下",
+        "深色地下",
+        "建筑/路网/水/树/标牌/车辆显隐",
+        "管道/干管/地铁/隧道"
+      ],
+      "stateAssessments": [
+        {
+          "sourceState": "城市",
+          "status": "base_layout_present",
+          "note": ""
+        },
+        {
+          "sourceState": "地下",
+          "status": "partial_layout",
+          "note": "21仍复用地上城市背景，只有一条线路覆盖，未画地下管网。"
+        },
+        {
+          "sourceState": "深色地下",
+          "status": "partial_layout",
+          "note": "字段写开启，背景未深色。"
+        },
+        {
+          "sourceState": "建筑/路网/水/树/标牌/车辆显隐",
+          "status": "not_covered",
+          "note": ""
+        },
+        {
+          "sourceState": "管道/干管/地铁/隧道",
+          "status": "partial_layout",
+          "note": "字段列5开关但未实际控件/显隐变化。"
+        }
+      ],
+      "missingScreenOrResource": [
+        "真正地下网络示意层；城市建筑/路网/水/树/标牌/车辆六开关及变化图。"
+      ],
+      "feedbackStoryboards": [
+        {
+          "screenId": "12-city-hud",
+          "stateNames": [
+            "暂停",
+            "施工中",
+            "通知",
+            "资金不足"
+          ],
+          "file": "previews/states/12-city-hud-states.png",
+          "note": "同一base缩略图加文字/动作卡，只是反馈说明；不计作底层内容变化图。"
+        },
+        {
+          "screenId": "21-underground",
+          "stateNames": [
+            "无地下设施",
+            "分层开关",
+            "暗色模式",
+            "返回地表"
+          ],
+          "file": "previews/states/21-underground-states.png",
+          "note": "同一base缩略图加文字/动作卡，只是反馈说明；不计作底层内容变化图。"
+        }
+      ],
+      "coverageStatus": "partial_or_missing",
+      "acceptanceStatus": "not_granted_by_this_audit",
+      "notes": "本记录审计布局/字段覆盖，不确认游戏逻辑/Unity接入；页签名称、清单文字与反馈卡不等于实际内容变体。"
+    },
+    {
+      "sourceFeatureId": "SRC-032",
+      "system": "视图",
+      "sourceScreen": "等距数据图层",
+      "screenIds": [
+        "23-power-data",
+        "24-water-data",
+        "25-environment-data",
+        "26-city-data"
+      ],
+      "screenTitles": [
+        "数据视图 · 电力供应",
+        "数据视图 · 水源供应",
+        "数据视图 · 环境与交通",
+        "数据视图 · 城市指标"
+      ],
+      "renderFiles": [
+        {
+          "screenId": "23-power-data",
+          "file": "designs/23-power-data.png",
+          "existsAtAudit": true
+        },
+        {
+          "screenId": "24-water-data",
+          "file": "designs/24-water-data.png",
+          "existsAtAudit": true
+        },
+        {
+          "screenId": "25-environment-data",
+          "file": "designs/25-environment-data.png",
+          "existsAtAudit": true
+        },
+        {
+          "screenId": "26-city-data",
+          "file": "designs/26-city-data.png",
+          "existsAtAudit": true
+        }
+      ],
+      "sourceStates": [
+        "人口密度",
+        "增长",
+        "交通",
+        "污染",
+        "犯罪",
+        "警力",
+        "消防",
+        "地价",
+        "供水",
+        "供电",
+        "高度",
+        "分区层"
+      ],
+      "coveredStates": [],
+      "partialStates": [
+        "增长",
+        "污染",
+        "供水",
+        "供电"
+      ],
+      "missingStates": [
+        "人口密度",
+        "增长",
+        "交通",
+        "污染",
+        "犯罪",
+        "警力",
+        "消防",
+        "地价",
+        "供水",
+        "供电",
+        "高度",
+        "分区层"
+      ],
+      "stateAssessments": [
+        {
+          "sourceState": "人口密度",
+          "status": "not_covered",
+          "note": ""
+        },
+        {
+          "sourceState": "增长",
+          "status": "partial_layout",
+          "note": "26有增长图例，但图层与其他层同一随机覆盖形状。"
+        },
+        {
+          "sourceState": "交通",
+          "status": "not_covered",
+          "note": ""
+        },
+        {
+          "sourceState": "污染",
+          "status": "partial_layout",
+          "note": "25污染名称有图例，未采用污染专属语义。"
+        },
+        {
+          "sourceState": "犯罪",
+          "status": "not_covered",
+          "note": ""
+        },
+        {
+          "sourceState": "警力",
+          "status": "not_covered",
+          "note": ""
+        },
+        {
+          "sourceState": "消防",
+          "status": "not_covered",
+          "note": ""
+        },
+        {
+          "sourceState": "地价",
+          "status": "not_covered",
+          "note": ""
+        },
+        {
+          "sourceState": "供水",
+          "status": "partial_layout",
+          "note": "24把缺水与未连接合并，缺三态。"
+        },
+        {
+          "sourceState": "供电",
+          "status": "partial_layout",
+          "note": "23缺未连接/无供给/有供给三态完整图例。"
+        },
+        {
+          "sourceState": "高度",
+          "status": "not_covered",
+          "note": ""
+        },
+        {
+          "sourceState": "分区层",
+          "status": "not_covered",
+          "note": ""
+        }
+      ],
+      "missingScreenOrResource": [
+        "11数据层+分区真实语义变化图；无源数据可用明确设计样本，但不能所有层同色同形。"
+      ],
+      "feedbackStoryboards": [
+        {
+          "screenId": "23-power-data",
+          "stateNames": [
+            "无供电",
+            "查询地块",
+            "数据刷新",
+            "返回"
+          ],
+          "file": "previews/states/23-power-data-states.png",
+          "note": "同一base缩略图加文字/动作卡，只是反馈说明；不计作底层内容变化图。"
+        },
+        {
+          "screenId": "24-water-data",
+          "stateNames": [
+            "缺水",
+            "设施不可用",
+            "供给恢复"
+          ],
+          "file": "previews/states/24-water-data-states.png",
+          "note": "同一base缩略图加文字/动作卡，只是反馈说明；不计作底层内容变化图。"
+        },
+        {
+          "screenId": "25-environment-data",
+          "stateNames": [
+            "数值图层",
+            "高程",
+            "无值",
+            "返回"
+          ],
+          "file": "previews/states/25-environment-data-states.png",
+          "note": "同一base缩略图加文字/动作卡，只是反馈说明；不计作底层内容变化图。"
+        },
+        {
+          "screenId": "26-city-data",
+          "stateNames": [
+            "增长",
+            "服务覆盖",
+            "分区",
+            "返回"
+          ],
+          "file": "previews/states/26-city-data-states.png",
+          "note": "同一base缩略图加文字/动作卡，只是反馈说明；不计作底层内容变化图。"
+        }
+      ],
+      "coverageStatus": "partial_or_missing",
+      "acceptanceStatus": "not_granted_by_this_audit",
+      "notes": "本记录审计布局/字段覆盖，不确认游戏逻辑/Unity接入；页签名称、清单文字与反馈卡不等于实际内容变体。"
+    },
+    {
+      "sourceFeatureId": "SRC-033",
+      "system": "视图",
+      "sourceScreen": "城市地图窗口",
+      "screenIds": [
+        "22-city-map"
+      ],
+      "screenTitles": [
+        "城市地图"
+      ],
+      "renderFiles": [
+        {
+          "screenId": "22-city-map",
+          "file": "designs/22-city-map.png",
+          "existsAtAudit": true
+        }
+      ],
+      "sourceStates": [
+        "九页签",
+        "18子模式",
+        "点击重定位",
+        "等距视图联动",
+        "无数据"
+      ],
+      "coveredStates": [
+        "九页签"
+      ],
+      "partialStates": [
+        "点击重定位",
+        "无数据"
+      ],
+      "missingStates": [
+        "18子模式",
+        "点击重定位",
+        "等距视图联动",
+        "无数据"
+      ],
+      "stateAssessments": [
+        {
+          "sourceState": "九页签",
+          "status": "base_layout_present",
+          "note": ""
+        },
+        {
+          "sourceState": "18子模式",
+          "status": "not_covered",
+          "note": ""
+        },
+        {
+          "sourceState": "点击重定位",
+          "status": "partial_layout",
+          "note": "有定位按钮，无点击/中心标记变化。"
+        },
+        {
+          "sourceState": "等距视图联动",
+          "status": "not_covered",
+          "note": ""
+        },
+        {
+          "sourceState": "无数据",
+          "status": "partial_layout",
+          "note": "无数据仅说明卡。"
+        }
+      ],
+      "missingScreenOrResource": [
+        "18地图子模式独立图/图例（root拟补）；等距联动开关、当前位置标记。"
+      ],
+      "feedbackStoryboards": [
+        {
+          "screenId": "22-city-map",
+          "stateNames": [
+            "点击定位",
+            "图层切换",
+            "无数据",
+            "关闭"
+          ],
+          "file": "previews/states/22-city-map-states.png",
+          "note": "同一base缩略图加文字/动作卡，只是反馈说明；不计作底层内容变化图。"
+        }
+      ],
+      "coverageStatus": "partial_or_missing",
+      "acceptanceStatus": "not_granted_by_this_audit",
+      "notes": "本记录审计布局/字段覆盖，不确认游戏逻辑/Unity接入；页签名称、清单文字与反馈卡不等于实际内容变体。"
+    },
+    {
+      "sourceFeatureId": "SRC-034",
+      "system": "财政",
+      "sourceScreen": "预算总览",
+      "screenIds": [
+        "31-budget"
+      ],
+      "screenTitles": [
+        "预算总览"
+      ],
+      "renderFiles": [
+        {
+          "screenId": "31-budget",
+          "file": "designs/31-budget.png",
+          "existsAtAudit": true
+        }
+      ],
+      "sourceStates": [
+        "税率",
+        "服务拨款",
+        "今年累计",
+        "年末预测",
+        "当前资金",
+        "赤字",
+        "应用"
+      ],
+      "coveredStates": [
+        "税率",
+        "服务拨款",
+        "今年累计",
+        "年末预测",
+        "当前资金",
+        "应用"
+      ],
+      "partialStates": [
+        "赤字"
+      ],
+      "missingStates": [
+        "赤字"
+      ],
+      "stateAssessments": [
+        {
+          "sourceState": "税率",
+          "status": "base_layout_present",
+          "note": ""
+        },
+        {
+          "sourceState": "服务拨款",
+          "status": "base_layout_present",
+          "note": ""
+        },
+        {
+          "sourceState": "今年累计",
+          "status": "base_layout_present",
+          "note": ""
+        },
+        {
+          "sourceState": "年末预测",
+          "status": "base_layout_present",
+          "note": ""
+        },
+        {
+          "sourceState": "当前资金",
+          "status": "base_layout_present",
+          "note": ""
+        },
+        {
+          "sourceState": "赤字",
+          "status": "partial_layout",
+          "note": "赤字只为反馈说明，没有赤字总览变化图。"
+        },
+        {
+          "sourceState": "应用",
+          "status": "base_layout_present",
+          "note": ""
+        }
+      ],
+      "missingScreenOrResource": [
+        "预算表当前只6行聚合示例，缺16类别展开、可编辑税率/经费控件及混合税率实际样式。"
+      ],
+      "feedbackStoryboards": [
+        {
+          "screenId": "31-budget",
+          "stateNames": [
+            "年度预算",
+            "混合税率",
+            "资金告警",
+            "已确认"
+          ],
+          "file": "previews/states/31-budget-states.png",
+          "note": "同一base缩略图加文字/动作卡，只是反馈说明；不计作底层内容变化图。"
+        }
+      ],
+      "coverageStatus": "partial_or_missing",
+      "acceptanceStatus": "not_granted_by_this_audit",
+      "notes": "本记录审计布局/字段覆盖，不确认游戏逻辑/Unity接入；页签名称、清单文字与反馈卡不等于实际内容变体。"
+    },
+    {
+      "sourceFeatureId": "SRC-035",
+      "system": "财政",
+      "sourceScreen": "年度预算结算",
+      "screenIds": [
+        "31-budget"
+      ],
+      "screenTitles": [
+        "预算总览"
+      ],
+      "renderFiles": [
+        {
+          "screenId": "31-budget",
+          "file": "designs/31-budget.png",
+          "existsAtAudit": true
+        }
+      ],
+      "sourceStates": [
+        "审阅上年",
+        "结算后资金",
+        "自动预算开关",
+        "确认继续"
+      ],
+      "coveredStates": [],
+      "partialStates": [
+        "自动预算开关",
+        "确认继续"
+      ],
+      "missingStates": [
+        "审阅上年",
+        "结算后资金",
+        "自动预算开关",
+        "确认继续"
+      ],
+      "stateAssessments": [
+        {
+          "sourceState": "审阅上年",
+          "status": "not_covered",
+          "note": ""
+        },
+        {
+          "sourceState": "结算后资金",
+          "status": "not_covered",
+          "note": ""
+        },
+        {
+          "sourceState": "自动预算开关",
+          "status": "partial_layout",
+          "note": "31自动预算字段存在但非年度结算布局。"
+        },
+        {
+          "sourceState": "确认继续",
+          "status": "partial_layout",
+          "note": "确认预算按钮存在但未显示年度复核语义。"
+        }
+      ],
+      "missingScreenOrResource": [
+        "年度预算独立界面：上年总计、结算后资金、年度流程确认。"
+      ],
+      "feedbackStoryboards": [
+        {
+          "screenId": "31-budget",
+          "stateNames": [
+            "年度预算",
+            "混合税率",
+            "资金告警",
+            "已确认"
+          ],
+          "file": "previews/states/31-budget-states.png",
+          "note": "同一base缩略图加文字/动作卡，只是反馈说明；不计作底层内容变化图。"
+        }
+      ],
+      "coverageStatus": "partial_or_missing",
+      "acceptanceStatus": "not_granted_by_this_audit",
+      "notes": "本记录审计布局/字段覆盖，不确认游戏逻辑/Unity接入；页签名称、清单文字与反馈卡不等于实际内容变体。"
+    },
+    {
+      "sourceFeatureId": "SRC-036",
+      "system": "财政",
+      "sourceScreen": "预算历史",
+      "screenIds": [
+        "32-budget-history"
+      ],
+      "screenTitles": [
+        "财政历史与明细"
+      ],
+      "renderFiles": [
+        {
+          "screenId": "32-budget-history",
+          "file": "designs/32-budget-history.png",
+          "existsAtAudit": true
+        }
+      ],
+      "sourceStates": [
+        "类别",
+        "月",
+        "实际/预测",
+        "累计",
+        "利率"
+      ],
+      "coveredStates": [],
+      "partialStates": [
+        "类别"
+      ],
+      "missingStates": [
+        "类别",
+        "月",
+        "实际/预测",
+        "累计",
+        "利率"
+      ],
+      "stateAssessments": [
+        {
+          "sourceState": "类别",
+          "status": "partial_layout",
+          "note": "有类别表，但不是所选类别逐月历史。"
+        },
+        {
+          "sourceState": "月",
+          "status": "not_covered",
+          "note": ""
+        },
+        {
+          "sourceState": "实际/预测",
+          "status": "not_covered",
+          "note": ""
+        },
+        {
+          "sourceState": "累计",
+          "status": "not_covered",
+          "note": ""
+        },
+        {
+          "sourceState": "利率",
+          "status": "not_covered",
+          "note": ""
+        }
+      ],
+      "missingScreenOrResource": [
+        "32用去年/今年/预计跨类别汇总，与源码逐月历史不符；缺月、Recorded/Projected、累计、利率列与类别选择。"
+      ],
+      "feedbackStoryboards": [
+        {
+          "screenId": "32-budget-history",
+          "stateNames": [
+            "无历史",
+            "明细展开",
+            "历史只读"
+          ],
+          "file": "previews/states/32-budget-history-states.png",
+          "note": "同一base缩略图加文字/动作卡，只是反馈说明；不计作底层内容变化图。"
+        }
+      ],
+      "coverageStatus": "partial_or_missing",
+      "acceptanceStatus": "not_granted_by_this_audit",
+      "notes": "本记录审计布局/字段覆盖，不确认游戏逻辑/Unity接入；页签名称、清单文字与反馈卡不等于实际内容变体。"
+    },
+    {
+      "sourceFeatureId": "SRC-037",
+      "system": "财政",
+      "sourceScreen": "债券列表",
+      "screenIds": [
+        "33-bonds"
+      ],
+      "screenTitles": [
+        "债券管理"
+      ],
+      "renderFiles": [
+        {
+          "screenId": "33-bonds",
+          "file": "designs/33-bonds.png",
+          "existsAtAudit": true
+        }
+      ],
+      "sourceStates": [
+        "本金",
+        "利率",
+        "年利息",
+        "信用",
+        "银行利率",
+        "下一债券利率",
+        "城市价值",
+        "无债务"
+      ],
+      "coveredStates": [
+        "本金",
+        "利率",
+        "信用",
+        "银行利率"
+      ],
+      "partialStates": [
+        "无债务"
+      ],
+      "missingStates": [
+        "年利息",
+        "下一债券利率",
+        "城市价值",
+        "无债务"
+      ],
+      "stateAssessments": [
+        {
+          "sourceState": "本金",
+          "status": "base_layout_present",
+          "note": ""
+        },
+        {
+          "sourceState": "利率",
+          "status": "base_layout_present",
+          "note": ""
+        },
+        {
+          "sourceState": "年利息",
+          "status": "not_covered",
+          "note": ""
+        },
+        {
+          "sourceState": "信用",
+          "status": "base_layout_present",
+          "note": ""
+        },
+        {
+          "sourceState": "银行利率",
+          "status": "base_layout_present",
+          "note": ""
+        },
+        {
+          "sourceState": "下一债券利率",
+          "status": "not_covered",
+          "note": ""
+        },
+        {
+          "sourceState": "城市价值",
+          "status": "not_covered",
+          "note": ""
+        },
+        {
+          "sourceState": "无债务",
+          "status": "partial_layout",
+          "note": "无债券仅说明卡。"
+        }
+      ],
+      "missingScreenOrResource": [
+        "年利息列、下一债券利率（第4field被table[:3]忽略）、城市价值字段缺失。"
+      ],
+      "feedbackStoryboards": [
+        {
+          "screenId": "33-bonds",
+          "stateNames": [
+            "无债券",
+            "发行确认",
+            "偿还确认",
+            "资金不足"
+          ],
+          "file": "previews/states/33-bonds-states.png",
+          "note": "同一base缩略图加文字/动作卡，只是反馈说明；不计作底层内容变化图。"
+        }
+      ],
+      "coverageStatus": "partial_or_missing",
+      "acceptanceStatus": "not_granted_by_this_audit",
+      "notes": "本记录审计布局/字段覆盖，不确认游戏逻辑/Unity接入；页签名称、清单文字与反馈卡不等于实际内容变体。"
+    },
+    {
+      "sourceFeatureId": "SRC-038",
+      "system": "财政",
+      "sourceScreen": "发行与偿还债券",
+      "screenIds": [
+        "33-bonds"
+      ],
+      "screenTitles": [
+        "债券管理"
+      ],
+      "renderFiles": [
+        {
+          "screenId": "33-bonds",
+          "file": "designs/33-bonds.png",
+          "existsAtAudit": true
+        }
+      ],
+      "sourceStates": [
+        "发行10000债券",
+        "偿还确认",
+        "金额/信用条件不足",
+        "取消"
+      ],
+      "coveredStates": [],
+      "partialStates": [
+        "偿还确认",
+        "金额/信用条件不足"
+      ],
+      "missingStates": [
+        "发行10000债券",
+        "偿还确认",
+        "金额/信用条件不足",
+        "取消"
+      ],
+      "stateAssessments": [
+        {
+          "sourceState": "发行10000债券",
+          "status": "not_covered",
+          "note": ""
+        },
+        {
+          "sourceState": "偿还确认",
+          "status": "partial_layout",
+          "note": "偿还确认仅反馈卡。"
+        },
+        {
+          "sourceState": "金额/信用条件不足",
+          "status": "partial_layout",
+          "note": "不足仅反馈卡。"
+        },
+        {
+          "sourceState": "取消",
+          "status": "not_covered",
+          "note": ""
+        }
+      ],
+      "missingScreenOrResource": [
+        "发行10000金额与当前利率确认、偿还所选本金确认、信用/资金不足及取消专用对话。"
+      ],
+      "feedbackStoryboards": [
+        {
+          "screenId": "33-bonds",
+          "stateNames": [
+            "无债券",
+            "发行确认",
+            "偿还确认",
+            "资金不足"
+          ],
+          "file": "previews/states/33-bonds-states.png",
+          "note": "同一base缩略图加文字/动作卡，只是反馈说明；不计作底层内容变化图。"
+        }
+      ],
+      "coverageStatus": "partial_or_missing",
+      "acceptanceStatus": "not_granted_by_this_audit",
+      "notes": "本记录审计布局/字段覆盖，不确认游戏逻辑/Unity接入；页签名称、清单文字与反馈卡不等于实际内容变体。"
+    },
+    {
+      "sourceFeatureId": "SRC-039",
+      "system": "财政",
+      "sourceScreen": "财政顾问",
+      "screenIds": [
+        "34-budget-advisor"
+      ],
+      "screenTitles": [
+        "财政顾问"
+      ],
+      "renderFiles": [
+        {
+          "screenId": "34-budget-advisor",
+          "file": "designs/34-budget-advisor.png",
+          "existsAtAudit": true
+        }
+      ],
+      "sourceStates": [
+        "分类建议",
+        "债券顾问",
+        "关闭返回"
+      ],
+      "coveredStates": [
+        "分类建议",
+        "关闭返回"
+      ],
+      "partialStates": [],
+      "missingStates": [
+        "债券顾问"
+      ],
+      "stateAssessments": [
+        {
+          "sourceState": "分类建议",
+          "status": "base_layout_present",
+          "note": ""
+        },
+        {
+          "sourceState": "债券顾问",
+          "status": "not_covered",
+          "note": ""
+        },
+        {
+          "sourceState": "关闭返回",
+          "status": "base_layout_present",
+          "note": ""
+        }
+      ],
+      "missingScreenOrResource": [
+        "债券专属顾问内容图/各分类建议选择或列表；通用顾问只有示例建议。"
+      ],
+      "feedbackStoryboards": [
+        {
+          "screenId": "34-budget-advisor",
+          "stateNames": [
+            "正常建议",
+            "数据不足",
+            "调整后"
+          ],
+          "file": "previews/states/34-budget-advisor-states.png",
+          "note": "同一base缩略图加文字/动作卡，只是反馈说明；不计作底层内容变化图。"
+        }
+      ],
+      "coverageStatus": "partial_or_missing",
+      "acceptanceStatus": "not_granted_by_this_audit",
+      "notes": "本记录审计布局/字段覆盖，不确认游戏逻辑/Unity接入；页签名称、清单文字与反馈卡不等于实际内容变体。"
+    },
+    {
+      "sourceFeatureId": "SRC-040",
+      "system": "城市报告",
+      "sourceScreen": "条例",
+      "screenIds": [
+        "35-ordinances"
+      ],
+      "screenTitles": [
+        "城市条例"
+      ],
+      "renderFiles": [
+        {
+          "screenId": "35-ordinances",
+          "file": "designs/35-ordinances.png",
+          "existsAtAudit": true
+        }
+      ],
+      "sourceStates": [
+        "五类20条例",
+        "启用/关闭",
+        "费用/收入",
+        "效果",
+        "应用"
+      ],
+      "coveredStates": [],
+      "partialStates": [
+        "五类20条例",
+        "启用/关闭",
+        "费用/收入",
+        "效果",
+        "应用"
+      ],
+      "missingStates": [
+        "五类20条例",
+        "启用/关闭",
+        "费用/收入",
+        "效果",
+        "应用"
+      ],
+      "stateAssessments": [
+        {
+          "sourceState": "五类20条例",
+          "status": "partial_layout",
+          "note": "6行示例与错误分类tab，不含完整20项。"
+        },
+        {
+          "sourceState": "启用/关闭",
+          "status": "partial_layout",
+          "note": "状态文字有开关，缺勾选/切换视觉。"
+        },
+        {
+          "sourceState": "费用/收入",
+          "status": "partial_layout",
+          "note": "全部由模拟计算，未区分支出/收入。"
+        },
+        {
+          "sourceState": "效果",
+          "status": "partial_layout",
+          "note": "说明只为反馈卡。"
+        },
+        {
+          "sourceState": "应用",
+          "status": "partial_layout",
+          "note": "只有切换所选操作。"
+        }
+      ],
+      "missingScreenOrResource": [
+        "完整五类20条例目录/各项效果与成本语义；分类应财政/安全健康/教育/推广/其他。"
+      ],
+      "feedbackStoryboards": [
+        {
+          "screenId": "35-ordinances",
+          "stateNames": [
+            "开启",
+            "关闭",
+            "失败",
+            "说明"
+          ],
+          "file": "previews/states/35-ordinances-states.png",
+          "note": "同一base缩略图加文字/动作卡，只是反馈说明；不计作底层内容变化图。"
+        }
+      ],
+      "coverageStatus": "partial_or_missing",
+      "acceptanceStatus": "not_granted_by_this_audit",
+      "notes": "本记录审计布局/字段覆盖，不确认游戏逻辑/Unity接入；页签名称、清单文字与反馈卡不等于实际内容变体。"
+    },
+    {
+      "sourceFeatureId": "SRC-041",
+      "system": "城市报告",
+      "sourceScreen": "人口/健康/教育",
+      "screenIds": [
+        "36-population",
+        "37-health",
+        "38-education"
+      ],
+      "screenTitles": [
+        "人口统计",
+        "居民卫生",
+        "居民教育"
+      ],
+      "renderFiles": [
+        {
+          "screenId": "36-population",
+          "file": "designs/36-population.png",
+          "existsAtAudit": true
+        },
+        {
+          "screenId": "37-health",
+          "file": "designs/37-health.png",
+          "existsAtAudit": true
+        },
+        {
+          "screenId": "38-education",
+          "file": "designs/38-education.png",
+          "existsAtAudit": true
+        }
+      ],
+      "sourceStates": [
+        "人口年龄分布",
+        "健康",
+        "教育",
+        "模式切换",
+        "无城市"
+      ],
+      "coveredStates": [],
+      "partialStates": [
+        "人口年龄分布",
+        "健康",
+        "教育",
+        "模式切换",
+        "无城市"
+      ],
+      "missingStates": [
+        "人口年龄分布",
+        "健康",
+        "教育",
+        "模式切换",
+        "无城市"
+      ],
+      "stateAssessments": [
+        {
+          "sourceState": "人口年龄分布",
+          "status": "partial_layout",
+          "note": "36是4个粗年龄段，源码实际20组；37/38没rows时渲染器画4根默认柱。"
+        },
+        {
+          "sourceState": "健康",
+          "status": "partial_layout",
+          "note": "37有卫生字段，缺按年龄健康分布。"
+        },
+        {
+          "sourceState": "教育",
+          "status": "partial_layout",
+          "note": "38有教育字段，缺按年龄教育分布。"
+        },
+        {
+          "sourceState": "模式切换",
+          "status": "partial_layout",
+          "note": "三专屏已有不同标题，图形仍需不同语义。"
+        },
+        {
+          "sourceState": "无城市",
+          "status": "partial_layout",
+          "note": "无人口只反馈卡。"
+        }
+      ],
+      "missingScreenOrResource": [
+        "20组年龄结构、健康/教育真实不同图形；空城状态专用图。"
+      ],
+      "feedbackStoryboards": [
+        {
+          "screenId": "36-population",
+          "stateNames": [
+            "空城",
+            "查看分布",
+            "更新"
+          ],
+          "file": "previews/states/36-population-states.png",
+          "note": "同一base缩略图加文字/动作卡，只是反馈说明；不计作底层内容变化图。"
+        },
+        {
+          "screenId": "37-health",
+          "stateNames": [
+            "无人口",
+            "低指标",
+            "刷新"
+          ],
+          "file": "previews/states/37-health-states.png",
+          "note": "同一base缩略图加文字/动作卡，只是反馈说明；不计作底层内容变化图。"
+        },
+        {
+          "screenId": "38-education",
+          "stateNames": [
+            "无人口",
+            "低指标",
+            "刷新"
+          ],
+          "file": "previews/states/38-education-states.png",
+          "note": "同一base缩略图加文字/动作卡，只是反馈说明；不计作底层内容变化图。"
+        }
+      ],
+      "coverageStatus": "partial_or_missing",
+      "acceptanceStatus": "not_granted_by_this_audit",
+      "notes": "本记录审计布局/字段覆盖，不确认游戏逻辑/Unity接入；页签名称、清单文字与反馈卡不等于实际内容变体。"
+    },
+    {
+      "sourceFeatureId": "SRC-042",
+      "system": "城市报告",
+      "sourceScreen": "产业",
+      "screenIds": [
+        "39-industry-ratios",
+        "40-industry-tax-demand"
+      ],
+      "screenTitles": [
+        "产业结构",
+        "产业税率与需求"
+      ],
+      "renderFiles": [
+        {
+          "screenId": "39-industry-ratios",
+          "file": "designs/39-industry-ratios.png",
+          "existsAtAudit": true
+        },
+        {
+          "screenId": "40-industry-tax-demand",
+          "file": "designs/40-industry-tax-demand.png",
+          "existsAtAudit": true
+        }
+      ],
+      "sourceStates": [
+        "产业占比",
+        "附加税率拖拽",
+        "Alt调整全部",
+        "需求",
+        "产业图标"
+      ],
+      "coveredStates": [],
+      "partialStates": [
+        "产业占比",
+        "附加税率拖拽",
+        "Alt调整全部",
+        "需求",
+        "产业图标"
+      ],
+      "missingStates": [
+        "产业占比",
+        "附加税率拖拽",
+        "Alt调整全部",
+        "需求",
+        "产业图标"
+      ],
+      "stateAssessments": [
+        {
+          "sourceState": "产业占比",
+          "status": "partial_layout",
+          "note": "39只有6行业且图值误从最后“趋势”列解析，不能视为11产业比例覆盖。"
+        },
+        {
+          "sourceState": "附加税率拖拽",
+          "status": "partial_layout",
+          "note": "40没有拖拽控件/税率轴，条值从需求列取默认值。"
+        },
+        {
+          "sourceState": "Alt调整全部",
+          "status": "partial_layout",
+          "note": "Alt只写段落且chart渲染器不渲染paragraphs。"
+        },
+        {
+          "sourceState": "需求",
+          "status": "partial_layout",
+          "note": "需求仅页签/说明卡。"
+        },
+        {
+          "sourceState": "产业图标",
+          "status": "partial_layout",
+          "note": "产业专属11图标未画。"
+        }
+      ],
+      "missingScreenOrResource": [
+        "完整11产业图；比例/税率/需求三个不同轴和内容的真实专屏；税率调整/Alt说明。"
+      ],
+      "feedbackStoryboards": [
+        {
+          "screenId": "39-industry-ratios",
+          "stateNames": [
+            "无产业",
+            "滚动查看",
+            "切换"
+          ],
+          "file": "previews/states/39-industry-ratios-states.png",
+          "note": "同一base缩略图加文字/动作卡，只是反馈说明；不计作底层内容变化图。"
+        },
+        {
+          "screenId": "40-industry-tax-demand",
+          "stateNames": [
+            "编辑税率",
+            "全部行业",
+            "无数据",
+            "需求"
+          ],
+          "file": "previews/states/40-industry-tax-demand-states.png",
+          "note": "同一base缩略图加文字/动作卡，只是反馈说明；不计作底层内容变化图。"
+        }
+      ],
+      "coverageStatus": "partial_or_missing",
+      "acceptanceStatus": "not_granted_by_this_audit",
+      "notes": "本记录审计布局/字段覆盖，不确认游戏逻辑/Unity接入；页签名称、清单文字与反馈卡不等于实际内容变体。"
+    },
+    {
+      "sourceFeatureId": "SRC-043",
+      "system": "城市报告",
+      "sourceScreen": "统计图表",
+      "screenIds": [
+        "41-graphs"
+      ],
+      "screenTitles": [
+        "城市趋势图"
+      ],
+      "renderFiles": [
+        {
+          "screenId": "41-graphs",
+          "file": "designs/41-graphs.png",
+          "existsAtAudit": true
+        }
+      ],
+      "sourceStates": [
+        "16序列多选",
+        "一年",
+        "十年",
+        "百年",
+        "图例",
+        "无城市"
+      ],
+      "coveredStates": [
+        "一年"
+      ],
+      "partialStates": [
+        "16序列多选",
+        "十年",
+        "百年",
+        "图例",
+        "无城市"
+      ],
+      "missingStates": [
+        "16序列多选",
+        "十年",
+        "百年",
+        "图例",
+        "无城市"
+      ],
+      "stateAssessments": [
+        {
+          "sourceState": "16序列多选",
+          "status": "partial_layout",
+          "note": "只有字段列若干指标，chart只画3条固定曲线/前2field，缺16勾选。"
+        },
+        {
+          "sourceState": "一年",
+          "status": "base_layout_present",
+          "note": ""
+        },
+        {
+          "sourceState": "十年",
+          "status": "partial_layout",
+          "note": "十年仅页签名。"
+        },
+        {
+          "sourceState": "百年",
+          "status": "partial_layout",
+          "note": "百年仅页签名。"
+        },
+        {
+          "sourceState": "图例",
+          "status": "partial_layout",
+          "note": "无16项色标/末端值对应。"
+        },
+        {
+          "sourceState": "无城市",
+          "status": "partial_layout",
+          "note": "无历史仅说明卡。"
+        }
+      ],
+      "missingScreenOrResource": [
+        "16序列选择/图例与专属单序列图（root拟补）；十年/百年横轴变化与空图。"
+      ],
+      "feedbackStoryboards": [
+        {
+          "screenId": "41-graphs",
+          "stateNames": [
+            "无历史",
+            "无选中指标",
+            "时间切换",
+            "多指标"
+          ],
+          "file": "previews/states/41-graphs-states.png",
+          "note": "同一base缩略图加文字/动作卡，只是反馈说明；不计作底层内容变化图。"
+        }
+      ],
+      "coverageStatus": "partial_or_missing",
+      "acceptanceStatus": "not_granted_by_this_audit",
+      "notes": "本记录审计布局/字段覆盖，不确认游戏逻辑/Unity接入；页签名称、清单文字与反馈卡不等于实际内容变体。"
+    },
+    {
+      "sourceFeatureId": "SRC-044",
+      "system": "城市报告",
+      "sourceScreen": "邻城与全国信息",
+      "screenIds": [
+        "42-neighbors"
+      ],
+      "screenTitles": [
+        "邻城与全国"
+      ],
+      "renderFiles": [
+        {
+          "screenId": "42-neighbors",
+          "file": "designs/42-neighbors.png",
+          "existsAtAudit": true
+        }
+      ],
+      "sourceStates": [
+        "邻城名称/人口",
+        "地图周边",
+        "全国人口/GNP/利率"
+      ],
+      "coveredStates": [],
+      "partialStates": [
+        "邻城名称/人口",
+        "地图周边",
+        "全国人口/GNP/利率"
+      ],
+      "missingStates": [
+        "邻城名称/人口",
+        "地图周边",
+        "全国人口/GNP/利率"
+      ],
+      "stateAssessments": [
+        {
+          "sourceState": "邻城名称/人口",
+          "status": "partial_layout",
+          "note": "四邻城名称字段有，人口无字段。"
+        },
+        {
+          "sourceState": "地图周边",
+          "status": "partial_layout",
+          "note": "实际仍是城市背景，无中心与四邻布局。"
+        },
+        {
+          "sourceState": "全国人口/GNP/利率",
+          "status": "partial_layout",
+          "note": "只有全国人口，缺GNP/联邦利率。"
+        }
+      ],
+      "missingScreenOrResource": [
+        "中心+四邻布局、每城人口以及全国指标完整图。"
+      ],
+      "feedbackStoryboards": [
+        {
+          "screenId": "42-neighbors",
+          "stateNames": [
+            "邻城资料",
+            "无城市",
+            "连接提示"
+          ],
+          "file": "previews/states/42-neighbors-states.png",
+          "note": "同一base缩略图加文字/动作卡，只是反馈说明；不计作底层内容变化图。"
+        }
+      ],
+      "coverageStatus": "partial_or_missing",
+      "acceptanceStatus": "not_granted_by_this_audit",
+      "notes": "本记录审计布局/字段覆盖，不确认游戏逻辑/Unity接入；页签名称、清单文字与反馈卡不等于实际内容变体。"
+    },
+    {
+      "sourceFeatureId": "SRC-045",
+      "system": "城市报告",
+      "sourceScreen": "土地利用分析",
+      "screenIds": [],
+      "screenTitles": [],
+      "renderFiles": [],
+      "sourceStates": [
+        "类别",
+        "面积英亩",
+        "占城市百分比"
+      ],
+      "coveredStates": [],
+      "partialStates": [],
+      "missingStates": [
+        "类别",
+        "面积英亩",
+        "占城市百分比"
+      ],
+      "stateAssessments": [
+        {
+          "sourceState": "类别",
+          "status": "not_covered",
+          "note": ""
+        },
+        {
+          "sourceState": "面积英亩",
+          "status": "not_covered",
+          "note": ""
+        },
+        {
+          "sourceState": "占城市百分比",
+          "status": "not_covered",
+          "note": ""
+        }
+      ],
+      "missingScreenOrResource": [
+        "完整缺屏：土地利用分析 类别/面积英亩/占城市百分比 表格；查询入口与返回说明。"
+      ],
+      "feedbackStoryboards": [],
+      "coverageStatus": "partial_or_missing",
+      "acceptanceStatus": "not_granted_by_this_audit",
+      "notes": "本记录审计布局/字段覆盖，不确认游戏逻辑/Unity接入；页签名称、清单文字与反馈卡不等于实际内容变体。"
+    },
+    {
+      "sourceFeatureId": "SRC-046",
+      "system": "城市报告",
+      "sourceScreen": "城市报纸",
+      "screenIds": [
+        "43-newspaper"
+      ],
+      "screenTitles": [
+        "城市报纸"
+      ],
+      "renderFiles": [
+        {
+          "screenId": "43-newspaper",
+          "file": "designs/43-newspaper.png",
+          "existsAtAudit": true
+        }
+      ],
+      "sourceStates": [
+        "不同报刊",
+        "新闻正文/插图",
+        "订阅",
+        "号外",
+        "缺少数据不可用"
+      ],
+      "coveredStates": [],
+      "partialStates": [
+        "不同报刊",
+        "新闻正文/插图",
+        "订阅",
+        "号外",
+        "缺少数据不可用"
+      ],
+      "missingStates": [
+        "不同报刊",
+        "新闻正文/插图",
+        "订阅",
+        "号外",
+        "缺少数据不可用"
+      ],
+      "stateAssessments": [
+        {
+          "sourceState": "不同报刊",
+          "status": "partial_layout",
+          "note": "上下份按钮有，但没有多报选择。"
+        },
+        {
+          "sourceState": "新闻正文/插图",
+          "status": "partial_layout",
+          "note": "只有通用新闻图标与三段说明，无报纸版式/正文插图区域。"
+        },
+        {
+          "sourceState": "订阅",
+          "status": "partial_layout",
+          "note": "订阅为页签/反馈卡。"
+        },
+        {
+          "sourceState": "号外",
+          "status": "partial_layout",
+          "note": "号外仅页签名。"
+        },
+        {
+          "sourceState": "缺少数据不可用",
+          "status": "partial_layout",
+          "note": "不可用为反馈卡。"
+        }
+      ],
+      "missingScreenOrResource": [
+        "城市报纸正文版式与独立情境图；不同报刊、订阅/号外两个开关的专属排版。"
+      ],
+      "feedbackStoryboards": [
+        {
+          "screenId": "43-newspaper",
+          "stateNames": [
+            "没有报纸",
+            "正文不可用",
+            "订阅",
+            "新一期"
+          ],
+          "file": "previews/states/43-newspaper-states.png",
+          "note": "同一base缩略图加文字/动作卡，只是反馈说明；不计作底层内容变化图。"
+        }
+      ],
+      "coverageStatus": "partial_or_missing",
+      "acceptanceStatus": "not_granted_by_this_audit",
+      "notes": "本记录审计布局/字段覆盖，不确认游戏逻辑/Unity接入；页签名称、清单文字与反馈卡不等于实际内容变体。"
+    },
+    {
+      "sourceFeatureId": "SRC-047",
+      "system": "城市报告",
+      "sourceScreen": "图书馆阅读与沉思",
+      "screenIds": [
+        "54-library"
+      ],
+      "screenTitles": [
+        "图书馆 · 阅读与思考"
+      ],
+      "renderFiles": [
+        {
+          "screenId": "54-library",
+          "file": "designs/54-library.png",
+          "existsAtAudit": true
+        }
+      ],
+      "sourceStates": [
+        "多窗口/多页",
+        "翻页",
+        "关闭",
+        "缺少原始文本"
+      ],
+      "coveredStates": [
+        "关闭"
+      ],
+      "partialStates": [
+        "多窗口/多页",
+        "翻页",
+        "缺少原始文本"
+      ],
+      "missingStates": [
+        "多窗口/多页",
+        "翻页",
+        "缺少原始文本"
+      ],
+      "stateAssessments": [
+        {
+          "sourceState": "多窗口/多页",
+          "status": "partial_layout",
+          "note": "只有阅读选中页；沉思仅页签名/按钮。"
+        },
+        {
+          "sourceState": "翻页",
+          "status": "partial_layout",
+          "note": "没有翻页控件。"
+        },
+        {
+          "sourceState": "关闭",
+          "status": "base_layout_present",
+          "note": ""
+        },
+        {
+          "sourceState": "缺少原始文本",
+          "status": "partial_layout",
+          "note": "缺文为说明卡。"
+        }
+      ],
+      "missingScreenOrResource": [
+        "阅读多页/翻页/滚动布局；阅读与沉思多窗口关系图。"
+      ],
+      "feedbackStoryboards": [
+        {
+          "screenId": "54-library",
+          "stateNames": [
+            "资源可用",
+            "文字缺失",
+            "多个窗口",
+            "关闭"
+          ],
+          "file": "previews/states/54-library-states.png",
+          "note": "同一base缩略图加文字/动作卡，只是反馈说明；不计作底层内容变化图。"
+        }
+      ],
+      "coverageStatus": "partial_or_missing",
+      "acceptanceStatus": "not_granted_by_this_audit",
+      "notes": "本记录审计布局/字段覆盖，不确认游戏逻辑/Unity接入；页签名称、清单文字与反馈卡不等于实际内容变体。"
+    },
+    {
+      "sourceFeatureId": "SRC-048",
+      "system": "事件",
+      "sourceScreen": "里程碑/发明/庆典/国民警卫队",
+      "screenIds": [
+        "58-milestone"
+      ],
+      "screenTitles": [
+        "城市里程碑与奖励通知"
+      ],
+      "renderFiles": [
+        {
+          "screenId": "58-milestone",
+          "file": "designs/58-milestone.png",
+          "existsAtAudit": true
+        }
+      ],
+      "sourceStates": [
+        "图文通知",
+        "可解锁设施",
+        "确认",
+        "返回地图"
+      ],
+      "coveredStates": [],
+      "partialStates": [
+        "图文通知",
+        "可解锁设施",
+        "确认",
+        "返回地图"
+      ],
+      "missingStates": [
+        "图文通知",
+        "可解锁设施",
+        "确认",
+        "返回地图"
+      ],
+      "stateAssessments": [
+        {
+          "sourceState": "图文通知",
+          "status": "partial_layout",
+          "note": "只有奖励分类图标与说明，无庆典/发明/警卫队主题插图。"
+        },
+        {
+          "sourceState": "可解锁设施",
+          "status": "partial_layout",
+          "note": "有解锁字段但无具体设施主题。"
+        },
+        {
+          "sourceState": "确认",
+          "status": "partial_layout",
+          "note": "继续建设按钮存在。"
+        },
+        {
+          "sourceState": "返回地图",
+          "status": "partial_layout",
+          "note": "继续建设按钮存在无返回图。"
+        }
+      ],
+      "missingScreenOrResource": [
+        "发明/庆典/警卫队等通知的独立原创插图与场景文案区域。"
+      ],
+      "feedbackStoryboards": [
+        {
+          "screenId": "58-milestone",
+          "stateNames": [
+            "新奖励",
+            "已通知",
+            "条件不足"
+          ],
+          "file": "previews/states/58-milestone-states.png",
+          "note": "同一base缩略图加文字/动作卡，只是反馈说明；不计作底层内容变化图。"
+        }
+      ],
+      "coverageStatus": "partial_or_missing",
+      "acceptanceStatus": "not_granted_by_this_audit",
+      "notes": "本记录审计布局/字段覆盖，不确认游戏逻辑/Unity接入；页签名称、清单文字与反馈卡不等于实际内容变体。"
+    },
+    {
+      "sourceFeatureId": "SRC-049",
+      "system": "事件",
+      "sourceScreen": "居民反对建造",
+      "screenIds": [
+        "56-citizen-objection"
+      ],
+      "screenTitles": [
+        "市民异议与森林保护抗议"
+      ],
+      "renderFiles": [
+        {
+          "screenId": "56-citizen-objection",
+          "file": "designs/56-citizen-objection.png",
+          "existsAtAudit": true
+        }
+      ],
+      "sourceStates": [
+        "抗议插图",
+        "反对原因",
+        "关闭返回"
+      ],
+      "coveredStates": [],
+      "partialStates": [
+        "反对原因",
+        "关闭返回"
+      ],
+      "missingStates": [
+        "抗议插图",
+        "反对原因",
+        "关闭返回"
+      ],
+      "stateAssessments": [
+        {
+          "sourceState": "抗议插图",
+          "status": "not_covered",
+          "note": ""
+        },
+        {
+          "sourceState": "反对原因",
+          "status": "partial_layout",
+          "note": "反对原因段落有，未区分建筑与砍林实际文案。"
+        },
+        {
+          "sourceState": "关闭返回",
+          "status": "partial_layout",
+          "note": "知道了按钮存在。"
+        }
+      ],
+      "missingScreenOrResource": [
+        "建筑异议和森林保护两张主题配图/实际内容变体。"
+      ],
+      "feedbackStoryboards": [
+        {
+          "screenId": "56-citizen-objection",
+          "stateNames": [
+            "建筑异议",
+            "森林抗议",
+            "资源缺失"
+          ],
+          "file": "previews/states/56-citizen-objection-states.png",
+          "note": "同一base缩略图加文字/动作卡，只是反馈说明；不计作底层内容变化图。"
+        }
+      ],
+      "coverageStatus": "partial_or_missing",
+      "acceptanceStatus": "not_granted_by_this_audit",
+      "notes": "本记录审计布局/字段覆盖，不确认游戏逻辑/Unity接入；页签名称、清单文字与反馈卡不等于实际内容变体。"
+    },
+    {
+      "sourceFeatureId": "SRC-050",
+      "system": "事件",
+      "sourceScreen": "军事基地提议",
+      "screenIds": [
+        "57-military-proposal"
+      ],
+      "screenTitles": [
+        "军事基地提案"
+      ],
+      "renderFiles": [
+        {
+          "screenId": "57-military-proposal",
+          "file": "designs/57-military-proposal.png",
+          "existsAtAudit": true
+        }
+      ],
+      "sourceStates": [
+        "提议",
+        "接受",
+        "拒绝",
+        "搜索合适地点"
+      ],
+      "coveredStates": [
+        "提议",
+        "接受",
+        "拒绝"
+      ],
+      "partialStates": [
+        "搜索合适地点"
+      ],
+      "missingStates": [
+        "搜索合适地点"
+      ],
+      "stateAssessments": [
+        {
+          "sourceState": "提议",
+          "status": "base_layout_present",
+          "note": ""
+        },
+        {
+          "sourceState": "接受",
+          "status": "base_layout_present",
+          "note": ""
+        },
+        {
+          "sourceState": "拒绝",
+          "status": "base_layout_present",
+          "note": ""
+        },
+        {
+          "sourceState": "搜索合适地点",
+          "status": "partial_layout",
+          "note": "搜索地点结果仅说明卡。"
+        }
+      ],
+      "missingScreenOrResource": [
+        "接受后无合适基地地点/已落地通知变化图。"
+      ],
+      "feedbackStoryboards": [
+        {
+          "screenId": "57-military-proposal",
+          "stateNames": [
+            "待决定",
+            "已接受",
+            "已拒绝",
+            "处理失败"
+          ],
+          "file": "previews/states/57-military-proposal-states.png",
+          "note": "同一base缩略图加文字/动作卡，只是反馈说明；不计作底层内容变化图。"
+        }
+      ],
+      "coverageStatus": "partial_or_missing",
+      "acceptanceStatus": "not_granted_by_this_audit",
+      "notes": "本记录审计布局/字段覆盖，不确认游戏逻辑/Unity接入；页签名称、清单文字与反馈卡不等于实际内容变体。"
+    },
+    {
+      "sourceFeatureId": "SRC-051",
+      "system": "事件",
+      "sourceScreen": "灾害菜单与紧急态",
+      "screenIds": [
+        "55-disasters"
+      ],
+      "screenTitles": [
+        "灾害与应急调度"
+      ],
+      "renderFiles": [
+        {
+          "screenId": "55-disasters",
+          "file": "designs/55-disasters.png",
+          "existsAtAudit": true
+        }
+      ],
+      "sourceStates": [
+        "18类型记录",
+        "常规8项",
+        "额外灾害",
+        "无灾害开关",
+        "警报/定位",
+        "救灾中",
+        "灾害结束"
+      ],
+      "coveredStates": [],
+      "partialStates": [
+        "常规8项",
+        "无灾害开关",
+        "警报/定位",
+        "救灾中"
+      ],
+      "missingStates": [
+        "18类型记录",
+        "常规8项",
+        "额外灾害",
+        "无灾害开关",
+        "警报/定位",
+        "救灾中",
+        "灾害结束"
+      ],
+      "stateAssessments": [
+        {
+          "sourceState": "18类型记录",
+          "status": "not_covered",
+          "note": ""
+        },
+        {
+          "sourceState": "常规8项",
+          "status": "partial_layout",
+          "note": "6聚合卡覆盖8普通类型名称但没8项可独立选择。"
+        },
+        {
+          "sourceState": "额外灾害",
+          "status": "not_covered",
+          "note": ""
+        },
+        {
+          "sourceState": "无灾害开关",
+          "status": "partial_layout",
+          "note": "禁止灾害卡存在，缺开关两态。"
+        },
+        {
+          "sourceState": "警报/定位",
+          "status": "partial_layout",
+          "note": "前往按钮只在说明卡。"
+        },
+        {
+          "sourceState": "救灾中",
+          "status": "partial_layout",
+          "note": "救灾仅文字。"
+        },
+        {
+          "sourceState": "灾害结束",
+          "status": "not_covered",
+          "note": ""
+        }
+      ],
+      "missingScreenOrResource": [
+        "18类型完整菜单（额外类型在当前源码也列入灾害菜单，不全限Debug）；灾害告警HUD/救灾/结束状态图。"
+      ],
+      "feedbackStoryboards": [
+        {
+          "screenId": "55-disasters",
+          "stateNames": [
+            "事件开始",
+            "应急调度",
+            "禁止灾害",
+            "调试灾害"
+          ],
+          "file": "previews/states/55-disasters-states.png",
+          "note": "同一base缩略图加文字/动作卡，只是反馈说明；不计作底层内容变化图。"
+        }
+      ],
+      "coverageStatus": "partial_or_missing",
+      "acceptanceStatus": "not_granted_by_this_audit",
+      "notes": "本记录审计布局/字段覆盖，不确认游戏逻辑/Unity接入；页签名称、清单文字与反馈卡不等于实际内容变体。"
+    },
+    {
+      "sourceFeatureId": "SRC-052",
+      "system": "事件",
+      "sourceScreen": "剧本完成/失败/破产",
+      "screenIds": [
+        "10-scenario-result"
+      ],
+      "screenTitles": [
+        "剧本结算与城市结局"
+      ],
+      "renderFiles": [
+        {
+          "screenId": "10-scenario-result",
+          "file": "designs/10-scenario-result.png",
+          "existsAtAudit": true
+        }
+      ],
+      "sourceStates": [
+        "目标完成可继续城市",
+        "期限到期结束",
+        "破产市长被罢免",
+        "确认返回"
+      ],
+      "coveredStates": [],
+      "partialStates": [
+        "目标完成可继续城市",
+        "期限到期结束",
+        "破产市长被罢免",
+        "确认返回"
+      ],
+      "missingStates": [
+        "目标完成可继续城市",
+        "期限到期结束",
+        "破产市长被罢免",
+        "确认返回"
+      ],
+      "stateAssessments": [
+        {
+          "sourceState": "目标完成可继续城市",
+          "status": "partial_layout",
+          "note": "胜利base字段存在，继续查看城市按钮存在。"
+        },
+        {
+          "sourceState": "期限到期结束",
+          "status": "partial_layout",
+          "note": "失败仅页签+卡。"
+        },
+        {
+          "sourceState": "破产市长被罢免",
+          "status": "partial_layout",
+          "note": "破产仅页签+卡。"
+        },
+        {
+          "sourceState": "确认返回",
+          "status": "partial_layout",
+          "note": "确认动作仅卡，不能证明终局返回。"
+        }
+      ],
+      "missingScreenOrResource": [
+        "胜利/期限失败/破产三个不同标题、文案、动作的真实结局整屏。"
+      ],
+      "feedbackStoryboards": [
+        {
+          "screenId": "10-scenario-result",
+          "stateNames": [
+            "剧本胜利",
+            "期限失败",
+            "城市破产"
+          ],
+          "file": "previews/states/10-scenario-result-states.png",
+          "note": "同一base缩略图加文字/动作卡，只是反馈说明；不计作底层内容变化图。"
+        }
+      ],
+      "coverageStatus": "partial_or_missing",
+      "acceptanceStatus": "not_granted_by_this_audit",
+      "notes": "本记录审计布局/字段覆盖，不确认游戏逻辑/Unity接入；页签名称、清单文字与反馈卡不等于实际内容变体。"
+    },
+    {
+      "sourceFeatureId": "SRC-053",
+      "system": "设置",
+      "sourceScreen": "通用设置",
+      "screenIds": [
+        "44-settings-general"
+      ],
+      "screenTitles": [
+        "设置 · 通用"
+      ],
+      "renderFiles": [
+        {
+          "screenId": "44-settings-general",
+          "file": "designs/44-settings-general.png",
+          "existsAtAudit": true
+        }
+      ],
+      "sourceStates": [
+        "市长名",
+        "语言",
+        "自动存档",
+        "自动检查更新",
+        "立即检查"
+      ],
+      "coveredStates": [
+        "市长名",
+        "语言",
+        "自动存档",
+        "自动检查更新",
+        "立即检查"
+      ],
+      "partialStates": [],
+      "missingStates": [],
+      "stateAssessments": [
+        {
+          "sourceState": "市长名",
+          "status": "base_layout_present",
+          "note": ""
+        },
+        {
+          "sourceState": "语言",
+          "status": "base_layout_present",
+          "note": ""
+        },
+        {
+          "sourceState": "自动存档",
+          "status": "base_layout_present",
+          "note": ""
+        },
+        {
+          "sourceState": "自动检查更新",
+          "status": "base_layout_present",
+          "note": ""
+        },
+        {
+          "sourceState": "立即检查",
+          "status": "base_layout_present",
+          "note": ""
+        }
+      ],
+      "missingScreenOrResource": [],
+      "feedbackStoryboards": [
+        {
+          "screenId": "44-settings-general",
+          "stateNames": [
+            "已更改",
+            "检查中",
+            "检查失败"
+          ],
+          "file": "previews/states/44-settings-general-states.png",
+          "note": "同一base缩略图加文字/动作卡，只是反馈说明；不计作底层内容变化图。"
+        }
+      ],
+      "coverageStatus": "base_layout_covered_pending_visual_acceptance",
+      "acceptanceStatus": "not_granted_by_this_audit",
+      "notes": "本记录审计布局/字段覆盖，不确认游戏逻辑/Unity接入；页签名称、清单文字与反馈卡不等于实际内容变体。"
+    },
+    {
+      "sourceFeatureId": "SRC-054",
+      "system": "设置",
+      "sourceScreen": "界面设置",
+      "screenIds": [
+        "45-settings-ui"
+      ],
+      "screenTitles": [
+        "设置 · 界面"
+      ],
+      "renderFiles": [
+        {
+          "screenId": "45-settings-ui",
+          "file": "designs/45-settings-ui.png",
+          "existsAtAudit": true
+        }
+      ],
+      "sourceStates": [
+        "明/暗主题",
+        "半透明",
+        "缩放1/1.5/2",
+        "全屏"
+      ],
+      "coveredStates": [
+        "半透明",
+        "全屏"
+      ],
+      "partialStates": [
+        "明/暗主题",
+        "缩放1/1.5/2"
+      ],
+      "missingStates": [
+        "明/暗主题",
+        "缩放1/1.5/2"
+      ],
+      "stateAssessments": [
+        {
+          "sourceState": "明/暗主题",
+          "status": "partial_layout",
+          "note": "仅浅色当前值，暗色主题未画。"
+        },
+        {
+          "sourceState": "半透明",
+          "status": "base_layout_present",
+          "note": ""
+        },
+        {
+          "sourceState": "缩放1/1.5/2",
+          "status": "partial_layout",
+          "note": "仅2.0当前值，1/1.5适配变化未画。"
+        },
+        {
+          "sourceState": "全屏",
+          "status": "base_layout_present",
+          "note": ""
+        }
+      ],
+      "missingScreenOrResource": [
+        "暗色/不同缩放/窄窗布局变化图；此类适配尚未像素验收。"
+      ],
+      "feedbackStoryboards": [
+        {
+          "screenId": "45-settings-ui",
+          "stateNames": [
+            "即时预览",
+            "窄窗口",
+            "返回"
+          ],
+          "file": "previews/states/45-settings-ui-states.png",
+          "note": "同一base缩略图加文字/动作卡，只是反馈说明；不计作底层内容变化图。"
+        }
+      ],
+      "coverageStatus": "partial_or_missing",
+      "acceptanceStatus": "not_granted_by_this_audit",
+      "notes": "本记录审计布局/字段覆盖，不确认游戏逻辑/Unity接入；页签名称、清单文字与反馈卡不等于实际内容变体。"
+    },
+    {
+      "sourceFeatureId": "SRC-055",
+      "system": "设置",
+      "sourceScreen": "音频设置",
+      "screenIds": [
+        "46-settings-audio"
+      ],
+      "screenTitles": [
+        "设置 · 音频"
+      ],
+      "renderFiles": [
+        {
+          "screenId": "46-settings-audio",
+          "file": "designs/46-settings-audio.png",
+          "existsAtAudit": true
+        }
+      ],
+      "sourceStates": [
+        "音乐音量",
+        "音效音量",
+        "城市音效频率",
+        "后台播放",
+        "界面音效",
+        "随机音乐",
+        "SoundFont路径/失败回退"
+      ],
+      "coveredStates": [
+        "音乐音量",
+        "音效音量",
+        "城市音效频率",
+        "后台播放",
+        "界面音效",
+        "随机音乐"
+      ],
+      "partialStates": [
+        "SoundFont路径/失败回退"
+      ],
+      "missingStates": [
+        "SoundFont路径/失败回退"
+      ],
+      "stateAssessments": [
+        {
+          "sourceState": "音乐音量",
+          "status": "base_layout_present",
+          "note": ""
+        },
+        {
+          "sourceState": "音效音量",
+          "status": "base_layout_present",
+          "note": ""
+        },
+        {
+          "sourceState": "城市音效频率",
+          "status": "base_layout_present",
+          "note": ""
+        },
+        {
+          "sourceState": "后台播放",
+          "status": "base_layout_present",
+          "note": ""
+        },
+        {
+          "sourceState": "界面音效",
+          "status": "base_layout_present",
+          "note": ""
+        },
+        {
+          "sourceState": "随机音乐",
+          "status": "base_layout_present",
+          "note": ""
+        },
+        {
+          "sourceState": "SoundFont路径/失败回退",
+          "status": "partial_layout",
+          "note": "系统默认与未选路径有字段，失败回退只有卡。"
+        }
+      ],
+      "missingScreenOrResource": [
+        "SoundFont浏览与加载失败回退实际内容图；音量滑条和切换控件皮肤映射。"
+      ],
+      "feedbackStoryboards": [
+        {
+          "screenId": "46-settings-audio",
+          "stateNames": [
+            "音色未选",
+            "自定义失败",
+            "静音"
+          ],
+          "file": "previews/states/46-settings-audio-states.png",
+          "note": "同一base缩略图加文字/动作卡，只是反馈说明；不计作底层内容变化图。"
+        }
+      ],
+      "coverageStatus": "partial_or_missing",
+      "acceptanceStatus": "not_granted_by_this_audit",
+      "notes": "本记录审计布局/字段覆盖，不确认游戏逻辑/Unity接入；页签名称、清单文字与反馈卡不等于实际内容变体。"
+    },
+    {
+      "sourceFeatureId": "SRC-056",
+      "system": "设置",
+      "sourceScreen": "画面设置",
+      "screenIds": [
+        "47-settings-graphics"
+      ],
+      "screenTitles": [
+        "设置 · 画面"
+      ],
+      "renderFiles": [
+        {
+          "screenId": "47-settings-graphics",
+          "file": "designs/47-settings-graphics.png",
+          "existsAtAudit": true
+        }
+      ],
+      "sourceStates": [
+        "GPU/CPU",
+        "各缩放级别图像尺寸",
+        "高清图集",
+        "原作修正",
+        "地下暗色",
+        "HD效果选项"
+      ],
+      "coveredStates": [
+        "高清图集",
+        "原作修正",
+        "地下暗色"
+      ],
+      "partialStates": [
+        "GPU/CPU",
+        "各缩放级别图像尺寸"
+      ],
+      "missingStates": [
+        "GPU/CPU",
+        "各缩放级别图像尺寸",
+        "HD效果选项"
+      ],
+      "stateAssessments": [
+        {
+          "sourceState": "GPU/CPU",
+          "status": "partial_layout",
+          "note": "GPU当前值有，CPU选项/回退未画。"
+        },
+        {
+          "sourceState": "各缩放级别图像尺寸",
+          "status": "partial_layout",
+          "note": "只列10%和100%，其他缩放档缺失。"
+        },
+        {
+          "sourceState": "高清图集",
+          "status": "base_layout_present",
+          "note": ""
+        },
+        {
+          "sourceState": "原作修正",
+          "status": "base_layout_present",
+          "note": ""
+        },
+        {
+          "sourceState": "地下暗色",
+          "status": "base_layout_present",
+          "note": ""
+        },
+        {
+          "sourceState": "HD效果选项",
+          "status": "not_covered",
+          "note": ""
+        }
+      ],
+      "missingScreenOrResource": [
+        "全部缩放级别尺寸设置、HD tilegrid/waterfall/waterflow/palette等实际效果开关。"
+      ],
+      "feedbackStoryboards": [
+        {
+          "screenId": "47-settings-graphics",
+          "stateNames": [
+            "GPU不可用",
+            "高清包缺失",
+            "互斥选项",
+            "缩放约束"
+          ],
+          "file": "previews/states/47-settings-graphics-states.png",
+          "note": "同一base缩略图加文字/动作卡，只是反馈说明；不计作底层内容变化图。"
+        }
+      ],
+      "coverageStatus": "partial_or_missing",
+      "acceptanceStatus": "not_granted_by_this_audit",
+      "notes": "本记录审计布局/字段覆盖，不确认游戏逻辑/Unity接入；页签名称、清单文字与反馈卡不等于实际内容变体。"
+    },
+    {
+      "sourceFeatureId": "SRC-057",
+      "system": "设置",
+      "sourceScreen": "操作重绑定",
+      "screenIds": [
+        "48-settings-controls"
+      ],
+      "screenTitles": [
+        "设置 · 操作"
+      ],
+      "renderFiles": [
+        {
+          "screenId": "48-settings-controls",
+          "file": "designs/48-settings-controls.png",
+          "existsAtAudit": true
+        }
+      ],
+      "sourceStates": [
+        "操作分组",
+        "键鼠绑定",
+        "等待按键",
+        "冲突",
+        "清除",
+        "恢复默认确认"
+      ],
+      "coveredStates": [],
+      "partialStates": [
+        "操作分组",
+        "键鼠绑定",
+        "等待按键",
+        "恢复默认确认"
+      ],
+      "missingStates": [
+        "操作分组",
+        "键鼠绑定",
+        "等待按键",
+        "冲突",
+        "清除",
+        "恢复默认确认"
+      ],
+      "stateAssessments": [
+        {
+          "sourceState": "操作分组",
+          "status": "partial_layout",
+          "note": "7字段未分类完整绑定列表。"
+        },
+        {
+          "sourceState": "键鼠绑定",
+          "status": "partial_layout",
+          "note": "键鼠绑定示例有但没有添加/删除控件。"
+        },
+        {
+          "sourceState": "等待按键",
+          "status": "partial_layout",
+          "note": "等待捕获为反馈卡。"
+        },
+        {
+          "sourceState": "冲突",
+          "status": "not_covered",
+          "note": ""
+        },
+        {
+          "sourceState": "清除",
+          "status": "not_covered",
+          "note": ""
+        },
+        {
+          "sourceState": "恢复默认确认",
+          "status": "partial_layout",
+          "note": "恢复默认为反馈卡。"
+        }
+      ],
+      "missingScreenOrResource": [
+        "绑定分类列表、捕获中、冲突、清除、恢复默认专用确认。"
+      ],
+      "feedbackStoryboards": [
+        {
+          "screenId": "48-settings-controls",
+          "stateNames": [
+            "等待绑定",
+            "取消捕获",
+            "恢复默认",
+            "已保存"
+          ],
+          "file": "previews/states/48-settings-controls-states.png",
+          "note": "同一base缩略图加文字/动作卡，只是反馈说明；不计作底层内容变化图。"
+        }
+      ],
+      "coverageStatus": "partial_or_missing",
+      "acceptanceStatus": "not_granted_by_this_audit",
+      "notes": "本记录审计布局/字段覆盖，不确认游戏逻辑/Unity接入；页签名称、清单文字与反馈卡不等于实际内容变体。"
+    },
+    {
+      "sourceFeatureId": "SRC-058",
+      "system": "设置",
+      "sourceScreen": "数据包设置",
+      "screenIds": [
+        "49-settings-data"
+      ],
+      "screenTitles": [
+        "设置 · 导入数据"
+      ],
+      "renderFiles": [
+        {
+          "screenId": "49-settings-data",
+          "file": "designs/49-settings-data.png",
+          "existsAtAudit": true
+        }
+      ],
+      "sourceStates": [
+        "数据/图像/HD/声音/音乐包",
+        "路径",
+        "浏览",
+        "导入",
+        "加载名称",
+        "无效包错误",
+        "保留当前有效包"
+      ],
+      "coveredStates": [
+        "数据/图像/HD/声音/音乐包",
+        "路径",
+        "浏览",
+        "导入"
+      ],
+      "partialStates": [
+        "加载名称",
+        "无效包错误",
+        "保留当前有效包"
+      ],
+      "missingStates": [
+        "加载名称",
+        "无效包错误",
+        "保留当前有效包"
+      ],
+      "stateAssessments": [
+        {
+          "sourceState": "数据/图像/HD/声音/音乐包",
+          "status": "base_layout_present",
+          "note": ""
+        },
+        {
+          "sourceState": "路径",
+          "status": "base_layout_present",
+          "note": ""
+        },
+        {
+          "sourceState": "浏览",
+          "status": "base_layout_present",
+          "note": ""
+        },
+        {
+          "sourceState": "导入",
+          "status": "base_layout_present",
+          "note": ""
+        },
+        {
+          "sourceState": "加载名称",
+          "status": "partial_layout",
+          "note": "加载结果字段不等于各包真实名称行。"
+        },
+        {
+          "sourceState": "无效包错误",
+          "status": "partial_layout",
+          "note": "包无效为反馈卡。"
+        },
+        {
+          "sourceState": "保留当前有效包",
+          "status": "partial_layout",
+          "note": "未呈现失败时保留当前包。"
+        }
+      ],
+      "missingScreenOrResource": [
+        "各类包名/错误行与无效包时当前有效包保留状态。"
+      ],
+      "feedbackStoryboards": [
+        {
+          "screenId": "49-settings-data",
+          "stateNames": [
+            "未加载",
+            "包无效",
+            "部分成功",
+            "已加载"
+          ],
+          "file": "previews/states/49-settings-data-states.png",
+          "note": "同一base缩略图加文字/动作卡，只是反馈说明；不计作底层内容变化图。"
+        }
+      ],
+      "coverageStatus": "partial_or_missing",
+      "acceptanceStatus": "not_granted_by_this_audit",
+      "notes": "本记录审计布局/字段覆盖，不确认游戏逻辑/Unity接入；页签名称、清单文字与反馈卡不等于实际内容变体。"
+    },
+    {
+      "sourceFeatureId": "SRC-059",
+      "system": "设置",
+      "sourceScreen": "模组管理",
+      "screenIds": [
+        "50-settings-mods"
+      ],
+      "screenTitles": [
+        "设置 · 模组"
+      ],
+      "renderFiles": [
+        {
+          "screenId": "50-settings-mods",
+          "file": "designs/50-settings-mods.png",
+          "existsAtAudit": true
+        }
+      ],
+      "sourceStates": [
+        "名称/版本/作者/状态",
+        "启用/禁用",
+        "详情",
+        "重载",
+        "打开文件夹",
+        "无模组",
+        "运行失败"
+      ],
+      "coveredStates": [],
+      "partialStates": [
+        "启用/禁用",
+        "详情",
+        "重载",
+        "无模组",
+        "运行失败"
+      ],
+      "missingStates": [
+        "名称/版本/作者/状态",
+        "启用/禁用",
+        "详情",
+        "重载",
+        "打开文件夹",
+        "无模组",
+        "运行失败"
+      ],
+      "stateAssessments": [
+        {
+          "sourceState": "名称/版本/作者/状态",
+          "status": "not_covered",
+          "note": ""
+        },
+        {
+          "sourceState": "启用/禁用",
+          "status": "partial_layout",
+          "note": "启用状态文字有，没有各模组独立checkbox。"
+        },
+        {
+          "sourceState": "详情",
+          "status": "partial_layout",
+          "note": "没有所选模组详情。"
+        },
+        {
+          "sourceState": "重载",
+          "status": "partial_layout",
+          "note": "刷新按钮有，但重载实际停止/重新启动未示意。"
+        },
+        {
+          "sourceState": "打开文件夹",
+          "status": "not_covered",
+          "note": ""
+        },
+        {
+          "sourceState": "无模组",
+          "status": "partial_layout",
+          "note": "无模组为反馈卡。"
+        },
+        {
+          "sourceState": "运行失败",
+          "status": "partial_layout",
+          "note": "失败为反馈卡。"
+        }
+      ],
+      "missingScreenOrResource": [
+        "真实模组列表Name/Version/Author/Status、详情、OpenFolder/Reload及空/失败变化。"
+      ],
+      "feedbackStoryboards": [
+        {
+          "screenId": "50-settings-mods",
+          "stateNames": [
+            "无模组",
+            "已启用",
+            "启动失败",
+            "已停用"
+          ],
+          "file": "previews/states/50-settings-mods-states.png",
+          "note": "同一base缩略图加文字/动作卡，只是反馈说明；不计作底层内容变化图。"
+        }
+      ],
+      "coverageStatus": "partial_or_missing",
+      "acceptanceStatus": "not_granted_by_this_audit",
+      "notes": "本记录审计布局/字段覆盖，不确认游戏逻辑/Unity接入；页签名称、清单文字与反馈卡不等于实际内容变体。"
+    },
+    {
+      "sourceFeatureId": "SRC-060",
+      "system": "设置",
+      "sourceScreen": "更新检查",
+      "screenIds": [
+        "52-updates"
+      ],
+      "screenTitles": [
+        "检查更新"
+      ],
+      "renderFiles": [
+        {
+          "screenId": "52-updates",
+          "file": "designs/52-updates.png",
+          "existsAtAudit": true
+        }
+      ],
+      "sourceStates": [
+        "检查中",
+        "有新版本",
+        "下载/跳过版本",
+        "已最新",
+        "无法检查"
+      ],
+      "coveredStates": [
+        "有新版本",
+        "下载/跳过版本"
+      ],
+      "partialStates": [
+        "检查中",
+        "已最新",
+        "无法检查"
+      ],
+      "missingStates": [
+        "检查中",
+        "已最新",
+        "无法检查"
+      ],
+      "stateAssessments": [
+        {
+          "sourceState": "检查中",
+          "status": "partial_layout",
+          "note": "检查中仅卡。"
+        },
+        {
+          "sourceState": "有新版本",
+          "status": "base_layout_present",
+          "note": ""
+        },
+        {
+          "sourceState": "下载/跳过版本",
+          "status": "base_layout_present",
+          "note": ""
+        },
+        {
+          "sourceState": "已最新",
+          "status": "partial_layout",
+          "note": "最新仅卡。"
+        },
+        {
+          "sourceState": "无法检查",
+          "status": "partial_layout",
+          "note": "失败仅卡。"
+        }
+      ],
+      "missingScreenOrResource": [
+        "更新检查中/最新/失败的不同标题与按钮变化图。"
+      ],
+      "feedbackStoryboards": [
+        {
+          "screenId": "52-updates",
+          "stateNames": [
+            "检查中",
+            "发现更新",
+            "已是最新",
+            "失败"
+          ],
+          "file": "previews/states/52-updates-states.png",
+          "note": "同一base缩略图加文字/动作卡，只是反馈说明；不计作底层内容变化图。"
+        }
+      ],
+      "coverageStatus": "partial_or_missing",
+      "acceptanceStatus": "not_granted_by_this_audit",
+      "notes": "本记录审计布局/字段覆盖，不确认游戏逻辑/Unity接入；页签名称、清单文字与反馈卡不等于实际内容变体。"
+    },
+    {
+      "sourceFeatureId": "SRC-061",
+      "system": "辅助",
+      "sourceScreen": "工具帮助与关于",
+      "screenIds": [
+        "53-help-about"
+      ],
+      "screenTitles": [
+        "帮助与关于"
+      ],
+      "renderFiles": [
+        {
+          "screenId": "53-help-about",
+          "file": "designs/53-help-about.png",
+          "existsAtAudit": true
+        }
+      ],
+      "sourceStates": [
+        "当前工具说明",
+        "关闭",
+        "版本/致谢/版权信息"
+      ],
+      "coveredStates": [
+        "关闭"
+      ],
+      "partialStates": [
+        "当前工具说明",
+        "版本/致谢/版权信息"
+      ],
+      "missingStates": [
+        "当前工具说明",
+        "版本/致谢/版权信息"
+      ],
+      "stateAssessments": [
+        {
+          "sourceState": "当前工具说明",
+          "status": "partial_layout",
+          "note": "只有概括玩法文字，未给当前工具帮助专用字段。"
+        },
+        {
+          "sourceState": "关闭",
+          "status": "base_layout_present",
+          "note": ""
+        },
+        {
+          "sourceState": "版本/致谢/版权信息",
+          "status": "partial_layout",
+          "note": "关于仅页签名，版本致谢版权未画。"
+        }
+      ],
+      "missingScreenOrResource": [
+        "工具帮助对话；版本/致谢/许可三类正文布局或专屏。"
+      ],
+      "feedbackStoryboards": [
+        {
+          "screenId": "53-help-about",
+          "stateNames": [
+            "控件帮助",
+            "缺失文字",
+            "返回"
+          ],
+          "file": "previews/states/53-help-about-states.png",
+          "note": "同一base缩略图加文字/动作卡，只是反馈说明；不计作底层内容变化图。"
+        }
+      ],
+      "coverageStatus": "partial_or_missing",
+      "acceptanceStatus": "not_granted_by_this_audit",
+      "notes": "本记录审计布局/字段覆盖，不确认游戏逻辑/Unity接入；页签名称、清单文字与反馈卡不等于实际内容变体。"
+    },
+    {
+      "sourceFeatureId": "SRC-062",
+      "system": "辅助",
+      "sourceScreen": "错误/等待/进度/提示",
+      "screenIds": [
+        "11-loading",
+        "69-confirmation",
+        "70-errors"
+      ],
+      "screenTitles": [
+        "正在进入城市",
+        "通用确认 · 未保存更改",
+        "异常、空态与条件不足"
+      ],
+      "renderFiles": [
+        {
+          "screenId": "11-loading",
+          "file": "designs/11-loading.png",
+          "existsAtAudit": true
+        },
+        {
+          "screenId": "69-confirmation",
+          "file": "designs/69-confirmation.png",
+          "existsAtAudit": true
+        },
+        {
+          "screenId": "70-errors",
+          "file": "designs/70-errors.png",
+          "existsAtAudit": true
+        }
+      ],
+      "sourceStates": [
+        "一般提示",
+        "错误",
+        "正在加载",
+        "可取消进度",
+        "成功反馈",
+        "tooltip"
+      ],
+      "coveredStates": [
+        "一般提示",
+        "错误"
+      ],
+      "partialStates": [
+        "正在加载",
+        "成功反馈"
+      ],
+      "missingStates": [
+        "正在加载",
+        "可取消进度",
+        "成功反馈",
+        "tooltip"
+      ],
+      "stateAssessments": [
+        {
+          "sourceState": "一般提示",
+          "status": "base_layout_present",
+          "note": ""
+        },
+        {
+          "sourceState": "错误",
+          "status": "base_layout_present",
+          "note": ""
+        },
+        {
+          "sourceState": "正在加载",
+          "status": "partial_layout",
+          "note": "加载独立画面有但固定65%与字段68%不一致需QA。"
+        },
+        {
+          "sourceState": "可取消进度",
+          "status": "not_covered",
+          "note": ""
+        },
+        {
+          "sourceState": "成功反馈",
+          "status": "partial_layout",
+          "note": "成功只有各state卡。"
+        },
+        {
+          "sourceState": "tooltip",
+          "status": "not_covered",
+          "note": ""
+        }
+      ],
+      "missingScreenOrResource": [
+        "可取消进度样式、tooltip实际悬浮小窗、成功回执专用图。"
+      ],
+      "feedbackStoryboards": [
+        {
+          "screenId": "11-loading",
+          "stateNames": [
+            "进行中",
+            "已完成",
+            "失败"
+          ],
+          "file": "previews/states/11-loading-states.png",
+          "note": "同一base缩略图加文字/动作卡，只是反馈说明；不计作底层内容变化图。"
+        },
+        {
+          "screenId": "69-confirmation",
+          "stateNames": [
+            "保存",
+            "放弃",
+            "取消",
+            "保存失败"
+          ],
+          "file": "previews/states/69-confirmation-states.png",
+          "note": "同一base缩略图加文字/动作卡，只是反馈说明；不计作底层内容变化图。"
+        },
+        {
+          "screenId": "70-errors",
+          "stateNames": [
+            "空状态",
+            "未解锁",
+            "资金不足",
+            "不可恢复错误"
+          ],
+          "file": "previews/states/70-errors-states.png",
+          "note": "同一base缩略图加文字/动作卡，只是反馈说明；不计作底层内容变化图。"
+        }
+      ],
+      "coverageStatus": "partial_or_missing",
+      "acceptanceStatus": "not_granted_by_this_audit",
+      "notes": "本记录审计布局/字段覆盖，不确认游戏逻辑/Unity接入；页签名称、清单文字与反馈卡不等于实际内容变体。"
+    },
+    {
+      "sourceFeatureId": "SRC-063",
+      "system": "SCURK",
+      "sourceScreen": "图块资源浏览",
+      "screenIds": [
+        "60-scurk-browser"
+      ],
+      "screenTitles": [
+        "SCURK · 图块浏览"
+      ],
+      "renderFiles": [
+        {
+          "screenId": "60-scurk-browser",
+          "file": "designs/60-scurk-browser.png",
+          "existsAtAudit": true
+        }
+      ],
+      "sourceStates": [
+        "类别",
+        "对象搜索/选择",
+        "大中小图预览",
+        "无资源"
+      ],
+      "coveredStates": [
+        "类别"
+      ],
+      "partialStates": [
+        "对象搜索/选择",
+        "大中小图预览",
+        "无资源"
+      ],
+      "missingStates": [
+        "对象搜索/选择",
+        "大中小图预览",
+        "无资源"
+      ],
+      "stateAssessments": [
+        {
+          "sourceState": "类别",
+          "status": "base_layout_present",
+          "note": ""
+        },
+        {
+          "sourceState": "对象搜索/选择",
+          "status": "partial_layout",
+          "note": "grid渲染忽略搜索fields，只有类别卡没有实际对象列表。"
+        },
+        {
+          "sourceState": "大中小图预览",
+          "status": "partial_layout",
+          "note": "grid忽略视图尺寸field，也没三档对比。"
+        },
+        {
+          "sourceState": "无资源",
+          "status": "partial_layout",
+          "note": "缺资源为卡。"
+        }
+      ],
+      "missingScreenOrResource": [
+        "SCURK对象浏览器：搜索框、真实对象行/编号/缩图、三档预览、无匹配状态。"
+      ],
+      "feedbackStoryboards": [
+        {
+          "screenId": "60-scurk-browser",
+          "stateNames": [
+            "无匹配",
+            "已选择",
+            "缺少图像"
+          ],
+          "file": "previews/states/60-scurk-browser-states.png",
+          "note": "同一base缩略图加文字/动作卡，只是反馈说明；不计作底层内容变化图。"
+        }
+      ],
+      "coverageStatus": "partial_or_missing",
+      "acceptanceStatus": "not_granted_by_this_audit",
+      "notes": "本记录审计布局/字段覆盖，不确认游戏逻辑/Unity接入；页签名称、清单文字与反馈卡不等于实际内容变体。"
+    },
+    {
+      "sourceFeatureId": "SRC-064",
+      "system": "SCURK",
+      "sourceScreen": "精灵编辑器画布",
+      "screenIds": [
+        "59-scurk-editor"
+      ],
+      "screenTitles": [
+        "SCURK · 图块编辑"
+      ],
+      "renderFiles": [
+        {
+          "screenId": "59-scurk-editor",
+          "file": "designs/59-scurk-editor.png",
+          "existsAtAudit": true
+        }
+      ],
+      "sourceStates": [
+        "画笔/橡皮/线/形状/填充/取色/选择/移动",
+        "大小/圆笔/锁透明",
+        "网格/等距辅助",
+        "缩放",
+        "大中小档"
+      ],
+      "coveredStates": [],
+      "partialStates": [
+        "画笔/橡皮/线/形状/填充/取色/选择/移动",
+        "网格/等距辅助",
+        "缩放",
+        "大中小档"
+      ],
+      "missingStates": [
+        "画笔/橡皮/线/形状/填充/取色/选择/移动",
+        "大小/圆笔/锁透明",
+        "网格/等距辅助",
+        "缩放",
+        "大中小档"
+      ],
+      "stateAssessments": [
+        {
+          "sourceState": "画笔/橡皮/线/形状/填充/取色/选择/移动",
+          "status": "partial_layout",
+          "note": "画8个基础按钮，缺各形状/模式完整工具。"
+        },
+        {
+          "sourceState": "大小/圆笔/锁透明",
+          "status": "not_covered",
+          "note": ""
+        },
+        {
+          "sourceState": "网格/等距辅助",
+          "status": "partial_layout",
+          "note": "画了网格，但无等距辅助线/开关。"
+        },
+        {
+          "sourceState": "缩放",
+          "status": "partial_layout",
+          "note": "有滑条无缩放值。"
+        },
+        {
+          "sourceState": "大中小档",
+          "status": "partial_layout",
+          "note": "只写大中小字符串。"
+        }
+      ],
+      "missingScreenOrResource": [
+        "大小/圆笔/锁透明/像素笔/形状/等距辅助/缩放的完整绘画选项图。"
+      ],
+      "feedbackStoryboards": [
+        {
+          "screenId": "59-scurk-editor",
+          "stateNames": [
+            "空项目",
+            "已修改",
+            "撤销重做",
+            "退出确认"
+          ],
+          "file": "previews/states/59-scurk-editor-states.png",
+          "note": "同一base缩略图加文字/动作卡，只是反馈说明；不计作底层内容变化图。"
+        }
+      ],
+      "coverageStatus": "partial_or_missing",
+      "acceptanceStatus": "not_granted_by_this_audit",
+      "notes": "本记录审计布局/字段覆盖，不确认游戏逻辑/Unity接入；页签名称、清单文字与反馈卡不等于实际内容变体。"
+    },
+    {
+      "sourceFeatureId": "SRC-065",
+      "system": "SCURK",
+      "sourceScreen": "色板与纹理",
+      "screenIds": [
+        "59-scurk-editor",
+        "61-scurk-metadata"
+      ],
+      "screenTitles": [
+        "SCURK · 图块编辑",
+        "SCURK · 图层与元数据"
+      ],
+      "renderFiles": [
+        {
+          "screenId": "59-scurk-editor",
+          "file": "designs/59-scurk-editor.png",
+          "existsAtAudit": true
+        },
+        {
+          "screenId": "61-scurk-metadata",
+          "file": "designs/61-scurk-metadata.png",
+          "existsAtAudit": true
+        }
+      ],
+      "sourceStates": [
+        "索引色",
+        "色阶",
+        "循环色播放/步进",
+        "纹理",
+        "当前色"
+      ],
+      "coveredStates": [],
+      "partialStates": [
+        "索引色",
+        "当前色"
+      ],
+      "missingStates": [
+        "索引色",
+        "色阶",
+        "循环色播放/步进",
+        "纹理",
+        "当前色"
+      ],
+      "stateAssessments": [
+        {
+          "sourceState": "索引色",
+          "status": "partial_layout",
+          "note": "8个普通色块不等于索引色板。"
+        },
+        {
+          "sourceState": "色阶",
+          "status": "not_covered",
+          "note": ""
+        },
+        {
+          "sourceState": "循环色播放/步进",
+          "status": "not_covered",
+          "note": ""
+        },
+        {
+          "sourceState": "纹理",
+          "status": "not_covered",
+          "note": ""
+        },
+        {
+          "sourceState": "当前色",
+          "status": "partial_layout",
+          "note": "当前颜色文本有，缺索引/色值。"
+        }
+      ],
+      "missingScreenOrResource": [
+        "独立索引色表、色阶、循环播放/步进、纹理矩阵、当前色索引面板。"
+      ],
+      "feedbackStoryboards": [
+        {
+          "screenId": "59-scurk-editor",
+          "stateNames": [
+            "空项目",
+            "已修改",
+            "撤销重做",
+            "退出确认"
+          ],
+          "file": "previews/states/59-scurk-editor-states.png",
+          "note": "同一base缩略图加文字/动作卡，只是反馈说明；不计作底层内容变化图。"
+        },
+        {
+          "screenId": "61-scurk-metadata",
+          "stateNames": [
+            "项目保存",
+            "平面导出",
+            "名称变更",
+            "格式错误"
+          ],
+          "file": "previews/states/61-scurk-metadata-states.png",
+          "note": "同一base缩略图加文字/动作卡，只是反馈说明；不计作底层内容变化图。"
+        }
+      ],
+      "coverageStatus": "partial_or_missing",
+      "acceptanceStatus": "not_granted_by_this_audit",
+      "notes": "本记录审计布局/字段覆盖，不确认游戏逻辑/Unity接入；页签名称、清单文字与反馈卡不等于实际内容变体。"
+    },
+    {
+      "sourceFeatureId": "SRC-066",
+      "system": "SCURK",
+      "sourceScreen": "图层/印章/历史/元数据",
+      "screenIds": [
+        "59-scurk-editor",
+        "61-scurk-metadata"
+      ],
+      "screenTitles": [
+        "SCURK · 图块编辑",
+        "SCURK · 图层与元数据"
+      ],
+      "renderFiles": [
+        {
+          "screenId": "59-scurk-editor",
+          "file": "designs/59-scurk-editor.png",
+          "existsAtAudit": true
+        },
+        {
+          "screenId": "61-scurk-metadata",
+          "file": "designs/61-scurk-metadata.png",
+          "existsAtAudit": true
+        }
+      ],
+      "sourceStates": [
+        "新增/删除/排序/显示/锁定/重命名图层",
+        "印章间距",
+        "历史选择/撤销/重做",
+        "属性应用"
+      ],
+      "coveredStates": [],
+      "partialStates": [
+        "新增/删除/排序/显示/锁定/重命名图层",
+        "历史选择/撤销/重做",
+        "属性应用"
+      ],
+      "missingStates": [
+        "新增/删除/排序/显示/锁定/重命名图层",
+        "印章间距",
+        "历史选择/撤销/重做",
+        "属性应用"
+      ],
+      "stateAssessments": [
+        {
+          "sourceState": "新增/删除/排序/显示/锁定/重命名图层",
+          "status": "partial_layout",
+          "note": "61只显示图层名称/可见性field，不是列表和操作。"
+        },
+        {
+          "sourceState": "印章间距",
+          "status": "not_covered",
+          "note": ""
+        },
+        {
+          "sourceState": "历史选择/撤销/重做",
+          "status": "partial_layout",
+          "note": "59撤销按钮存在，历史仅页签名。"
+        },
+        {
+          "sourceState": "属性应用",
+          "status": "partial_layout",
+          "note": "61有元数据部分字段但混入导出格式且无Apply。"
+        }
+      ],
+      "missingScreenOrResource": [
+        "SCURK图层操作列表、印章库/间距、历史记录列表/撤销重做、准确元数据Apply专屏。"
+      ],
+      "feedbackStoryboards": [
+        {
+          "screenId": "59-scurk-editor",
+          "stateNames": [
+            "空项目",
+            "已修改",
+            "撤销重做",
+            "退出确认"
+          ],
+          "file": "previews/states/59-scurk-editor-states.png",
+          "note": "同一base缩略图加文字/动作卡，只是反馈说明；不计作底层内容变化图。"
+        },
+        {
+          "screenId": "61-scurk-metadata",
+          "stateNames": [
+            "项目保存",
+            "平面导出",
+            "名称变更",
+            "格式错误"
+          ],
+          "file": "previews/states/61-scurk-metadata-states.png",
+          "note": "同一base缩略图加文字/动作卡，只是反馈说明；不计作底层内容变化图。"
+        }
+      ],
+      "coverageStatus": "partial_or_missing",
+      "acceptanceStatus": "not_granted_by_this_audit",
+      "notes": "本记录审计布局/字段覆盖，不确认游戏逻辑/Unity接入；页签名称、清单文字与反馈卡不等于实际内容变体。"
+    },
+    {
+      "sourceFeatureId": "SRC-067",
+      "system": "SCURK",
+      "sourceScreen": "工程文件与恢复",
+      "screenIds": [
+        "59-scurk-editor",
+        "65-scurk-recovery",
+        "69-confirmation"
+      ],
+      "screenTitles": [
+        "SCURK · 图块编辑",
+        "SCURK · 工程恢复与导入导出",
+        "通用确认 · 未保存更改"
+      ],
+      "renderFiles": [
+        {
+          "screenId": "59-scurk-editor",
+          "file": "designs/59-scurk-editor.png",
+          "existsAtAudit": true
+        },
+        {
+          "screenId": "65-scurk-recovery",
+          "file": "designs/65-scurk-recovery.png",
+          "existsAtAudit": true
+        },
+        {
+          "screenId": "69-confirmation",
+          "file": "designs/69-confirmation.png",
+          "existsAtAudit": true
+        }
+      ],
+      "sourceStates": [
+        "打开/保存/另存",
+        "自动恢复",
+        "忽略恢复",
+        "未保存变更",
+        "还原/清空确认"
+      ],
+      "coveredStates": [],
+      "partialStates": [
+        "打开/保存/另存",
+        "自动恢复",
+        "忽略恢复",
+        "未保存变更"
+      ],
+      "missingStates": [
+        "打开/保存/另存",
+        "自动恢复",
+        "忽略恢复",
+        "未保存变更",
+        "还原/清空确认"
+      ],
+      "stateAssessments": [
+        {
+          "sourceState": "打开/保存/另存",
+          "status": "partial_layout",
+          "note": "59仅保存项目。"
+        },
+        {
+          "sourceState": "自动恢复",
+          "status": "partial_layout",
+          "note": "65汇总行可恢复，不是恢复确认。"
+        },
+        {
+          "sourceState": "忽略恢复",
+          "status": "partial_layout",
+          "note": "忽略恢复仅说明卡。"
+        },
+        {
+          "sourceState": "未保存变更",
+          "status": "partial_layout",
+          "note": "通用69可承接但没有SCURK工程文案。"
+        },
+        {
+          "sourceState": "还原/清空确认",
+          "status": "not_covered",
+          "note": ""
+        }
+      ],
+      "missingScreenOrResource": [
+        "工程打开/另存、恢复/忽略对话、SCURK未保存确认、还原/清空确认。"
+      ],
+      "feedbackStoryboards": [
+        {
+          "screenId": "59-scurk-editor",
+          "stateNames": [
+            "空项目",
+            "已修改",
+            "撤销重做",
+            "退出确认"
+          ],
+          "file": "previews/states/59-scurk-editor-states.png",
+          "note": "同一base缩略图加文字/动作卡，只是反馈说明；不计作底层内容变化图。"
+        },
+        {
+          "screenId": "65-scurk-recovery",
+          "stateNames": [
+            "可恢复",
+            "忽略恢复",
+            "导入失败",
+            "导出完成"
+          ],
+          "file": "previews/states/65-scurk-recovery-states.png",
+          "note": "同一base缩略图加文字/动作卡，只是反馈说明；不计作底层内容变化图。"
+        },
+        {
+          "screenId": "69-confirmation",
+          "stateNames": [
+            "保存",
+            "放弃",
+            "取消",
+            "保存失败"
+          ],
+          "file": "previews/states/69-confirmation-states.png",
+          "note": "同一base缩略图加文字/动作卡，只是反馈说明；不计作底层内容变化图。"
+        }
+      ],
+      "coverageStatus": "partial_or_missing",
+      "acceptanceStatus": "not_granted_by_this_audit",
+      "notes": "本记录审计布局/字段覆盖，不确认游戏逻辑/Unity接入；页签名称、清单文字与反馈卡不等于实际内容变体。"
+    },
+    {
+      "sourceFeatureId": "SRC-068",
+      "system": "SCURK",
+      "sourceScreen": "图像导入/导出及视图生成",
+      "screenIds": [
+        "61-scurk-metadata",
+        "65-scurk-recovery"
+      ],
+      "screenTitles": [
+        "SCURK · 图层与元数据",
+        "SCURK · 工程恢复与导入导出"
+      ],
+      "renderFiles": [
+        {
+          "screenId": "61-scurk-metadata",
+          "file": "designs/61-scurk-metadata.png",
+          "existsAtAudit": true
+        },
+        {
+          "screenId": "65-scurk-recovery",
+          "file": "designs/65-scurk-recovery.png",
+          "existsAtAudit": true
+        }
+      ],
+      "sourceStates": [
+        "导入预览/偏移",
+        "Indexed PNG/GIF/BMP/Animated GIF",
+        "大中小视图",
+        "生成中小图",
+        "未选择目标禁用"
+      ],
+      "coveredStates": [],
+      "partialStates": [
+        "Indexed PNG/GIF/BMP/Animated GIF",
+        "大中小视图"
+      ],
+      "missingStates": [
+        "导入预览/偏移",
+        "Indexed PNG/GIF/BMP/Animated GIF",
+        "大中小视图",
+        "生成中小图",
+        "未选择目标禁用"
+      ],
+      "stateAssessments": [
+        {
+          "sourceState": "导入预览/偏移",
+          "status": "not_covered",
+          "note": ""
+        },
+        {
+          "sourceState": "Indexed PNG/GIF/BMP/Animated GIF",
+          "status": "partial_layout",
+          "note": "65只列表写格式，没有格式/视图选择器。"
+        },
+        {
+          "sourceState": "大中小视图",
+          "status": "partial_layout",
+          "note": "61field写大图，65导出行写选择视图，未画三档选择。"
+        },
+        {
+          "sourceState": "生成中小图",
+          "status": "not_covered",
+          "note": ""
+        },
+        {
+          "sourceState": "未选择目标禁用",
+          "status": "not_covered",
+          "note": ""
+        }
+      ],
+      "missingScreenOrResource": [
+        "导入预览与X/Y偏移、格式选择IndexedPNG/GIF/BMP/AnimatedGIF、生成中/小图勾选及未选禁用。"
+      ],
+      "feedbackStoryboards": [
+        {
+          "screenId": "61-scurk-metadata",
+          "stateNames": [
+            "项目保存",
+            "平面导出",
+            "名称变更",
+            "格式错误"
+          ],
+          "file": "previews/states/61-scurk-metadata-states.png",
+          "note": "同一base缩略图加文字/动作卡，只是反馈说明；不计作底层内容变化图。"
+        },
+        {
+          "screenId": "65-scurk-recovery",
+          "stateNames": [
+            "可恢复",
+            "忽略恢复",
+            "导入失败",
+            "导出完成"
+          ],
+          "file": "previews/states/65-scurk-recovery-states.png",
+          "note": "同一base缩略图加文字/动作卡，只是反馈说明；不计作底层内容变化图。"
+        }
+      ],
+      "coverageStatus": "partial_or_missing",
+      "acceptanceStatus": "not_granted_by_this_audit",
+      "notes": "本记录审计布局/字段覆盖，不确认游戏逻辑/Unity接入；页签名称、清单文字与反馈卡不等于实际内容变体。"
+    },
+    {
+      "sourceFeatureId": "SRC-069",
+      "system": "SCURK",
+      "sourceScreen": "Pick & Copy与差异",
+      "screenIds": [
+        "62-scurk-pick-copy"
+      ],
+      "screenTitles": [
+        "SCURK · 拾取与复制"
+      ],
+      "renderFiles": [
+        {
+          "screenId": "62-scurk-pick-copy",
+          "file": "designs/62-scurk-pick-copy.png",
+          "existsAtAudit": true
+        }
+      ],
+      "sourceStates": [
+        "源图集",
+        "工作图集",
+        "源/目标分组",
+        "单个/批量选择",
+        "兼容性提示",
+        "差异粉色",
+        "批量覆盖确认"
+      ],
+      "coveredStates": [
+        "源图集",
+        "工作图集"
+      ],
+      "partialStates": [
+        "源/目标分组",
+        "单个/批量选择",
+        "差异粉色"
+      ],
+      "missingStates": [
+        "源/目标分组",
+        "单个/批量选择",
+        "兼容性提示",
+        "差异粉色",
+        "批量覆盖确认"
+      ],
+      "stateAssessments": [
+        {
+          "sourceState": "源图集",
+          "status": "base_layout_present",
+          "note": ""
+        },
+        {
+          "sourceState": "工作图集",
+          "status": "base_layout_present",
+          "note": ""
+        },
+        {
+          "sourceState": "源/目标分组",
+          "status": "partial_layout",
+          "note": "没有源目标分组选择器。"
+        },
+        {
+          "sourceState": "单个/批量选择",
+          "status": "partial_layout",
+          "note": "只有3行汇总，不是单/批选择列表。"
+        },
+        {
+          "sourceState": "兼容性提示",
+          "status": "not_covered",
+          "note": ""
+        },
+        {
+          "sourceState": "差异粉色",
+          "status": "partial_layout",
+          "note": "差异只是字段文本，没有粉色像素对比。"
+        },
+        {
+          "sourceState": "批量覆盖确认",
+          "status": "not_covered",
+          "note": ""
+        }
+      ],
+      "missingScreenOrResource": [
+        "源/工作图集双栏对象、兼容性无目的地提示、粉色像素差异、复制全部覆盖确认图。"
+      ],
+      "feedbackStoryboards": [
+        {
+          "screenId": "62-scurk-pick-copy",
+          "stateNames": [
+            "无来源",
+            "存在差异",
+            "复制完成",
+            "取消"
+          ],
+          "file": "previews/states/62-scurk-pick-copy-states.png",
+          "note": "同一base缩略图加文字/动作卡，只是反馈说明；不计作底层内容变化图。"
+        }
+      ],
+      "coverageStatus": "partial_or_missing",
+      "acceptanceStatus": "not_granted_by_this_audit",
+      "notes": "本记录审计布局/字段覆盖，不确认游戏逻辑/Unity接入；页签名称、清单文字与反馈卡不等于实际内容变体。"
+    },
+    {
+      "sourceFeatureId": "SRC-070",
+      "system": "SCURK",
+      "sourceScreen": "环境上下文预览",
+      "screenIds": [],
+      "screenTitles": [],
+      "renderFiles": [],
+      "sourceStates": [
+        "大中小视图",
+        "路网显隐",
+        "邻接显隐",
+        "地形",
+        "图集对比"
+      ],
+      "coveredStates": [],
+      "partialStates": [],
+      "missingStates": [
+        "大中小视图",
+        "路网显隐",
+        "邻接显隐",
+        "地形",
+        "图集对比"
+      ],
+      "stateAssessments": [
+        {
+          "sourceState": "大中小视图",
+          "status": "not_covered",
+          "note": ""
+        },
+        {
+          "sourceState": "路网显隐",
+          "status": "not_covered",
+          "note": ""
+        },
+        {
+          "sourceState": "邻接显隐",
+          "status": "not_covered",
+          "note": ""
+        },
+        {
+          "sourceState": "地形",
+          "status": "not_covered",
+          "note": ""
+        },
+        {
+          "sourceState": "图集对比",
+          "status": "not_covered",
+          "note": ""
+        }
+      ],
+      "missingScreenOrResource": [
+        "完整缺屏：SCURK环境上下文预览，含大中小、网络/邻接开关、地形与图集对比。"
+      ],
+      "feedbackStoryboards": [],
+      "coverageStatus": "partial_or_missing",
+      "acceptanceStatus": "not_granted_by_this_audit",
+      "notes": "本记录审计布局/字段覆盖，不确认游戏逻辑/Unity接入；页签名称、清单文字与反馈卡不等于实际内容变体。"
+    },
+    {
+      "sourceFeatureId": "SRC-071",
+      "system": "SCURK",
+      "sourceScreen": "Place & Print",
+      "screenIds": [
+        "63-scurk-place-print"
+      ],
+      "screenTitles": [
+        "SCURK · 放置与打印"
+      ],
+      "renderFiles": [
+        {
+          "screenId": "63-scurk-place-print",
+          "file": "designs/63-scurk-place-print.png",
+          "existsAtAudit": true
+        }
+      ],
+      "sourceStates": [
+        "对象/编辑工具",
+        "免费放置",
+        "分区选择",
+        "覆盖",
+        "地图预览"
+      ],
+      "coveredStates": [],
+      "partialStates": [
+        "对象/编辑工具",
+        "分区选择",
+        "地图预览"
+      ],
+      "missingStates": [
+        "对象/编辑工具",
+        "免费放置",
+        "分区选择",
+        "覆盖",
+        "地图预览"
+      ],
+      "stateAssessments": [
+        {
+          "sourceState": "对象/编辑工具",
+          "status": "partial_layout",
+          "note": "对象/编辑仅页签名，左侧误复用绘画工具栏。"
+        },
+        {
+          "sourceState": "免费放置",
+          "status": "not_covered",
+          "note": ""
+        },
+        {
+          "sourceState": "分区选择",
+          "status": "partial_layout",
+          "note": "分区有字段。"
+        },
+        {
+          "sourceState": "覆盖",
+          "status": "not_covered",
+          "note": ""
+        },
+        {
+          "sourceState": "地图预览",
+          "status": "partial_layout",
+          "note": "城市背景预览可见。"
+        }
+      ],
+      "missingScreenOrResource": [
+        "Place&Print专属对象列表/编辑工具布局、免费语义、覆盖确认，避免误用图块绘画工具。"
+      ],
+      "feedbackStoryboards": [
+        {
+          "screenId": "63-scurk-place-print",
+          "stateNames": [
+            "选中对象",
+            "不可放置",
+            "已放置",
+            "无城市"
+          ],
+          "file": "previews/states/63-scurk-place-print-states.png",
+          "note": "同一base缩略图加文字/动作卡，只是反馈说明；不计作底层内容变化图。"
+        }
+      ],
+      "coverageStatus": "partial_or_missing",
+      "acceptanceStatus": "not_granted_by_this_audit",
+      "notes": "本记录审计布局/字段覆盖，不确认游戏逻辑/Unity接入；页签名称、清单文字与反馈卡不等于实际内容变体。"
+    },
+    {
+      "sourceFeatureId": "SRC-072",
+      "system": "SCURK",
+      "sourceScreen": "打印与PDF预览",
+      "screenIds": [
+        "64-scurk-print"
+      ],
+      "screenTitles": [
+        "SCURK · 打印与 PDF"
+      ],
+      "renderFiles": [
+        {
+          "screenId": "64-scurk-print",
+          "file": "designs/64-scurk-print.png",
+          "existsAtAudit": true
+        }
+      ],
+      "sourceStates": [
+        "放大1/2/4",
+        "地上/地下",
+        "彩色/黑白",
+        "整城/选页",
+        "图层",
+        "全选/清空",
+        "保存PDF"
+      ],
+      "coveredStates": [],
+      "partialStates": [
+        "放大1/2/4",
+        "地上/地下",
+        "彩色/黑白",
+        "整城/选页",
+        "图层",
+        "全选/清空",
+        "保存PDF"
+      ],
+      "missingStates": [
+        "放大1/2/4",
+        "地上/地下",
+        "彩色/黑白",
+        "整城/选页",
+        "图层",
+        "全选/清空",
+        "保存PDF"
+      ],
+      "stateAssessments": [
+        {
+          "sourceState": "放大1/2/4",
+          "status": "partial_layout",
+          "note": "倍率仅字符串1/2/4，没有选项展开/不同预览。"
+        },
+        {
+          "sourceState": "地上/地下",
+          "status": "partial_layout",
+          "note": "地表地下仅字段，没有预览变化。"
+        },
+        {
+          "sourceState": "彩色/黑白",
+          "status": "partial_layout",
+          "note": "颜色写按配置，没有彩色/黑白明确选择。"
+        },
+        {
+          "sourceState": "整城/选页",
+          "status": "partial_layout",
+          "note": "范围只写选择页面，无选页网格。"
+        },
+        {
+          "sourceState": "图层",
+          "status": "partial_layout",
+          "note": "图层作为字符串无checkbox。"
+        },
+        {
+          "sourceState": "全选/清空",
+          "status": "partial_layout",
+          "note": "全选清空按钮存在但没选中页变化。"
+        },
+        {
+          "sourceState": "保存PDF",
+          "status": "partial_layout",
+          "note": "保存PDF按钮存在。"
+        }
+      ],
+      "missingScreenOrResource": [
+        "真正分页打印网格、选页/整城、彩黑/地上下预览和输出图。"
+      ],
+      "feedbackStoryboards": [
+        {
+          "screenId": "64-scurk-print",
+          "stateNames": [
+            "无页面",
+            "预览更新",
+            "保存成功",
+            "保存失败"
+          ],
+          "file": "previews/states/64-scurk-print-states.png",
+          "note": "同一base缩略图加文字/动作卡，只是反馈说明；不计作底层内容变化图。"
+        }
+      ],
+      "coverageStatus": "partial_or_missing",
+      "acceptanceStatus": "not_granted_by_this_audit",
+      "notes": "本记录审计布局/字段覆盖，不确认游戏逻辑/Unity接入；页签名称、清单文字与反馈卡不等于实际内容变体。"
+    },
+    {
+      "sourceFeatureId": "SRC-073",
+      "system": "调试",
+      "sourceScreen": "Debug主窗口",
+      "screenIds": [
+        "66-debug"
+      ],
+      "screenTitles": [
+        "调试窗口"
+      ],
+      "renderFiles": [
+        {
+          "screenId": "66-debug",
+          "file": "designs/66-debug.png",
+          "existsAtAudit": true
+        }
+      ],
+      "sourceStates": [
+        "Simulation",
+        "Metrics",
+        "MicroSims",
+        "Moving Things",
+        "Tile Counts",
+        "State",
+        "Actions",
+        "Steps",
+        "Chunks",
+        "MISC",
+        "Scenario"
+      ],
+      "coveredStates": [],
+      "partialStates": [
+        "Simulation",
+        "Metrics"
+      ],
+      "missingStates": [
+        "Simulation",
+        "Metrics",
+        "MicroSims",
+        "Moving Things",
+        "Tile Counts",
+        "State",
+        "Actions",
+        "Steps",
+        "Chunks",
+        "MISC",
+        "Scenario"
+      ],
+      "stateAssessments": [
+        {
+          "sourceState": "Simulation",
+          "status": "partial_layout",
+          "note": "模拟摘要一表已画，不等于Simulation逐日性能表。"
+        },
+        {
+          "sourceState": "Metrics",
+          "status": "partial_layout",
+          "note": "摘要值局部体现Metrics。"
+        },
+        {
+          "sourceState": "MicroSims",
+          "status": "not_covered",
+          "note": ""
+        },
+        {
+          "sourceState": "Moving Things",
+          "status": "not_covered",
+          "note": ""
+        },
+        {
+          "sourceState": "Tile Counts",
+          "status": "not_covered",
+          "note": ""
+        },
+        {
+          "sourceState": "State",
+          "status": "not_covered",
+          "note": ""
+        },
+        {
+          "sourceState": "Actions",
+          "status": "not_covered",
+          "note": ""
+        },
+        {
+          "sourceState": "Steps",
+          "status": "not_covered",
+          "note": ""
+        },
+        {
+          "sourceState": "Chunks",
+          "status": "not_covered",
+          "note": ""
+        },
+        {
+          "sourceState": "MISC",
+          "status": "not_covered",
+          "note": ""
+        },
+        {
+          "sourceState": "Scenario",
+          "status": "not_covered",
+          "note": ""
+        }
+      ],
+      "missingScreenOrResource": [
+        "11个Debug页签仅variant_note声明；MicroSims/MovingThings/TileCounts/State/Actions/Steps/Chunks/MISC/Scenario无实际变化布局。"
+      ],
+      "feedbackStoryboards": [
+        {
+          "screenId": "66-debug",
+          "stateNames": [
+            "未启用",
+            "暂停单步",
+            "无城市",
+            "错误"
+          ],
+          "file": "previews/states/66-debug-states.png",
+          "note": "同一base缩略图加文字/动作卡，只是反馈说明；不计作底层内容变化图。"
+        }
+      ],
+      "coverageStatus": "partial_or_missing",
+      "acceptanceStatus": "not_granted_by_this_audit",
+      "notes": "本记录审计布局/字段覆盖，不确认游戏逻辑/Unity接入；页签名称、清单文字与反馈卡不等于实际内容变体。"
+    },
+    {
+      "sourceFeatureId": "SRC-074",
+      "system": "调试",
+      "sourceScreen": "Trip Query出行查询",
+      "screenIds": [
+        "29-trip-query"
+      ],
+      "screenTitles": [
+        "出行查询 · Trip Query"
+      ],
+      "renderFiles": [
+        {
+          "screenId": "29-trip-query",
+          "file": "designs/29-trip-query.png",
+          "existsAtAudit": true
+        }
+      ],
+      "sourceStates": [
+        "调试未启用隐藏",
+        "选起点",
+        "可达目的地/路径",
+        "成长输入",
+        "清除"
+      ],
+      "coveredStates": [],
+      "partialStates": [
+        "调试未启用隐藏",
+        "选起点",
+        "可达目的地/路径",
+        "清除"
+      ],
+      "missingStates": [
+        "调试未启用隐藏",
+        "选起点",
+        "可达目的地/路径",
+        "成长输入",
+        "清除"
+      ],
+      "stateAssessments": [
+        {
+          "sourceState": "调试未启用隐藏",
+          "status": "partial_layout",
+          "note": "未启用为卡。"
+        },
+        {
+          "sourceState": "选起点",
+          "status": "partial_layout",
+          "note": "起点field存在，但没有选择标记。"
+        },
+        {
+          "sourceState": "可达目的地/路径",
+          "status": "partial_layout",
+          "note": "只通用路径覆盖，未区分可达目的地/路。"
+        },
+        {
+          "sourceState": "成长输入",
+          "status": "not_covered",
+          "note": ""
+        },
+        {
+          "sourceState": "清除",
+          "status": "partial_layout",
+          "note": "清除按钮存在。"
+        }
+      ],
+      "missingScreenOrResource": [
+        "出行查询已选起点/可达不可达/成长输入专属覆盖图。"
+      ],
+      "feedbackStoryboards": [
+        {
+          "screenId": "29-trip-query",
+          "stateNames": [
+            "未选起点",
+            "可达",
+            "不可达",
+            "未启用"
+          ],
+          "file": "previews/states/29-trip-query-states.png",
+          "note": "同一base缩略图加文字/动作卡，只是反馈说明；不计作底层内容变化图。"
+        }
+      ],
+      "coverageStatus": "partial_or_missing",
+      "acceptanceStatus": "not_granted_by_this_audit",
+      "notes": "本记录审计布局/字段覆盖，不确认游戏逻辑/Unity接入；页签名称、清单文字与反馈卡不等于实际内容变体。"
+    },
+    {
+      "sourceFeatureId": "SRC-075",
+      "system": "调试",
+      "sourceScreen": "Tile Inspector",
+      "screenIds": [
+        "30-tile-inspector"
+      ],
+      "screenTitles": [
+        "地块检查 · Tile Inspector"
+      ],
+      "renderFiles": [
+        {
+          "screenId": "30-tile-inspector",
+          "file": "designs/30-tile-inspector.png",
+          "existsAtAudit": true
+        }
+      ],
+      "sourceStates": [
+        "悬浮",
+        "点击固定",
+        "再次点击/ESC取消",
+        "原始字节/数据层/移动对象/成长输入"
+      ],
+      "coveredStates": [],
+      "partialStates": [
+        "悬浮",
+        "点击固定",
+        "再次点击/ESC取消",
+        "原始字节/数据层/移动对象/成长输入"
+      ],
+      "missingStates": [
+        "悬浮",
+        "点击固定",
+        "再次点击/ESC取消",
+        "原始字节/数据层/移动对象/成长输入"
+      ],
+      "stateAssessments": [
+        {
+          "sourceState": "悬浮",
+          "status": "partial_layout",
+          "note": "跟随为卡。"
+        },
+        {
+          "sourceState": "点击固定",
+          "status": "partial_layout",
+          "note": "锁定按钮存在，无钉住指示。"
+        },
+        {
+          "sourceState": "再次点击/ESC取消",
+          "status": "partial_layout",
+          "note": "跟随按钮存在，ESC说明缺。"
+        },
+        {
+          "sourceState": "原始字节/数据层/移动对象/成长输入",
+          "status": "partial_layout",
+          "note": "仅五行摘要，无XBLD/XZON/XTER/XUND/ALTM/XBIT/覆盖/移动记录/成长字段。"
+        }
+      ],
+      "missingScreenOrResource": [
+        "完整格子检查器表与悬浮/固定状态图。"
+      ],
+      "feedbackStoryboards": [
+        {
+          "screenId": "30-tile-inspector",
+          "stateNames": [
+            "跟随",
+            "锁定",
+            "无城市",
+            "未启用"
+          ],
+          "file": "previews/states/30-tile-inspector-states.png",
+          "note": "同一base缩略图加文字/动作卡，只是反馈说明；不计作底层内容变化图。"
+        }
+      ],
+      "coverageStatus": "partial_or_missing",
+      "acceptanceStatus": "not_granted_by_this_audit",
+      "notes": "本记录审计布局/字段覆盖，不确认游戏逻辑/Unity接入；页签名称、清单文字与反馈卡不等于实际内容变体。"
+    },
+    {
+      "sourceFeatureId": "SRC-076",
+      "system": "调试",
+      "sourceScreen": "调试图层与性能HUD",
+      "screenIds": [
+        "66-debug"
+      ],
+      "screenTitles": [
+        "调试窗口"
+      ],
+      "renderFiles": [
+        {
+          "screenId": "66-debug",
+          "file": "designs/66-debug.png",
+          "existsAtAudit": true
+        }
+      ],
+      "sourceStates": [
+        "调试模式开关",
+        "格子/坐标",
+        "数据着色",
+        "渲染区域",
+        "变化基线",
+        "保存核验",
+        "灾害预览",
+        "截图和状态"
+      ],
+      "coveredStates": [],
+      "partialStates": [
+        "调试模式开关"
+      ],
+      "missingStates": [
+        "调试模式开关",
+        "格子/坐标",
+        "数据着色",
+        "渲染区域",
+        "变化基线",
+        "保存核验",
+        "灾害预览",
+        "截图和状态"
+      ],
+      "stateAssessments": [
+        {
+          "sourceState": "调试模式开关",
+          "status": "partial_layout",
+          "note": "未启用只为卡。"
+        },
+        {
+          "sourceState": "格子/坐标",
+          "status": "not_covered",
+          "note": ""
+        },
+        {
+          "sourceState": "数据着色",
+          "status": "not_covered",
+          "note": ""
+        },
+        {
+          "sourceState": "渲染区域",
+          "status": "not_covered",
+          "note": ""
+        },
+        {
+          "sourceState": "变化基线",
+          "status": "not_covered",
+          "note": ""
+        },
+        {
+          "sourceState": "保存核验",
+          "status": "not_covered",
+          "note": ""
+        },
+        {
+          "sourceState": "灾害预览",
+          "status": "not_covered",
+          "note": ""
+        },
+        {
+          "sourceState": "截图和状态",
+          "status": "not_covered",
+          "note": ""
+        }
+      ],
+      "missingScreenOrResource": [
+        "无专屏：调试图层选择/图例、性能HUD、渲染区域、变化基线、保存核验、灾害预览、截图回执。"
+      ],
+      "feedbackStoryboards": [
+        {
+          "screenId": "66-debug",
+          "stateNames": [
+            "未启用",
+            "暂停单步",
+            "无城市",
+            "错误"
+          ],
+          "file": "previews/states/66-debug-states.png",
+          "note": "同一base缩略图加文字/动作卡，只是反馈说明；不计作底层内容变化图。"
+        }
+      ],
+      "coverageStatus": "partial_or_missing",
+      "acceptanceStatus": "not_granted_by_this_audit",
+      "notes": "本记录审计布局/字段覆盖，不确认游戏逻辑/Unity接入；页签名称、清单文字与反馈卡不等于实际内容变体。"
+    },
+    {
+      "sourceFeatureId": "SRC-077",
+      "system": "调试",
+      "sourceScreen": "控制台与脚本",
+      "screenIds": [
+        "67-console"
+      ],
+      "screenTitles": [
+        "脚本控制台"
+      ],
+      "renderFiles": [
+        {
+          "screenId": "67-console",
+          "file": "designs/67-console.png",
+          "existsAtAudit": true
+        }
+      ],
+      "sourceStates": [
+        "消息/警告/错误过滤",
+        "复制/保存/清除",
+        "日志目录",
+        "命令/JavaScript",
+        "执行文件",
+        "重置",
+        "Inspector"
+      ],
+      "coveredStates": [
+        "执行文件"
+      ],
+      "partialStates": [
+        "消息/警告/错误过滤",
+        "复制/保存/清除"
+      ],
+      "missingStates": [
+        "消息/警告/错误过滤",
+        "复制/保存/清除",
+        "日志目录",
+        "命令/JavaScript",
+        "重置",
+        "Inspector"
+      ],
+      "stateAssessments": [
+        {
+          "sourceState": "消息/警告/错误过滤",
+          "status": "partial_layout",
+          "note": "固定三行输出，没有日志过滤控件。"
+        },
+        {
+          "sourceState": "复制/保存/清除",
+          "status": "partial_layout",
+          "note": "复制保存按钮存在，清除缺。"
+        },
+        {
+          "sourceState": "日志目录",
+          "status": "not_covered",
+          "note": ""
+        },
+        {
+          "sourceState": "命令/JavaScript",
+          "status": "not_covered",
+          "note": ""
+        },
+        {
+          "sourceState": "执行文件",
+          "status": "base_layout_present",
+          "note": ""
+        },
+        {
+          "sourceState": "重置",
+          "status": "not_covered",
+          "note": ""
+        },
+        {
+          "sourceState": "Inspector",
+          "status": "not_covered",
+          "note": ""
+        }
+      ],
+      "missingScreenOrResource": [
+        "日志消息/警告/错误过滤、日志目录、输入执行文件/重置/Inspector控件与来源上下文。"
+      ],
+      "feedbackStoryboards": [
+        {
+          "screenId": "67-console",
+          "stateNames": [
+            "空输出",
+            "执行成功",
+            "执行错误",
+            "上下文不可用"
+          ],
+          "file": "previews/states/67-console-states.png",
+          "note": "同一base缩略图加文字/动作卡，只是反馈说明；不计作底层内容变化图。"
+        }
+      ],
+      "coverageStatus": "partial_or_missing",
+      "acceptanceStatus": "not_granted_by_this_audit",
+      "notes": "本记录审计布局/字段覆盖，不确认游戏逻辑/Unity接入；页签名称、清单文字与反馈卡不等于实际内容变体。"
+    }
+  ],
+  "summary": {
+    "features": 77,
+    "featuresWithNoScreen": 3,
+    "fullyBaseLayoutCoveredPendingQA": 1,
+    "partialOrMissing": 76,
+    "noClaimOfCompleteGameArt": true
+  }
+}

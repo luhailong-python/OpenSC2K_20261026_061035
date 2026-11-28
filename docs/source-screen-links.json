@@ -1,0 +1,6208 @@
+{
+  "schemaVersion": 1,
+  "createdAt": "2026-10-26T13:34:03.967570+00:00",
+  "purpose": "SRC→core+supplement+catalog+debug exact ID association only; does not grant state coverage, production completion or acceptance.",
+  "sourceFeatureIdPolicy": "Core70未回写sourceFeatureIds；请用screenToSources中的sourceFeatureIds建立合并规格，不按标题模糊匹配。",
+  "acceptancePolicy": "能找到关联页不代表该页已经输出，或所有源码状态、透明资源、专用插图和控件均通过；root需按真实PNG与验收回填。",
+  "inputs": [
+    {
+      "file": "docs/screens.json",
+      "count": 70,
+      "sha256": "68a12412d1faacdb47c102caeefa6601985f6c6adf6957c474509954f66a8547"
+    },
+    {
+      "file": "docs/screens.supplement.json",
+      "count": 45,
+      "sha256": "a0d8d0d8a4de7446a0c135f69536cc92acf118a7f67378fb970caa6d3f2c2300"
+    },
+    {
+      "file": "docs/screens.catalogs.json",
+      "count": 87,
+      "sha256": "abe3be482bfcd63cde1c6f166be0b44cd8d285810c98dd8c8746cde77413616e"
+    },
+    {
+      "file": "docs/screens.debug.json",
+      "count": 11,
+      "sha256": "cf5946346088117c51ecf06e267d0cef55c659875756df81b92b7c243c4846d2"
+    }
+  ],
+  "sourceToScreens": [
+    {
+      "sourceFeatureId": "SRC-001",
+      "system": "启动",
+      "sourceScreen": "主菜单与继续城市",
+      "sourceEvidence": [
+        {
+          "path": "game/src/ui/startup/main_menu_control.gd",
+          "line": 15,
+          "anchor": "const BUTTON_LABELS"
+        }
+      ],
+      "links": [
+        {
+          "screenId": "01-main-menu",
+          "title": "云间城记",
+          "relation": "core_layout",
+          "aspect": "核心布局或反馈规格；状态完成度仍须逐图核对。"
+        },
+        {
+          "screenId": "02-assets-required",
+          "title": "首次启动 · 资源未就绪",
+          "relation": "core_layout",
+          "aspect": "核心布局或反馈规格；状态完成度仍须逐图核对。"
+        },
+        {
+          "screenId": "69-confirmation",
+          "title": "通用确认 · 未保存更改",
+          "relation": "core_layout",
+          "aspect": "核心布局或反馈规格；状态完成度仍须逐图核对。"
+        }
+      ],
+      "screenIds": [
+        "01-main-menu",
+        "02-assets-required",
+        "69-confirmation"
+      ],
+      "coreScreenIds": [
+        "01-main-menu",
+        "02-assets-required",
+        "69-confirmation"
+      ],
+      "supplementScreenIds": [],
+      "catalogScreenIds": [],
+      "debugScreenIds": []
+    },
+    {
+      "sourceFeatureId": "SRC-002",
+      "system": "启动",
+      "sourceScreen": "资源导入入口与选择",
+      "sourceEvidence": [
+        {
+          "path": "game/src/ui/settings/sc2_asset_import_dialog.gd",
+          "line": 111,
+          "anchor": "func selected_categories"
+        }
+      ],
+      "links": [
+        {
+          "screenId": "02-assets-required",
+          "title": "首次启动 · 资源未就绪",
+          "relation": "core_layout",
+          "aspect": "核心布局或反馈规格；状态完成度仍须逐图核对。"
+        },
+        {
+          "screenId": "49-settings-data",
+          "title": "设置 · 导入数据",
+          "relation": "core_layout",
+          "aspect": "核心布局或反馈规格；状态完成度仍须逐图核对。"
+        },
+        {
+          "screenId": "51-import-assets",
+          "title": "资源导入 · 进度与结果",
+          "relation": "core_layout",
+          "aspect": "核心布局或反馈规格；状态完成度仍须逐图核对。"
+        }
+      ],
+      "screenIds": [
+        "02-assets-required",
+        "49-settings-data",
+        "51-import-assets"
+      ],
+      "coreScreenIds": [
+        "02-assets-required",
+        "49-settings-data",
+        "51-import-assets"
+      ],
+      "supplementScreenIds": [],
+      "catalogScreenIds": [],
+      "debugScreenIds": []
+    },
+    {
+      "sourceFeatureId": "SRC-003",
+      "system": "启动",
+      "sourceScreen": "资源导入进度与结果",
+      "sourceEvidence": [
+        {
+          "path": "game/src/ui/settings/sc2_asset_import_dialog.gd",
+          "line": 73,
+          "anchor": "var heading :="
+        }
+      ],
+      "links": [
+        {
+          "screenId": "51-import-assets",
+          "title": "资源导入 · 进度与结果",
+          "relation": "core_layout",
+          "aspect": "核心布局或反馈规格；状态完成度仍须逐图核对。"
+        }
+      ],
+      "screenIds": [
+        "51-import-assets"
+      ],
+      "coreScreenIds": [
+        "51-import-assets"
+      ],
+      "supplementScreenIds": [],
+      "catalogScreenIds": [],
+      "debugScreenIds": []
+    },
+    {
+      "sourceFeatureId": "SRC-004",
+      "system": "启动",
+      "sourceScreen": "新城市资料",
+      "sourceEvidence": [
+        {
+          "path": "game/src/ui/startup/new_city_terrain_dialog.tscn",
+          "line": 56,
+          "anchor": "[node name=\"CityFields\""
+        }
+      ],
+      "links": [
+        {
+          "screenId": "03-new-city",
+          "title": "新建城市 · 城市资料",
+          "relation": "core_layout",
+          "aspect": "核心布局或反馈规格；状态完成度仍须逐图核对。"
+        }
+      ],
+      "screenIds": [
+        "03-new-city"
+      ],
+      "coreScreenIds": [
+        "03-new-city"
+      ],
+      "supplementScreenIds": [],
+      "catalogScreenIds": [],
+      "debugScreenIds": []
+    },
+    {
+      "sourceFeatureId": "SRC-005",
+      "system": "启动",
+      "sourceScreen": "地形生成配置",
+      "sourceEvidence": [
+        {
+          "path": "game/src/ui/startup/new_city_terrain_dialog.gd",
+          "line": 346,
+          "anchor": "func _refresh_feature"
+        }
+      ],
+      "links": [
+        {
+          "screenId": "04-terrain-preview",
+          "title": "新建城市 · 地形预览",
+          "relation": "core_layout",
+          "aspect": "核心布局或反馈规格；状态完成度仍须逐图核对。"
+        }
+      ],
+      "screenIds": [
+        "04-terrain-preview"
+      ],
+      "coreScreenIds": [
+        "04-terrain-preview"
+      ],
+      "supplementScreenIds": [],
+      "catalogScreenIds": [],
+      "debugScreenIds": []
+    },
+    {
+      "sourceFeatureId": "SRC-006",
+      "system": "启动",
+      "sourceScreen": "地形编辑工作区",
+      "sourceEvidence": [
+        {
+          "path": "game/src/ui/shell/city_toolbar.gd",
+          "line": 25,
+          "anchor": "LANDSCAPE_TOOL_ORDER"
+        }
+      ],
+      "links": [
+        {
+          "screenId": "04-terrain-preview",
+          "title": "新建城市 · 地形预览",
+          "relation": "core_layout",
+          "aspect": "核心布局或反馈规格；状态完成度仍须逐图核对。"
+        },
+        {
+          "screenId": "17-landscape-tools",
+          "title": "地形与拆除",
+          "relation": "core_layout",
+          "aspect": "核心布局或反馈规格；状态完成度仍须逐图核对。"
+        },
+        {
+          "screenId": "T-bulldozer-1",
+          "title": "工具目录 · 拆除与整地 1/2",
+          "relation": "tool_catalog",
+          "aspect": "该功能相关工具选择条目；不代替操作确认/执行结果。"
+        },
+        {
+          "screenId": "T-bulldozer-2",
+          "title": "工具目录 · 拆除与整地 2/2",
+          "relation": "tool_catalog",
+          "aspect": "该功能相关工具选择条目；不代替操作确认/执行结果。"
+        },
+        {
+          "screenId": "T-nature-1",
+          "title": "工具目录 · 自然景观",
+          "relation": "tool_catalog",
+          "aspect": "该功能相关工具选择条目；不代替操作确认/执行结果。"
+        }
+      ],
+      "screenIds": [
+        "04-terrain-preview",
+        "17-landscape-tools",
+        "T-bulldozer-1",
+        "T-bulldozer-2",
+        "T-nature-1"
+      ],
+      "coreScreenIds": [
+        "04-terrain-preview",
+        "17-landscape-tools"
+      ],
+      "supplementScreenIds": [],
+      "catalogScreenIds": [
+        "T-bulldozer-1",
+        "T-bulldozer-2",
+        "T-nature-1"
+      ],
+      "debugScreenIds": []
+    },
+    {
+      "sourceFeatureId": "SRC-007",
+      "system": "存档",
+      "sourceScreen": "打开城市与剧本文件",
+      "sourceEvidence": [
+        {
+          "path": "game/src/ui/shared/file_dialog_factory.gd",
+          "line": 5,
+          "anchor": "static func city_open"
+        }
+      ],
+      "links": [
+        {
+          "screenId": "05-open-city",
+          "title": "打开城市",
+          "relation": "core_layout",
+          "aspect": "核心布局或反馈规格；状态完成度仍须逐图核对。"
+        },
+        {
+          "screenId": "07-scenario-select",
+          "title": "挑战剧本 · 选择",
+          "relation": "core_layout",
+          "aspect": "核心布局或反馈规格；状态完成度仍须逐图核对。"
+        },
+        {
+          "screenId": "11-loading",
+          "title": "正在进入城市",
+          "relation": "core_layout",
+          "aspect": "核心布局或反馈规格；状态完成度仍须逐图核对。"
+        }
+      ],
+      "screenIds": [
+        "05-open-city",
+        "07-scenario-select",
+        "11-loading"
+      ],
+      "coreScreenIds": [
+        "05-open-city",
+        "07-scenario-select",
+        "11-loading"
+      ],
+      "supplementScreenIds": [],
+      "catalogScreenIds": [],
+      "debugScreenIds": []
+    },
+    {
+      "sourceFeatureId": "SRC-008",
+      "system": "存档",
+      "sourceScreen": "保存与另存",
+      "sourceEvidence": [
+        {
+          "path": "game/src/application/city_files.gd",
+          "line": 194,
+          "anchor": "func open_save_dialog"
+        }
+      ],
+      "links": [
+        {
+          "screenId": "06-autosaves",
+          "title": "最近自动存档",
+          "relation": "core_layout",
+          "aspect": "核心布局或反馈规格；状态完成度仍须逐图核对。"
+        },
+        {
+          "screenId": "68-file-operations",
+          "title": "保存、重命名与导出",
+          "relation": "core_layout",
+          "aspect": "核心布局或反馈规格；状态完成度仍须逐图核对。"
+        },
+        {
+          "screenId": "69-confirmation",
+          "title": "通用确认 · 未保存更改",
+          "relation": "core_layout",
+          "aspect": "核心布局或反馈规格；状态完成度仍须逐图核对。"
+        }
+      ],
+      "screenIds": [
+        "06-autosaves",
+        "68-file-operations",
+        "69-confirmation"
+      ],
+      "coreScreenIds": [
+        "06-autosaves",
+        "68-file-operations",
+        "69-confirmation"
+      ],
+      "supplementScreenIds": [],
+      "catalogScreenIds": [],
+      "debugScreenIds": []
+    },
+    {
+      "sourceFeatureId": "SRC-009",
+      "system": "存档",
+      "sourceScreen": "离开前保存变更",
+      "sourceEvidence": [
+        {
+          "path": "game/src/ui/shared/save_changes_dialog.gd",
+          "line": 5,
+          "anchor": "func _ready"
+        }
+      ],
+      "links": [
+        {
+          "screenId": "69-confirmation",
+          "title": "通用确认 · 未保存更改",
+          "relation": "core_layout",
+          "aspect": "核心布局或反馈规格；状态完成度仍须逐图核对。"
+        }
+      ],
+      "screenIds": [
+        "69-confirmation"
+      ],
+      "coreScreenIds": [
+        "69-confirmation"
+      ],
+      "supplementScreenIds": [],
+      "catalogScreenIds": [],
+      "debugScreenIds": []
+    },
+    {
+      "sourceFeatureId": "SRC-010",
+      "system": "存档",
+      "sourceScreen": "城市重命名",
+      "sourceEvidence": [
+        {
+          "path": "game/src/ui/shell/city_rename_dialog.gd",
+          "line": 7,
+          "anchor": "func"
+        }
+      ],
+      "links": [
+        {
+          "screenId": "68-file-operations",
+          "title": "保存、重命名与导出",
+          "relation": "core_layout",
+          "aspect": "核心布局或反馈规格；状态完成度仍须逐图核对。"
+        },
+        {
+          "screenId": "X40-city-rename",
+          "title": "重命名城市",
+          "relation": "supplement_layout",
+          "aspect": "该功能的独立补充布局。"
+        }
+      ],
+      "screenIds": [
+        "68-file-operations",
+        "X40-city-rename"
+      ],
+      "coreScreenIds": [
+        "68-file-operations"
+      ],
+      "supplementScreenIds": [
+        "X40-city-rename"
+      ],
+      "catalogScreenIds": [],
+      "debugScreenIds": []
+    },
+    {
+      "sourceFeatureId": "SRC-011",
+      "system": "存档",
+      "sourceScreen": "升级SC2X",
+      "sourceEvidence": [
+        {
+          "path": "game/src/application/city_files.gd",
+          "line": 135,
+          "anchor": "func upgrade_city_to_sc2x"
+        }
+      ],
+      "links": [
+        {
+          "screenId": "68-file-operations",
+          "title": "保存、重命名与导出",
+          "relation": "core_layout",
+          "aspect": "核心布局或反馈规格；状态完成度仍须逐图核对。"
+        },
+        {
+          "screenId": "70-errors",
+          "title": "异常、空态与条件不足",
+          "relation": "core_layout",
+          "aspect": "核心布局或反馈规格；状态完成度仍须逐图核对。"
+        },
+        {
+          "screenId": "X42-city-upgrade-sc2x",
+          "title": "确认升级为 SC2X",
+          "relation": "supplement_layout",
+          "aspect": "该功能的独立补充布局。"
+        }
+      ],
+      "screenIds": [
+        "68-file-operations",
+        "70-errors",
+        "X42-city-upgrade-sc2x"
+      ],
+      "coreScreenIds": [
+        "68-file-operations",
+        "70-errors"
+      ],
+      "supplementScreenIds": [
+        "X42-city-upgrade-sc2x"
+      ],
+      "catalogScreenIds": [],
+      "debugScreenIds": []
+    },
+    {
+      "sourceFeatureId": "SRC-012",
+      "system": "存档",
+      "sourceScreen": "导出城市PNG",
+      "sourceEvidence": [
+        {
+          "path": "game/src/ui/shell/city_png_export_dialog.gd",
+          "line": 1,
+          "anchor": "class_name"
+        }
+      ],
+      "links": [
+        {
+          "screenId": "68-file-operations",
+          "title": "保存、重命名与导出",
+          "relation": "core_layout",
+          "aspect": "核心布局或反馈规格；状态完成度仍须逐图核对。"
+        },
+        {
+          "screenId": "X41-city-export-png",
+          "title": "导出城市 PNG",
+          "relation": "supplement_layout",
+          "aspect": "该功能的独立补充布局。"
+        }
+      ],
+      "screenIds": [
+        "68-file-operations",
+        "X41-city-export-png"
+      ],
+      "coreScreenIds": [
+        "68-file-operations"
+      ],
+      "supplementScreenIds": [
+        "X41-city-export-png"
+      ],
+      "catalogScreenIds": [],
+      "debugScreenIds": []
+    },
+    {
+      "sourceFeatureId": "SRC-013",
+      "system": "资源",
+      "sourceScreen": "载入与还原Tile Set",
+      "sourceEvidence": [
+        {
+          "path": "game/src/ui/shell/city_menu_bar.gd",
+          "line": 118,
+          "anchor": "[\"Load Tile Set\""
+        }
+      ],
+      "links": [
+        {
+          "screenId": "X09-tile-set-load",
+          "title": "载入图块集 · Tile Set",
+          "relation": "supplement_layout",
+          "aspect": "该功能的独立补充布局。"
+        },
+        {
+          "screenId": "X10-tile-set-restore",
+          "title": "恢复原作图块集",
+          "relation": "supplement_layout",
+          "aspect": "该功能的独立补充布局。"
+        }
+      ],
+      "screenIds": [
+        "X09-tile-set-load",
+        "X10-tile-set-restore"
+      ],
+      "coreScreenIds": [],
+      "supplementScreenIds": [
+        "X09-tile-set-load",
+        "X10-tile-set-restore"
+      ],
+      "catalogScreenIds": [],
+      "debugScreenIds": []
+    },
+    {
+      "sourceFeatureId": "SRC-014",
+      "system": "剧本",
+      "sourceScreen": "剧本选择与说明",
+      "sourceEvidence": [
+        {
+          "path": "game/src/ui/startup/scenario_intro_dialog.gd",
+          "line": 33,
+          "anchor": "func show_briefing"
+        }
+      ],
+      "links": [
+        {
+          "screenId": "07-scenario-select",
+          "title": "挑战剧本 · 选择",
+          "relation": "core_layout",
+          "aspect": "核心布局或反馈规格；状态完成度仍须逐图核对。"
+        },
+        {
+          "screenId": "08-scenario-intro",
+          "title": "剧本简报",
+          "relation": "core_layout",
+          "aspect": "核心布局或反馈规格；状态完成度仍须逐图核对。"
+        }
+      ],
+      "screenIds": [
+        "07-scenario-select",
+        "08-scenario-intro"
+      ],
+      "coreScreenIds": [
+        "07-scenario-select",
+        "08-scenario-intro"
+      ],
+      "supplementScreenIds": [],
+      "catalogScreenIds": [],
+      "debugScreenIds": []
+    },
+    {
+      "sourceFeatureId": "SRC-015",
+      "system": "剧本",
+      "sourceScreen": "目标进度",
+      "sourceEvidence": [
+        {
+          "path": "game/src/ui/startup/scenario_intro_dialog.gd",
+          "line": 48,
+          "anchor": "func set_progress"
+        }
+      ],
+      "links": [
+        {
+          "screenId": "09-scenario-goals",
+          "title": "剧本目标 · 进度",
+          "relation": "core_layout",
+          "aspect": "核心布局或反馈规格；状态完成度仍须逐图核对。"
+        }
+      ],
+      "screenIds": [
+        "09-scenario-goals"
+      ],
+      "coreScreenIds": [
+        "09-scenario-goals"
+      ],
+      "supplementScreenIds": [],
+      "catalogScreenIds": [],
+      "debugScreenIds": []
+    },
+    {
+      "sourceFeatureId": "SRC-016",
+      "system": "城市工作区",
+      "sourceScreen": "主HUD",
+      "sourceEvidence": [
+        {
+          "path": "game/src/ui/shell/city_menu_bar.gd",
+          "line": 231,
+          "anchor": "population_label = _metric_label"
+        }
+      ],
+      "links": [
+        {
+          "screenId": "12-city-hud",
+          "title": "云岫城 · 城市主界面",
+          "relation": "core_layout",
+          "aspect": "核心布局或反馈规格；状态完成度仍须逐图核对。"
+        }
+      ],
+      "screenIds": [
+        "12-city-hud"
+      ],
+      "coreScreenIds": [
+        "12-city-hud"
+      ],
+      "supplementScreenIds": [],
+      "catalogScreenIds": [],
+      "debugScreenIds": []
+    },
+    {
+      "sourceFeatureId": "SRC-017",
+      "system": "城市工作区",
+      "sourceScreen": "模拟速度与暂停",
+      "sourceEvidence": [
+        {
+          "path": "game/src/ui/shell/city_menu_bar.gd",
+          "line": 122,
+          "anchor": "speed_menu = _add_menu"
+        }
+      ],
+      "links": [
+        {
+          "screenId": "12-city-hud",
+          "title": "云岫城 · 城市主界面",
+          "relation": "core_layout",
+          "aspect": "核心布局或反馈规格；状态完成度仍须逐图核对。"
+        },
+        {
+          "screenId": "X36-city-speed",
+          "title": "模拟速度 · 五档选择",
+          "relation": "supplement_layout",
+          "aspect": "该功能的独立补充布局。"
+        }
+      ],
+      "screenIds": [
+        "12-city-hud",
+        "X36-city-speed"
+      ],
+      "coreScreenIds": [
+        "12-city-hud"
+      ],
+      "supplementScreenIds": [
+        "X36-city-speed"
+      ],
+      "catalogScreenIds": [],
+      "debugScreenIds": []
+    },
+    {
+      "sourceFeatureId": "SRC-018",
+      "system": "城市工作区",
+      "sourceScreen": "旋转缩放与居中",
+      "sourceEvidence": [
+        {
+          "path": "game/src/ui/shell/city_toolbar.gd",
+          "line": 198,
+          "anchor": "Rotate Counter-Clockwise"
+        }
+      ],
+      "links": [
+        {
+          "screenId": "12-city-hud",
+          "title": "云岫城 · 城市主界面",
+          "relation": "core_layout",
+          "aspect": "核心布局或反馈规格；状态完成度仍须逐图核对。"
+        },
+        {
+          "screenId": "22-city-map",
+          "title": "城市地图",
+          "relation": "core_layout",
+          "aspect": "核心布局或反馈规格；状态完成度仍须逐图核对。"
+        },
+        {
+          "screenId": "X37-view-camera-layers",
+          "title": "视角、图层与缩放",
+          "relation": "supplement_layout",
+          "aspect": "该功能的独立补充布局。"
+        },
+        {
+          "screenId": "T-centering-1",
+          "title": "工具目录 · 视角",
+          "relation": "tool_catalog",
+          "aspect": "该功能相关工具选择条目；不代替操作确认/执行结果。"
+        }
+      ],
+      "screenIds": [
+        "12-city-hud",
+        "22-city-map",
+        "X37-view-camera-layers",
+        "T-centering-1"
+      ],
+      "coreScreenIds": [
+        "12-city-hud",
+        "22-city-map"
+      ],
+      "supplementScreenIds": [
+        "X37-view-camera-layers"
+      ],
+      "catalogScreenIds": [
+        "T-centering-1"
+      ],
+      "debugScreenIds": []
+    },
+    {
+      "sourceFeatureId": "SRC-019",
+      "system": "城市工作区",
+      "sourceScreen": "工具组与子工具",
+      "sourceEvidence": [
+        {
+          "path": "game/src/tools/shared/tool_catalog.gd",
+          "line": 69,
+          "anchor": "static func all_tools"
+        }
+      ],
+      "links": [
+        {
+          "screenId": "12-city-hud",
+          "title": "云岫城 · 城市主界面",
+          "relation": "core_layout",
+          "aspect": "核心布局或反馈规格；状态完成度仍须逐图核对。"
+        },
+        {
+          "screenId": "13-construction-zones",
+          "title": "施工目录 · 分区",
+          "relation": "core_layout",
+          "aspect": "核心布局或反馈规格；状态完成度仍须逐图核对。"
+        },
+        {
+          "screenId": "14-construction-transport",
+          "title": "施工目录 · 交通",
+          "relation": "core_layout",
+          "aspect": "核心布局或反馈规格；状态完成度仍须逐图核对。"
+        },
+        {
+          "screenId": "15-construction-utilities",
+          "title": "施工目录 · 电力与供水",
+          "relation": "core_layout",
+          "aspect": "核心布局或反馈规格；状态完成度仍须逐图核对。"
+        },
+        {
+          "screenId": "16-construction-services",
+          "title": "施工目录 · 公共服务",
+          "relation": "core_layout",
+          "aspect": "核心布局或反馈规格；状态完成度仍须逐图核对。"
+        },
+        {
+          "screenId": "17-landscape-tools",
+          "title": "地形与拆除",
+          "relation": "core_layout",
+          "aspect": "核心布局或反馈规格；状态完成度仍须逐图核对。"
+        },
+        {
+          "screenId": "18-rewards-arcologies",
+          "title": "奖励与生态城",
+          "relation": "core_layout",
+          "aspect": "核心布局或反馈规格；状态完成度仍须逐图核对。"
+        },
+        {
+          "screenId": "55-disasters",
+          "title": "灾害与应急调度",
+          "relation": "core_layout",
+          "aspect": "核心布局或反馈规格；状态完成度仍须逐图核对。"
+        },
+        {
+          "screenId": "T-bulldozer-1",
+          "title": "工具目录 · 拆除与整地 1/2",
+          "relation": "tool_catalog",
+          "aspect": "全部18组77工具目录的一部分；目录不是落地建造状态。"
+        },
+        {
+          "screenId": "T-bulldozer-2",
+          "title": "工具目录 · 拆除与整地 2/2",
+          "relation": "tool_catalog",
+          "aspect": "全部18组77工具目录的一部分；目录不是落地建造状态。"
+        },
+        {
+          "screenId": "T-nature-1",
+          "title": "工具目录 · 自然景观",
+          "relation": "tool_catalog",
+          "aspect": "全部18组77工具目录的一部分；目录不是落地建造状态。"
+        },
+        {
+          "screenId": "T-dispatch-1",
+          "title": "工具目录 · 救灾派遣",
+          "relation": "tool_catalog",
+          "aspect": "全部18组77工具目录的一部分；目录不是落地建造状态。"
+        },
+        {
+          "screenId": "T-power-1",
+          "title": "工具目录 · 电力 1/2",
+          "relation": "tool_catalog",
+          "aspect": "全部18组77工具目录的一部分；目录不是落地建造状态。"
+        },
+        {
+          "screenId": "T-power-2",
+          "title": "工具目录 · 电力 2/2",
+          "relation": "tool_catalog",
+          "aspect": "全部18组77工具目录的一部分；目录不是落地建造状态。"
+        },
+        {
+          "screenId": "T-water-1",
+          "title": "工具目录 · 供水",
+          "relation": "tool_catalog",
+          "aspect": "全部18组77工具目录的一部分；目录不是落地建造状态。"
+        },
+        {
+          "screenId": "T-rewards-1",
+          "title": "工具目录 · 奖励建筑 1/2",
+          "relation": "tool_catalog",
+          "aspect": "全部18组77工具目录的一部分；目录不是落地建造状态。"
+        },
+        {
+          "screenId": "T-rewards-2",
+          "title": "工具目录 · 奖励建筑 2/2",
+          "relation": "tool_catalog",
+          "aspect": "全部18组77工具目录的一部分；目录不是落地建造状态。"
+        },
+        {
+          "screenId": "T-roads-1",
+          "title": "工具目录 · 道路",
+          "relation": "tool_catalog",
+          "aspect": "全部18组77工具目录的一部分；目录不是落地建造状态。"
+        },
+        {
+          "screenId": "T-rail-1",
+          "title": "工具目录 · 轨道交通",
+          "relation": "tool_catalog",
+          "aspect": "全部18组77工具目录的一部分；目录不是落地建造状态。"
+        },
+        {
+          "screenId": "T-ports-1",
+          "title": "工具目录 · 港口与机场",
+          "relation": "tool_catalog",
+          "aspect": "全部18组77工具目录的一部分；目录不是落地建造状态。"
+        },
+        {
+          "screenId": "T-residential-1",
+          "title": "工具目录 · 住宅分区",
+          "relation": "tool_catalog",
+          "aspect": "全部18组77工具目录的一部分；目录不是落地建造状态。"
+        },
+        {
+          "screenId": "T-commercial-1",
+          "title": "工具目录 · 商业分区",
+          "relation": "tool_catalog",
+          "aspect": "全部18组77工具目录的一部分；目录不是落地建造状态。"
+        },
+        {
+          "screenId": "T-industrial-1",
+          "title": "工具目录 · 工业分区",
+          "relation": "tool_catalog",
+          "aspect": "全部18组77工具目录的一部分；目录不是落地建造状态。"
+        },
+        {
+          "screenId": "T-education-1",
+          "title": "工具目录 · 教育",
+          "relation": "tool_catalog",
+          "aspect": "全部18组77工具目录的一部分；目录不是落地建造状态。"
+        },
+        {
+          "screenId": "T-services-1",
+          "title": "工具目录 · 市政服务",
+          "relation": "tool_catalog",
+          "aspect": "全部18组77工具目录的一部分；目录不是落地建造状态。"
+        },
+        {
+          "screenId": "T-parks-1",
+          "title": "工具目录 · 游憩设施",
+          "relation": "tool_catalog",
+          "aspect": "全部18组77工具目录的一部分；目录不是落地建造状态。"
+        },
+        {
+          "screenId": "T-signs-1",
+          "title": "工具目录 · 标牌",
+          "relation": "tool_catalog",
+          "aspect": "全部18组77工具目录的一部分；目录不是落地建造状态。"
+        },
+        {
+          "screenId": "T-query-1",
+          "title": "工具目录 · 查询",
+          "relation": "tool_catalog",
+          "aspect": "全部18组77工具目录的一部分；目录不是落地建造状态。"
+        },
+        {
+          "screenId": "T-centering-1",
+          "title": "工具目录 · 视角",
+          "relation": "tool_catalog",
+          "aspect": "全部18组77工具目录的一部分；目录不是落地建造状态。"
+        }
+      ],
+      "screenIds": [
+        "12-city-hud",
+        "13-construction-zones",
+        "14-construction-transport",
+        "15-construction-utilities",
+        "16-construction-services",
+        "17-landscape-tools",
+        "18-rewards-arcologies",
+        "55-disasters",
+        "T-bulldozer-1",
+        "T-bulldozer-2",
+        "T-nature-1",
+        "T-dispatch-1",
+        "T-power-1",
+        "T-power-2",
+        "T-water-1",
+        "T-rewards-1",
+        "T-rewards-2",
+        "T-roads-1",
+        "T-rail-1",
+        "T-ports-1",
+        "T-residential-1",
+        "T-commercial-1",
+        "T-industrial-1",
+        "T-education-1",
+        "T-services-1",
+        "T-parks-1",
+        "T-signs-1",
+        "T-query-1",
+        "T-centering-1"
+      ],
+      "coreScreenIds": [
+        "12-city-hud",
+        "13-construction-zones",
+        "14-construction-transport",
+        "15-construction-utilities",
+        "16-construction-services",
+        "17-landscape-tools",
+        "18-rewards-arcologies",
+        "55-disasters"
+      ],
+      "supplementScreenIds": [],
+      "catalogScreenIds": [
+        "T-bulldozer-1",
+        "T-bulldozer-2",
+        "T-nature-1",
+        "T-dispatch-1",
+        "T-power-1",
+        "T-power-2",
+        "T-water-1",
+        "T-rewards-1",
+        "T-rewards-2",
+        "T-roads-1",
+        "T-rail-1",
+        "T-ports-1",
+        "T-residential-1",
+        "T-commercial-1",
+        "T-industrial-1",
+        "T-education-1",
+        "T-services-1",
+        "T-parks-1",
+        "T-signs-1",
+        "T-query-1",
+        "T-centering-1"
+      ],
+      "debugScreenIds": []
+    },
+    {
+      "sourceFeatureId": "SRC-020",
+      "system": "城市工作区",
+      "sourceScreen": "设施建造预览",
+      "sourceEvidence": [
+        {
+          "path": "game/src/application/current_tool.gd",
+          "line": 359,
+          "anchor": "func _placement_preview_error"
+        }
+      ],
+      "links": [
+        {
+          "screenId": "12-city-hud",
+          "title": "云岫城 · 城市主界面",
+          "relation": "core_layout",
+          "aspect": "核心布局或反馈规格；状态完成度仍须逐图核对。"
+        },
+        {
+          "screenId": "13-construction-zones",
+          "title": "施工目录 · 分区",
+          "relation": "core_layout",
+          "aspect": "核心布局或反馈规格；状态完成度仍须逐图核对。"
+        },
+        {
+          "screenId": "14-construction-transport",
+          "title": "施工目录 · 交通",
+          "relation": "core_layout",
+          "aspect": "核心布局或反馈规格；状态完成度仍须逐图核对。"
+        },
+        {
+          "screenId": "15-construction-utilities",
+          "title": "施工目录 · 电力与供水",
+          "relation": "core_layout",
+          "aspect": "核心布局或反馈规格；状态完成度仍须逐图核对。"
+        },
+        {
+          "screenId": "16-construction-services",
+          "title": "施工目录 · 公共服务",
+          "relation": "core_layout",
+          "aspect": "核心布局或反馈规格；状态完成度仍须逐图核对。"
+        },
+        {
+          "screenId": "17-landscape-tools",
+          "title": "地形与拆除",
+          "relation": "core_layout",
+          "aspect": "核心布局或反馈规格；状态完成度仍须逐图核对。"
+        },
+        {
+          "screenId": "18-rewards-arcologies",
+          "title": "奖励与生态城",
+          "relation": "core_layout",
+          "aspect": "核心布局或反馈规格；状态完成度仍须逐图核对。"
+        },
+        {
+          "screenId": "56-citizen-objection",
+          "title": "市民异议与森林保护抗议",
+          "relation": "core_layout",
+          "aspect": "核心布局或反馈规格；状态完成度仍须逐图核对。"
+        },
+        {
+          "screenId": "70-errors",
+          "title": "异常、空态与条件不足",
+          "relation": "core_layout",
+          "aspect": "核心布局或反馈规格；状态完成度仍须逐图核对。"
+        },
+        {
+          "screenId": "T-water-1",
+          "title": "工具目录 · 供水",
+          "relation": "tool_catalog",
+          "aspect": "该功能相关工具选择条目；不代替操作确认/执行结果。"
+        },
+        {
+          "screenId": "T-roads-1",
+          "title": "工具目录 · 道路",
+          "relation": "tool_catalog",
+          "aspect": "该功能相关工具选择条目；不代替操作确认/执行结果。"
+        },
+        {
+          "screenId": "T-rail-1",
+          "title": "工具目录 · 轨道交通",
+          "relation": "tool_catalog",
+          "aspect": "该功能相关工具选择条目；不代替操作确认/执行结果。"
+        },
+        {
+          "screenId": "T-ports-1",
+          "title": "工具目录 · 港口与机场",
+          "relation": "tool_catalog",
+          "aspect": "该功能相关工具选择条目；不代替操作确认/执行结果。"
+        },
+        {
+          "screenId": "T-education-1",
+          "title": "工具目录 · 教育",
+          "relation": "tool_catalog",
+          "aspect": "该功能相关工具选择条目；不代替操作确认/执行结果。"
+        },
+        {
+          "screenId": "T-services-1",
+          "title": "工具目录 · 市政服务",
+          "relation": "tool_catalog",
+          "aspect": "该功能相关工具选择条目；不代替操作确认/执行结果。"
+        },
+        {
+          "screenId": "T-parks-1",
+          "title": "工具目录 · 游憩设施",
+          "relation": "tool_catalog",
+          "aspect": "该功能相关工具选择条目；不代替操作确认/执行结果。"
+        }
+      ],
+      "screenIds": [
+        "12-city-hud",
+        "13-construction-zones",
+        "14-construction-transport",
+        "15-construction-utilities",
+        "16-construction-services",
+        "17-landscape-tools",
+        "18-rewards-arcologies",
+        "56-citizen-objection",
+        "70-errors",
+        "T-water-1",
+        "T-roads-1",
+        "T-rail-1",
+        "T-ports-1",
+        "T-education-1",
+        "T-services-1",
+        "T-parks-1"
+      ],
+      "coreScreenIds": [
+        "12-city-hud",
+        "13-construction-zones",
+        "14-construction-transport",
+        "15-construction-utilities",
+        "16-construction-services",
+        "17-landscape-tools",
+        "18-rewards-arcologies",
+        "56-citizen-objection",
+        "70-errors"
+      ],
+      "supplementScreenIds": [],
+      "catalogScreenIds": [
+        "T-water-1",
+        "T-roads-1",
+        "T-rail-1",
+        "T-ports-1",
+        "T-education-1",
+        "T-services-1",
+        "T-parks-1"
+      ],
+      "debugScreenIds": []
+    },
+    {
+      "sourceFeatureId": "SRC-021",
+      "system": "城市工作区",
+      "sourceScreen": "分区与拆除",
+      "sourceEvidence": [
+        {
+          "path": "game/src/tools/shared/city_tool_ids.gd",
+          "line": 61,
+          "anchor": "enum Residential"
+        }
+      ],
+      "links": [
+        {
+          "screenId": "13-construction-zones",
+          "title": "施工目录 · 分区",
+          "relation": "core_layout",
+          "aspect": "核心布局或反馈规格；状态完成度仍须逐图核对。"
+        },
+        {
+          "screenId": "17-landscape-tools",
+          "title": "地形与拆除",
+          "relation": "core_layout",
+          "aspect": "核心布局或反馈规格；状态完成度仍须逐图核对。"
+        },
+        {
+          "screenId": "T-bulldozer-1",
+          "title": "工具目录 · 拆除与整地 1/2",
+          "relation": "tool_catalog",
+          "aspect": "该功能相关工具选择条目；不代替操作确认/执行结果。"
+        },
+        {
+          "screenId": "T-bulldozer-2",
+          "title": "工具目录 · 拆除与整地 2/2",
+          "relation": "tool_catalog",
+          "aspect": "该功能相关工具选择条目；不代替操作确认/执行结果。"
+        },
+        {
+          "screenId": "T-residential-1",
+          "title": "工具目录 · 住宅分区",
+          "relation": "tool_catalog",
+          "aspect": "该功能相关工具选择条目；不代替操作确认/执行结果。"
+        },
+        {
+          "screenId": "T-commercial-1",
+          "title": "工具目录 · 商业分区",
+          "relation": "tool_catalog",
+          "aspect": "该功能相关工具选择条目；不代替操作确认/执行结果。"
+        },
+        {
+          "screenId": "T-industrial-1",
+          "title": "工具目录 · 工业分区",
+          "relation": "tool_catalog",
+          "aspect": "该功能相关工具选择条目；不代替操作确认/执行结果。"
+        }
+      ],
+      "screenIds": [
+        "13-construction-zones",
+        "17-landscape-tools",
+        "T-bulldozer-1",
+        "T-bulldozer-2",
+        "T-residential-1",
+        "T-commercial-1",
+        "T-industrial-1"
+      ],
+      "coreScreenIds": [
+        "13-construction-zones",
+        "17-landscape-tools"
+      ],
+      "supplementScreenIds": [],
+      "catalogScreenIds": [
+        "T-bulldozer-1",
+        "T-bulldozer-2",
+        "T-residential-1",
+        "T-commercial-1",
+        "T-industrial-1"
+      ],
+      "debugScreenIds": []
+    },
+    {
+      "sourceFeatureId": "SRC-022",
+      "system": "城市工作区",
+      "sourceScreen": "电厂选择与详情",
+      "sourceEvidence": [
+        {
+          "path": "native/core/sim/src/sim/tools/catalog.rs",
+          "line": 214,
+          "anchor": "pub const POWER_PLANT_DETAILS"
+        }
+      ],
+      "links": [
+        {
+          "screenId": "15-construction-utilities",
+          "title": "施工目录 · 电力与供水",
+          "relation": "core_layout",
+          "aspect": "核心布局或反馈规格；状态完成度仍须逐图核对。"
+        },
+        {
+          "screenId": "X11-power-coal",
+          "title": "燃煤电厂 · 设施详情",
+          "relation": "supplement_layout",
+          "aspect": "该功能的独立补充布局。"
+        },
+        {
+          "screenId": "X12-power-hydro",
+          "title": "水力电厂 · 设施详情",
+          "relation": "supplement_layout",
+          "aspect": "该功能的独立补充布局。"
+        },
+        {
+          "screenId": "X13-power-oil",
+          "title": "燃油电厂 · 设施详情",
+          "relation": "supplement_layout",
+          "aspect": "该功能的独立补充布局。"
+        },
+        {
+          "screenId": "X14-power-gas",
+          "title": "燃气电厂 · 设施详情",
+          "relation": "supplement_layout",
+          "aspect": "该功能的独立补充布局。"
+        },
+        {
+          "screenId": "X15-power-nuclear",
+          "title": "核电厂 · 设施详情",
+          "relation": "supplement_layout",
+          "aspect": "该功能的独立补充布局。"
+        },
+        {
+          "screenId": "X16-power-wind",
+          "title": "风力电厂 · 设施详情",
+          "relation": "supplement_layout",
+          "aspect": "该功能的独立补充布局。"
+        },
+        {
+          "screenId": "X17-power-solar",
+          "title": "太阳能电厂 · 设施详情",
+          "relation": "supplement_layout",
+          "aspect": "该功能的独立补充布局。"
+        },
+        {
+          "screenId": "X18-power-microwave",
+          "title": "微波电厂 · 设施详情",
+          "relation": "supplement_layout",
+          "aspect": "该功能的独立补充布局。"
+        },
+        {
+          "screenId": "X19-power-fusion",
+          "title": "聚变电厂 · 设施详情",
+          "relation": "supplement_layout",
+          "aspect": "该功能的独立补充布局。"
+        },
+        {
+          "screenId": "T-power-1",
+          "title": "工具目录 · 电力 1/2",
+          "relation": "tool_catalog",
+          "aspect": "该功能相关工具选择条目；不代替操作确认/执行结果。"
+        },
+        {
+          "screenId": "T-power-2",
+          "title": "工具目录 · 电力 2/2",
+          "relation": "tool_catalog",
+          "aspect": "该功能相关工具选择条目；不代替操作确认/执行结果。"
+        }
+      ],
+      "screenIds": [
+        "15-construction-utilities",
+        "X11-power-coal",
+        "X12-power-hydro",
+        "X13-power-oil",
+        "X14-power-gas",
+        "X15-power-nuclear",
+        "X16-power-wind",
+        "X17-power-solar",
+        "X18-power-microwave",
+        "X19-power-fusion",
+        "T-power-1",
+        "T-power-2"
+      ],
+      "coreScreenIds": [
+        "15-construction-utilities"
+      ],
+      "supplementScreenIds": [
+        "X11-power-coal",
+        "X12-power-hydro",
+        "X13-power-oil",
+        "X14-power-gas",
+        "X15-power-nuclear",
+        "X16-power-wind",
+        "X17-power-solar",
+        "X18-power-microwave",
+        "X19-power-fusion"
+      ],
+      "catalogScreenIds": [
+        "T-power-1",
+        "T-power-2"
+      ],
+      "debugScreenIds": []
+    },
+    {
+      "sourceFeatureId": "SRC-023",
+      "system": "城市工作区",
+      "sourceScreen": "生态城选择",
+      "sourceEvidence": [
+        {
+          "path": "native/core/sim/src/sim/tools/catalog.rs",
+          "line": 110,
+          "anchor": "entry(\"arcologies\""
+        }
+      ],
+      "links": [
+        {
+          "screenId": "18-rewards-arcologies",
+          "title": "奖励与生态城",
+          "relation": "core_layout",
+          "aspect": "核心布局或反馈规格；状态完成度仍须逐图核对。"
+        },
+        {
+          "screenId": "X20-arcology-plymouth",
+          "title": "普利茅斯生态城 · 建造详情",
+          "relation": "supplement_layout",
+          "aspect": "该功能的独立补充布局。"
+        },
+        {
+          "screenId": "X21-arcology-forest",
+          "title": "森林生态城 · 建造详情",
+          "relation": "supplement_layout",
+          "aspect": "该功能的独立补充布局。"
+        },
+        {
+          "screenId": "X22-arcology-darco",
+          "title": "达尔科生态城 · 建造详情",
+          "relation": "supplement_layout",
+          "aspect": "该功能的独立补充布局。"
+        },
+        {
+          "screenId": "X23-arcology-launch",
+          "title": "发射生态城 · 建造详情",
+          "relation": "supplement_layout",
+          "aspect": "该功能的独立补充布局。"
+        },
+        {
+          "screenId": "T-rewards-1",
+          "title": "工具目录 · 奖励建筑 1/2",
+          "relation": "tool_catalog",
+          "aspect": "该功能相关工具选择条目；不代替操作确认/执行结果。"
+        },
+        {
+          "screenId": "T-rewards-2",
+          "title": "工具目录 · 奖励建筑 2/2",
+          "relation": "tool_catalog",
+          "aspect": "该功能相关工具选择条目；不代替操作确认/执行结果。"
+        }
+      ],
+      "screenIds": [
+        "18-rewards-arcologies",
+        "X20-arcology-plymouth",
+        "X21-arcology-forest",
+        "X22-arcology-darco",
+        "X23-arcology-launch",
+        "T-rewards-1",
+        "T-rewards-2"
+      ],
+      "coreScreenIds": [
+        "18-rewards-arcologies"
+      ],
+      "supplementScreenIds": [
+        "X20-arcology-plymouth",
+        "X21-arcology-forest",
+        "X22-arcology-darco",
+        "X23-arcology-launch"
+      ],
+      "catalogScreenIds": [
+        "T-rewards-1",
+        "T-rewards-2"
+      ],
+      "debugScreenIds": []
+    },
+    {
+      "sourceFeatureId": "SRC-024",
+      "system": "城市工作区",
+      "sourceScreen": "桥型选择",
+      "sourceEvidence": [
+        {
+          "path": "game/src/ui/tools/bridge_selection_dialog.gd",
+          "line": 39,
+          "anchor": "func set_choices"
+        }
+      ],
+      "links": [
+        {
+          "screenId": "19-bridge-choice",
+          "title": "选择桥梁",
+          "relation": "core_layout",
+          "aspect": "核心布局或反馈规格；状态完成度仍须逐图核对。"
+        }
+      ],
+      "screenIds": [
+        "19-bridge-choice"
+      ],
+      "coreScreenIds": [
+        "19-bridge-choice"
+      ],
+      "supplementScreenIds": [],
+      "catalogScreenIds": [],
+      "debugScreenIds": []
+    },
+    {
+      "sourceFeatureId": "SRC-025",
+      "system": "城市工作区",
+      "sourceScreen": "邻城道路与高速连接确认",
+      "sourceEvidence": [
+        {
+          "path": "game/src/ui/shell/city_dialog_registry.gd",
+          "line": 119,
+          "anchor": "network_connection_dialog = _route_dialog"
+        }
+      ],
+      "links": [
+        {
+          "screenId": "20-route-confirm",
+          "title": "路线施工确认",
+          "relation": "core_layout",
+          "aspect": "核心布局或反馈规格；状态完成度仍须逐图核对。"
+        }
+      ],
+      "screenIds": [
+        "20-route-confirm"
+      ],
+      "coreScreenIds": [
+        "20-route-confirm"
+      ],
+      "supplementScreenIds": [],
+      "catalogScreenIds": [],
+      "debugScreenIds": []
+    },
+    {
+      "sourceFeatureId": "SRC-026",
+      "system": "城市工作区",
+      "sourceScreen": "隧道确认",
+      "sourceEvidence": [
+        {
+          "path": "game/src/ui/shell/city_dialog_registry.gd",
+          "line": 131,
+          "anchor": "tunnel_dialog = _route_dialog"
+        }
+      ],
+      "links": [
+        {
+          "screenId": "20-route-confirm",
+          "title": "路线施工确认",
+          "relation": "core_layout",
+          "aspect": "核心布局或反馈规格；状态完成度仍须逐图核对。"
+        }
+      ],
+      "screenIds": [
+        "20-route-confirm"
+      ],
+      "coreScreenIds": [
+        "20-route-confirm"
+      ],
+      "supplementScreenIds": [],
+      "catalogScreenIds": [],
+      "debugScreenIds": []
+    },
+    {
+      "sourceFeatureId": "SRC-027",
+      "system": "城市工作区",
+      "sourceScreen": "救灾派遣",
+      "sourceEvidence": [
+        {
+          "path": "game/src/tools/shared/city_tool_ids.gd",
+          "line": 22,
+          "anchor": "enum Dispatch"
+        }
+      ],
+      "links": [
+        {
+          "screenId": "55-disasters",
+          "title": "灾害与应急调度",
+          "relation": "core_layout",
+          "aspect": "核心布局或反馈规格；状态完成度仍须逐图核对。"
+        },
+        {
+          "screenId": "T-dispatch-1",
+          "title": "工具目录 · 救灾派遣",
+          "relation": "tool_catalog",
+          "aspect": "该功能相关工具选择条目；不代替操作确认/执行结果。"
+        }
+      ],
+      "screenIds": [
+        "55-disasters",
+        "T-dispatch-1"
+      ],
+      "coreScreenIds": [
+        "55-disasters"
+      ],
+      "supplementScreenIds": [],
+      "catalogScreenIds": [
+        "T-dispatch-1"
+      ],
+      "debugScreenIds": []
+    },
+    {
+      "sourceFeatureId": "SRC-028",
+      "system": "城市工作区",
+      "sourceScreen": "建筑/格子查询",
+      "sourceEvidence": [
+        {
+          "path": "game/src/ui/tools/city_query_dialog.tscn",
+          "line": 57,
+          "anchor": "[node name=\"Overview\""
+        }
+      ],
+      "links": [
+        {
+          "screenId": "27-query",
+          "title": "建筑与地块查询",
+          "relation": "core_layout",
+          "aspect": "核心布局或反馈规格；状态完成度仍须逐图核对。"
+        },
+        {
+          "screenId": "X38-query-technical",
+          "title": "建筑查询 · 技术字段",
+          "relation": "supplement_layout",
+          "aspect": "该功能的独立补充布局。"
+        },
+        {
+          "screenId": "X39-query-object",
+          "title": "建筑查询 · 移动对象",
+          "relation": "supplement_layout",
+          "aspect": "该功能的独立补充布局。"
+        },
+        {
+          "screenId": "T-query-1",
+          "title": "工具目录 · 查询",
+          "relation": "tool_catalog",
+          "aspect": "该功能相关工具选择条目；不代替操作确认/执行结果。"
+        }
+      ],
+      "screenIds": [
+        "27-query",
+        "X38-query-technical",
+        "X39-query-object",
+        "T-query-1"
+      ],
+      "coreScreenIds": [
+        "27-query"
+      ],
+      "supplementScreenIds": [
+        "X38-query-technical",
+        "X39-query-object"
+      ],
+      "catalogScreenIds": [
+        "T-query-1"
+      ],
+      "debugScreenIds": []
+    },
+    {
+      "sourceFeatureId": "SRC-029",
+      "system": "城市工作区",
+      "sourceScreen": "标牌编辑",
+      "sourceEvidence": [
+        {
+          "path": "game/src/ui/tools/city_sign_dialog.gd",
+          "line": 1,
+          "anchor": "class_name"
+        }
+      ],
+      "links": [
+        {
+          "screenId": "28-naming",
+          "title": "标牌与体育场命名",
+          "relation": "core_layout",
+          "aspect": "核心布局或反馈规格；状态完成度仍须逐图核对。"
+        },
+        {
+          "screenId": "T-signs-1",
+          "title": "工具目录 · 标牌",
+          "relation": "tool_catalog",
+          "aspect": "该功能相关工具选择条目；不代替操作确认/执行结果。"
+        }
+      ],
+      "screenIds": [
+        "28-naming",
+        "T-signs-1"
+      ],
+      "coreScreenIds": [
+        "28-naming"
+      ],
+      "supplementScreenIds": [],
+      "catalogScreenIds": [
+        "T-signs-1"
+      ],
+      "debugScreenIds": []
+    },
+    {
+      "sourceFeatureId": "SRC-030",
+      "system": "城市工作区",
+      "sourceScreen": "球场队名",
+      "sourceEvidence": [
+        {
+          "path": "game/src/ui/tools/stadium_team_dialog.gd",
+          "line": 1,
+          "anchor": "class_name"
+        }
+      ],
+      "links": [
+        {
+          "screenId": "28-naming",
+          "title": "标牌与体育场命名",
+          "relation": "core_layout",
+          "aspect": "核心布局或反馈规格；状态完成度仍须逐图核对。"
+        }
+      ],
+      "screenIds": [
+        "28-naming"
+      ],
+      "coreScreenIds": [
+        "28-naming"
+      ],
+      "supplementScreenIds": [],
+      "catalogScreenIds": [],
+      "debugScreenIds": []
+    },
+    {
+      "sourceFeatureId": "SRC-031",
+      "system": "视图",
+      "sourceScreen": "城市/地下视图与图层",
+      "sourceEvidence": [
+        {
+          "path": "game/src/ui/shell/city_menu_bar.gd",
+          "line": 39,
+          "anchor": "MENU_VIEW_PIPES"
+        }
+      ],
+      "links": [
+        {
+          "screenId": "12-city-hud",
+          "title": "云岫城 · 城市主界面",
+          "relation": "core_layout",
+          "aspect": "核心布局或反馈规格；状态完成度仍须逐图核对。"
+        },
+        {
+          "screenId": "21-underground",
+          "title": "地下视图",
+          "relation": "core_layout",
+          "aspect": "核心布局或反馈规格；状态完成度仍须逐图核对。"
+        },
+        {
+          "screenId": "X37-view-camera-layers",
+          "title": "视角、图层与缩放",
+          "relation": "supplement_layout",
+          "aspect": "该功能的独立补充布局。"
+        },
+        {
+          "screenId": "V-city",
+          "title": "等距视图 · 城市",
+          "relation": "view_mode",
+          "aspect": "城市或地下视图。"
+        },
+        {
+          "screenId": "V-underground",
+          "title": "等距视图 · 地下",
+          "relation": "view_mode",
+          "aspect": "城市或地下视图。"
+        }
+      ],
+      "screenIds": [
+        "12-city-hud",
+        "21-underground",
+        "X37-view-camera-layers",
+        "V-city",
+        "V-underground"
+      ],
+      "coreScreenIds": [
+        "12-city-hud",
+        "21-underground"
+      ],
+      "supplementScreenIds": [
+        "X37-view-camera-layers"
+      ],
+      "catalogScreenIds": [
+        "V-city",
+        "V-underground"
+      ],
+      "debugScreenIds": []
+    },
+    {
+      "sourceFeatureId": "SRC-032",
+      "system": "视图",
+      "sourceScreen": "等距数据图层",
+      "sourceEvidence": [
+        {
+          "path": "game/src/view/city_data_view.gd",
+          "line": 10,
+          "anchor": "const TITLES"
+        }
+      ],
+      "links": [
+        {
+          "screenId": "23-power-data",
+          "title": "数据视图 · 电力供应",
+          "relation": "core_layout",
+          "aspect": "核心布局或反馈规格；状态完成度仍须逐图核对。"
+        },
+        {
+          "screenId": "24-water-data",
+          "title": "数据视图 · 水源供应",
+          "relation": "core_layout",
+          "aspect": "核心布局或反馈规格；状态完成度仍须逐图核对。"
+        },
+        {
+          "screenId": "25-environment-data",
+          "title": "数据视图 · 环境与交通",
+          "relation": "core_layout",
+          "aspect": "核心布局或反馈规格；状态完成度仍须逐图核对。"
+        },
+        {
+          "screenId": "26-city-data",
+          "title": "数据视图 · 城市指标",
+          "relation": "core_layout",
+          "aspect": "核心布局或反馈规格；状态完成度仍须逐图核对。"
+        },
+        {
+          "screenId": "M-zones",
+          "title": "城市地图 · 分区",
+          "relation": "map_mode",
+          "aspect": "分区显示。"
+        },
+        {
+          "screenId": "V-density",
+          "title": "等距视图 · 人口密度",
+          "relation": "view_mode",
+          "aspect": "一个具体等距数据层。"
+        },
+        {
+          "screenId": "V-growth",
+          "title": "等距视图 · 增长速度",
+          "relation": "view_mode",
+          "aspect": "一个具体等距数据层。"
+        },
+        {
+          "screenId": "V-traffic",
+          "title": "等距视图 · 交通",
+          "relation": "view_mode",
+          "aspect": "一个具体等距数据层。"
+        },
+        {
+          "screenId": "V-pollution",
+          "title": "等距视图 · 污染",
+          "relation": "view_mode",
+          "aspect": "一个具体等距数据层。"
+        },
+        {
+          "screenId": "V-crime",
+          "title": "等距视图 · 犯罪",
+          "relation": "view_mode",
+          "aspect": "一个具体等距数据层。"
+        },
+        {
+          "screenId": "V-police_power",
+          "title": "等距视图 · 警力覆盖",
+          "relation": "view_mode",
+          "aspect": "一个具体等距数据层。"
+        },
+        {
+          "screenId": "V-fire_power",
+          "title": "等距视图 · 消防覆盖",
+          "relation": "view_mode",
+          "aspect": "一个具体等距数据层。"
+        },
+        {
+          "screenId": "V-land_value",
+          "title": "等距视图 · 地价",
+          "relation": "view_mode",
+          "aspect": "一个具体等距数据层。"
+        },
+        {
+          "screenId": "V-water",
+          "title": "等距视图 · 供水",
+          "relation": "view_mode",
+          "aspect": "一个具体等距数据层。"
+        },
+        {
+          "screenId": "V-power",
+          "title": "等距视图 · 供电",
+          "relation": "view_mode",
+          "aspect": "一个具体等距数据层。"
+        },
+        {
+          "screenId": "V-height",
+          "title": "等距视图 · 高度图",
+          "relation": "view_mode",
+          "aspect": "一个具体等距数据层。"
+        }
+      ],
+      "screenIds": [
+        "23-power-data",
+        "24-water-data",
+        "25-environment-data",
+        "26-city-data",
+        "M-zones",
+        "V-density",
+        "V-growth",
+        "V-traffic",
+        "V-pollution",
+        "V-crime",
+        "V-police_power",
+        "V-fire_power",
+        "V-land_value",
+        "V-water",
+        "V-power",
+        "V-height"
+      ],
+      "coreScreenIds": [
+        "23-power-data",
+        "24-water-data",
+        "25-environment-data",
+        "26-city-data"
+      ],
+      "supplementScreenIds": [],
+      "catalogScreenIds": [
+        "M-zones",
+        "V-density",
+        "V-growth",
+        "V-traffic",
+        "V-pollution",
+        "V-crime",
+        "V-police_power",
+        "V-fire_power",
+        "V-land_value",
+        "V-water",
+        "V-power",
+        "V-height"
+      ],
+      "debugScreenIds": []
+    },
+    {
+      "sourceFeatureId": "SRC-033",
+      "system": "视图",
+      "sourceScreen": "城市地图窗口",
+      "sourceEvidence": [
+        {
+          "path": "game/src/view/city_map_window_control.gd",
+          "line": 12,
+          "anchor": "const TAB_NAMES"
+        }
+      ],
+      "links": [
+        {
+          "screenId": "22-city-map",
+          "title": "城市地图",
+          "relation": "core_layout",
+          "aspect": "核心布局或反馈规格；状态完成度仍须逐图核对。"
+        },
+        {
+          "screenId": "M-structures",
+          "title": "城市地图 · 建筑结构",
+          "relation": "map_mode",
+          "aspect": "城市地图窗口的一个具体子模式。"
+        },
+        {
+          "screenId": "M-zones",
+          "title": "城市地图 · 分区",
+          "relation": "map_mode",
+          "aspect": "城市地图窗口的一个具体子模式。"
+        },
+        {
+          "screenId": "M-roads",
+          "title": "城市地图 · 道路",
+          "relation": "map_mode",
+          "aspect": "城市地图窗口的一个具体子模式。"
+        },
+        {
+          "screenId": "M-rail",
+          "title": "城市地图 · 铁路",
+          "relation": "map_mode",
+          "aspect": "城市地图窗口的一个具体子模式。"
+        },
+        {
+          "screenId": "M-traffic",
+          "title": "城市地图 · 交通量",
+          "relation": "map_mode",
+          "aspect": "城市地图窗口的一个具体子模式。"
+        },
+        {
+          "screenId": "M-power",
+          "title": "城市地图 · 供电",
+          "relation": "map_mode",
+          "aspect": "城市地图窗口的一个具体子模式。"
+        },
+        {
+          "screenId": "M-water",
+          "title": "城市地图 · 供水",
+          "relation": "map_mode",
+          "aspect": "城市地图窗口的一个具体子模式。"
+        },
+        {
+          "screenId": "M-density",
+          "title": "城市地图 · 人口密度",
+          "relation": "map_mode",
+          "aspect": "城市地图窗口的一个具体子模式。"
+        },
+        {
+          "screenId": "M-growth",
+          "title": "城市地图 · 增长速度",
+          "relation": "map_mode",
+          "aspect": "城市地图窗口的一个具体子模式。"
+        },
+        {
+          "screenId": "M-crime",
+          "title": "城市地图 · 犯罪率",
+          "relation": "map_mode",
+          "aspect": "城市地图窗口的一个具体子模式。"
+        },
+        {
+          "screenId": "M-police_power",
+          "title": "城市地图 · 警力覆盖",
+          "relation": "map_mode",
+          "aspect": "城市地图窗口的一个具体子模式。"
+        },
+        {
+          "screenId": "M-police_stations",
+          "title": "城市地图 · 警察局",
+          "relation": "map_mode",
+          "aspect": "城市地图窗口的一个具体子模式。"
+        },
+        {
+          "screenId": "M-pollution",
+          "title": "城市地图 · 污染",
+          "relation": "map_mode",
+          "aspect": "城市地图窗口的一个具体子模式。"
+        },
+        {
+          "screenId": "M-land_value",
+          "title": "城市地图 · 地价",
+          "relation": "map_mode",
+          "aspect": "城市地图窗口的一个具体子模式。"
+        },
+        {
+          "screenId": "M-fire_power",
+          "title": "城市地图 · 消防覆盖",
+          "relation": "map_mode",
+          "aspect": "城市地图窗口的一个具体子模式。"
+        },
+        {
+          "screenId": "M-fire_stations",
+          "title": "城市地图 · 消防站",
+          "relation": "map_mode",
+          "aspect": "城市地图窗口的一个具体子模式。"
+        },
+        {
+          "screenId": "M-schools",
+          "title": "城市地图 · 学校",
+          "relation": "map_mode",
+          "aspect": "城市地图窗口的一个具体子模式。"
+        },
+        {
+          "screenId": "M-colleges",
+          "title": "城市地图 · 学院",
+          "relation": "map_mode",
+          "aspect": "城市地图窗口的一个具体子模式。"
+        }
+      ],
+      "screenIds": [
+        "22-city-map",
+        "M-structures",
+        "M-zones",
+        "M-roads",
+        "M-rail",
+        "M-traffic",
+        "M-power",
+        "M-water",
+        "M-density",
+        "M-growth",
+        "M-crime",
+        "M-police_power",
+        "M-police_stations",
+        "M-pollution",
+        "M-land_value",
+        "M-fire_power",
+        "M-fire_stations",
+        "M-schools",
+        "M-colleges"
+      ],
+      "coreScreenIds": [
+        "22-city-map"
+      ],
+      "supplementScreenIds": [],
+      "catalogScreenIds": [
+        "M-structures",
+        "M-zones",
+        "M-roads",
+        "M-rail",
+        "M-traffic",
+        "M-power",
+        "M-water",
+        "M-density",
+        "M-growth",
+        "M-crime",
+        "M-police_power",
+        "M-police_stations",
+        "M-pollution",
+        "M-land_value",
+        "M-fire_power",
+        "M-fire_stations",
+        "M-schools",
+        "M-colleges"
+      ],
+      "debugScreenIds": []
+    },
+    {
+      "sourceFeatureId": "SRC-034",
+      "system": "财政",
+      "sourceScreen": "预算总览",
+      "sourceEvidence": [
+        {
+          "path": "game/src/ui/city_windows/budget_dialog.gd",
+          "line": 109,
+          "anchor": "func _build_rows"
+        }
+      ],
+      "links": [
+        {
+          "screenId": "31-budget",
+          "title": "预算总览",
+          "relation": "core_layout",
+          "aspect": "核心布局或反馈规格；状态完成度仍须逐图核对。"
+        }
+      ],
+      "screenIds": [
+        "31-budget"
+      ],
+      "coreScreenIds": [
+        "31-budget"
+      ],
+      "supplementScreenIds": [],
+      "catalogScreenIds": [],
+      "debugScreenIds": []
+    },
+    {
+      "sourceFeatureId": "SRC-035",
+      "system": "财政",
+      "sourceScreen": "年度预算结算",
+      "sourceEvidence": [
+        {
+          "path": "game/src/ui/city_windows/budget_dialog.gd",
+          "line": 202,
+          "anchor": "title = \"Annual Budget\""
+        }
+      ],
+      "links": [
+        {
+          "screenId": "31-budget",
+          "title": "预算总览",
+          "relation": "core_layout",
+          "aspect": "核心布局或反馈规格；状态完成度仍须逐图核对。"
+        },
+        {
+          "screenId": "X03-annual-budget",
+          "title": "年度预算 · 结算复核",
+          "relation": "supplement_layout",
+          "aspect": "该功能的独立补充布局。"
+        }
+      ],
+      "screenIds": [
+        "31-budget",
+        "X03-annual-budget"
+      ],
+      "coreScreenIds": [
+        "31-budget"
+      ],
+      "supplementScreenIds": [
+        "X03-annual-budget"
+      ],
+      "catalogScreenIds": [],
+      "debugScreenIds": []
+    },
+    {
+      "sourceFeatureId": "SRC-036",
+      "system": "财政",
+      "sourceScreen": "预算历史",
+      "sourceEvidence": [
+        {
+          "path": "game/src/ui/city_windows/budget_dialog.gd",
+          "line": 358,
+          "anchor": "var titles: Array = [\"Month\""
+        }
+      ],
+      "links": [
+        {
+          "screenId": "32-budget-history",
+          "title": "财政历史与明细",
+          "relation": "core_layout",
+          "aspect": "核心布局或反馈规格；状态完成度仍须逐图核对。"
+        },
+        {
+          "screenId": "X04-monthly-budget-first",
+          "title": "财政逐月历史 · 上半年",
+          "relation": "supplement_layout",
+          "aspect": "该功能的独立补充布局。"
+        },
+        {
+          "screenId": "X05-monthly-budget-second",
+          "title": "财政逐月历史 · 下半年",
+          "relation": "supplement_layout",
+          "aspect": "该功能的独立补充布局。"
+        }
+      ],
+      "screenIds": [
+        "32-budget-history",
+        "X04-monthly-budget-first",
+        "X05-monthly-budget-second"
+      ],
+      "coreScreenIds": [
+        "32-budget-history"
+      ],
+      "supplementScreenIds": [
+        "X04-monthly-budget-first",
+        "X05-monthly-budget-second"
+      ],
+      "catalogScreenIds": [],
+      "debugScreenIds": []
+    },
+    {
+      "sourceFeatureId": "SRC-037",
+      "system": "财政",
+      "sourceScreen": "债券列表",
+      "sourceEvidence": [
+        {
+          "path": "game/src/ui/city_windows/budget_dialog.gd",
+          "line": 409,
+          "anchor": "bond_summary_label.text"
+        }
+      ],
+      "links": [
+        {
+          "screenId": "33-bonds",
+          "title": "债券管理",
+          "relation": "core_layout",
+          "aspect": "核心布局或反馈规格；状态完成度仍须逐图核对。"
+        },
+        {
+          "screenId": "X06-bonds-complete",
+          "title": "债券 · 本金与年利息",
+          "relation": "supplement_layout",
+          "aspect": "该功能的独立补充布局。"
+        }
+      ],
+      "screenIds": [
+        "33-bonds",
+        "X06-bonds-complete"
+      ],
+      "coreScreenIds": [
+        "33-bonds"
+      ],
+      "supplementScreenIds": [
+        "X06-bonds-complete"
+      ],
+      "catalogScreenIds": [],
+      "debugScreenIds": []
+    },
+    {
+      "sourceFeatureId": "SRC-038",
+      "system": "财政",
+      "sourceScreen": "发行与偿还债券",
+      "sourceEvidence": [
+        {
+          "path": "game/src/ui/city_windows/budget_dialog.gd",
+          "line": 444,
+          "anchor": "bond_dialog.title"
+        }
+      ],
+      "links": [
+        {
+          "screenId": "33-bonds",
+          "title": "债券管理",
+          "relation": "core_layout",
+          "aspect": "核心布局或反馈规格；状态完成度仍须逐图核对。"
+        },
+        {
+          "screenId": "X07-bond-issue",
+          "title": "确认发行债券",
+          "relation": "supplement_layout",
+          "aspect": "该功能的独立补充布局。"
+        },
+        {
+          "screenId": "X08-bond-repay",
+          "title": "确认偿还债券",
+          "relation": "supplement_layout",
+          "aspect": "该功能的独立补充布局。"
+        }
+      ],
+      "screenIds": [
+        "33-bonds",
+        "X07-bond-issue",
+        "X08-bond-repay"
+      ],
+      "coreScreenIds": [
+        "33-bonds"
+      ],
+      "supplementScreenIds": [
+        "X07-bond-issue",
+        "X08-bond-repay"
+      ],
+      "catalogScreenIds": [],
+      "debugScreenIds": []
+    },
+    {
+      "sourceFeatureId": "SRC-039",
+      "system": "财政",
+      "sourceScreen": "财政顾问",
+      "sourceEvidence": [
+        {
+          "path": "game/src/ui/city_windows/budget_dialog.gd",
+          "line": 426,
+          "anchor": "advisor_dialog.title"
+        }
+      ],
+      "links": [
+        {
+          "screenId": "34-budget-advisor",
+          "title": "财政顾问",
+          "relation": "core_layout",
+          "aspect": "核心布局或反馈规格；状态完成度仍须逐图核对。"
+        }
+      ],
+      "screenIds": [
+        "34-budget-advisor"
+      ],
+      "coreScreenIds": [
+        "34-budget-advisor"
+      ],
+      "supplementScreenIds": [],
+      "catalogScreenIds": [],
+      "debugScreenIds": []
+    },
+    {
+      "sourceFeatureId": "SRC-040",
+      "system": "城市报告",
+      "sourceScreen": "条例",
+      "sourceEvidence": [
+        {
+          "path": "game/src/simulation/economy/ordinance_command.gd",
+          "line": 24,
+          "anchor": "const NAMES"
+        }
+      ],
+      "links": [
+        {
+          "screenId": "35-ordinances",
+          "title": "城市条例",
+          "relation": "core_layout",
+          "aspect": "核心布局或反馈规格；状态完成度仍须逐图核对。"
+        },
+        {
+          "screenId": "X43-ordinances-1",
+          "title": "城市条例 · 1 / 3",
+          "relation": "supplement_layout",
+          "aspect": "该功能的独立补充布局。"
+        },
+        {
+          "screenId": "X44-ordinances-2",
+          "title": "城市条例 · 2 / 3",
+          "relation": "supplement_layout",
+          "aspect": "该功能的独立补充布局。"
+        },
+        {
+          "screenId": "X45-ordinances-3",
+          "title": "城市条例 · 3 / 3",
+          "relation": "supplement_layout",
+          "aspect": "该功能的独立补充布局。"
+        },
+        {
+          "screenId": "O-0",
+          "title": "城市条例 · 财政",
+          "relation": "ordinance_category",
+          "aspect": "五类条例中的一个类别。"
+        },
+        {
+          "screenId": "O-1",
+          "title": "城市条例 · 安全与健康",
+          "relation": "ordinance_category",
+          "aspect": "五类条例中的一个类别。"
+        },
+        {
+          "screenId": "O-2",
+          "title": "城市条例 · 教育",
+          "relation": "ordinance_category",
+          "aspect": "五类条例中的一个类别。"
+        },
+        {
+          "screenId": "O-3",
+          "title": "城市条例 · 推广",
+          "relation": "ordinance_category",
+          "aspect": "五类条例中的一个类别。"
+        },
+        {
+          "screenId": "O-4",
+          "title": "城市条例 · 其他",
+          "relation": "ordinance_category",
+          "aspect": "五类条例中的一个类别。"
+        }
+      ],
+      "screenIds": [
+        "35-ordinances",
+        "X43-ordinances-1",
+        "X44-ordinances-2",
+        "X45-ordinances-3",
+        "O-0",
+        "O-1",
+        "O-2",
+        "O-3",
+        "O-4"
+      ],
+      "coreScreenIds": [
+        "35-ordinances"
+      ],
+      "supplementScreenIds": [
+        "X43-ordinances-1",
+        "X44-ordinances-2",
+        "X45-ordinances-3"
+      ],
+      "catalogScreenIds": [
+        "O-0",
+        "O-1",
+        "O-2",
+        "O-3",
+        "O-4"
+      ],
+      "debugScreenIds": []
+    },
+    {
+      "sourceFeatureId": "SRC-041",
+      "system": "城市报告",
+      "sourceScreen": "人口/健康/教育",
+      "sourceEvidence": [
+        {
+          "path": "game/src/ui/city_windows/city_population_window.tscn",
+          "line": 58,
+          "anchor": "text = \"Population\""
+        }
+      ],
+      "links": [
+        {
+          "screenId": "36-population",
+          "title": "人口统计",
+          "relation": "core_layout",
+          "aspect": "核心布局或反馈规格；状态完成度仍须逐图核对。"
+        },
+        {
+          "screenId": "37-health",
+          "title": "居民卫生",
+          "relation": "core_layout",
+          "aspect": "核心布局或反馈规格；状态完成度仍须逐图核对。"
+        },
+        {
+          "screenId": "38-education",
+          "title": "居民教育",
+          "relation": "core_layout",
+          "aspect": "核心布局或反馈规格；状态完成度仍须逐图核对。"
+        }
+      ],
+      "screenIds": [
+        "36-population",
+        "37-health",
+        "38-education"
+      ],
+      "coreScreenIds": [
+        "36-population",
+        "37-health",
+        "38-education"
+      ],
+      "supplementScreenIds": [],
+      "catalogScreenIds": [],
+      "debugScreenIds": []
+    },
+    {
+      "sourceFeatureId": "SRC-042",
+      "system": "城市报告",
+      "sourceScreen": "产业",
+      "sourceEvidence": [
+        {
+          "path": "game/src/ui/city_windows/city_industry_window.tscn",
+          "line": 59,
+          "anchor": "text = \"Ratios\""
+        }
+      ],
+      "links": [
+        {
+          "screenId": "39-industry-ratios",
+          "title": "产业结构",
+          "relation": "core_layout",
+          "aspect": "核心布局或反馈规格；状态完成度仍须逐图核对。"
+        },
+        {
+          "screenId": "40-industry-tax-demand",
+          "title": "产业税率与需求",
+          "relation": "core_layout",
+          "aspect": "核心布局或反馈规格；状态完成度仍须逐图核对。"
+        },
+        {
+          "screenId": "I-ratios-1",
+          "title": "产业比例 · 1 / 2",
+          "relation": "industry_mode",
+          "aspect": "产业比例、税率或需求的具体模式及行业分页。"
+        },
+        {
+          "screenId": "I-ratios-2",
+          "title": "产业比例 · 2 / 2",
+          "relation": "industry_mode",
+          "aspect": "产业比例、税率或需求的具体模式及行业分页。"
+        },
+        {
+          "screenId": "I-tax-1",
+          "title": "附加税率 · 1 / 2",
+          "relation": "industry_mode",
+          "aspect": "产业比例、税率或需求的具体模式及行业分页。"
+        },
+        {
+          "screenId": "I-tax-2",
+          "title": "附加税率 · 2 / 2",
+          "relation": "industry_mode",
+          "aspect": "产业比例、税率或需求的具体模式及行业分页。"
+        },
+        {
+          "screenId": "I-demand-1",
+          "title": "产业需求 · 1 / 2",
+          "relation": "industry_mode",
+          "aspect": "产业比例、税率或需求的具体模式及行业分页。"
+        },
+        {
+          "screenId": "I-demand-2",
+          "title": "产业需求 · 2 / 2",
+          "relation": "industry_mode",
+          "aspect": "产业比例、税率或需求的具体模式及行业分页。"
+        }
+      ],
+      "screenIds": [
+        "39-industry-ratios",
+        "40-industry-tax-demand",
+        "I-ratios-1",
+        "I-ratios-2",
+        "I-tax-1",
+        "I-tax-2",
+        "I-demand-1",
+        "I-demand-2"
+      ],
+      "coreScreenIds": [
+        "39-industry-ratios",
+        "40-industry-tax-demand"
+      ],
+      "supplementScreenIds": [],
+      "catalogScreenIds": [
+        "I-ratios-1",
+        "I-ratios-2",
+        "I-tax-1",
+        "I-tax-2",
+        "I-demand-1",
+        "I-demand-2"
+      ],
+      "debugScreenIds": []
+    },
+    {
+      "sourceFeatureId": "SRC-043",
+      "system": "城市报告",
+      "sourceScreen": "统计图表",
+      "sourceEvidence": [
+        {
+          "path": "game/src/view/city_graph_control.gd",
+          "line": 11,
+          "anchor": "const SERIES_NAMES"
+        }
+      ],
+      "links": [
+        {
+          "screenId": "41-graphs",
+          "title": "城市趋势图",
+          "relation": "core_layout",
+          "aspect": "核心布局或反馈规格；状态完成度仍须逐图核对。"
+        },
+        {
+          "screenId": "G-00",
+          "title": "城市趋势 · 城市规模",
+          "relation": "graph_series",
+          "aspect": "一个真实统计序列；不代替十年/百年全部时间状态。"
+        },
+        {
+          "screenId": "G-01",
+          "title": "城市趋势 · 居民",
+          "relation": "graph_series",
+          "aspect": "一个真实统计序列；不代替十年/百年全部时间状态。"
+        },
+        {
+          "screenId": "G-02",
+          "title": "城市趋势 · 商业",
+          "relation": "graph_series",
+          "aspect": "一个真实统计序列；不代替十年/百年全部时间状态。"
+        },
+        {
+          "screenId": "G-03",
+          "title": "城市趋势 · 工业",
+          "relation": "graph_series",
+          "aspect": "一个真实统计序列；不代替十年/百年全部时间状态。"
+        },
+        {
+          "screenId": "G-04",
+          "title": "城市趋势 · 交通",
+          "relation": "graph_series",
+          "aspect": "一个真实统计序列；不代替十年/百年全部时间状态。"
+        },
+        {
+          "screenId": "G-05",
+          "title": "城市趋势 · 污染",
+          "relation": "graph_series",
+          "aspect": "一个真实统计序列；不代替十年/百年全部时间状态。"
+        },
+        {
+          "screenId": "G-06",
+          "title": "城市趋势 · 城市价值",
+          "relation": "graph_series",
+          "aspect": "一个真实统计序列；不代替十年/百年全部时间状态。"
+        },
+        {
+          "screenId": "G-07",
+          "title": "城市趋势 · 犯罪",
+          "relation": "graph_series",
+          "aspect": "一个真实统计序列；不代替十年/百年全部时间状态。"
+        },
+        {
+          "screenId": "G-08",
+          "title": "城市趋势 · 供电百分比",
+          "relation": "graph_series",
+          "aspect": "一个真实统计序列；不代替十年/百年全部时间状态。"
+        },
+        {
+          "screenId": "G-09",
+          "title": "城市趋势 · 供水百分比",
+          "relation": "graph_series",
+          "aspect": "一个真实统计序列；不代替十年/百年全部时间状态。"
+        },
+        {
+          "screenId": "G-10",
+          "title": "城市趋势 · 健康",
+          "relation": "graph_series",
+          "aspect": "一个真实统计序列；不代替十年/百年全部时间状态。"
+        },
+        {
+          "screenId": "G-11",
+          "title": "城市趋势 · 教育",
+          "relation": "graph_series",
+          "aspect": "一个真实统计序列；不代替十年/百年全部时间状态。"
+        },
+        {
+          "screenId": "G-12",
+          "title": "城市趋势 · 失业",
+          "relation": "graph_series",
+          "aspect": "一个真实统计序列；不代替十年/百年全部时间状态。"
+        },
+        {
+          "screenId": "G-13",
+          "title": "城市趋势 · 国民生产总值",
+          "relation": "graph_series",
+          "aspect": "一个真实统计序列；不代替十年/百年全部时间状态。"
+        },
+        {
+          "screenId": "G-14",
+          "title": "城市趋势 · 全国人口",
+          "relation": "graph_series",
+          "aspect": "一个真实统计序列；不代替十年/百年全部时间状态。"
+        },
+        {
+          "screenId": "G-15",
+          "title": "城市趋势 · 联邦利率",
+          "relation": "graph_series",
+          "aspect": "一个真实统计序列；不代替十年/百年全部时间状态。"
+        },
+        {
+          "screenId": "G-selector-1",
+          "title": "图表指标选择 · 1 / 3",
+          "relation": "graph_series",
+          "aspect": "一个真实统计序列；不代替十年/百年全部时间状态。"
+        },
+        {
+          "screenId": "G-selector-2",
+          "title": "图表指标选择 · 2 / 3",
+          "relation": "graph_series",
+          "aspect": "一个真实统计序列；不代替十年/百年全部时间状态。"
+        },
+        {
+          "screenId": "G-selector-3",
+          "title": "图表指标选择 · 3 / 3",
+          "relation": "graph_series",
+          "aspect": "一个真实统计序列；不代替十年/百年全部时间状态。"
+        },
+        {
+          "screenId": "G-time-10",
+          "title": "城市趋势 · 10年",
+          "relation": "graph_series",
+          "aspect": "一个真实统计序列；不代替十年/百年全部时间状态。"
+        },
+        {
+          "screenId": "G-time-100",
+          "title": "城市趋势 · 100年",
+          "relation": "graph_series",
+          "aspect": "一个真实统计序列；不代替十年/百年全部时间状态。"
+        }
+      ],
+      "screenIds": [
+        "41-graphs",
+        "G-00",
+        "G-01",
+        "G-02",
+        "G-03",
+        "G-04",
+        "G-05",
+        "G-06",
+        "G-07",
+        "G-08",
+        "G-09",
+        "G-10",
+        "G-11",
+        "G-12",
+        "G-13",
+        "G-14",
+        "G-15",
+        "G-selector-1",
+        "G-selector-2",
+        "G-selector-3",
+        "G-time-10",
+        "G-time-100"
+      ],
+      "coreScreenIds": [
+        "41-graphs"
+      ],
+      "supplementScreenIds": [],
+      "catalogScreenIds": [
+        "G-00",
+        "G-01",
+        "G-02",
+        "G-03",
+        "G-04",
+        "G-05",
+        "G-06",
+        "G-07",
+        "G-08",
+        "G-09",
+        "G-10",
+        "G-11",
+        "G-12",
+        "G-13",
+        "G-14",
+        "G-15",
+        "G-selector-1",
+        "G-selector-2",
+        "G-selector-3",
+        "G-time-10",
+        "G-time-100"
+      ],
+      "debugScreenIds": []
+    },
+    {
+      "sourceFeatureId": "SRC-044",
+      "system": "城市报告",
+      "sourceScreen": "邻城与全国信息",
+      "sourceEvidence": [
+        {
+          "path": "game/src/view/simnation_window_control.gd",
+          "line": 1,
+          "anchor": "class_name"
+        }
+      ],
+      "links": [
+        {
+          "screenId": "42-neighbors",
+          "title": "邻城与全国",
+          "relation": "core_layout",
+          "aspect": "核心布局或反馈规格；状态完成度仍须逐图核对。"
+        }
+      ],
+      "screenIds": [
+        "42-neighbors"
+      ],
+      "coreScreenIds": [
+        "42-neighbors"
+      ],
+      "supplementScreenIds": [],
+      "catalogScreenIds": [],
+      "debugScreenIds": []
+    },
+    {
+      "sourceFeatureId": "SRC-045",
+      "system": "城市报告",
+      "sourceScreen": "土地利用分析",
+      "sourceEvidence": [
+        {
+          "path": "game/src/ui/city_windows/city_analysis_dialog.gd",
+          "line": 11,
+          "anchor": "table.set_column_title(0"
+        }
+      ],
+      "links": [
+        {
+          "screenId": "X01-land-use-first",
+          "title": "土地利用分析 · 1 / 2",
+          "relation": "supplement_layout",
+          "aspect": "该功能的独立补充布局。"
+        },
+        {
+          "screenId": "X02-land-use-second",
+          "title": "土地利用分析 · 2 / 2",
+          "relation": "supplement_layout",
+          "aspect": "该功能的独立补充布局。"
+        }
+      ],
+      "screenIds": [
+        "X01-land-use-first",
+        "X02-land-use-second"
+      ],
+      "coreScreenIds": [],
+      "supplementScreenIds": [
+        "X01-land-use-first",
+        "X02-land-use-second"
+      ],
+      "catalogScreenIds": [],
+      "debugScreenIds": []
+    },
+    {
+      "sourceFeatureId": "SRC-046",
+      "system": "城市报告",
+      "sourceScreen": "城市报纸",
+      "sourceEvidence": [
+        {
+          "path": "game/src/ui/newspaper/newspaper_dialog.gd",
+          "line": 99,
+          "anchor": "const PAPER_NAMES"
+        }
+      ],
+      "links": [
+        {
+          "screenId": "43-newspaper",
+          "title": "城市报纸",
+          "relation": "core_layout",
+          "aspect": "核心布局或反馈规格；状态完成度仍须逐图核对。"
+        }
+      ],
+      "screenIds": [
+        "43-newspaper"
+      ],
+      "coreScreenIds": [
+        "43-newspaper"
+      ],
+      "supplementScreenIds": [],
+      "catalogScreenIds": [],
+      "debugScreenIds": []
+    },
+    {
+      "sourceFeatureId": "SRC-047",
+      "system": "城市报告",
+      "sourceScreen": "图书馆阅读与沉思",
+      "sourceEvidence": [
+        {
+          "path": "game/src/ui/city_windows/library_ruminate_windows.gd",
+          "line": 6,
+          "anchor": "const TEXT_RESOURCE_IDS"
+        }
+      ],
+      "links": [
+        {
+          "screenId": "54-library",
+          "title": "图书馆 · 阅读与思考",
+          "relation": "core_layout",
+          "aspect": "核心布局或反馈规格；状态完成度仍须逐图核对。"
+        }
+      ],
+      "screenIds": [
+        "54-library"
+      ],
+      "coreScreenIds": [
+        "54-library"
+      ],
+      "supplementScreenIds": [],
+      "catalogScreenIds": [],
+      "debugScreenIds": []
+    },
+    {
+      "sourceFeatureId": "SRC-048",
+      "system": "事件",
+      "sourceScreen": "里程碑/发明/庆典/国民警卫队",
+      "sourceEvidence": [
+        {
+          "path": "game/src/ui/shell/city_dialog_registry.gd",
+          "line": 195,
+          "anchor": "picture_notice_dialog = PictureDialogView"
+        }
+      ],
+      "links": [
+        {
+          "screenId": "58-milestone",
+          "title": "城市里程碑与奖励通知",
+          "relation": "core_layout",
+          "aspect": "核心布局或反馈规格；状态完成度仍须逐图核对。"
+        }
+      ],
+      "screenIds": [
+        "58-milestone"
+      ],
+      "coreScreenIds": [
+        "58-milestone"
+      ],
+      "supplementScreenIds": [],
+      "catalogScreenIds": [],
+      "debugScreenIds": []
+    },
+    {
+      "sourceFeatureId": "SRC-049",
+      "system": "事件",
+      "sourceScreen": "居民反对建造",
+      "sourceEvidence": [
+        {
+          "path": "game/src/ui/shell/city_dialog_registry.gd",
+          "line": 176,
+          "anchor": "\"Citizen Objection\""
+        }
+      ],
+      "links": [
+        {
+          "screenId": "56-citizen-objection",
+          "title": "市民异议与森林保护抗议",
+          "relation": "core_layout",
+          "aspect": "核心布局或反馈规格；状态完成度仍须逐图核对。"
+        }
+      ],
+      "screenIds": [
+        "56-citizen-objection"
+      ],
+      "coreScreenIds": [
+        "56-citizen-objection"
+      ],
+      "supplementScreenIds": [],
+      "catalogScreenIds": [],
+      "debugScreenIds": []
+    },
+    {
+      "sourceFeatureId": "SRC-050",
+      "system": "事件",
+      "sourceScreen": "军事基地提议",
+      "sourceEvidence": [
+        {
+          "path": "game/src/ui/shell/city_dialog_registry.gd",
+          "line": 210,
+          "anchor": "military_dialog.title"
+        }
+      ],
+      "links": [
+        {
+          "screenId": "57-military-proposal",
+          "title": "军事基地提案",
+          "relation": "core_layout",
+          "aspect": "核心布局或反馈规格；状态完成度仍须逐图核对。"
+        }
+      ],
+      "screenIds": [
+        "57-military-proposal"
+      ],
+      "coreScreenIds": [
+        "57-military-proposal"
+      ],
+      "supplementScreenIds": [],
+      "catalogScreenIds": [],
+      "debugScreenIds": []
+    },
+    {
+      "sourceFeatureId": "SRC-051",
+      "system": "事件",
+      "sourceScreen": "灾害菜单与紧急态",
+      "sourceEvidence": [
+        {
+          "path": "game/src/ui/shell/city_menu_bar.gd",
+          "line": 47,
+          "anchor": "const DISASTER_ITEMS"
+        }
+      ],
+      "links": [
+        {
+          "screenId": "55-disasters",
+          "title": "灾害与应急调度",
+          "relation": "core_layout",
+          "aspect": "核心布局或反馈规格；状态完成度仍须逐图核对。"
+        },
+        {
+          "screenId": "E-disasters-1",
+          "title": "灾害事件目录 · 1 / 3",
+          "relation": "disaster_catalog",
+          "aspect": "灾害菜单中的具体条目或附加类型。"
+        },
+        {
+          "screenId": "E-disasters-2",
+          "title": "灾害事件目录 · 2 / 3",
+          "relation": "disaster_catalog",
+          "aspect": "灾害菜单中的具体条目或附加类型。"
+        },
+        {
+          "screenId": "E-disasters-3",
+          "title": "灾害事件目录 · 3 / 3",
+          "relation": "disaster_catalog",
+          "aspect": "灾害菜单中的具体条目或附加类型。"
+        }
+      ],
+      "screenIds": [
+        "55-disasters",
+        "E-disasters-1",
+        "E-disasters-2",
+        "E-disasters-3"
+      ],
+      "coreScreenIds": [
+        "55-disasters"
+      ],
+      "supplementScreenIds": [],
+      "catalogScreenIds": [
+        "E-disasters-1",
+        "E-disasters-2",
+        "E-disasters-3"
+      ],
+      "debugScreenIds": []
+    },
+    {
+      "sourceFeatureId": "SRC-052",
+      "system": "事件",
+      "sourceScreen": "剧本完成/失败/破产",
+      "sourceEvidence": [
+        {
+          "path": "game/src/application/reports.gd",
+          "line": 526,
+          "anchor": "match event.type:"
+        }
+      ],
+      "links": [
+        {
+          "screenId": "10-scenario-result",
+          "title": "剧本结算与城市结局",
+          "relation": "core_layout",
+          "aspect": "核心布局或反馈规格；状态完成度仍须逐图核对。"
+        }
+      ],
+      "screenIds": [
+        "10-scenario-result"
+      ],
+      "coreScreenIds": [
+        "10-scenario-result"
+      ],
+      "supplementScreenIds": [],
+      "catalogScreenIds": [],
+      "debugScreenIds": []
+    },
+    {
+      "sourceFeatureId": "SRC-053",
+      "system": "设置",
+      "sourceScreen": "通用设置",
+      "sourceEvidence": [
+        {
+          "path": "game/src/ui/settings/app_settings_dialog.tscn",
+          "line": 21,
+          "anchor": "[node name=\"General\""
+        }
+      ],
+      "links": [
+        {
+          "screenId": "44-settings-general",
+          "title": "设置 · 通用",
+          "relation": "core_layout",
+          "aspect": "核心布局或反馈规格；状态完成度仍须逐图核对。"
+        }
+      ],
+      "screenIds": [
+        "44-settings-general"
+      ],
+      "coreScreenIds": [
+        "44-settings-general"
+      ],
+      "supplementScreenIds": [],
+      "catalogScreenIds": [],
+      "debugScreenIds": []
+    },
+    {
+      "sourceFeatureId": "SRC-054",
+      "system": "设置",
+      "sourceScreen": "界面设置",
+      "sourceEvidence": [
+        {
+          "path": "game/src/ui/settings/app_settings_dialog.tscn",
+          "line": 111,
+          "anchor": "[node name=\"UI\""
+        }
+      ],
+      "links": [
+        {
+          "screenId": "45-settings-ui",
+          "title": "设置 · 界面",
+          "relation": "core_layout",
+          "aspect": "核心布局或反馈规格；状态完成度仍须逐图核对。"
+        }
+      ],
+      "screenIds": [
+        "45-settings-ui"
+      ],
+      "coreScreenIds": [
+        "45-settings-ui"
+      ],
+      "supplementScreenIds": [],
+      "catalogScreenIds": [],
+      "debugScreenIds": []
+    },
+    {
+      "sourceFeatureId": "SRC-055",
+      "system": "设置",
+      "sourceScreen": "音频设置",
+      "sourceEvidence": [
+        {
+          "path": "game/src/ui/settings/app_settings_dialog.tscn",
+          "line": 186,
+          "anchor": "[node name=\"Audio\""
+        }
+      ],
+      "links": [
+        {
+          "screenId": "46-settings-audio",
+          "title": "设置 · 音频",
+          "relation": "core_layout",
+          "aspect": "核心布局或反馈规格；状态完成度仍须逐图核对。"
+        }
+      ],
+      "screenIds": [
+        "46-settings-audio"
+      ],
+      "coreScreenIds": [
+        "46-settings-audio"
+      ],
+      "supplementScreenIds": [],
+      "catalogScreenIds": [],
+      "debugScreenIds": []
+    },
+    {
+      "sourceFeatureId": "SRC-056",
+      "system": "设置",
+      "sourceScreen": "画面设置",
+      "sourceEvidence": [
+        {
+          "path": "game/src/ui/settings/app_settings_dialog.tscn",
+          "line": 332,
+          "anchor": "[node name=\"Graphics\""
+        }
+      ],
+      "links": [
+        {
+          "screenId": "47-settings-graphics",
+          "title": "设置 · 画面",
+          "relation": "core_layout",
+          "aspect": "核心布局或反馈规格；状态完成度仍须逐图核对。"
+        }
+      ],
+      "screenIds": [
+        "47-settings-graphics"
+      ],
+      "coreScreenIds": [
+        "47-settings-graphics"
+      ],
+      "supplementScreenIds": [],
+      "catalogScreenIds": [],
+      "debugScreenIds": []
+    },
+    {
+      "sourceFeatureId": "SRC-057",
+      "system": "设置",
+      "sourceScreen": "操作重绑定",
+      "sourceEvidence": [
+        {
+          "path": "game/src/ui/settings/controls_binding_list.gd",
+          "line": 1,
+          "anchor": "class_name"
+        }
+      ],
+      "links": [
+        {
+          "screenId": "48-settings-controls",
+          "title": "设置 · 操作",
+          "relation": "core_layout",
+          "aspect": "核心布局或反馈规格；状态完成度仍须逐图核对。"
+        }
+      ],
+      "screenIds": [
+        "48-settings-controls"
+      ],
+      "coreScreenIds": [
+        "48-settings-controls"
+      ],
+      "supplementScreenIds": [],
+      "catalogScreenIds": [],
+      "debugScreenIds": []
+    },
+    {
+      "sourceFeatureId": "SRC-058",
+      "system": "设置",
+      "sourceScreen": "数据包设置",
+      "sourceEvidence": [
+        {
+          "path": "game/src/ui/settings/app_settings_dialog.tscn",
+          "line": 607,
+          "anchor": "[node name=\"Data\""
+        }
+      ],
+      "links": [
+        {
+          "screenId": "49-settings-data",
+          "title": "设置 · 导入数据",
+          "relation": "core_layout",
+          "aspect": "核心布局或反馈规格；状态完成度仍须逐图核对。"
+        }
+      ],
+      "screenIds": [
+        "49-settings-data"
+      ],
+      "coreScreenIds": [
+        "49-settings-data"
+      ],
+      "supplementScreenIds": [],
+      "catalogScreenIds": [],
+      "debugScreenIds": []
+    },
+    {
+      "sourceFeatureId": "SRC-059",
+      "system": "设置",
+      "sourceScreen": "模组管理",
+      "sourceEvidence": [
+        {
+          "path": "game/src/ui/settings/mods_settings_panel.gd",
+          "line": 14,
+          "anchor": "const COLUMN_TITLES"
+        }
+      ],
+      "links": [
+        {
+          "screenId": "50-settings-mods",
+          "title": "设置 · 模组",
+          "relation": "core_layout",
+          "aspect": "核心布局或反馈规格；状态完成度仍须逐图核对。"
+        }
+      ],
+      "screenIds": [
+        "50-settings-mods"
+      ],
+      "coreScreenIds": [
+        "50-settings-mods"
+      ],
+      "supplementScreenIds": [],
+      "catalogScreenIds": [],
+      "debugScreenIds": []
+    },
+    {
+      "sourceFeatureId": "SRC-060",
+      "system": "设置",
+      "sourceScreen": "更新检查",
+      "sourceEvidence": [
+        {
+          "path": "game/src/ui/settings/update_check_dialog.gd",
+          "line": 27,
+          "anchor": "func show_update"
+        }
+      ],
+      "links": [
+        {
+          "screenId": "52-updates",
+          "title": "检查更新",
+          "relation": "core_layout",
+          "aspect": "核心布局或反馈规格；状态完成度仍须逐图核对。"
+        }
+      ],
+      "screenIds": [
+        "52-updates"
+      ],
+      "coreScreenIds": [
+        "52-updates"
+      ],
+      "supplementScreenIds": [],
+      "catalogScreenIds": [],
+      "debugScreenIds": []
+    },
+    {
+      "sourceFeatureId": "SRC-061",
+      "system": "辅助",
+      "sourceScreen": "工具帮助与关于",
+      "sourceEvidence": [
+        {
+          "path": "game/src/ui/shell/button_help_dialog.gd",
+          "line": 1,
+          "anchor": "class_name"
+        }
+      ],
+      "links": [
+        {
+          "screenId": "53-help-about",
+          "title": "帮助与关于",
+          "relation": "core_layout",
+          "aspect": "核心布局或反馈规格；状态完成度仍须逐图核对。"
+        }
+      ],
+      "screenIds": [
+        "53-help-about"
+      ],
+      "coreScreenIds": [
+        "53-help-about"
+      ],
+      "supplementScreenIds": [],
+      "catalogScreenIds": [],
+      "debugScreenIds": []
+    },
+    {
+      "sourceFeatureId": "SRC-062",
+      "system": "辅助",
+      "sourceScreen": "错误/等待/进度/提示",
+      "sourceEvidence": [
+        {
+          "path": "game/src/ui/shared/progress_overlay.gd",
+          "line": 1,
+          "anchor": "class_name"
+        }
+      ],
+      "links": [
+        {
+          "screenId": "11-loading",
+          "title": "正在进入城市",
+          "relation": "core_layout",
+          "aspect": "核心布局或反馈规格；状态完成度仍须逐图核对。"
+        },
+        {
+          "screenId": "69-confirmation",
+          "title": "通用确认 · 未保存更改",
+          "relation": "core_layout",
+          "aspect": "核心布局或反馈规格；状态完成度仍须逐图核对。"
+        },
+        {
+          "screenId": "70-errors",
+          "title": "异常、空态与条件不足",
+          "relation": "core_layout",
+          "aspect": "核心布局或反馈规格；状态完成度仍须逐图核对。"
+        }
+      ],
+      "screenIds": [
+        "11-loading",
+        "69-confirmation",
+        "70-errors"
+      ],
+      "coreScreenIds": [
+        "11-loading",
+        "69-confirmation",
+        "70-errors"
+      ],
+      "supplementScreenIds": [],
+      "catalogScreenIds": [],
+      "debugScreenIds": []
+    },
+    {
+      "sourceFeatureId": "SRC-063",
+      "system": "SCURK",
+      "sourceScreen": "图块资源浏览",
+      "sourceEvidence": [
+        {
+          "path": "game/src/ui/scurk/scurk_tile_browser.gd",
+          "line": 1,
+          "anchor": "class_name"
+        }
+      ],
+      "links": [
+        {
+          "screenId": "60-scurk-browser",
+          "title": "SCURK · 图块浏览",
+          "relation": "core_layout",
+          "aspect": "核心布局或反馈规格；状态完成度仍须逐图核对。"
+        }
+      ],
+      "screenIds": [
+        "60-scurk-browser"
+      ],
+      "coreScreenIds": [
+        "60-scurk-browser"
+      ],
+      "supplementScreenIds": [],
+      "catalogScreenIds": [],
+      "debugScreenIds": []
+    },
+    {
+      "sourceFeatureId": "SRC-064",
+      "system": "SCURK",
+      "sourceScreen": "精灵编辑器画布",
+      "sourceEvidence": [
+        {
+          "path": "game/src/ui/scurk/scurk_editor_drawing_controls.gd",
+          "line": 1,
+          "anchor": "class_name"
+        }
+      ],
+      "links": [
+        {
+          "screenId": "59-scurk-editor",
+          "title": "SCURK · 图块编辑",
+          "relation": "core_layout",
+          "aspect": "核心布局或反馈规格；状态完成度仍须逐图核对。"
+        },
+        {
+          "screenId": "X33-scurk-drawing-options",
+          "title": "SCURK · 绘画与等距选项",
+          "relation": "supplement_layout",
+          "aspect": "该功能的独立补充布局。"
+        }
+      ],
+      "screenIds": [
+        "59-scurk-editor",
+        "X33-scurk-drawing-options"
+      ],
+      "coreScreenIds": [
+        "59-scurk-editor"
+      ],
+      "supplementScreenIds": [
+        "X33-scurk-drawing-options"
+      ],
+      "catalogScreenIds": [],
+      "debugScreenIds": []
+    },
+    {
+      "sourceFeatureId": "SRC-065",
+      "system": "SCURK",
+      "sourceScreen": "色板与纹理",
+      "sourceEvidence": [
+        {
+          "path": "game/src/ui/scurk/scurk_editor_palette_panel.gd",
+          "line": 1,
+          "anchor": "class_name"
+        }
+      ],
+      "links": [
+        {
+          "screenId": "59-scurk-editor",
+          "title": "SCURK · 图块编辑",
+          "relation": "core_layout",
+          "aspect": "核心布局或反馈规格；状态完成度仍须逐图核对。"
+        },
+        {
+          "screenId": "61-scurk-metadata",
+          "title": "SCURK · 图层与元数据",
+          "relation": "core_layout",
+          "aspect": "核心布局或反馈规格；状态完成度仍须逐图核对。"
+        },
+        {
+          "screenId": "X24-scurk-palette",
+          "title": "SCURK · 索引色与纹理",
+          "relation": "supplement_layout",
+          "aspect": "该功能的独立补充布局。"
+        }
+      ],
+      "screenIds": [
+        "59-scurk-editor",
+        "61-scurk-metadata",
+        "X24-scurk-palette"
+      ],
+      "coreScreenIds": [
+        "59-scurk-editor",
+        "61-scurk-metadata"
+      ],
+      "supplementScreenIds": [
+        "X24-scurk-palette"
+      ],
+      "catalogScreenIds": [],
+      "debugScreenIds": []
+    },
+    {
+      "sourceFeatureId": "SRC-066",
+      "system": "SCURK",
+      "sourceScreen": "图层/印章/历史/元数据",
+      "sourceEvidence": [
+        {
+          "path": "game/src/ui/scurk/scurk_editor_studio.gd",
+          "line": 7,
+          "anchor": "enum LayerAction"
+        }
+      ],
+      "links": [
+        {
+          "screenId": "59-scurk-editor",
+          "title": "SCURK · 图块编辑",
+          "relation": "core_layout",
+          "aspect": "核心布局或反馈规格；状态完成度仍须逐图核对。"
+        },
+        {
+          "screenId": "61-scurk-metadata",
+          "title": "SCURK · 图层与元数据",
+          "relation": "core_layout",
+          "aspect": "核心布局或反馈规格；状态完成度仍须逐图核对。"
+        },
+        {
+          "screenId": "X25-scurk-layers",
+          "title": "SCURK · 图层管理",
+          "relation": "supplement_layout",
+          "aspect": "该功能的独立补充布局。"
+        },
+        {
+          "screenId": "X26-scurk-stamps",
+          "title": "SCURK · 印章库",
+          "relation": "supplement_layout",
+          "aspect": "该功能的独立补充布局。"
+        },
+        {
+          "screenId": "X27-scurk-history",
+          "title": "SCURK · 编辑历史",
+          "relation": "supplement_layout",
+          "aspect": "该功能的独立补充布局。"
+        },
+        {
+          "screenId": "X34-scurk-project-metadata",
+          "title": "SCURK · 工程元数据",
+          "relation": "supplement_layout",
+          "aspect": "该功能的独立补充布局。"
+        }
+      ],
+      "screenIds": [
+        "59-scurk-editor",
+        "61-scurk-metadata",
+        "X25-scurk-layers",
+        "X26-scurk-stamps",
+        "X27-scurk-history",
+        "X34-scurk-project-metadata"
+      ],
+      "coreScreenIds": [
+        "59-scurk-editor",
+        "61-scurk-metadata"
+      ],
+      "supplementScreenIds": [
+        "X25-scurk-layers",
+        "X26-scurk-stamps",
+        "X27-scurk-history",
+        "X34-scurk-project-metadata"
+      ],
+      "catalogScreenIds": [],
+      "debugScreenIds": []
+    },
+    {
+      "sourceFeatureId": "SRC-067",
+      "system": "SCURK",
+      "sourceScreen": "工程文件与恢复",
+      "sourceEvidence": [
+        {
+          "path": "game/src/ui/scurk/scurk_editor_toolbar.gd",
+          "line": 43,
+          "anchor": "func build"
+        }
+      ],
+      "links": [
+        {
+          "screenId": "59-scurk-editor",
+          "title": "SCURK · 图块编辑",
+          "relation": "core_layout",
+          "aspect": "核心布局或反馈规格；状态完成度仍须逐图核对。"
+        },
+        {
+          "screenId": "65-scurk-recovery",
+          "title": "SCURK · 工程恢复与导入导出",
+          "relation": "core_layout",
+          "aspect": "核心布局或反馈规格；状态完成度仍须逐图核对。"
+        },
+        {
+          "screenId": "69-confirmation",
+          "title": "通用确认 · 未保存更改",
+          "relation": "core_layout",
+          "aspect": "核心布局或反馈规格；状态完成度仍须逐图核对。"
+        },
+        {
+          "screenId": "X32-scurk-recover-confirm",
+          "title": "SCURK · 恢复自动保存工程",
+          "relation": "supplement_layout",
+          "aspect": "该功能的独立补充布局。"
+        }
+      ],
+      "screenIds": [
+        "59-scurk-editor",
+        "65-scurk-recovery",
+        "69-confirmation",
+        "X32-scurk-recover-confirm"
+      ],
+      "coreScreenIds": [
+        "59-scurk-editor",
+        "65-scurk-recovery",
+        "69-confirmation"
+      ],
+      "supplementScreenIds": [
+        "X32-scurk-recover-confirm"
+      ],
+      "catalogScreenIds": [],
+      "debugScreenIds": []
+    },
+    {
+      "sourceFeatureId": "SRC-068",
+      "system": "SCURK",
+      "sourceScreen": "图像导入/导出及视图生成",
+      "sourceEvidence": [
+        {
+          "path": "game/src/ui/scurk/scurk_editor_dialogs.gd",
+          "line": 5,
+          "anchor": "const EXPORT_FORMATS"
+        }
+      ],
+      "links": [
+        {
+          "screenId": "61-scurk-metadata",
+          "title": "SCURK · 图层与元数据",
+          "relation": "core_layout",
+          "aspect": "核心布局或反馈规格；状态完成度仍须逐图核对。"
+        },
+        {
+          "screenId": "65-scurk-recovery",
+          "title": "SCURK · 工程恢复与导入导出",
+          "relation": "core_layout",
+          "aspect": "核心布局或反馈规格；状态完成度仍须逐图核对。"
+        },
+        {
+          "screenId": "X29-scurk-import-offset",
+          "title": "SCURK · 图像导入预览",
+          "relation": "supplement_layout",
+          "aspect": "该功能的独立补充布局。"
+        },
+        {
+          "screenId": "X30-scurk-export-options",
+          "title": "SCURK · 导出格式与视图",
+          "relation": "supplement_layout",
+          "aspect": "该功能的独立补充布局。"
+        },
+        {
+          "screenId": "X31-scurk-generate-views",
+          "title": "SCURK · 生成中小视图",
+          "relation": "supplement_layout",
+          "aspect": "该功能的独立补充布局。"
+        }
+      ],
+      "screenIds": [
+        "61-scurk-metadata",
+        "65-scurk-recovery",
+        "X29-scurk-import-offset",
+        "X30-scurk-export-options",
+        "X31-scurk-generate-views"
+      ],
+      "coreScreenIds": [
+        "61-scurk-metadata",
+        "65-scurk-recovery"
+      ],
+      "supplementScreenIds": [
+        "X29-scurk-import-offset",
+        "X30-scurk-export-options",
+        "X31-scurk-generate-views"
+      ],
+      "catalogScreenIds": [],
+      "debugScreenIds": []
+    },
+    {
+      "sourceFeatureId": "SRC-069",
+      "system": "SCURK",
+      "sourceScreen": "Pick & Copy与差异",
+      "sourceEvidence": [
+        {
+          "path": "game/src/ui/scurk/scurk_pick_copy_control.gd",
+          "line": 1,
+          "anchor": "class_name"
+        }
+      ],
+      "links": [
+        {
+          "screenId": "62-scurk-pick-copy",
+          "title": "SCURK · 拾取与复制",
+          "relation": "core_layout",
+          "aspect": "核心布局或反馈规格；状态完成度仍须逐图核对。"
+        },
+        {
+          "screenId": "X35-scurk-copy-confirm",
+          "title": "SCURK · 复制全部确认",
+          "relation": "supplement_layout",
+          "aspect": "该功能的独立补充布局。"
+        }
+      ],
+      "screenIds": [
+        "62-scurk-pick-copy",
+        "X35-scurk-copy-confirm"
+      ],
+      "coreScreenIds": [
+        "62-scurk-pick-copy"
+      ],
+      "supplementScreenIds": [
+        "X35-scurk-copy-confirm"
+      ],
+      "catalogScreenIds": [],
+      "debugScreenIds": []
+    },
+    {
+      "sourceFeatureId": "SRC-070",
+      "system": "SCURK",
+      "sourceScreen": "环境上下文预览",
+      "sourceEvidence": [
+        {
+          "path": "game/src/ui/scurk/scurk_editor_studio.gd",
+          "line": 144,
+          "anchor": "Context/Content/Options/Networks"
+        }
+      ],
+      "links": [
+        {
+          "screenId": "X28-scurk-context",
+          "title": "SCURK · 环境上下文预览",
+          "relation": "supplement_layout",
+          "aspect": "该功能的独立补充布局。"
+        }
+      ],
+      "screenIds": [
+        "X28-scurk-context"
+      ],
+      "coreScreenIds": [],
+      "supplementScreenIds": [
+        "X28-scurk-context"
+      ],
+      "catalogScreenIds": [],
+      "debugScreenIds": []
+    },
+    {
+      "sourceFeatureId": "SRC-071",
+      "system": "SCURK",
+      "sourceScreen": "Place & Print",
+      "sourceEvidence": [
+        {
+          "path": "game/src/ui/scurk/scurk_place_print_control.gd",
+          "line": 17,
+          "anchor": "const MODE_OBJECTS"
+        }
+      ],
+      "links": [
+        {
+          "screenId": "63-scurk-place-print",
+          "title": "SCURK · 放置与打印",
+          "relation": "core_layout",
+          "aspect": "核心布局或反馈规格；状态完成度仍须逐图核对。"
+        }
+      ],
+      "screenIds": [
+        "63-scurk-place-print"
+      ],
+      "coreScreenIds": [
+        "63-scurk-place-print"
+      ],
+      "supplementScreenIds": [],
+      "catalogScreenIds": [],
+      "debugScreenIds": []
+    },
+    {
+      "sourceFeatureId": "SRC-072",
+      "system": "SCURK",
+      "sourceScreen": "打印与PDF预览",
+      "sourceEvidence": [
+        {
+          "path": "game/src/ui/scurk/scurk_print_control.tscn",
+          "line": 33,
+          "anchor": "text = \"Prints of the City\""
+        }
+      ],
+      "links": [
+        {
+          "screenId": "64-scurk-print",
+          "title": "SCURK · 打印与 PDF",
+          "relation": "core_layout",
+          "aspect": "核心布局或反馈规格；状态完成度仍须逐图核对。"
+        }
+      ],
+      "screenIds": [
+        "64-scurk-print"
+      ],
+      "coreScreenIds": [
+        "64-scurk-print"
+      ],
+      "supplementScreenIds": [],
+      "catalogScreenIds": [],
+      "debugScreenIds": []
+    },
+    {
+      "sourceFeatureId": "SRC-073",
+      "system": "调试",
+      "sourceScreen": "Debug主窗口",
+      "sourceEvidence": [
+        {
+          "path": "game/src/debug/debug_overlay.gd",
+          "line": 51,
+          "anchor": "var tabs: TabContainer"
+        }
+      ],
+      "links": [
+        {
+          "screenId": "66-debug",
+          "title": "调试窗口",
+          "relation": "core_layout",
+          "aspect": "核心布局或反馈规格；状态完成度仍须逐图核对。"
+        },
+        {
+          "screenId": "D-simulation",
+          "title": "调试 · 模拟耗时",
+          "relation": "developer_layout",
+          "aspect": "一个独立Debug页签。"
+        },
+        {
+          "screenId": "D-metrics",
+          "title": "调试 · 指标与内存",
+          "relation": "developer_layout",
+          "aspect": "一个独立Debug页签。"
+        },
+        {
+          "screenId": "D-microsims",
+          "title": "调试 · MicroSims",
+          "relation": "developer_layout",
+          "aspect": "一个独立Debug页签。"
+        },
+        {
+          "screenId": "D-moving-things",
+          "title": "调试 · 移动物记录",
+          "relation": "developer_layout",
+          "aspect": "一个独立Debug页签。"
+        },
+        {
+          "screenId": "D-tile-counts",
+          "title": "调试 · 图块数量",
+          "relation": "developer_layout",
+          "aspect": "一个独立Debug页签。"
+        },
+        {
+          "screenId": "D-state",
+          "title": "调试 · 模拟内部状态",
+          "relation": "developer_layout",
+          "aspect": "一个独立Debug页签。"
+        },
+        {
+          "screenId": "D-actions",
+          "title": "调试 · 模拟与测试操作",
+          "relation": "developer_layout",
+          "aspect": "一个独立Debug页签。"
+        },
+        {
+          "screenId": "D-steps",
+          "title": "调试 · 单步日志",
+          "relation": "developer_layout",
+          "aspect": "一个独立Debug页签。"
+        },
+        {
+          "screenId": "D-chunks",
+          "title": "调试 · 资料块与字节差异",
+          "relation": "developer_layout",
+          "aspect": "一个独立Debug页签。"
+        },
+        {
+          "screenId": "D-misc",
+          "title": "调试 · MISC字值编辑",
+          "relation": "developer_layout",
+          "aspect": "一个独立Debug页签。"
+        },
+        {
+          "screenId": "D-scenario",
+          "title": "调试 · 剧本目标与灾害预览",
+          "relation": "developer_layout",
+          "aspect": "一个独立Debug页签。"
+        }
+      ],
+      "screenIds": [
+        "66-debug",
+        "D-simulation",
+        "D-metrics",
+        "D-microsims",
+        "D-moving-things",
+        "D-tile-counts",
+        "D-state",
+        "D-actions",
+        "D-steps",
+        "D-chunks",
+        "D-misc",
+        "D-scenario"
+      ],
+      "coreScreenIds": [
+        "66-debug"
+      ],
+      "supplementScreenIds": [],
+      "catalogScreenIds": [],
+      "debugScreenIds": [
+        "D-simulation",
+        "D-metrics",
+        "D-microsims",
+        "D-moving-things",
+        "D-tile-counts",
+        "D-state",
+        "D-actions",
+        "D-steps",
+        "D-chunks",
+        "D-misc",
+        "D-scenario"
+      ]
+    },
+    {
+      "sourceFeatureId": "SRC-074",
+      "system": "调试",
+      "sourceScreen": "Trip Query出行查询",
+      "sourceEvidence": [
+        {
+          "path": "docs/debug-tools.md",
+          "line": 9,
+          "anchor": "Two Query tools"
+        }
+      ],
+      "links": [
+        {
+          "screenId": "29-trip-query",
+          "title": "出行查询 · Trip Query",
+          "relation": "core_layout",
+          "aspect": "核心布局或反馈规格；状态完成度仍须逐图核对。"
+        },
+        {
+          "screenId": "T-query-1",
+          "title": "工具目录 · 查询",
+          "relation": "tool_catalog",
+          "aspect": "该功能相关工具选择条目；不代替操作确认/执行结果。"
+        }
+      ],
+      "screenIds": [
+        "29-trip-query",
+        "T-query-1"
+      ],
+      "coreScreenIds": [
+        "29-trip-query"
+      ],
+      "supplementScreenIds": [],
+      "catalogScreenIds": [
+        "T-query-1"
+      ],
+      "debugScreenIds": []
+    },
+    {
+      "sourceFeatureId": "SRC-075",
+      "system": "调试",
+      "sourceScreen": "Tile Inspector",
+      "sourceEvidence": [
+        {
+          "path": "docs/debug-tools.md",
+          "line": 43,
+          "anchor": "## Tile Inspector"
+        }
+      ],
+      "links": [
+        {
+          "screenId": "30-tile-inspector",
+          "title": "地块检查 · Tile Inspector",
+          "relation": "core_layout",
+          "aspect": "核心布局或反馈规格；状态完成度仍须逐图核对。"
+        },
+        {
+          "screenId": "T-query-1",
+          "title": "工具目录 · 查询",
+          "relation": "tool_catalog",
+          "aspect": "该功能相关工具选择条目；不代替操作确认/执行结果。"
+        }
+      ],
+      "screenIds": [
+        "30-tile-inspector",
+        "T-query-1"
+      ],
+      "coreScreenIds": [
+        "30-tile-inspector"
+      ],
+      "supplementScreenIds": [],
+      "catalogScreenIds": [
+        "T-query-1"
+      ],
+      "debugScreenIds": []
+    },
+    {
+      "sourceFeatureId": "SRC-076",
+      "system": "调试",
+      "sourceScreen": "调试图层与性能HUD",
+      "sourceEvidence": [
+        {
+          "path": "docs/debug-tools.md",
+          "line": 62,
+          "anchor": "## Debug menu"
+        }
+      ],
+      "links": [
+        {
+          "screenId": "66-debug",
+          "title": "调试窗口",
+          "relation": "core_layout",
+          "aspect": "核心布局或反馈规格；状态完成度仍须逐图核对。"
+        },
+        {
+          "screenId": "D-actions",
+          "title": "调试 · 模拟与测试操作",
+          "relation": "developer_partial_aspect",
+          "aspect": "Debug模式开关与模拟/视图测试动作。"
+        },
+        {
+          "screenId": "D-scenario",
+          "title": "调试 · 剧本目标与灾害预览",
+          "relation": "developer_partial_aspect",
+          "aspect": "在模拟副本中执行灾害预览。"
+        }
+      ],
+      "screenIds": [
+        "66-debug",
+        "D-actions",
+        "D-scenario"
+      ],
+      "coreScreenIds": [
+        "66-debug"
+      ],
+      "supplementScreenIds": [],
+      "catalogScreenIds": [],
+      "debugScreenIds": [
+        "D-actions",
+        "D-scenario"
+      ]
+    },
+    {
+      "sourceFeatureId": "SRC-077",
+      "system": "调试",
+      "sourceScreen": "控制台与脚本",
+      "sourceEvidence": [
+        {
+          "path": "game/src/ui/console/console_window.gd",
+          "line": 67,
+          "anchor": "func _build"
+        }
+      ],
+      "links": [
+        {
+          "screenId": "67-console",
+          "title": "脚本控制台",
+          "relation": "core_layout",
+          "aspect": "核心布局或反馈规格；状态完成度仍须逐图核对。"
+        }
+      ],
+      "screenIds": [
+        "67-console"
+      ],
+      "coreScreenIds": [
+        "67-console"
+      ],
+      "supplementScreenIds": [],
+      "catalogScreenIds": [],
+      "debugScreenIds": []
+    }
+  ],
+  "screenToSources": [
+    {
+      "screenId": "01-main-menu",
+      "title": "云间城记",
+      "sourceFeatureIds": [
+        "SRC-001"
+      ],
+      "specFile": "docs/screens.json",
+      "designFile": "designs/01-main-menu.png",
+      "relationOnly": true
+    },
+    {
+      "screenId": "02-assets-required",
+      "title": "首次启动 · 资源未就绪",
+      "sourceFeatureIds": [
+        "SRC-001",
+        "SRC-002"
+      ],
+      "specFile": "docs/screens.json",
+      "designFile": "designs/02-assets-required.png",
+      "relationOnly": true
+    },
+    {
+      "screenId": "03-new-city",
+      "title": "新建城市 · 城市资料",
+      "sourceFeatureIds": [
+        "SRC-004"
+      ],
+      "specFile": "docs/screens.json",
+      "designFile": "designs/03-new-city.png",
+      "relationOnly": true
+    },
+    {
+      "screenId": "04-terrain-preview",
+      "title": "新建城市 · 地形预览",
+      "sourceFeatureIds": [
+        "SRC-005",
+        "SRC-006"
+      ],
+      "specFile": "docs/screens.json",
+      "designFile": "designs/04-terrain-preview.png",
+      "relationOnly": true
+    },
+    {
+      "screenId": "05-open-city",
+      "title": "打开城市",
+      "sourceFeatureIds": [
+        "SRC-007"
+      ],
+      "specFile": "docs/screens.json",
+      "designFile": "designs/05-open-city.png",
+      "relationOnly": true
+    },
+    {
+      "screenId": "06-autosaves",
+      "title": "最近自动存档",
+      "sourceFeatureIds": [
+        "SRC-008"
+      ],
+      "specFile": "docs/screens.json",
+      "designFile": "designs/06-autosaves.png",
+      "relationOnly": true
+    },
+    {
+      "screenId": "07-scenario-select",
+      "title": "挑战剧本 · 选择",
+      "sourceFeatureIds": [
+        "SRC-007",
+        "SRC-014"
+      ],
+      "specFile": "docs/screens.json",
+      "designFile": "designs/07-scenario-select.png",
+      "relationOnly": true
+    },
+    {
+      "screenId": "08-scenario-intro",
+      "title": "剧本简报",
+      "sourceFeatureIds": [
+        "SRC-014"
+      ],
+      "specFile": "docs/screens.json",
+      "designFile": "designs/08-scenario-intro.png",
+      "relationOnly": true
+    },
+    {
+      "screenId": "09-scenario-goals",
+      "title": "剧本目标 · 进度",
+      "sourceFeatureIds": [
+        "SRC-015"
+      ],
+      "specFile": "docs/screens.json",
+      "designFile": "designs/09-scenario-goals.png",
+      "relationOnly": true
+    },
+    {
+      "screenId": "10-scenario-result",
+      "title": "剧本结算与城市结局",
+      "sourceFeatureIds": [
+        "SRC-052"
+      ],
+      "specFile": "docs/screens.json",
+      "designFile": "designs/10-scenario-result.png",
+      "relationOnly": true
+    },
+    {
+      "screenId": "11-loading",
+      "title": "正在进入城市",
+      "sourceFeatureIds": [
+        "SRC-007",
+        "SRC-062"
+      ],
+      "specFile": "docs/screens.json",
+      "designFile": "designs/11-loading.png",
+      "relationOnly": true
+    },
+    {
+      "screenId": "12-city-hud",
+      "title": "云岫城 · 城市主界面",
+      "sourceFeatureIds": [
+        "SRC-016",
+        "SRC-017",
+        "SRC-018",
+        "SRC-019",
+        "SRC-020",
+        "SRC-031"
+      ],
+      "specFile": "docs/screens.json",
+      "designFile": "designs/12-city-hud.png",
+      "relationOnly": true
+    },
+    {
+      "screenId": "13-construction-zones",
+      "title": "施工目录 · 分区",
+      "sourceFeatureIds": [
+        "SRC-019",
+        "SRC-020",
+        "SRC-021"
+      ],
+      "specFile": "docs/screens.json",
+      "designFile": "designs/13-construction-zones.png",
+      "relationOnly": true
+    },
+    {
+      "screenId": "14-construction-transport",
+      "title": "施工目录 · 交通",
+      "sourceFeatureIds": [
+        "SRC-019",
+        "SRC-020"
+      ],
+      "specFile": "docs/screens.json",
+      "designFile": "designs/14-construction-transport.png",
+      "relationOnly": true
+    },
+    {
+      "screenId": "15-construction-utilities",
+      "title": "施工目录 · 电力与供水",
+      "sourceFeatureIds": [
+        "SRC-019",
+        "SRC-020",
+        "SRC-022"
+      ],
+      "specFile": "docs/screens.json",
+      "designFile": "designs/15-construction-utilities.png",
+      "relationOnly": true
+    },
+    {
+      "screenId": "16-construction-services",
+      "title": "施工目录 · 公共服务",
+      "sourceFeatureIds": [
+        "SRC-019",
+        "SRC-020"
+      ],
+      "specFile": "docs/screens.json",
+      "designFile": "designs/16-construction-services.png",
+      "relationOnly": true
+    },
+    {
+      "screenId": "17-landscape-tools",
+      "title": "地形与拆除",
+      "sourceFeatureIds": [
+        "SRC-006",
+        "SRC-019",
+        "SRC-020",
+        "SRC-021"
+      ],
+      "specFile": "docs/screens.json",
+      "designFile": "designs/17-landscape-tools.png",
+      "relationOnly": true
+    },
+    {
+      "screenId": "18-rewards-arcologies",
+      "title": "奖励与生态城",
+      "sourceFeatureIds": [
+        "SRC-019",
+        "SRC-020",
+        "SRC-023"
+      ],
+      "specFile": "docs/screens.json",
+      "designFile": "designs/18-rewards-arcologies.png",
+      "relationOnly": true
+    },
+    {
+      "screenId": "19-bridge-choice",
+      "title": "选择桥梁",
+      "sourceFeatureIds": [
+        "SRC-024"
+      ],
+      "specFile": "docs/screens.json",
+      "designFile": "designs/19-bridge-choice.png",
+      "relationOnly": true
+    },
+    {
+      "screenId": "20-route-confirm",
+      "title": "路线施工确认",
+      "sourceFeatureIds": [
+        "SRC-025",
+        "SRC-026"
+      ],
+      "specFile": "docs/screens.json",
+      "designFile": "designs/20-route-confirm.png",
+      "relationOnly": true
+    },
+    {
+      "screenId": "21-underground",
+      "title": "地下视图",
+      "sourceFeatureIds": [
+        "SRC-031"
+      ],
+      "specFile": "docs/screens.json",
+      "designFile": "designs/21-underground.png",
+      "relationOnly": true
+    },
+    {
+      "screenId": "22-city-map",
+      "title": "城市地图",
+      "sourceFeatureIds": [
+        "SRC-018",
+        "SRC-033"
+      ],
+      "specFile": "docs/screens.json",
+      "designFile": "designs/22-city-map.png",
+      "relationOnly": true
+    },
+    {
+      "screenId": "23-power-data",
+      "title": "数据视图 · 电力供应",
+      "sourceFeatureIds": [
+        "SRC-032"
+      ],
+      "specFile": "docs/screens.json",
+      "designFile": "designs/23-power-data.png",
+      "relationOnly": true
+    },
+    {
+      "screenId": "24-water-data",
+      "title": "数据视图 · 水源供应",
+      "sourceFeatureIds": [
+        "SRC-032"
+      ],
+      "specFile": "docs/screens.json",
+      "designFile": "designs/24-water-data.png",
+      "relationOnly": true
+    },
+    {
+      "screenId": "25-environment-data",
+      "title": "数据视图 · 环境与交通",
+      "sourceFeatureIds": [
+        "SRC-032"
+      ],
+      "specFile": "docs/screens.json",
+      "designFile": "designs/25-environment-data.png",
+      "relationOnly": true
+    },
+    {
+      "screenId": "26-city-data",
+      "title": "数据视图 · 城市指标",
+      "sourceFeatureIds": [
+        "SRC-032"
+      ],
+      "specFile": "docs/screens.json",
+      "designFile": "designs/26-city-data.png",
+      "relationOnly": true
+    },
+    {
+      "screenId": "27-query",
+      "title": "建筑与地块查询",
+      "sourceFeatureIds": [
+        "SRC-028"
+      ],
+      "specFile": "docs/screens.json",
+      "designFile": "designs/27-query.png",
+      "relationOnly": true
+    },
+    {
+      "screenId": "28-naming",
+      "title": "标牌与体育场命名",
+      "sourceFeatureIds": [
+        "SRC-029",
+        "SRC-030"
+      ],
+      "specFile": "docs/screens.json",
+      "designFile": "designs/28-naming.png",
+      "relationOnly": true
+    },
+    {
+      "screenId": "29-trip-query",
+      "title": "出行查询 · Trip Query",
+      "sourceFeatureIds": [
+        "SRC-074"
+      ],
+      "specFile": "docs/screens.json",
+      "designFile": "designs/29-trip-query.png",
+      "relationOnly": true
+    },
+    {
+      "screenId": "30-tile-inspector",
+      "title": "地块检查 · Tile Inspector",
+      "sourceFeatureIds": [
+        "SRC-075"
+      ],
+      "specFile": "docs/screens.json",
+      "designFile": "designs/30-tile-inspector.png",
+      "relationOnly": true
+    },
+    {
+      "screenId": "31-budget",
+      "title": "预算总览",
+      "sourceFeatureIds": [
+        "SRC-034",
+        "SRC-035"
+      ],
+      "specFile": "docs/screens.json",
+      "designFile": "designs/31-budget.png",
+      "relationOnly": true
+    },
+    {
+      "screenId": "32-budget-history",
+      "title": "财政历史与明细",
+      "sourceFeatureIds": [
+        "SRC-036"
+      ],
+      "specFile": "docs/screens.json",
+      "designFile": "designs/32-budget-history.png",
+      "relationOnly": true
+    },
+    {
+      "screenId": "33-bonds",
+      "title": "债券管理",
+      "sourceFeatureIds": [
+        "SRC-037",
+        "SRC-038"
+      ],
+      "specFile": "docs/screens.json",
+      "designFile": "designs/33-bonds.png",
+      "relationOnly": true
+    },
+    {
+      "screenId": "34-budget-advisor",
+      "title": "财政顾问",
+      "sourceFeatureIds": [
+        "SRC-039"
+      ],
+      "specFile": "docs/screens.json",
+      "designFile": "designs/34-budget-advisor.png",
+      "relationOnly": true
+    },
+    {
+      "screenId": "35-ordinances",
+      "title": "城市条例",
+      "sourceFeatureIds": [
+        "SRC-040"
+      ],
+      "specFile": "docs/screens.json",
+      "designFile": "designs/35-ordinances.png",
+      "relationOnly": true
+    },
+    {
+      "screenId": "36-population",
+      "title": "人口统计",
+      "sourceFeatureIds": [
+        "SRC-041"
+      ],
+      "specFile": "docs/screens.json",
+      "designFile": "designs/36-population.png",
+      "relationOnly": true
+    },
+    {
+      "screenId": "37-health",
+      "title": "居民卫生",
+      "sourceFeatureIds": [
+        "SRC-041"
+      ],
+      "specFile": "docs/screens.json",
+      "designFile": "designs/37-health.png",
+      "relationOnly": true
+    },
+    {
+      "screenId": "38-education",
+      "title": "居民教育",
+      "sourceFeatureIds": [
+        "SRC-041"
+      ],
+      "specFile": "docs/screens.json",
+      "designFile": "designs/38-education.png",
+      "relationOnly": true
+    },
+    {
+      "screenId": "39-industry-ratios",
+      "title": "产业结构",
+      "sourceFeatureIds": [
+        "SRC-042"
+      ],
+      "specFile": "docs/screens.json",
+      "designFile": "designs/39-industry-ratios.png",
+      "relationOnly": true
+    },
+    {
+      "screenId": "40-industry-tax-demand",
+      "title": "产业税率与需求",
+      "sourceFeatureIds": [
+        "SRC-042"
+      ],
+      "specFile": "docs/screens.json",
+      "designFile": "designs/40-industry-tax-demand.png",
+      "relationOnly": true
+    },
+    {
+      "screenId": "41-graphs",
+      "title": "城市趋势图",
+      "sourceFeatureIds": [
+        "SRC-043"
+      ],
+      "specFile": "docs/screens.json",
+      "designFile": "designs/41-graphs.png",
+      "relationOnly": true
+    },
+    {
+      "screenId": "42-neighbors",
+      "title": "邻城与全国",
+      "sourceFeatureIds": [
+        "SRC-044"
+      ],
+      "specFile": "docs/screens.json",
+      "designFile": "designs/42-neighbors.png",
+      "relationOnly": true
+    },
+    {
+      "screenId": "43-newspaper",
+      "title": "城市报纸",
+      "sourceFeatureIds": [
+        "SRC-046"
+      ],
+      "specFile": "docs/screens.json",
+      "designFile": "designs/43-newspaper.png",
+      "relationOnly": true
+    },
+    {
+      "screenId": "44-settings-general",
+      "title": "设置 · 通用",
+      "sourceFeatureIds": [
+        "SRC-053"
+      ],
+      "specFile": "docs/screens.json",
+      "designFile": "designs/44-settings-general.png",
+      "relationOnly": true
+    },
+    {
+      "screenId": "45-settings-ui",
+      "title": "设置 · 界面",
+      "sourceFeatureIds": [
+        "SRC-054"
+      ],
+      "specFile": "docs/screens.json",
+      "designFile": "designs/45-settings-ui.png",
+      "relationOnly": true
+    },
+    {
+      "screenId": "46-settings-audio",
+      "title": "设置 · 音频",
+      "sourceFeatureIds": [
+        "SRC-055"
+      ],
+      "specFile": "docs/screens.json",
+      "designFile": "designs/46-settings-audio.png",
+      "relationOnly": true
+    },
+    {
+      "screenId": "47-settings-graphics",
+      "title": "设置 · 画面",
+      "sourceFeatureIds": [
+        "SRC-056"
+      ],
+      "specFile": "docs/screens.json",
+      "designFile": "designs/47-settings-graphics.png",
+      "relationOnly": true
+    },
+    {
+      "screenId": "48-settings-controls",
+      "title": "设置 · 操作",
+      "sourceFeatureIds": [
+        "SRC-057"
+      ],
+      "specFile": "docs/screens.json",
+      "designFile": "designs/48-settings-controls.png",
+      "relationOnly": true
+    },
+    {
+      "screenId": "49-settings-data",
+      "title": "设置 · 导入数据",
+      "sourceFeatureIds": [
+        "SRC-002",
+        "SRC-058"
+      ],
+      "specFile": "docs/screens.json",
+      "designFile": "designs/49-settings-data.png",
+      "relationOnly": true
+    },
+    {
+      "screenId": "50-settings-mods",
+      "title": "设置 · 模组",
+      "sourceFeatureIds": [
+        "SRC-059"
+      ],
+      "specFile": "docs/screens.json",
+      "designFile": "designs/50-settings-mods.png",
+      "relationOnly": true
+    },
+    {
+      "screenId": "51-import-assets",
+      "title": "资源导入 · 进度与结果",
+      "sourceFeatureIds": [
+        "SRC-002",
+        "SRC-003"
+      ],
+      "specFile": "docs/screens.json",
+      "designFile": "designs/51-import-assets.png",
+      "relationOnly": true
+    },
+    {
+      "screenId": "52-updates",
+      "title": "检查更新",
+      "sourceFeatureIds": [
+        "SRC-060"
+      ],
+      "specFile": "docs/screens.json",
+      "designFile": "designs/52-updates.png",
+      "relationOnly": true
+    },
+    {
+      "screenId": "53-help-about",
+      "title": "帮助与关于",
+      "sourceFeatureIds": [
+        "SRC-061"
+      ],
+      "specFile": "docs/screens.json",
+      "designFile": "designs/53-help-about.png",
+      "relationOnly": true
+    },
+    {
+      "screenId": "54-library",
+      "title": "图书馆 · 阅读与思考",
+      "sourceFeatureIds": [
+        "SRC-047"
+      ],
+      "specFile": "docs/screens.json",
+      "designFile": "designs/54-library.png",
+      "relationOnly": true
+    },
+    {
+      "screenId": "55-disasters",
+      "title": "灾害与应急调度",
+      "sourceFeatureIds": [
+        "SRC-019",
+        "SRC-027",
+        "SRC-051"
+      ],
+      "specFile": "docs/screens.json",
+      "designFile": "designs/55-disasters.png",
+      "relationOnly": true
+    },
+    {
+      "screenId": "56-citizen-objection",
+      "title": "市民异议与森林保护抗议",
+      "sourceFeatureIds": [
+        "SRC-020",
+        "SRC-049"
+      ],
+      "specFile": "docs/screens.json",
+      "designFile": "designs/56-citizen-objection.png",
+      "relationOnly": true
+    },
+    {
+      "screenId": "57-military-proposal",
+      "title": "军事基地提案",
+      "sourceFeatureIds": [
+        "SRC-050"
+      ],
+      "specFile": "docs/screens.json",
+      "designFile": "designs/57-military-proposal.png",
+      "relationOnly": true
+    },
+    {
+      "screenId": "58-milestone",
+      "title": "城市里程碑与奖励通知",
+      "sourceFeatureIds": [
+        "SRC-048"
+      ],
+      "specFile": "docs/screens.json",
+      "designFile": "designs/58-milestone.png",
+      "relationOnly": true
+    },
+    {
+      "screenId": "59-scurk-editor",
+      "title": "SCURK · 图块编辑",
+      "sourceFeatureIds": [
+        "SRC-064",
+        "SRC-065",
+        "SRC-066",
+        "SRC-067"
+      ],
+      "specFile": "docs/screens.json",
+      "designFile": "designs/59-scurk-editor.png",
+      "relationOnly": true
+    },
+    {
+      "screenId": "60-scurk-browser",
+      "title": "SCURK · 图块浏览",
+      "sourceFeatureIds": [
+        "SRC-063"
+      ],
+      "specFile": "docs/screens.json",
+      "designFile": "designs/60-scurk-browser.png",
+      "relationOnly": true
+    },
+    {
+      "screenId": "61-scurk-metadata",
+      "title": "SCURK · 图层与元数据",
+      "sourceFeatureIds": [
+        "SRC-065",
+        "SRC-066",
+        "SRC-068"
+      ],
+      "specFile": "docs/screens.json",
+      "designFile": "designs/61-scurk-metadata.png",
+      "relationOnly": true
+    },
+    {
+      "screenId": "62-scurk-pick-copy",
+      "title": "SCURK · 拾取与复制",
+      "sourceFeatureIds": [
+        "SRC-069"
+      ],
+      "specFile": "docs/screens.json",
+      "designFile": "designs/62-scurk-pick-copy.png",
+      "relationOnly": true
+    },
+    {
+      "screenId": "63-scurk-place-print",
+      "title": "SCURK · 放置与打印",
+      "sourceFeatureIds": [
+        "SRC-071"
+      ],
+      "specFile": "docs/screens.json",
+      "designFile": "designs/63-scurk-place-print.png",
+      "relationOnly": true
+    },
+    {
+      "screenId": "64-scurk-print",
+      "title": "SCURK · 打印与 PDF",
+      "sourceFeatureIds": [
+        "SRC-072"
+      ],
+      "specFile": "docs/screens.json",
+      "designFile": "designs/64-scurk-print.png",
+      "relationOnly": true
+    },
+    {
+      "screenId": "65-scurk-recovery",
+      "title": "SCURK · 工程恢复与导入导出",
+      "sourceFeatureIds": [
+        "SRC-067",
+        "SRC-068"
+      ],
+      "specFile": "docs/screens.json",
+      "designFile": "designs/65-scurk-recovery.png",
+      "relationOnly": true
+    },
+    {
+      "screenId": "66-debug",
+      "title": "调试窗口",
+      "sourceFeatureIds": [
+        "SRC-073",
+        "SRC-076"
+      ],
+      "specFile": "docs/screens.json",
+      "designFile": "designs/66-debug.png",
+      "relationOnly": true
+    },
+    {
+      "screenId": "67-console",
+      "title": "脚本控制台",
+      "sourceFeatureIds": [
+        "SRC-077"
+      ],
+      "specFile": "docs/screens.json",
+      "designFile": "designs/67-console.png",
+      "relationOnly": true
+    },
+    {
+      "screenId": "68-file-operations",
+      "title": "保存、重命名与导出",
+      "sourceFeatureIds": [
+        "SRC-008",
+        "SRC-010",
+        "SRC-011",
+        "SRC-012"
+      ],
+      "specFile": "docs/screens.json",
+      "designFile": "designs/68-file-operations.png",
+      "relationOnly": true
+    },
+    {
+      "screenId": "69-confirmation",
+      "title": "通用确认 · 未保存更改",
+      "sourceFeatureIds": [
+        "SRC-001",
+        "SRC-008",
+        "SRC-009",
+        "SRC-062",
+        "SRC-067"
+      ],
+      "specFile": "docs/screens.json",
+      "designFile": "designs/69-confirmation.png",
+      "relationOnly": true
+    },
+    {
+      "screenId": "70-errors",
+      "title": "异常、空态与条件不足",
+      "sourceFeatureIds": [
+        "SRC-011",
+        "SRC-020",
+        "SRC-062"
+      ],
+      "specFile": "docs/screens.json",
+      "designFile": "designs/70-errors.png",
+      "relationOnly": true
+    },
+    {
+      "screenId": "X01-land-use-first",
+      "title": "土地利用分析 · 1 / 2",
+      "sourceFeatureIds": [
+        "SRC-045"
+      ],
+      "specFile": "docs/screens.supplement.json",
+      "designFile": "designs/X01-land-use-first.png",
+      "relationOnly": true
+    },
+    {
+      "screenId": "X02-land-use-second",
+      "title": "土地利用分析 · 2 / 2",
+      "sourceFeatureIds": [
+        "SRC-045"
+      ],
+      "specFile": "docs/screens.supplement.json",
+      "designFile": "designs/X02-land-use-second.png",
+      "relationOnly": true
+    },
+    {
+      "screenId": "X03-annual-budget",
+      "title": "年度预算 · 结算复核",
+      "sourceFeatureIds": [
+        "SRC-035"
+      ],
+      "specFile": "docs/screens.supplement.json",
+      "designFile": "designs/X03-annual-budget.png",
+      "relationOnly": true
+    },
+    {
+      "screenId": "X04-monthly-budget-first",
+      "title": "财政逐月历史 · 上半年",
+      "sourceFeatureIds": [
+        "SRC-036"
+      ],
+      "specFile": "docs/screens.supplement.json",
+      "designFile": "designs/X04-monthly-budget-first.png",
+      "relationOnly": true
+    },
+    {
+      "screenId": "X05-monthly-budget-second",
+      "title": "财政逐月历史 · 下半年",
+      "sourceFeatureIds": [
+        "SRC-036"
+      ],
+      "specFile": "docs/screens.supplement.json",
+      "designFile": "designs/X05-monthly-budget-second.png",
+      "relationOnly": true
+    },
+    {
+      "screenId": "X06-bonds-complete",
+      "title": "债券 · 本金与年利息",
+      "sourceFeatureIds": [
+        "SRC-037"
+      ],
+      "specFile": "docs/screens.supplement.json",
+      "designFile": "designs/X06-bonds-complete.png",
+      "relationOnly": true
+    },
+    {
+      "screenId": "X07-bond-issue",
+      "title": "确认发行债券",
+      "sourceFeatureIds": [
+        "SRC-038"
+      ],
+      "specFile": "docs/screens.supplement.json",
+      "designFile": "designs/X07-bond-issue.png",
+      "relationOnly": true
+    },
+    {
+      "screenId": "X08-bond-repay",
+      "title": "确认偿还债券",
+      "sourceFeatureIds": [
+        "SRC-038"
+      ],
+      "specFile": "docs/screens.supplement.json",
+      "designFile": "designs/X08-bond-repay.png",
+      "relationOnly": true
+    },
+    {
+      "screenId": "X09-tile-set-load",
+      "title": "载入图块集 · Tile Set",
+      "sourceFeatureIds": [
+        "SRC-013"
+      ],
+      "specFile": "docs/screens.supplement.json",
+      "designFile": "designs/X09-tile-set-load.png",
+      "relationOnly": true
+    },
+    {
+      "screenId": "X10-tile-set-restore",
+      "title": "恢复原作图块集",
+      "sourceFeatureIds": [
+        "SRC-013"
+      ],
+      "specFile": "docs/screens.supplement.json",
+      "designFile": "designs/X10-tile-set-restore.png",
+      "relationOnly": true
+    },
+    {
+      "screenId": "X11-power-coal",
+      "title": "燃煤电厂 · 设施详情",
+      "sourceFeatureIds": [
+        "SRC-022"
+      ],
+      "specFile": "docs/screens.supplement.json",
+      "designFile": "designs/X11-power-coal.png",
+      "relationOnly": true
+    },
+    {
+      "screenId": "X12-power-hydro",
+      "title": "水力电厂 · 设施详情",
+      "sourceFeatureIds": [
+        "SRC-022"
+      ],
+      "specFile": "docs/screens.supplement.json",
+      "designFile": "designs/X12-power-hydro.png",
+      "relationOnly": true
+    },
+    {
+      "screenId": "X13-power-oil",
+      "title": "燃油电厂 · 设施详情",
+      "sourceFeatureIds": [
+        "SRC-022"
+      ],
+      "specFile": "docs/screens.supplement.json",
+      "designFile": "designs/X13-power-oil.png",
+      "relationOnly": true
+    },
+    {
+      "screenId": "X14-power-gas",
+      "title": "燃气电厂 · 设施详情",
+      "sourceFeatureIds": [
+        "SRC-022"
+      ],
+      "specFile": "docs/screens.supplement.json",
+      "designFile": "designs/X14-power-gas.png",
+      "relationOnly": true
+    },
+    {
+      "screenId": "X15-power-nuclear",
+      "title": "核电厂 · 设施详情",
+      "sourceFeatureIds": [
+        "SRC-022"
+      ],
+      "specFile": "docs/screens.supplement.json",
+      "designFile": "designs/X15-power-nuclear.png",
+      "relationOnly": true
+    },
+    {
+      "screenId": "X16-power-wind",
+      "title": "风力电厂 · 设施详情",
+      "sourceFeatureIds": [
+        "SRC-022"
+      ],
+      "specFile": "docs/screens.supplement.json",
+      "designFile": "designs/X16-power-wind.png",
+      "relationOnly": true
+    },
+    {
+      "screenId": "X17-power-solar",
+      "title": "太阳能电厂 · 设施详情",
+      "sourceFeatureIds": [
+        "SRC-022"
+      ],
+      "specFile": "docs/screens.supplement.json",
+      "designFile": "designs/X17-power-solar.png",
+      "relationOnly": true
+    },
+    {
+      "screenId": "X18-power-microwave",
+      "title": "微波电厂 · 设施详情",
+      "sourceFeatureIds": [
+        "SRC-022"
+      ],
+      "specFile": "docs/screens.supplement.json",
+      "designFile": "designs/X18-power-microwave.png",
+      "relationOnly": true
+    },
+    {
+      "screenId": "X19-power-fusion",
+      "title": "聚变电厂 · 设施详情",
+      "sourceFeatureIds": [
+        "SRC-022"
+      ],
+      "specFile": "docs/screens.supplement.json",
+      "designFile": "designs/X19-power-fusion.png",
+      "relationOnly": true
+    },
+    {
+      "screenId": "X20-arcology-plymouth",
+      "title": "普利茅斯生态城 · 建造详情",
+      "sourceFeatureIds": [
+        "SRC-023"
+      ],
+      "specFile": "docs/screens.supplement.json",
+      "designFile": "designs/X20-arcology-plymouth.png",
+      "relationOnly": true
+    },
+    {
+      "screenId": "X21-arcology-forest",
+      "title": "森林生态城 · 建造详情",
+      "sourceFeatureIds": [
+        "SRC-023"
+      ],
+      "specFile": "docs/screens.supplement.json",
+      "designFile": "designs/X21-arcology-forest.png",
+      "relationOnly": true
+    },
+    {
+      "screenId": "X22-arcology-darco",
+      "title": "达尔科生态城 · 建造详情",
+      "sourceFeatureIds": [
+        "SRC-023"
+      ],
+      "specFile": "docs/screens.supplement.json",
+      "designFile": "designs/X22-arcology-darco.png",
+      "relationOnly": true
+    },
+    {
+      "screenId": "X23-arcology-launch",
+      "title": "发射生态城 · 建造详情",
+      "sourceFeatureIds": [
+        "SRC-023"
+      ],
+      "specFile": "docs/screens.supplement.json",
+      "designFile": "designs/X23-arcology-launch.png",
+      "relationOnly": true
+    },
+    {
+      "screenId": "X24-scurk-palette",
+      "title": "SCURK · 索引色与纹理",
+      "sourceFeatureIds": [
+        "SRC-065"
+      ],
+      "specFile": "docs/screens.supplement.json",
+      "designFile": "designs/X24-scurk-palette.png",
+      "relationOnly": true
+    },
+    {
+      "screenId": "X25-scurk-layers",
+      "title": "SCURK · 图层管理",
+      "sourceFeatureIds": [
+        "SRC-066"
+      ],
+      "specFile": "docs/screens.supplement.json",
+      "designFile": "designs/X25-scurk-layers.png",
+      "relationOnly": true
+    },
+    {
+      "screenId": "X26-scurk-stamps",
+      "title": "SCURK · 印章库",
+      "sourceFeatureIds": [
+        "SRC-066"
+      ],
+      "specFile": "docs/screens.supplement.json",
+      "designFile": "designs/X26-scurk-stamps.png",
+      "relationOnly": true
+    },
+    {
+      "screenId": "X27-scurk-history",
+      "title": "SCURK · 编辑历史",
+      "sourceFeatureIds": [
+        "SRC-066"
+      ],
+      "specFile": "docs/screens.supplement.json",
+      "designFile": "designs/X27-scurk-history.png",
+      "relationOnly": true
+    },
+    {
+      "screenId": "X28-scurk-context",
+      "title": "SCURK · 环境上下文预览",
+      "sourceFeatureIds": [
+        "SRC-070"
+      ],
+      "specFile": "docs/screens.supplement.json",
+      "designFile": "designs/X28-scurk-context.png",
+      "relationOnly": true
+    },
+    {
+      "screenId": "X29-scurk-import-offset",
+      "title": "SCURK · 图像导入预览",
+      "sourceFeatureIds": [
+        "SRC-068"
+      ],
+      "specFile": "docs/screens.supplement.json",
+      "designFile": "designs/X29-scurk-import-offset.png",
+      "relationOnly": true
+    },
+    {
+      "screenId": "X30-scurk-export-options",
+      "title": "SCURK · 导出格式与视图",
+      "sourceFeatureIds": [
+        "SRC-068"
+      ],
+      "specFile": "docs/screens.supplement.json",
+      "designFile": "designs/X30-scurk-export-options.png",
+      "relationOnly": true
+    },
+    {
+      "screenId": "X31-scurk-generate-views",
+      "title": "SCURK · 生成中小视图",
+      "sourceFeatureIds": [
+        "SRC-068"
+      ],
+      "specFile": "docs/screens.supplement.json",
+      "designFile": "designs/X31-scurk-generate-views.png",
+      "relationOnly": true
+    },
+    {
+      "screenId": "X32-scurk-recover-confirm",
+      "title": "SCURK · 恢复自动保存工程",
+      "sourceFeatureIds": [
+        "SRC-067"
+      ],
+      "specFile": "docs/screens.supplement.json",
+      "designFile": "designs/X32-scurk-recover-confirm.png",
+      "relationOnly": true
+    },
+    {
+      "screenId": "X33-scurk-drawing-options",
+      "title": "SCURK · 绘画与等距选项",
+      "sourceFeatureIds": [
+        "SRC-064"
+      ],
+      "specFile": "docs/screens.supplement.json",
+      "designFile": "designs/X33-scurk-drawing-options.png",
+      "relationOnly": true
+    },
+    {
+      "screenId": "X34-scurk-project-metadata",
+      "title": "SCURK · 工程元数据",
+      "sourceFeatureIds": [
+        "SRC-066"
+      ],
+      "specFile": "docs/screens.supplement.json",
+      "designFile": "designs/X34-scurk-project-metadata.png",
+      "relationOnly": true
+    },
+    {
+      "screenId": "X35-scurk-copy-confirm",
+      "title": "SCURK · 复制全部确认",
+      "sourceFeatureIds": [
+        "SRC-069"
+      ],
+      "specFile": "docs/screens.supplement.json",
+      "designFile": "designs/X35-scurk-copy-confirm.png",
+      "relationOnly": true
+    },
+    {
+      "screenId": "X36-city-speed",
+      "title": "模拟速度 · 五档选择",
+      "sourceFeatureIds": [
+        "SRC-017"
+      ],
+      "specFile": "docs/screens.supplement.json",
+      "designFile": "designs/X36-city-speed.png",
+      "relationOnly": true
+    },
+    {
+      "screenId": "X37-view-camera-layers",
+      "title": "视角、图层与缩放",
+      "sourceFeatureIds": [
+        "SRC-018",
+        "SRC-031"
+      ],
+      "specFile": "docs/screens.supplement.json",
+      "designFile": "designs/X37-view-camera-layers.png",
+      "relationOnly": true
+    },
+    {
+      "screenId": "X38-query-technical",
+      "title": "建筑查询 · 技术字段",
+      "sourceFeatureIds": [
+        "SRC-028"
+      ],
+      "specFile": "docs/screens.supplement.json",
+      "designFile": "designs/X38-query-technical.png",
+      "relationOnly": true
+    },
+    {
+      "screenId": "X39-query-object",
+      "title": "建筑查询 · 移动对象",
+      "sourceFeatureIds": [
+        "SRC-028"
+      ],
+      "specFile": "docs/screens.supplement.json",
+      "designFile": "designs/X39-query-object.png",
+      "relationOnly": true
+    },
+    {
+      "screenId": "X40-city-rename",
+      "title": "重命名城市",
+      "sourceFeatureIds": [
+        "SRC-010"
+      ],
+      "specFile": "docs/screens.supplement.json",
+      "designFile": "designs/X40-city-rename.png",
+      "relationOnly": true
+    },
+    {
+      "screenId": "X41-city-export-png",
+      "title": "导出城市 PNG",
+      "sourceFeatureIds": [
+        "SRC-012"
+      ],
+      "specFile": "docs/screens.supplement.json",
+      "designFile": "designs/X41-city-export-png.png",
+      "relationOnly": true
+    },
+    {
+      "screenId": "X42-city-upgrade-sc2x",
+      "title": "确认升级为 SC2X",
+      "sourceFeatureIds": [
+        "SRC-011"
+      ],
+      "specFile": "docs/screens.supplement.json",
+      "designFile": "designs/X42-city-upgrade-sc2x.png",
+      "relationOnly": true
+    },
+    {
+      "screenId": "X43-ordinances-1",
+      "title": "城市条例 · 1 / 3",
+      "sourceFeatureIds": [
+        "SRC-040"
+      ],
+      "specFile": "docs/screens.supplement.json",
+      "designFile": "designs/X43-ordinances-1.png",
+      "relationOnly": true
+    },
+    {
+      "screenId": "X44-ordinances-2",
+      "title": "城市条例 · 2 / 3",
+      "sourceFeatureIds": [
+        "SRC-040"
+      ],
+      "specFile": "docs/screens.supplement.json",
+      "designFile": "designs/X44-ordinances-2.png",
+      "relationOnly": true
+    },
+    {
+      "screenId": "X45-ordinances-3",
+      "title": "城市条例 · 3 / 3",
+      "sourceFeatureIds": [
+        "SRC-040"
+      ],
+      "specFile": "docs/screens.supplement.json",
+      "designFile": "designs/X45-ordinances-3.png",
+      "relationOnly": true
+    },
+    {
+      "screenId": "T-bulldozer-1",
+      "title": "工具目录 · 拆除与整地 1/2",
+      "sourceFeatureIds": [
+        "SRC-006",
+        "SRC-019",
+        "SRC-021"
+      ],
+      "specFile": "docs/screens.catalogs.json",
+      "designFile": "designs/T-bulldozer-1.png",
+      "relationOnly": true
+    },
+    {
+      "screenId": "T-bulldozer-2",
+      "title": "工具目录 · 拆除与整地 2/2",
+      "sourceFeatureIds": [
+        "SRC-006",
+        "SRC-019",
+        "SRC-021"
+      ],
+      "specFile": "docs/screens.catalogs.json",
+      "designFile": "designs/T-bulldozer-2.png",
+      "relationOnly": true
+    },
+    {
+      "screenId": "T-nature-1",
+      "title": "工具目录 · 自然景观",
+      "sourceFeatureIds": [
+        "SRC-006",
+        "SRC-019"
+      ],
+      "specFile": "docs/screens.catalogs.json",
+      "designFile": "designs/T-nature-1.png",
+      "relationOnly": true
+    },
+    {
+      "screenId": "T-dispatch-1",
+      "title": "工具目录 · 救灾派遣",
+      "sourceFeatureIds": [
+        "SRC-019",
+        "SRC-027"
+      ],
+      "specFile": "docs/screens.catalogs.json",
+      "designFile": "designs/T-dispatch-1.png",
+      "relationOnly": true
+    },
+    {
+      "screenId": "T-power-1",
+      "title": "工具目录 · 电力 1/2",
+      "sourceFeatureIds": [
+        "SRC-019",
+        "SRC-022"
+      ],
+      "specFile": "docs/screens.catalogs.json",
+      "designFile": "designs/T-power-1.png",
+      "relationOnly": true
+    },
+    {
+      "screenId": "T-power-2",
+      "title": "工具目录 · 电力 2/2",
+      "sourceFeatureIds": [
+        "SRC-019",
+        "SRC-022"
+      ],
+      "specFile": "docs/screens.catalogs.json",
+      "designFile": "designs/T-power-2.png",
+      "relationOnly": true
+    },
+    {
+      "screenId": "T-water-1",
+      "title": "工具目录 · 供水",
+      "sourceFeatureIds": [
+        "SRC-019",
+        "SRC-020"
+      ],
+      "specFile": "docs/screens.catalogs.json",
+      "designFile": "designs/T-water-1.png",
+      "relationOnly": true
+    },
+    {
+      "screenId": "T-rewards-1",
+      "title": "工具目录 · 奖励建筑 1/2",
+      "sourceFeatureIds": [
+        "SRC-019",
+        "SRC-023"
+      ],
+      "specFile": "docs/screens.catalogs.json",
+      "designFile": "designs/T-rewards-1.png",
+      "relationOnly": true
+    },
+    {
+      "screenId": "T-rewards-2",
+      "title": "工具目录 · 奖励建筑 2/2",
+      "sourceFeatureIds": [
+        "SRC-019",
+        "SRC-023"
+      ],
+      "specFile": "docs/screens.catalogs.json",
+      "designFile": "designs/T-rewards-2.png",
+      "relationOnly": true
+    },
+    {
+      "screenId": "T-roads-1",
+      "title": "工具目录 · 道路",
+      "sourceFeatureIds": [
+        "SRC-019",
+        "SRC-020"
+      ],
+      "specFile": "docs/screens.catalogs.json",
+      "designFile": "designs/T-roads-1.png",
+      "relationOnly": true
+    },
+    {
+      "screenId": "T-rail-1",
+      "title": "工具目录 · 轨道交通",
+      "sourceFeatureIds": [
+        "SRC-019",
+        "SRC-020"
+      ],
+      "specFile": "docs/screens.catalogs.json",
+      "designFile": "designs/T-rail-1.png",
+      "relationOnly": true
+    },
+    {
+      "screenId": "T-ports-1",
+      "title": "工具目录 · 港口与机场",
+      "sourceFeatureIds": [
+        "SRC-019",
+        "SRC-020"
+      ],
+      "specFile": "docs/screens.catalogs.json",
+      "designFile": "designs/T-ports-1.png",
+      "relationOnly": true
+    },
+    {
+      "screenId": "T-residential-1",
+      "title": "工具目录 · 住宅分区",
+      "sourceFeatureIds": [
+        "SRC-019",
+        "SRC-021"
+      ],
+      "specFile": "docs/screens.catalogs.json",
+      "designFile": "designs/T-residential-1.png",
+      "relationOnly": true
+    },
+    {
+      "screenId": "T-commercial-1",
+      "title": "工具目录 · 商业分区",
+      "sourceFeatureIds": [
+        "SRC-019",
+        "SRC-021"
+      ],
+      "specFile": "docs/screens.catalogs.json",
+      "designFile": "designs/T-commercial-1.png",
+      "relationOnly": true
+    },
+    {
+      "screenId": "T-industrial-1",
+      "title": "工具目录 · 工业分区",
+      "sourceFeatureIds": [
+        "SRC-019",
+        "SRC-021"
+      ],
+      "specFile": "docs/screens.catalogs.json",
+      "designFile": "designs/T-industrial-1.png",
+      "relationOnly": true
+    },
+    {
+      "screenId": "T-education-1",
+      "title": "工具目录 · 教育",
+      "sourceFeatureIds": [
+        "SRC-019",
+        "SRC-020"
+      ],
+      "specFile": "docs/screens.catalogs.json",
+      "designFile": "designs/T-education-1.png",
+      "relationOnly": true
+    },
+    {
+      "screenId": "T-services-1",
+      "title": "工具目录 · 市政服务",
+      "sourceFeatureIds": [
+        "SRC-019",
+        "SRC-020"
+      ],
+      "specFile": "docs/screens.catalogs.json",
+      "designFile": "designs/T-services-1.png",
+      "relationOnly": true
+    },
+    {
+      "screenId": "T-parks-1",
+      "title": "工具目录 · 游憩设施",
+      "sourceFeatureIds": [
+        "SRC-019",
+        "SRC-020"
+      ],
+      "specFile": "docs/screens.catalogs.json",
+      "designFile": "designs/T-parks-1.png",
+      "relationOnly": true
+    },
+    {
+      "screenId": "T-signs-1",
+      "title": "工具目录 · 标牌",
+      "sourceFeatureIds": [
+        "SRC-019",
+        "SRC-029"
+      ],
+      "specFile": "docs/screens.catalogs.json",
+      "designFile": "designs/T-signs-1.png",
+      "relationOnly": true
+    },
+    {
+      "screenId": "T-query-1",
+      "title": "工具目录 · 查询",
+      "sourceFeatureIds": [
+        "SRC-019",
+        "SRC-028",
+        "SRC-074",
+        "SRC-075"
+      ],
+      "specFile": "docs/screens.catalogs.json",
+      "designFile": "designs/T-query-1.png",
+      "relationOnly": true
+    },
+    {
+      "screenId": "T-centering-1",
+      "title": "工具目录 · 视角",
+      "sourceFeatureIds": [
+        "SRC-018",
+        "SRC-019"
+      ],
+      "specFile": "docs/screens.catalogs.json",
+      "designFile": "designs/T-centering-1.png",
+      "relationOnly": true
+    },
+    {
+      "screenId": "M-structures",
+      "title": "城市地图 · 建筑结构",
+      "sourceFeatureIds": [
+        "SRC-033"
+      ],
+      "specFile": "docs/screens.catalogs.json",
+      "designFile": "designs/M-structures.png",
+      "relationOnly": true
+    },
+    {
+      "screenId": "M-zones",
+      "title": "城市地图 · 分区",
+      "sourceFeatureIds": [
+        "SRC-032",
+        "SRC-033"
+      ],
+      "specFile": "docs/screens.catalogs.json",
+      "designFile": "designs/M-zones.png",
+      "relationOnly": true
+    },
+    {
+      "screenId": "M-roads",
+      "title": "城市地图 · 道路",
+      "sourceFeatureIds": [
+        "SRC-033"
+      ],
+      "specFile": "docs/screens.catalogs.json",
+      "designFile": "designs/M-roads.png",
+      "relationOnly": true
+    },
+    {
+      "screenId": "M-rail",
+      "title": "城市地图 · 铁路",
+      "sourceFeatureIds": [
+        "SRC-033"
+      ],
+      "specFile": "docs/screens.catalogs.json",
+      "designFile": "designs/M-rail.png",
+      "relationOnly": true
+    },
+    {
+      "screenId": "M-traffic",
+      "title": "城市地图 · 交通量",
+      "sourceFeatureIds": [
+        "SRC-033"
+      ],
+      "specFile": "docs/screens.catalogs.json",
+      "designFile": "designs/M-traffic.png",
+      "relationOnly": true
+    },
+    {
+      "screenId": "M-power",
+      "title": "城市地图 · 供电",
+      "sourceFeatureIds": [
+        "SRC-033"
+      ],
+      "specFile": "docs/screens.catalogs.json",
+      "designFile": "designs/M-power.png",
+      "relationOnly": true
+    },
+    {
+      "screenId": "M-water",
+      "title": "城市地图 · 供水",
+      "sourceFeatureIds": [
+        "SRC-033"
+      ],
+      "specFile": "docs/screens.catalogs.json",
+      "designFile": "designs/M-water.png",
+      "relationOnly": true
+    },
+    {
+      "screenId": "M-density",
+      "title": "城市地图 · 人口密度",
+      "sourceFeatureIds": [
+        "SRC-033"
+      ],
+      "specFile": "docs/screens.catalogs.json",
+      "designFile": "designs/M-density.png",
+      "relationOnly": true
+    },
+    {
+      "screenId": "M-growth",
+      "title": "城市地图 · 增长速度",
+      "sourceFeatureIds": [
+        "SRC-033"
+      ],
+      "specFile": "docs/screens.catalogs.json",
+      "designFile": "designs/M-growth.png",
+      "relationOnly": true
+    },
+    {
+      "screenId": "M-crime",
+      "title": "城市地图 · 犯罪率",
+      "sourceFeatureIds": [
+        "SRC-033"
+      ],
+      "specFile": "docs/screens.catalogs.json",
+      "designFile": "designs/M-crime.png",
+      "relationOnly": true
+    },
+    {
+      "screenId": "M-police_power",
+      "title": "城市地图 · 警力覆盖",
+      "sourceFeatureIds": [
+        "SRC-033"
+      ],
+      "specFile": "docs/screens.catalogs.json",
+      "designFile": "designs/M-police_power.png",
+      "relationOnly": true
+    },
+    {
+      "screenId": "M-police_stations",
+      "title": "城市地图 · 警察局",
+      "sourceFeatureIds": [
+        "SRC-033"
+      ],
+      "specFile": "docs/screens.catalogs.json",
+      "designFile": "designs/M-police_stations.png",
+      "relationOnly": true
+    },
+    {
+      "screenId": "M-pollution",
+      "title": "城市地图 · 污染",
+      "sourceFeatureIds": [
+        "SRC-033"
+      ],
+      "specFile": "docs/screens.catalogs.json",
+      "designFile": "designs/M-pollution.png",
+      "relationOnly": true
+    },
+    {
+      "screenId": "M-land_value",
+      "title": "城市地图 · 地价",
+      "sourceFeatureIds": [
+        "SRC-033"
+      ],
+      "specFile": "docs/screens.catalogs.json",
+      "designFile": "designs/M-land_value.png",
+      "relationOnly": true
+    },
+    {
+      "screenId": "M-fire_power",
+      "title": "城市地图 · 消防覆盖",
+      "sourceFeatureIds": [
+        "SRC-033"
+      ],
+      "specFile": "docs/screens.catalogs.json",
+      "designFile": "designs/M-fire_power.png",
+      "relationOnly": true
+    },
+    {
+      "screenId": "M-fire_stations",
+      "title": "城市地图 · 消防站",
+      "sourceFeatureIds": [
+        "SRC-033"
+      ],
+      "specFile": "docs/screens.catalogs.json",
+      "designFile": "designs/M-fire_stations.png",
+      "relationOnly": true
+    },
+    {
+      "screenId": "M-schools",
+      "title": "城市地图 · 学校",
+      "sourceFeatureIds": [
+        "SRC-033"
+      ],
+      "specFile": "docs/screens.catalogs.json",
+      "designFile": "designs/M-schools.png",
+      "relationOnly": true
+    },
+    {
+      "screenId": "M-colleges",
+      "title": "城市地图 · 学院",
+      "sourceFeatureIds": [
+        "SRC-033"
+      ],
+      "specFile": "docs/screens.catalogs.json",
+      "designFile": "designs/M-colleges.png",
+      "relationOnly": true
+    },
+    {
+      "screenId": "V-city",
+      "title": "等距视图 · 城市",
+      "sourceFeatureIds": [
+        "SRC-031"
+      ],
+      "specFile": "docs/screens.catalogs.json",
+      "designFile": "designs/V-city.png",
+      "relationOnly": true
+    },
+    {
+      "screenId": "V-underground",
+      "title": "等距视图 · 地下",
+      "sourceFeatureIds": [
+        "SRC-031"
+      ],
+      "specFile": "docs/screens.catalogs.json",
+      "designFile": "designs/V-underground.png",
+      "relationOnly": true
+    },
+    {
+      "screenId": "V-density",
+      "title": "等距视图 · 人口密度",
+      "sourceFeatureIds": [
+        "SRC-032"
+      ],
+      "specFile": "docs/screens.catalogs.json",
+      "designFile": "designs/V-density.png",
+      "relationOnly": true
+    },
+    {
+      "screenId": "V-growth",
+      "title": "等距视图 · 增长速度",
+      "sourceFeatureIds": [
+        "SRC-032"
+      ],
+      "specFile": "docs/screens.catalogs.json",
+      "designFile": "designs/V-growth.png",
+      "relationOnly": true
+    },
+    {
+      "screenId": "V-traffic",
+      "title": "等距视图 · 交通",
+      "sourceFeatureIds": [
+        "SRC-032"
+      ],
+      "specFile": "docs/screens.catalogs.json",
+      "designFile": "designs/V-traffic.png",
+      "relationOnly": true
+    },
+    {
+      "screenId": "V-pollution",
+      "title": "等距视图 · 污染",
+      "sourceFeatureIds": [
+        "SRC-032"
+      ],
+      "specFile": "docs/screens.catalogs.json",
+      "designFile": "designs/V-pollution.png",
+      "relationOnly": true
+    },
+    {
+      "screenId": "V-crime",
+      "title": "等距视图 · 犯罪",
+      "sourceFeatureIds": [
+        "SRC-032"
+      ],
+      "specFile": "docs/screens.catalogs.json",
+      "designFile": "designs/V-crime.png",
+      "relationOnly": true
+    },
+    {
+      "screenId": "V-police_power",
+      "title": "等距视图 · 警力覆盖",
+      "sourceFeatureIds": [
+        "SRC-032"
+      ],
+      "specFile": "docs/screens.catalogs.json",
+      "designFile": "designs/V-police_power.png",
+      "relationOnly": true
+    },
+    {
+      "screenId": "V-fire_power",
+      "title": "等距视图 · 消防覆盖",
+      "sourceFeatureIds": [
+        "SRC-032"
+      ],
+      "specFile": "docs/screens.catalogs.json",
+      "designFile": "designs/V-fire_power.png",
+      "relationOnly": true
+    },
+    {
+      "screenId": "V-land_value",
+      "title": "等距视图 · 地价",
+      "sourceFeatureIds": [
+        "SRC-032"
+      ],
+      "specFile": "docs/screens.catalogs.json",
+      "designFile": "designs/V-land_value.png",
+      "relationOnly": true
+    },
+    {
+      "screenId": "V-water",
+      "title": "等距视图 · 供水",
+      "sourceFeatureIds": [
+        "SRC-032"
+      ],
+      "specFile": "docs/screens.catalogs.json",
+      "designFile": "designs/V-water.png",
+      "relationOnly": true
+    },
+    {
+      "screenId": "V-power",
+      "title": "等距视图 · 供电",
+      "sourceFeatureIds": [
+        "SRC-032"
+      ],
+      "specFile": "docs/screens.catalogs.json",
+      "designFile": "designs/V-power.png",
+      "relationOnly": true
+    },
+    {
+      "screenId": "V-height",
+      "title": "等距视图 · 高度图",
+      "sourceFeatureIds": [
+        "SRC-032"
+      ],
+      "specFile": "docs/screens.catalogs.json",
+      "designFile": "designs/V-height.png",
+      "relationOnly": true
+    },
+    {
+      "screenId": "G-00",
+      "title": "城市趋势 · 城市规模",
+      "sourceFeatureIds": [
+        "SRC-043"
+      ],
+      "specFile": "docs/screens.catalogs.json",
+      "designFile": "designs/G-00.png",
+      "relationOnly": true
+    },
+    {
+      "screenId": "G-01",
+      "title": "城市趋势 · 居民",
+      "sourceFeatureIds": [
+        "SRC-043"
+      ],
+      "specFile": "docs/screens.catalogs.json",
+      "designFile": "designs/G-01.png",
+      "relationOnly": true
+    },
+    {
+      "screenId": "G-02",
+      "title": "城市趋势 · 商业",
+      "sourceFeatureIds": [
+        "SRC-043"
+      ],
+      "specFile": "docs/screens.catalogs.json",
+      "designFile": "designs/G-02.png",
+      "relationOnly": true
+    },
+    {
+      "screenId": "G-03",
+      "title": "城市趋势 · 工业",
+      "sourceFeatureIds": [
+        "SRC-043"
+      ],
+      "specFile": "docs/screens.catalogs.json",
+      "designFile": "designs/G-03.png",
+      "relationOnly": true
+    },
+    {
+      "screenId": "G-04",
+      "title": "城市趋势 · 交通",
+      "sourceFeatureIds": [
+        "SRC-043"
+      ],
+      "specFile": "docs/screens.catalogs.json",
+      "designFile": "designs/G-04.png",
+      "relationOnly": true
+    },
+    {
+      "screenId": "G-05",
+      "title": "城市趋势 · 污染",
+      "sourceFeatureIds": [
+        "SRC-043"
+      ],
+      "specFile": "docs/screens.catalogs.json",
+      "designFile": "designs/G-05.png",
+      "relationOnly": true
+    },
+    {
+      "screenId": "G-06",
+      "title": "城市趋势 · 城市价值",
+      "sourceFeatureIds": [
+        "SRC-043"
+      ],
+      "specFile": "docs/screens.catalogs.json",
+      "designFile": "designs/G-06.png",
+      "relationOnly": true
+    },
+    {
+      "screenId": "G-07",
+      "title": "城市趋势 · 犯罪",
+      "sourceFeatureIds": [
+        "SRC-043"
+      ],
+      "specFile": "docs/screens.catalogs.json",
+      "designFile": "designs/G-07.png",
+      "relationOnly": true
+    },
+    {
+      "screenId": "G-08",
+      "title": "城市趋势 · 供电百分比",
+      "sourceFeatureIds": [
+        "SRC-043"
+      ],
+      "specFile": "docs/screens.catalogs.json",
+      "designFile": "designs/G-08.png",
+      "relationOnly": true
+    },
+    {
+      "screenId": "G-09",
+      "title": "城市趋势 · 供水百分比",
+      "sourceFeatureIds": [
+        "SRC-043"
+      ],
+      "specFile": "docs/screens.catalogs.json",
+      "designFile": "designs/G-09.png",
+      "relationOnly": true
+    },
+    {
+      "screenId": "G-10",
+      "title": "城市趋势 · 健康",
+      "sourceFeatureIds": [
+        "SRC-043"
+      ],
+      "specFile": "docs/screens.catalogs.json",
+      "designFile": "designs/G-10.png",
+      "relationOnly": true
+    },
+    {
+      "screenId": "G-11",
+      "title": "城市趋势 · 教育",
+      "sourceFeatureIds": [
+        "SRC-043"
+      ],
+      "specFile": "docs/screens.catalogs.json",
+      "designFile": "designs/G-11.png",
+      "relationOnly": true
+    },
+    {
+      "screenId": "G-12",
+      "title": "城市趋势 · 失业",
+      "sourceFeatureIds": [
+        "SRC-043"
+      ],
+      "specFile": "docs/screens.catalogs.json",
+      "designFile": "designs/G-12.png",
+      "relationOnly": true
+    },
+    {
+      "screenId": "G-13",
+      "title": "城市趋势 · 国民生产总值",
+      "sourceFeatureIds": [
+        "SRC-043"
+      ],
+      "specFile": "docs/screens.catalogs.json",
+      "designFile": "designs/G-13.png",
+      "relationOnly": true
+    },
+    {
+      "screenId": "G-14",
+      "title": "城市趋势 · 全国人口",
+      "sourceFeatureIds": [
+        "SRC-043"
+      ],
+      "specFile": "docs/screens.catalogs.json",
+      "designFile": "designs/G-14.png",
+      "relationOnly": true
+    },
+    {
+      "screenId": "G-15",
+      "title": "城市趋势 · 联邦利率",
+      "sourceFeatureIds": [
+        "SRC-043"
+      ],
+      "specFile": "docs/screens.catalogs.json",
+      "designFile": "designs/G-15.png",
+      "relationOnly": true
+    },
+    {
+      "screenId": "O-0",
+      "title": "城市条例 · 财政",
+      "sourceFeatureIds": [
+        "SRC-040"
+      ],
+      "specFile": "docs/screens.catalogs.json",
+      "designFile": "designs/O-0.png",
+      "relationOnly": true
+    },
+    {
+      "screenId": "O-1",
+      "title": "城市条例 · 安全与健康",
+      "sourceFeatureIds": [
+        "SRC-040"
+      ],
+      "specFile": "docs/screens.catalogs.json",
+      "designFile": "designs/O-1.png",
+      "relationOnly": true
+    },
+    {
+      "screenId": "O-2",
+      "title": "城市条例 · 教育",
+      "sourceFeatureIds": [
+        "SRC-040"
+      ],
+      "specFile": "docs/screens.catalogs.json",
+      "designFile": "designs/O-2.png",
+      "relationOnly": true
+    },
+    {
+      "screenId": "O-3",
+      "title": "城市条例 · 推广",
+      "sourceFeatureIds": [
+        "SRC-040"
+      ],
+      "specFile": "docs/screens.catalogs.json",
+      "designFile": "designs/O-3.png",
+      "relationOnly": true
+    },
+    {
+      "screenId": "O-4",
+      "title": "城市条例 · 其他",
+      "sourceFeatureIds": [
+        "SRC-040"
+      ],
+      "specFile": "docs/screens.catalogs.json",
+      "designFile": "designs/O-4.png",
+      "relationOnly": true
+    },
+    {
+      "screenId": "G-selector-1",
+      "title": "图表指标选择 · 1 / 3",
+      "sourceFeatureIds": [
+        "SRC-043"
+      ],
+      "specFile": "docs/screens.catalogs.json",
+      "designFile": "designs/G-selector-1.png",
+      "relationOnly": true
+    },
+    {
+      "screenId": "G-selector-2",
+      "title": "图表指标选择 · 2 / 3",
+      "sourceFeatureIds": [
+        "SRC-043"
+      ],
+      "specFile": "docs/screens.catalogs.json",
+      "designFile": "designs/G-selector-2.png",
+      "relationOnly": true
+    },
+    {
+      "screenId": "G-selector-3",
+      "title": "图表指标选择 · 3 / 3",
+      "sourceFeatureIds": [
+        "SRC-043"
+      ],
+      "specFile": "docs/screens.catalogs.json",
+      "designFile": "designs/G-selector-3.png",
+      "relationOnly": true
+    },
+    {
+      "screenId": "G-time-10",
+      "title": "城市趋势 · 10年",
+      "sourceFeatureIds": [
+        "SRC-043"
+      ],
+      "specFile": "docs/screens.catalogs.json",
+      "designFile": "designs/G-time-10.png",
+      "relationOnly": true
+    },
+    {
+      "screenId": "G-time-100",
+      "title": "城市趋势 · 100年",
+      "sourceFeatureIds": [
+        "SRC-043"
+      ],
+      "specFile": "docs/screens.catalogs.json",
+      "designFile": "designs/G-time-100.png",
+      "relationOnly": true
+    },
+    {
+      "screenId": "I-ratios-1",
+      "title": "产业比例 · 1 / 2",
+      "sourceFeatureIds": [
+        "SRC-042"
+      ],
+      "specFile": "docs/screens.catalogs.json",
+      "designFile": "designs/I-ratios-1.png",
+      "relationOnly": true
+    },
+    {
+      "screenId": "I-ratios-2",
+      "title": "产业比例 · 2 / 2",
+      "sourceFeatureIds": [
+        "SRC-042"
+      ],
+      "specFile": "docs/screens.catalogs.json",
+      "designFile": "designs/I-ratios-2.png",
+      "relationOnly": true
+    },
+    {
+      "screenId": "I-tax-1",
+      "title": "附加税率 · 1 / 2",
+      "sourceFeatureIds": [
+        "SRC-042"
+      ],
+      "specFile": "docs/screens.catalogs.json",
+      "designFile": "designs/I-tax-1.png",
+      "relationOnly": true
+    },
+    {
+      "screenId": "I-tax-2",
+      "title": "附加税率 · 2 / 2",
+      "sourceFeatureIds": [
+        "SRC-042"
+      ],
+      "specFile": "docs/screens.catalogs.json",
+      "designFile": "designs/I-tax-2.png",
+      "relationOnly": true
+    },
+    {
+      "screenId": "I-demand-1",
+      "title": "产业需求 · 1 / 2",
+      "sourceFeatureIds": [
+        "SRC-042"
+      ],
+      "specFile": "docs/screens.catalogs.json",
+      "designFile": "designs/I-demand-1.png",
+      "relationOnly": true
+    },
+    {
+      "screenId": "I-demand-2",
+      "title": "产业需求 · 2 / 2",
+      "sourceFeatureIds": [
+        "SRC-042"
+      ],
+      "specFile": "docs/screens.catalogs.json",
+      "designFile": "designs/I-demand-2.png",
+      "relationOnly": true
+    },
+    {
+      "screenId": "E-disasters-1",
+      "title": "灾害事件目录 · 1 / 3",
+      "sourceFeatureIds": [
+        "SRC-051"
+      ],
+      "specFile": "docs/screens.catalogs.json",
+      "designFile": "designs/E-disasters-1.png",
+      "relationOnly": true
+    },
+    {
+      "screenId": "E-disasters-2",
+      "title": "灾害事件目录 · 2 / 3",
+      "sourceFeatureIds": [
+        "SRC-051"
+      ],
+      "specFile": "docs/screens.catalogs.json",
+      "designFile": "designs/E-disasters-2.png",
+      "relationOnly": true
+    },
+    {
+      "screenId": "E-disasters-3",
+      "title": "灾害事件目录 · 3 / 3",
+      "sourceFeatureIds": [
+        "SRC-051"
+      ],
+      "specFile": "docs/screens.catalogs.json",
+      "designFile": "designs/E-disasters-3.png",
+      "relationOnly": true
+    },
+    {
+      "screenId": "D-simulation",
+      "title": "调试 · 模拟耗时",
+      "sourceFeatureIds": [
+        "SRC-073"
+      ],
+      "specFile": "docs/screens.debug.json",
+      "designFile": "designs/D-simulation.png",
+      "relationOnly": true
+    },
+    {
+      "screenId": "D-metrics",
+      "title": "调试 · 指标与内存",
+      "sourceFeatureIds": [
+        "SRC-073"
+      ],
+      "specFile": "docs/screens.debug.json",
+      "designFile": "designs/D-metrics.png",
+      "relationOnly": true
+    },
+    {
+      "screenId": "D-microsims",
+      "title": "调试 · MicroSims",
+      "sourceFeatureIds": [
+        "SRC-073"
+      ],
+      "specFile": "docs/screens.debug.json",
+      "designFile": "designs/D-microsims.png",
+      "relationOnly": true
+    },
+    {
+      "screenId": "D-moving-things",
+      "title": "调试 · 移动物记录",
+      "sourceFeatureIds": [
+        "SRC-073"
+      ],
+      "specFile": "docs/screens.debug.json",
+      "designFile": "designs/D-moving-things.png",
+      "relationOnly": true
+    },
+    {
+      "screenId": "D-tile-counts",
+      "title": "调试 · 图块数量",
+      "sourceFeatureIds": [
+        "SRC-073"
+      ],
+      "specFile": "docs/screens.debug.json",
+      "designFile": "designs/D-tile-counts.png",
+      "relationOnly": true
+    },
+    {
+      "screenId": "D-state",
+      "title": "调试 · 模拟内部状态",
+      "sourceFeatureIds": [
+        "SRC-073"
+      ],
+      "specFile": "docs/screens.debug.json",
+      "designFile": "designs/D-state.png",
+      "relationOnly": true
+    },
+    {
+      "screenId": "D-actions",
+      "title": "调试 · 模拟与测试操作",
+      "sourceFeatureIds": [
+        "SRC-073",
+        "SRC-076"
+      ],
+      "specFile": "docs/screens.debug.json",
+      "designFile": "designs/D-actions.png",
+      "relationOnly": true
+    },
+    {
+      "screenId": "D-steps",
+      "title": "调试 · 单步日志",
+      "sourceFeatureIds": [
+        "SRC-073"
+      ],
+      "specFile": "docs/screens.debug.json",
+      "designFile": "designs/D-steps.png",
+      "relationOnly": true
+    },
+    {
+      "screenId": "D-chunks",
+      "title": "调试 · 资料块与字节差异",
+      "sourceFeatureIds": [
+        "SRC-073"
+      ],
+      "specFile": "docs/screens.debug.json",
+      "designFile": "designs/D-chunks.png",
+      "relationOnly": true
+    },
+    {
+      "screenId": "D-misc",
+      "title": "调试 · MISC字值编辑",
+      "sourceFeatureIds": [
+        "SRC-073"
+      ],
+      "specFile": "docs/screens.debug.json",
+      "designFile": "designs/D-misc.png",
+      "relationOnly": true
+    },
+    {
+      "screenId": "D-scenario",
+      "title": "调试 · 剧本目标与灾害预览",
+      "sourceFeatureIds": [
+        "SRC-073",
+        "SRC-076"
+      ],
+      "specFile": "docs/screens.debug.json",
+      "designFile": "designs/D-scenario.png",
+      "relationOnly": true
+    }
+  ],
+  "unmappedSourceFeatures": [],
+  "unmappedScreens": [],
+  "summary": {
+    "sourceFunctions": 77,
+    "artSpecifications": 213,
+    "relations": 288
+  },
+  "brandMetadataUpdatedAt": "2026-10-29T03:46:09.586391+00:00"
+}

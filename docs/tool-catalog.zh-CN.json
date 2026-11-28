@@ -1,0 +1,2706 @@
+{
+  "schemaVersion": 1,
+  "projectName": "云间城记",
+  "referenceCommit": "7b38850dc0520279f60023e7ad41fc461c118f0a",
+  "groupCount": 18,
+  "toolCount": 77,
+  "iconMappingPolicy": "32 existing category icons reused with distinct labels; mappings are this art project design choices, not original game IDs or unique per-tool artwork",
+  "costPolicy": "Only source catalog base costs are copied. Dynamic operation totals and availability are game data, not baked into sprites.",
+  "groups": [
+    {
+      "id": "bulldozer",
+      "index": 0,
+      "labelZh": "拆除与整地",
+      "labelEn": "Bulldozer",
+      "toolCount": 8
+    },
+    {
+      "id": "nature",
+      "index": 1,
+      "labelZh": "自然景观",
+      "labelEn": "Landscape",
+      "toolCount": 4
+    },
+    {
+      "id": "dispatch",
+      "index": 2,
+      "labelZh": "救灾派遣",
+      "labelEn": "Dispatch",
+      "toolCount": 4
+    },
+    {
+      "id": "power",
+      "index": 3,
+      "labelZh": "电力",
+      "labelEn": "Power",
+      "toolCount": 11
+    },
+    {
+      "id": "water",
+      "index": 4,
+      "labelZh": "供水",
+      "labelEn": "Water",
+      "toolCount": 5
+    },
+    {
+      "id": "rewards",
+      "index": 5,
+      "labelZh": "奖励建筑",
+      "labelEn": "Rewards",
+      "toolCount": 9
+    },
+    {
+      "id": "roads",
+      "index": 6,
+      "labelZh": "道路",
+      "labelEn": "Roads",
+      "toolCount": 5
+    },
+    {
+      "id": "rail",
+      "index": 7,
+      "labelZh": "轨道交通",
+      "labelEn": "Rail",
+      "toolCount": 5
+    },
+    {
+      "id": "ports",
+      "index": 8,
+      "labelZh": "港口与机场",
+      "labelEn": "Ports",
+      "toolCount": 2
+    },
+    {
+      "id": "residential",
+      "index": 9,
+      "labelZh": "住宅分区",
+      "labelEn": "Residential",
+      "toolCount": 2
+    },
+    {
+      "id": "commercial",
+      "index": 10,
+      "labelZh": "商业分区",
+      "labelEn": "Commercial",
+      "toolCount": 2
+    },
+    {
+      "id": "industrial",
+      "index": 11,
+      "labelZh": "工业分区",
+      "labelEn": "Industrial",
+      "toolCount": 2
+    },
+    {
+      "id": "education",
+      "index": 12,
+      "labelZh": "教育",
+      "labelEn": "Education",
+      "toolCount": 4
+    },
+    {
+      "id": "services",
+      "index": 13,
+      "labelZh": "市政服务",
+      "labelEn": "City Services",
+      "toolCount": 4
+    },
+    {
+      "id": "parks",
+      "index": 14,
+      "labelZh": "游憩设施",
+      "labelEn": "Recreation",
+      "toolCount": 5
+    },
+    {
+      "id": "signs",
+      "index": 15,
+      "labelZh": "标牌",
+      "labelEn": "Signs",
+      "toolCount": 1
+    },
+    {
+      "id": "query",
+      "index": 16,
+      "labelZh": "查询",
+      "labelEn": "Query",
+      "toolCount": 3
+    },
+    {
+      "id": "centering",
+      "index": 17,
+      "labelZh": "视角",
+      "labelEn": "Center",
+      "toolCount": 1
+    }
+  ],
+  "tools": [
+    {
+      "id": "bulldozer.demolish",
+      "group": "bulldozer",
+      "groupIndex": 0,
+      "subtoolIndex": 0,
+      "labelZh": "拆除",
+      "labelEn": "Demolish",
+      "cost": 1,
+      "costUnit": "source catalog currency integer",
+      "squareAreaTiles": 1,
+      "iconKey": "bulldoze",
+      "iconPath": "assets/icons/bulldoze.png",
+      "unlock": {
+        "kind": "base",
+        "ruleZh": "基础工具；还需满足资金、落点、占地与地形等实际命令条件。"
+      },
+      "notes": [
+        "cost为原生目录基准整数；拖拽格数、桥/隧道、地形及模式可能改变最终费用；金额用动态文字。",
+        "共享分类图标+独立中文标签；同图复用不等于已绘制该工具独有图标或地图Sprite。"
+      ],
+      "evidence": [
+        {
+          "path": "reference/OpenSC2K/native/core/sim/src/sim/tools/catalog.rs",
+          "line": 44,
+          "anchor": "entry(\"demolish\", \"Demolish\""
+        },
+        {
+          "path": "reference/OpenSC2K/native/core/sim/src/sim/tools/availability.rs",
+          "line": 125,
+          "anchor": "pub fn is_available"
+        }
+      ]
+    },
+    {
+      "id": "bulldozer.level",
+      "group": "bulldozer",
+      "groupIndex": 0,
+      "subtoolIndex": 1,
+      "labelZh": "平整地形",
+      "labelEn": "Level Terrain",
+      "cost": 25,
+      "costUnit": "source catalog currency integer",
+      "squareAreaTiles": 1,
+      "iconKey": "terrain",
+      "iconPath": "assets/icons/terrain.png",
+      "unlock": {
+        "kind": "base",
+        "ruleZh": "基础工具；还需满足资金、落点、占地与地形等实际命令条件。"
+      },
+      "notes": [
+        "cost为原生目录基准整数；拖拽格数、桥/隧道、地形及模式可能改变最终费用；金额用动态文字。",
+        "共享分类图标+独立中文标签；同图复用不等于已绘制该工具独有图标或地图Sprite。"
+      ],
+      "evidence": [
+        {
+          "path": "reference/OpenSC2K/native/core/sim/src/sim/tools/catalog.rs",
+          "line": 45,
+          "anchor": "entry(\"level\", \"Level Terrain\""
+        },
+        {
+          "path": "reference/OpenSC2K/native/core/sim/src/sim/tools/availability.rs",
+          "line": 125,
+          "anchor": "pub fn is_available"
+        }
+      ]
+    },
+    {
+      "id": "bulldozer.raise",
+      "group": "bulldozer",
+      "groupIndex": 0,
+      "subtoolIndex": 2,
+      "labelZh": "抬高地形",
+      "labelEn": "Raise Terrain",
+      "cost": 25,
+      "costUnit": "source catalog currency integer",
+      "squareAreaTiles": 1,
+      "iconKey": "terrain",
+      "iconPath": "assets/icons/terrain.png",
+      "unlock": {
+        "kind": "base",
+        "ruleZh": "基础工具；还需满足资金、落点、占地与地形等实际命令条件。"
+      },
+      "notes": [
+        "cost为原生目录基准整数；拖拽格数、桥/隧道、地形及模式可能改变最终费用；金额用动态文字。",
+        "共享分类图标+独立中文标签；同图复用不等于已绘制该工具独有图标或地图Sprite。"
+      ],
+      "evidence": [
+        {
+          "path": "reference/OpenSC2K/native/core/sim/src/sim/tools/catalog.rs",
+          "line": 46,
+          "anchor": "entry(\"raise\", \"Raise Terrain\""
+        },
+        {
+          "path": "reference/OpenSC2K/native/core/sim/src/sim/tools/availability.rs",
+          "line": 125,
+          "anchor": "pub fn is_available"
+        }
+      ]
+    },
+    {
+      "id": "bulldozer.lower",
+      "group": "bulldozer",
+      "groupIndex": 0,
+      "subtoolIndex": 3,
+      "labelZh": "降低地形",
+      "labelEn": "Lower Terrain",
+      "cost": 25,
+      "costUnit": "source catalog currency integer",
+      "squareAreaTiles": 1,
+      "iconKey": "terrain",
+      "iconPath": "assets/icons/terrain.png",
+      "unlock": {
+        "kind": "base",
+        "ruleZh": "基础工具；还需满足资金、落点、占地与地形等实际命令条件。"
+      },
+      "notes": [
+        "cost为原生目录基准整数；拖拽格数、桥/隧道、地形及模式可能改变最终费用；金额用动态文字。",
+        "共享分类图标+独立中文标签；同图复用不等于已绘制该工具独有图标或地图Sprite。"
+      ],
+      "evidence": [
+        {
+          "path": "reference/OpenSC2K/native/core/sim/src/sim/tools/catalog.rs",
+          "line": 47,
+          "anchor": "entry(\"lower\", \"Lower Terrain\""
+        },
+        {
+          "path": "reference/OpenSC2K/native/core/sim/src/sim/tools/availability.rs",
+          "line": 125,
+          "anchor": "pub fn is_available"
+        }
+      ]
+    },
+    {
+      "id": "bulldozer.dezone",
+      "group": "bulldozer",
+      "groupIndex": 0,
+      "subtoolIndex": 4,
+      "labelZh": "取消分区",
+      "labelEn": "De-zone",
+      "cost": 1,
+      "costUnit": "source catalog currency integer",
+      "squareAreaTiles": 1,
+      "iconKey": "bulldoze",
+      "iconPath": "assets/icons/bulldoze.png",
+      "unlock": {
+        "kind": "base",
+        "ruleZh": "基础工具；还需满足资金、落点、占地与地形等实际命令条件。"
+      },
+      "notes": [
+        "cost为原生目录基准整数；拖拽格数、桥/隧道、地形及模式可能改变最终费用；金额用动态文字。",
+        "共享分类图标+独立中文标签；同图复用不等于已绘制该工具独有图标或地图Sprite。"
+      ],
+      "evidence": [
+        {
+          "path": "reference/OpenSC2K/native/core/sim/src/sim/tools/catalog.rs",
+          "line": 48,
+          "anchor": "entry(\"dezone\", \"De-zone\""
+        },
+        {
+          "path": "reference/OpenSC2K/native/core/sim/src/sim/tools/availability.rs",
+          "line": 125,
+          "anchor": "pub fn is_available"
+        }
+      ]
+    },
+    {
+      "id": "bulldozer.stretch",
+      "group": "bulldozer",
+      "groupIndex": 0,
+      "subtoolIndex": 5,
+      "labelZh": "拉伸地形",
+      "labelEn": "Stretch Terrain",
+      "cost": 0,
+      "costUnit": "source catalog currency integer",
+      "squareAreaTiles": 1,
+      "iconKey": "terrain",
+      "iconPath": "assets/icons/terrain.png",
+      "unlock": {
+        "kind": "landscape_editor",
+        "ruleZh": "地形编辑器工具；城市常规基础子菜单掩码不开放此项。"
+      },
+      "notes": [
+        "cost为原生目录基准整数；拖拽格数、桥/隧道、地形及模式可能改变最终费用；金额用动态文字。",
+        "共享分类图标+独立中文标签；同图复用不等于已绘制该工具独有图标或地图Sprite。"
+      ],
+      "evidence": [
+        {
+          "path": "reference/OpenSC2K/native/core/sim/src/sim/tools/catalog.rs",
+          "line": 49,
+          "anchor": "entry(\"stretch\", \"Stretch Terrain\""
+        },
+        {
+          "path": "reference/OpenSC2K/native/core/sim/src/sim/tools/availability.rs",
+          "line": 125,
+          "anchor": "pub fn is_available"
+        },
+        {
+          "path": "reference/OpenSC2K/game/src/ui/shell/city_toolbar.gd",
+          "line": 25,
+          "anchor": "const LANDSCAPE_TOOL_ORDER"
+        }
+      ]
+    },
+    {
+      "id": "bulldozer.raise_sea",
+      "group": "bulldozer",
+      "groupIndex": 0,
+      "subtoolIndex": 6,
+      "labelZh": "升高海平面",
+      "labelEn": "Raise Sea Level",
+      "cost": 0,
+      "costUnit": "source catalog currency integer",
+      "squareAreaTiles": 0,
+      "iconKey": "water",
+      "iconPath": "assets/icons/water.png",
+      "unlock": {
+        "kind": "landscape_editor",
+        "ruleZh": "地形编辑器工具；城市常规基础子菜单掩码不开放此项。"
+      },
+      "notes": [
+        "目录area=0表示选择器/相机操作，不是可建造零占地建筑。",
+        "cost为原生目录基准整数；拖拽格数、桥/隧道、地形及模式可能改变最终费用；金额用动态文字。",
+        "共享分类图标+独立中文标签；同图复用不等于已绘制该工具独有图标或地图Sprite。"
+      ],
+      "evidence": [
+        {
+          "path": "reference/OpenSC2K/native/core/sim/src/sim/tools/catalog.rs",
+          "line": 50,
+          "anchor": "entry(\"raise_sea\", \"Raise Sea Level\""
+        },
+        {
+          "path": "reference/OpenSC2K/native/core/sim/src/sim/tools/availability.rs",
+          "line": 125,
+          "anchor": "pub fn is_available"
+        },
+        {
+          "path": "reference/OpenSC2K/game/src/ui/shell/city_toolbar.gd",
+          "line": 25,
+          "anchor": "const LANDSCAPE_TOOL_ORDER"
+        }
+      ]
+    },
+    {
+      "id": "bulldozer.lower_sea",
+      "group": "bulldozer",
+      "groupIndex": 0,
+      "subtoolIndex": 7,
+      "labelZh": "降低海平面",
+      "labelEn": "Lower Sea Level",
+      "cost": 0,
+      "costUnit": "source catalog currency integer",
+      "squareAreaTiles": 0,
+      "iconKey": "water",
+      "iconPath": "assets/icons/water.png",
+      "unlock": {
+        "kind": "landscape_editor",
+        "ruleZh": "地形编辑器工具；城市常规基础子菜单掩码不开放此项。"
+      },
+      "notes": [
+        "目录area=0表示选择器/相机操作，不是可建造零占地建筑。",
+        "cost为原生目录基准整数；拖拽格数、桥/隧道、地形及模式可能改变最终费用；金额用动态文字。",
+        "共享分类图标+独立中文标签；同图复用不等于已绘制该工具独有图标或地图Sprite。"
+      ],
+      "evidence": [
+        {
+          "path": "reference/OpenSC2K/native/core/sim/src/sim/tools/catalog.rs",
+          "line": 51,
+          "anchor": "entry(\"lower_sea\", \"Lower Sea Level\""
+        },
+        {
+          "path": "reference/OpenSC2K/native/core/sim/src/sim/tools/availability.rs",
+          "line": 125,
+          "anchor": "pub fn is_available"
+        },
+        {
+          "path": "reference/OpenSC2K/game/src/ui/shell/city_toolbar.gd",
+          "line": 25,
+          "anchor": "const LANDSCAPE_TOOL_ORDER"
+        }
+      ]
+    },
+    {
+      "id": "nature.trees",
+      "group": "nature",
+      "groupIndex": 1,
+      "subtoolIndex": 0,
+      "labelZh": "植树",
+      "labelEn": "Trees",
+      "cost": 3,
+      "costUnit": "source catalog currency integer",
+      "squareAreaTiles": 1,
+      "iconKey": "trees",
+      "iconPath": "assets/icons/trees.png",
+      "unlock": {
+        "kind": "base",
+        "ruleZh": "基础工具；还需满足资金、落点、占地与地形等实际命令条件。"
+      },
+      "notes": [
+        "cost为原生目录基准整数；拖拽格数、桥/隧道、地形及模式可能改变最终费用；金额用动态文字。",
+        "共享分类图标+独立中文标签；同图复用不等于已绘制该工具独有图标或地图Sprite。"
+      ],
+      "evidence": [
+        {
+          "path": "reference/OpenSC2K/native/core/sim/src/sim/tools/catalog.rs",
+          "line": 58,
+          "anchor": "entry(\"trees\", \"Trees\""
+        },
+        {
+          "path": "reference/OpenSC2K/native/core/sim/src/sim/tools/availability.rs",
+          "line": 125,
+          "anchor": "pub fn is_available"
+        }
+      ]
+    },
+    {
+      "id": "nature.water",
+      "group": "nature",
+      "groupIndex": 1,
+      "subtoolIndex": 1,
+      "labelZh": "放置水域",
+      "labelEn": "Water",
+      "cost": 100,
+      "costUnit": "source catalog currency integer",
+      "squareAreaTiles": 1,
+      "iconKey": "water",
+      "iconPath": "assets/icons/water.png",
+      "unlock": {
+        "kind": "base",
+        "ruleZh": "基础工具；还需满足资金、落点、占地与地形等实际命令条件。"
+      },
+      "notes": [
+        "cost为原生目录基准整数；拖拽格数、桥/隧道、地形及模式可能改变最终费用；金额用动态文字。",
+        "共享分类图标+独立中文标签；同图复用不等于已绘制该工具独有图标或地图Sprite。"
+      ],
+      "evidence": [
+        {
+          "path": "reference/OpenSC2K/native/core/sim/src/sim/tools/catalog.rs",
+          "line": 59,
+          "anchor": "entry(\"water\", \"Water\""
+        },
+        {
+          "path": "reference/OpenSC2K/native/core/sim/src/sim/tools/availability.rs",
+          "line": 125,
+          "anchor": "pub fn is_available"
+        }
+      ]
+    },
+    {
+      "id": "nature.stream",
+      "group": "nature",
+      "groupIndex": 1,
+      "subtoolIndex": 2,
+      "labelZh": "放置溪流",
+      "labelEn": "Place Stream",
+      "cost": 0,
+      "costUnit": "source catalog currency integer",
+      "squareAreaTiles": 1,
+      "iconKey": "water",
+      "iconPath": "assets/icons/water.png",
+      "unlock": {
+        "kind": "landscape_editor",
+        "ruleZh": "地形编辑器工具；城市常规基础子菜单掩码不开放此项。"
+      },
+      "notes": [
+        "cost为原生目录基准整数；拖拽格数、桥/隧道、地形及模式可能改变最终费用；金额用动态文字。",
+        "共享分类图标+独立中文标签；同图复用不等于已绘制该工具独有图标或地图Sprite。"
+      ],
+      "evidence": [
+        {
+          "path": "reference/OpenSC2K/native/core/sim/src/sim/tools/catalog.rs",
+          "line": 60,
+          "anchor": "entry(\"stream\", \"Place Stream\""
+        },
+        {
+          "path": "reference/OpenSC2K/native/core/sim/src/sim/tools/availability.rs",
+          "line": 125,
+          "anchor": "pub fn is_available"
+        },
+        {
+          "path": "reference/OpenSC2K/game/src/ui/shell/city_toolbar.gd",
+          "line": 25,
+          "anchor": "const LANDSCAPE_TOOL_ORDER"
+        }
+      ]
+    },
+    {
+      "id": "nature.forest",
+      "group": "nature",
+      "groupIndex": 1,
+      "subtoolIndex": 3,
+      "labelZh": "栽植森林",
+      "labelEn": "Place Forest",
+      "cost": 3,
+      "costUnit": "source catalog currency integer",
+      "squareAreaTiles": 7,
+      "iconKey": "trees",
+      "iconPath": "assets/icons/trees.png",
+      "unlock": {
+        "kind": "direct_tool",
+        "ruleZh": "原生可用性函数直接开放；查询调试子项仍受前端Debug权限。"
+      },
+      "notes": [
+        "cost为原生目录基准整数；拖拽格数、桥/隧道、地形及模式可能改变最终费用；金额用动态文字。",
+        "共享分类图标+独立中文标签；同图复用不等于已绘制该工具独有图标或地图Sprite。"
+      ],
+      "evidence": [
+        {
+          "path": "reference/OpenSC2K/native/core/sim/src/sim/tools/catalog.rs",
+          "line": 61,
+          "anchor": "entry(\"forest\", \"Place Forest\""
+        },
+        {
+          "path": "reference/OpenSC2K/native/core/sim/src/sim/tools/availability.rs",
+          "line": 125,
+          "anchor": "pub fn is_available"
+        }
+      ]
+    },
+    {
+      "id": "dispatch.police",
+      "group": "dispatch",
+      "groupIndex": 2,
+      "subtoolIndex": 0,
+      "labelZh": "派遣警力",
+      "labelEn": "Police",
+      "cost": 0,
+      "costUnit": "source catalog currency integer",
+      "squareAreaTiles": 1,
+      "iconKey": "police",
+      "iconPath": "assets/icons/police.png",
+      "unlock": {
+        "kind": "disaster_mode",
+        "ruleZh": "城市处于灾害模式（city_mode=2）；实际单位数量/可派遣条件由派遣命令检查。"
+      },
+      "notes": [
+        "共享分类图标+独立中文标签；同图复用不等于已绘制该工具独有图标或地图Sprite。"
+      ],
+      "evidence": [
+        {
+          "path": "reference/OpenSC2K/native/core/sim/src/sim/tools/catalog.rs",
+          "line": 68,
+          "anchor": "entry(\"police\", \"Police\""
+        },
+        {
+          "path": "reference/OpenSC2K/native/core/sim/src/sim/tools/availability.rs",
+          "line": 125,
+          "anchor": "pub fn is_available"
+        }
+      ]
+    },
+    {
+      "id": "dispatch.fire",
+      "group": "dispatch",
+      "groupIndex": 2,
+      "subtoolIndex": 1,
+      "labelZh": "派遣消防",
+      "labelEn": "Fire",
+      "cost": 0,
+      "costUnit": "source catalog currency integer",
+      "squareAreaTiles": 1,
+      "iconKey": "fire",
+      "iconPath": "assets/icons/fire.png",
+      "unlock": {
+        "kind": "disaster_mode",
+        "ruleZh": "城市处于灾害模式（city_mode=2）；实际单位数量/可派遣条件由派遣命令检查。"
+      },
+      "notes": [
+        "共享分类图标+独立中文标签；同图复用不等于已绘制该工具独有图标或地图Sprite。"
+      ],
+      "evidence": [
+        {
+          "path": "reference/OpenSC2K/native/core/sim/src/sim/tools/catalog.rs",
+          "line": 69,
+          "anchor": "entry(\"fire\", \"Fire\""
+        },
+        {
+          "path": "reference/OpenSC2K/native/core/sim/src/sim/tools/availability.rs",
+          "line": 125,
+          "anchor": "pub fn is_available"
+        }
+      ]
+    },
+    {
+      "id": "dispatch.military",
+      "group": "dispatch",
+      "groupIndex": 2,
+      "subtoolIndex": 2,
+      "labelZh": "派遣军队",
+      "labelEn": "Military",
+      "cost": 0,
+      "costUnit": "source catalog currency integer",
+      "squareAreaTiles": 1,
+      "iconKey": "dispatch",
+      "iconPath": "assets/icons/dispatch.png",
+      "unlock": {
+        "kind": "disaster_mode",
+        "ruleZh": "城市处于灾害模式（city_mode=2）；实际单位数量/可派遣条件由派遣命令检查。"
+      },
+      "notes": [
+        "共享分类图标+独立中文标签；同图复用不等于已绘制该工具独有图标或地图Sprite。"
+      ],
+      "evidence": [
+        {
+          "path": "reference/OpenSC2K/native/core/sim/src/sim/tools/catalog.rs",
+          "line": 70,
+          "anchor": "entry(\"military\", \"Military\""
+        },
+        {
+          "path": "reference/OpenSC2K/native/core/sim/src/sim/tools/availability.rs",
+          "line": 125,
+          "anchor": "pub fn is_available"
+        }
+      ]
+    },
+    {
+      "id": "dispatch.recall",
+      "group": "dispatch",
+      "groupIndex": 2,
+      "subtoolIndex": 3,
+      "labelZh": "召回单位",
+      "labelEn": "Cancel Dispatch",
+      "cost": 0,
+      "costUnit": "source catalog currency integer",
+      "squareAreaTiles": 0,
+      "iconKey": "dispatch",
+      "iconPath": "assets/icons/dispatch.png",
+      "unlock": {
+        "kind": "disaster_mode",
+        "ruleZh": "城市处于灾害模式（city_mode=2）；实际单位数量/可派遣条件由派遣命令检查。"
+      },
+      "notes": [
+        "目录area=0表示选择器/相机操作，不是可建造零占地建筑。",
+        "共享分类图标+独立中文标签；同图复用不等于已绘制该工具独有图标或地图Sprite。"
+      ],
+      "evidence": [
+        {
+          "path": "reference/OpenSC2K/native/core/sim/src/sim/tools/catalog.rs",
+          "line": 71,
+          "anchor": "entry(\"recall\", \"Cancel Dispatch\""
+        },
+        {
+          "path": "reference/OpenSC2K/native/core/sim/src/sim/tools/availability.rs",
+          "line": 125,
+          "anchor": "pub fn is_available"
+        }
+      ]
+    },
+    {
+      "id": "power.wires",
+      "group": "power",
+      "groupIndex": 3,
+      "subtoolIndex": 0,
+      "labelZh": "输电线",
+      "labelEn": "Power Lines",
+      "cost": 2,
+      "costUnit": "source catalog currency integer",
+      "squareAreaTiles": 1,
+      "iconKey": "power",
+      "iconPath": "assets/icons/power.png",
+      "unlock": {
+        "kind": "base",
+        "ruleZh": "基础工具；还需满足资金、落点、占地与地形等实际命令条件。"
+      },
+      "notes": [
+        "cost为原生目录基准整数；拖拽格数、桥/隧道、地形及模式可能改变最终费用；金额用动态文字。",
+        "共享分类图标+独立中文标签；同图复用不等于已绘制该工具独有图标或地图Sprite。"
+      ],
+      "evidence": [
+        {
+          "path": "reference/OpenSC2K/native/core/sim/src/sim/tools/catalog.rs",
+          "line": 78,
+          "anchor": "entry(\"wires\", \"Power Lines\""
+        },
+        {
+          "path": "reference/OpenSC2K/native/core/sim/src/sim/tools/availability.rs",
+          "line": 125,
+          "anchor": "pub fn is_available"
+        }
+      ]
+    },
+    {
+      "id": "power.plants",
+      "group": "power",
+      "groupIndex": 3,
+      "subtoolIndex": 1,
+      "labelZh": "选择电厂",
+      "labelEn": "Power Plants",
+      "cost": 0,
+      "costUnit": "source catalog currency integer",
+      "squareAreaTiles": 0,
+      "iconKey": "power",
+      "iconPath": "assets/icons/power.png",
+      "unlock": {
+        "kind": "base",
+        "ruleZh": "基础工具；还需满足资金、落点、占地与地形等实际命令条件。"
+      },
+      "notes": [
+        "目录area=0表示选择器/相机操作，不是可建造零占地建筑。",
+        "cost为原生目录基准整数；拖拽格数、桥/隧道、地形及模式可能改变最终费用；金额用动态文字。",
+        "共享分类图标+独立中文标签；同图复用不等于已绘制该工具独有图标或地图Sprite。"
+      ],
+      "evidence": [
+        {
+          "path": "reference/OpenSC2K/native/core/sim/src/sim/tools/catalog.rs",
+          "line": 79,
+          "anchor": "entry(\"plants\", \"Power Plants\""
+        },
+        {
+          "path": "reference/OpenSC2K/native/core/sim/src/sim/tools/availability.rs",
+          "line": 125,
+          "anchor": "pub fn is_available"
+        }
+      ]
+    },
+    {
+      "id": "power.coal",
+      "group": "power",
+      "groupIndex": 3,
+      "subtoolIndex": 2,
+      "labelZh": "燃煤电厂",
+      "labelEn": "Coal Power Plant",
+      "cost": 4000,
+      "costUnit": "source catalog currency integer",
+      "squareAreaTiles": 4,
+      "iconKey": "power",
+      "iconPath": "assets/icons/power.png",
+      "unlock": {
+        "kind": "base",
+        "ruleZh": "基础工具；还需满足资金、落点、占地与地形等实际命令条件。"
+      },
+      "notes": [
+        "cost为原生目录基准整数；拖拽格数、桥/隧道、地形及模式可能改变最终费用；金额用动态文字。",
+        "共享分类图标+独立中文标签；同图复用不等于已绘制该工具独有图标或地图Sprite。"
+      ],
+      "evidence": [
+        {
+          "path": "reference/OpenSC2K/native/core/sim/src/sim/tools/catalog.rs",
+          "line": 80,
+          "anchor": "entry(\"coal\", \"Coal Power Plant\""
+        },
+        {
+          "path": "reference/OpenSC2K/native/core/sim/src/sim/tools/availability.rs",
+          "line": 125,
+          "anchor": "pub fn is_available"
+        }
+      ]
+    },
+    {
+      "id": "power.hydro",
+      "group": "power",
+      "groupIndex": 3,
+      "subtoolIndex": 3,
+      "labelZh": "水力电厂",
+      "labelEn": "Hydroelectric Power Plant",
+      "cost": 400,
+      "costUnit": "source catalog currency integer",
+      "squareAreaTiles": 1,
+      "iconKey": "power",
+      "iconPath": "assets/icons/power.png",
+      "unlock": {
+        "kind": "base",
+        "ruleZh": "基础工具；还需满足资金、落点、占地与地形等实际命令条件。"
+      },
+      "notes": [
+        "cost为原生目录基准整数；拖拽格数、桥/隧道、地形及模式可能改变最终费用；金额用动态文字。",
+        "共享分类图标+独立中文标签；同图复用不等于已绘制该工具独有图标或地图Sprite。"
+      ],
+      "evidence": [
+        {
+          "path": "reference/OpenSC2K/native/core/sim/src/sim/tools/catalog.rs",
+          "line": 81,
+          "anchor": "entry(\"hydro\", \"Hydroelectric Power Plant\""
+        },
+        {
+          "path": "reference/OpenSC2K/native/core/sim/src/sim/tools/availability.rs",
+          "line": 125,
+          "anchor": "pub fn is_available"
+        }
+      ]
+    },
+    {
+      "id": "power.oil",
+      "group": "power",
+      "groupIndex": 3,
+      "subtoolIndex": 4,
+      "labelZh": "燃油电厂",
+      "labelEn": "Oil Power Plant",
+      "cost": 6600,
+      "costUnit": "source catalog currency integer",
+      "squareAreaTiles": 4,
+      "iconKey": "power",
+      "iconPath": "assets/icons/power.png",
+      "unlock": {
+        "kind": "base",
+        "ruleZh": "基础工具；还需满足资金、落点、占地与地形等实际命令条件。"
+      },
+      "notes": [
+        "cost为原生目录基准整数；拖拽格数、桥/隧道、地形及模式可能改变最终费用；金额用动态文字。",
+        "共享分类图标+独立中文标签；同图复用不等于已绘制该工具独有图标或地图Sprite。"
+      ],
+      "evidence": [
+        {
+          "path": "reference/OpenSC2K/native/core/sim/src/sim/tools/catalog.rs",
+          "line": 82,
+          "anchor": "entry(\"oil\", \"Oil Power Plant\""
+        },
+        {
+          "path": "reference/OpenSC2K/native/core/sim/src/sim/tools/availability.rs",
+          "line": 125,
+          "anchor": "pub fn is_available"
+        }
+      ]
+    },
+    {
+      "id": "power.gas",
+      "group": "power",
+      "groupIndex": 3,
+      "subtoolIndex": 5,
+      "labelZh": "燃气电厂",
+      "labelEn": "Gas Power Plant",
+      "cost": 2000,
+      "costUnit": "source catalog currency integer",
+      "squareAreaTiles": 4,
+      "iconKey": "power",
+      "iconPath": "assets/icons/power.png",
+      "unlock": {
+        "kind": "released_invention",
+        "inventionIndex": 0,
+        "ruleZh": "MISC发明索引0已释放（INVENTION_YEARS对应项低16位为0）；不以固定UI等级替代。"
+      },
+      "notes": [
+        "cost为原生目录基准整数；拖拽格数、桥/隧道、地形及模式可能改变最终费用；金额用动态文字。",
+        "共享分类图标+独立中文标签；同图复用不等于已绘制该工具独有图标或地图Sprite。"
+      ],
+      "evidence": [
+        {
+          "path": "reference/OpenSC2K/native/core/sim/src/sim/tools/catalog.rs",
+          "line": 83,
+          "anchor": "entry(\"gas\", \"Gas Power Plant\""
+        },
+        {
+          "path": "reference/OpenSC2K/native/core/sim/src/sim/tools/availability.rs",
+          "line": 125,
+          "anchor": "pub fn is_available"
+        }
+      ]
+    },
+    {
+      "id": "power.nuclear",
+      "group": "power",
+      "groupIndex": 3,
+      "subtoolIndex": 6,
+      "labelZh": "核电厂",
+      "labelEn": "Nuclear Power Plant",
+      "cost": 15000,
+      "costUnit": "source catalog currency integer",
+      "squareAreaTiles": 4,
+      "iconKey": "power",
+      "iconPath": "assets/icons/power.png",
+      "unlock": {
+        "kind": "released_invention",
+        "inventionIndex": 1,
+        "ruleZh": "MISC发明索引1已释放（INVENTION_YEARS对应项低16位为0）；不以固定UI等级替代。 启用“无核区”条例时禁止新建选择，不代表拆除已有核电厂。"
+      },
+      "notes": [
+        "cost为原生目录基准整数；拖拽格数、桥/隧道、地形及模式可能改变最终费用；金额用动态文字。",
+        "共享分类图标+独立中文标签；同图复用不等于已绘制该工具独有图标或地图Sprite。"
+      ],
+      "evidence": [
+        {
+          "path": "reference/OpenSC2K/native/core/sim/src/sim/tools/catalog.rs",
+          "line": 84,
+          "anchor": "entry(\"nuclear\", \"Nuclear Power Plant\""
+        },
+        {
+          "path": "reference/OpenSC2K/native/core/sim/src/sim/tools/availability.rs",
+          "line": 125,
+          "anchor": "pub fn is_available"
+        }
+      ]
+    },
+    {
+      "id": "power.wind",
+      "group": "power",
+      "groupIndex": 3,
+      "subtoolIndex": 7,
+      "labelZh": "风力电厂",
+      "labelEn": "Wind Power Plant",
+      "cost": 100,
+      "costUnit": "source catalog currency integer",
+      "squareAreaTiles": 1,
+      "iconKey": "power",
+      "iconPath": "assets/icons/power.png",
+      "unlock": {
+        "kind": "released_invention",
+        "inventionIndex": 3,
+        "ruleZh": "MISC发明索引3已释放（INVENTION_YEARS对应项低16位为0）；不以固定UI等级替代。"
+      },
+      "notes": [
+        "cost为原生目录基准整数；拖拽格数、桥/隧道、地形及模式可能改变最终费用；金额用动态文字。",
+        "共享分类图标+独立中文标签；同图复用不等于已绘制该工具独有图标或地图Sprite。"
+      ],
+      "evidence": [
+        {
+          "path": "reference/OpenSC2K/native/core/sim/src/sim/tools/catalog.rs",
+          "line": 85,
+          "anchor": "entry(\"wind\", \"Wind Power Plant\""
+        },
+        {
+          "path": "reference/OpenSC2K/native/core/sim/src/sim/tools/availability.rs",
+          "line": 125,
+          "anchor": "pub fn is_available"
+        }
+      ]
+    },
+    {
+      "id": "power.solar",
+      "group": "power",
+      "groupIndex": 3,
+      "subtoolIndex": 8,
+      "labelZh": "太阳能电厂",
+      "labelEn": "Solar Power Plant",
+      "cost": 1300,
+      "costUnit": "source catalog currency integer",
+      "squareAreaTiles": 4,
+      "iconKey": "power",
+      "iconPath": "assets/icons/power.png",
+      "unlock": {
+        "kind": "released_invention",
+        "inventionIndex": 2,
+        "ruleZh": "MISC发明索引2已释放（INVENTION_YEARS对应项低16位为0）；不以固定UI等级替代。"
+      },
+      "notes": [
+        "cost为原生目录基准整数；拖拽格数、桥/隧道、地形及模式可能改变最终费用；金额用动态文字。",
+        "共享分类图标+独立中文标签；同图复用不等于已绘制该工具独有图标或地图Sprite。"
+      ],
+      "evidence": [
+        {
+          "path": "reference/OpenSC2K/native/core/sim/src/sim/tools/catalog.rs",
+          "line": 86,
+          "anchor": "entry(\"solar\", \"Solar Power Plant\""
+        },
+        {
+          "path": "reference/OpenSC2K/native/core/sim/src/sim/tools/availability.rs",
+          "line": 125,
+          "anchor": "pub fn is_available"
+        }
+      ]
+    },
+    {
+      "id": "power.microwave",
+      "group": "power",
+      "groupIndex": 3,
+      "subtoolIndex": 9,
+      "labelZh": "微波电厂",
+      "labelEn": "Microwave Power Plant",
+      "cost": 28000,
+      "costUnit": "source catalog currency integer",
+      "squareAreaTiles": 4,
+      "iconKey": "power",
+      "iconPath": "assets/icons/power.png",
+      "unlock": {
+        "kind": "released_invention",
+        "inventionIndex": 4,
+        "ruleZh": "MISC发明索引4已释放（INVENTION_YEARS对应项低16位为0）；不以固定UI等级替代。"
+      },
+      "notes": [
+        "cost为原生目录基准整数；拖拽格数、桥/隧道、地形及模式可能改变最终费用；金额用动态文字。",
+        "共享分类图标+独立中文标签；同图复用不等于已绘制该工具独有图标或地图Sprite。"
+      ],
+      "evidence": [
+        {
+          "path": "reference/OpenSC2K/native/core/sim/src/sim/tools/catalog.rs",
+          "line": 87,
+          "anchor": "entry(\"microwave\", \"Microwave Power Plant\""
+        },
+        {
+          "path": "reference/OpenSC2K/native/core/sim/src/sim/tools/availability.rs",
+          "line": 125,
+          "anchor": "pub fn is_available"
+        }
+      ]
+    },
+    {
+      "id": "power.fusion",
+      "group": "power",
+      "groupIndex": 3,
+      "subtoolIndex": 10,
+      "labelZh": "聚变电厂",
+      "labelEn": "Fusion Power Plant",
+      "cost": 40000,
+      "costUnit": "source catalog currency integer",
+      "squareAreaTiles": 4,
+      "iconKey": "power",
+      "iconPath": "assets/icons/power.png",
+      "unlock": {
+        "kind": "released_invention",
+        "inventionIndex": 5,
+        "ruleZh": "MISC发明索引5已释放（INVENTION_YEARS对应项低16位为0）；不以固定UI等级替代。"
+      },
+      "notes": [
+        "cost为原生目录基准整数；拖拽格数、桥/隧道、地形及模式可能改变最终费用；金额用动态文字。",
+        "共享分类图标+独立中文标签；同图复用不等于已绘制该工具独有图标或地图Sprite。"
+      ],
+      "evidence": [
+        {
+          "path": "reference/OpenSC2K/native/core/sim/src/sim/tools/catalog.rs",
+          "line": 88,
+          "anchor": "entry(\"fusion\", \"Fusion Power Plant\""
+        },
+        {
+          "path": "reference/OpenSC2K/native/core/sim/src/sim/tools/availability.rs",
+          "line": 125,
+          "anchor": "pub fn is_available"
+        }
+      ]
+    },
+    {
+      "id": "water.pipes",
+      "group": "water",
+      "groupIndex": 4,
+      "subtoolIndex": 0,
+      "labelZh": "水管",
+      "labelEn": "Water Pipes",
+      "cost": 3,
+      "costUnit": "source catalog currency integer",
+      "squareAreaTiles": 1,
+      "iconKey": "water",
+      "iconPath": "assets/icons/water.png",
+      "unlock": {
+        "kind": "base",
+        "ruleZh": "基础工具；还需满足资金、落点、占地与地形等实际命令条件。"
+      },
+      "notes": [
+        "cost为原生目录基准整数；拖拽格数、桥/隧道、地形及模式可能改变最终费用；金额用动态文字。",
+        "共享分类图标+独立中文标签；同图复用不等于已绘制该工具独有图标或地图Sprite。"
+      ],
+      "evidence": [
+        {
+          "path": "reference/OpenSC2K/native/core/sim/src/sim/tools/catalog.rs",
+          "line": 95,
+          "anchor": "entry(\"pipes\", \"Water Pipes\""
+        },
+        {
+          "path": "reference/OpenSC2K/native/core/sim/src/sim/tools/availability.rs",
+          "line": 125,
+          "anchor": "pub fn is_available"
+        }
+      ]
+    },
+    {
+      "id": "water.pump",
+      "group": "water",
+      "groupIndex": 4,
+      "subtoolIndex": 1,
+      "labelZh": "水泵",
+      "labelEn": "Water Pump",
+      "cost": 100,
+      "costUnit": "source catalog currency integer",
+      "squareAreaTiles": 1,
+      "iconKey": "water",
+      "iconPath": "assets/icons/water.png",
+      "unlock": {
+        "kind": "base",
+        "ruleZh": "基础工具；还需满足资金、落点、占地与地形等实际命令条件。"
+      },
+      "notes": [
+        "cost为原生目录基准整数；拖拽格数、桥/隧道、地形及模式可能改变最终费用；金额用动态文字。",
+        "共享分类图标+独立中文标签；同图复用不等于已绘制该工具独有图标或地图Sprite。"
+      ],
+      "evidence": [
+        {
+          "path": "reference/OpenSC2K/native/core/sim/src/sim/tools/catalog.rs",
+          "line": 96,
+          "anchor": "entry(\"pump\", \"Water Pump\""
+        },
+        {
+          "path": "reference/OpenSC2K/native/core/sim/src/sim/tools/availability.rs",
+          "line": 125,
+          "anchor": "pub fn is_available"
+        }
+      ]
+    },
+    {
+      "id": "water.tower",
+      "group": "water",
+      "groupIndex": 4,
+      "subtoolIndex": 2,
+      "labelZh": "水塔",
+      "labelEn": "Water Tower",
+      "cost": 250,
+      "costUnit": "source catalog currency integer",
+      "squareAreaTiles": 2,
+      "iconKey": "water",
+      "iconPath": "assets/icons/water.png",
+      "unlock": {
+        "kind": "base",
+        "ruleZh": "基础工具；还需满足资金、落点、占地与地形等实际命令条件。"
+      },
+      "notes": [
+        "cost为原生目录基准整数；拖拽格数、桥/隧道、地形及模式可能改变最终费用；金额用动态文字。",
+        "共享分类图标+独立中文标签；同图复用不等于已绘制该工具独有图标或地图Sprite。"
+      ],
+      "evidence": [
+        {
+          "path": "reference/OpenSC2K/native/core/sim/src/sim/tools/catalog.rs",
+          "line": 97,
+          "anchor": "entry(\"tower\", \"Water Tower\""
+        },
+        {
+          "path": "reference/OpenSC2K/native/core/sim/src/sim/tools/availability.rs",
+          "line": 125,
+          "anchor": "pub fn is_available"
+        }
+      ]
+    },
+    {
+      "id": "water.treatment",
+      "group": "water",
+      "groupIndex": 4,
+      "subtoolIndex": 3,
+      "labelZh": "污水处理厂",
+      "labelEn": "Water Treatment Plant",
+      "cost": 500,
+      "costUnit": "source catalog currency integer",
+      "squareAreaTiles": 2,
+      "iconKey": "water",
+      "iconPath": "assets/icons/water.png",
+      "unlock": {
+        "kind": "released_invention",
+        "inventionIndex": 10,
+        "ruleZh": "MISC发明索引10已释放（INVENTION_YEARS对应项低16位为0）；不以固定UI等级替代。"
+      },
+      "notes": [
+        "cost为原生目录基准整数；拖拽格数、桥/隧道、地形及模式可能改变最终费用；金额用动态文字。",
+        "共享分类图标+独立中文标签；同图复用不等于已绘制该工具独有图标或地图Sprite。"
+      ],
+      "evidence": [
+        {
+          "path": "reference/OpenSC2K/native/core/sim/src/sim/tools/catalog.rs",
+          "line": 98,
+          "anchor": "entry(\"treatment\", \"Water Treatment Plant\""
+        },
+        {
+          "path": "reference/OpenSC2K/native/core/sim/src/sim/tools/availability.rs",
+          "line": 125,
+          "anchor": "pub fn is_available"
+        }
+      ]
+    },
+    {
+      "id": "water.desalinization",
+      "group": "water",
+      "groupIndex": 4,
+      "subtoolIndex": 4,
+      "labelZh": "海水淡化厂",
+      "labelEn": "Desalinization Plant",
+      "cost": 1000,
+      "costUnit": "source catalog currency integer",
+      "squareAreaTiles": 3,
+      "iconKey": "water",
+      "iconPath": "assets/icons/water.png",
+      "unlock": {
+        "kind": "released_invention",
+        "inventionIndex": 11,
+        "ruleZh": "MISC发明索引11已释放（INVENTION_YEARS对应项低16位为0）；不以固定UI等级替代。"
+      },
+      "notes": [
+        "cost为原生目录基准整数；拖拽格数、桥/隧道、地形及模式可能改变最终费用；金额用动态文字。",
+        "共享分类图标+独立中文标签；同图复用不等于已绘制该工具独有图标或地图Sprite。"
+      ],
+      "evidence": [
+        {
+          "path": "reference/OpenSC2K/native/core/sim/src/sim/tools/catalog.rs",
+          "line": 99,
+          "anchor": "entry(\"desalinization\", \"Desalinization Plant\""
+        },
+        {
+          "path": "reference/OpenSC2K/native/core/sim/src/sim/tools/availability.rs",
+          "line": 125,
+          "anchor": "pub fn is_available"
+        }
+      ]
+    },
+    {
+      "id": "rewards.mayors_house",
+      "group": "rewards",
+      "groupIndex": 5,
+      "subtoolIndex": 0,
+      "labelZh": "市长宅邸",
+      "labelEn": "Mayor's House",
+      "cost": 0,
+      "costUnit": "source catalog currency integer",
+      "squareAreaTiles": 2,
+      "iconKey": "reward",
+      "iconPath": "assets/icons/reward.png",
+      "unlock": {
+        "kind": "granted_reward",
+        "ruleZh": "MISC.GRANTED_REWARDS的奖励位0已授予。"
+      },
+      "notes": [
+        "共享分类图标+独立中文标签；同图复用不等于已绘制该工具独有图标或地图Sprite。"
+      ],
+      "evidence": [
+        {
+          "path": "reference/OpenSC2K/native/core/sim/src/sim/tools/catalog.rs",
+          "line": 106,
+          "anchor": "entry(\"mayors_house\", \"Mayor's House\""
+        },
+        {
+          "path": "reference/OpenSC2K/native/core/sim/src/sim/tools/availability.rs",
+          "line": 125,
+          "anchor": "pub fn is_available"
+        }
+      ]
+    },
+    {
+      "id": "rewards.city_hall",
+      "group": "rewards",
+      "groupIndex": 5,
+      "subtoolIndex": 1,
+      "labelZh": "市政厅",
+      "labelEn": "City Hall",
+      "cost": 0,
+      "costUnit": "source catalog currency integer",
+      "squareAreaTiles": 3,
+      "iconKey": "reward",
+      "iconPath": "assets/icons/reward.png",
+      "unlock": {
+        "kind": "granted_reward",
+        "ruleZh": "MISC.GRANTED_REWARDS的奖励位1已授予。"
+      },
+      "notes": [
+        "共享分类图标+独立中文标签；同图复用不等于已绘制该工具独有图标或地图Sprite。"
+      ],
+      "evidence": [
+        {
+          "path": "reference/OpenSC2K/native/core/sim/src/sim/tools/catalog.rs",
+          "line": 107,
+          "anchor": "entry(\"city_hall\", \"City Hall\""
+        },
+        {
+          "path": "reference/OpenSC2K/native/core/sim/src/sim/tools/availability.rs",
+          "line": 125,
+          "anchor": "pub fn is_available"
+        }
+      ]
+    },
+    {
+      "id": "rewards.statue",
+      "group": "rewards",
+      "groupIndex": 5,
+      "subtoolIndex": 2,
+      "labelZh": "雕像",
+      "labelEn": "Statue",
+      "cost": 0,
+      "costUnit": "source catalog currency integer",
+      "squareAreaTiles": 1,
+      "iconKey": "reward",
+      "iconPath": "assets/icons/reward.png",
+      "unlock": {
+        "kind": "granted_reward",
+        "ruleZh": "MISC.GRANTED_REWARDS的奖励位2已授予。"
+      },
+      "notes": [
+        "共享分类图标+独立中文标签；同图复用不等于已绘制该工具独有图标或地图Sprite。"
+      ],
+      "evidence": [
+        {
+          "path": "reference/OpenSC2K/native/core/sim/src/sim/tools/catalog.rs",
+          "line": 108,
+          "anchor": "entry(\"statue\", \"Statue\""
+        },
+        {
+          "path": "reference/OpenSC2K/native/core/sim/src/sim/tools/availability.rs",
+          "line": 125,
+          "anchor": "pub fn is_available"
+        }
+      ]
+    },
+    {
+      "id": "rewards.llama_dome",
+      "group": "rewards",
+      "groupIndex": 5,
+      "subtoolIndex": 3,
+      "labelZh": "布劳恩羊驼穹顶",
+      "labelEn": "Braun Llama Dome",
+      "cost": 0,
+      "costUnit": "source catalog currency integer",
+      "squareAreaTiles": 4,
+      "iconKey": "reward",
+      "iconPath": "assets/icons/reward.png",
+      "unlock": {
+        "kind": "granted_reward",
+        "ruleZh": "MISC.GRANTED_REWARDS的奖励位3已授予。"
+      },
+      "notes": [
+        "共享分类图标+独立中文标签；同图复用不等于已绘制该工具独有图标或地图Sprite。"
+      ],
+      "evidence": [
+        {
+          "path": "reference/OpenSC2K/native/core/sim/src/sim/tools/catalog.rs",
+          "line": 109,
+          "anchor": "entry(\"llama_dome\", \"Braun Llama Dome\""
+        },
+        {
+          "path": "reference/OpenSC2K/native/core/sim/src/sim/tools/availability.rs",
+          "line": 125,
+          "anchor": "pub fn is_available"
+        }
+      ]
+    },
+    {
+      "id": "rewards.arcologies",
+      "group": "rewards",
+      "groupIndex": 5,
+      "subtoolIndex": 4,
+      "labelZh": "选择生态城",
+      "labelEn": "Arcologies",
+      "cost": 0,
+      "costUnit": "source catalog currency integer",
+      "squareAreaTiles": 0,
+      "iconKey": "reward",
+      "iconPath": "assets/icons/reward.png",
+      "unlock": {
+        "kind": "arcology_progression",
+        "ruleZh": "PROGRESSION低16位至少为6，且发明索引12–15至少一项已释放。生态城选择数取这些已释放发明的数量；单项还受原生序列范围限制。"
+      },
+      "notes": [
+        "目录area=0表示选择器/相机操作，不是可建造零占地建筑。",
+        "共享分类图标+独立中文标签；同图复用不等于已绘制该工具独有图标或地图Sprite。"
+      ],
+      "evidence": [
+        {
+          "path": "reference/OpenSC2K/native/core/sim/src/sim/tools/catalog.rs",
+          "line": 110,
+          "anchor": "entry(\"arcologies\", \"Arcologies\""
+        },
+        {
+          "path": "reference/OpenSC2K/native/core/sim/src/sim/tools/availability.rs",
+          "line": 125,
+          "anchor": "pub fn is_available"
+        }
+      ]
+    },
+    {
+      "id": "rewards.plymouth",
+      "group": "rewards",
+      "groupIndex": 5,
+      "subtoolIndex": 5,
+      "labelZh": "普利茅斯生态城",
+      "labelEn": "Plymouth Arcology",
+      "cost": 100000,
+      "costUnit": "source catalog currency integer",
+      "squareAreaTiles": 4,
+      "iconKey": "reward",
+      "iconPath": "assets/icons/reward.png",
+      "unlock": {
+        "kind": "arcology_progression",
+        "ruleZh": "PROGRESSION低16位至少为6，且发明索引12–15至少一项已释放。生态城选择数取这些已释放发明的数量；单项还受原生序列范围限制。"
+      },
+      "notes": [
+        "共享分类图标+独立中文标签；同图复用不等于已绘制该工具独有图标或地图Sprite。"
+      ],
+      "evidence": [
+        {
+          "path": "reference/OpenSC2K/native/core/sim/src/sim/tools/catalog.rs",
+          "line": 111,
+          "anchor": "entry(\"plymouth\", \"Plymouth Arcology\""
+        },
+        {
+          "path": "reference/OpenSC2K/native/core/sim/src/sim/tools/availability.rs",
+          "line": 125,
+          "anchor": "pub fn is_available"
+        }
+      ]
+    },
+    {
+      "id": "rewards.forest",
+      "group": "rewards",
+      "groupIndex": 5,
+      "subtoolIndex": 6,
+      "labelZh": "森林生态城",
+      "labelEn": "Forest Arcology",
+      "cost": 120000,
+      "costUnit": "source catalog currency integer",
+      "squareAreaTiles": 4,
+      "iconKey": "reward",
+      "iconPath": "assets/icons/reward.png",
+      "unlock": {
+        "kind": "arcology_progression",
+        "ruleZh": "PROGRESSION低16位至少为6，且发明索引12–15至少一项已释放。生态城选择数取这些已释放发明的数量；单项还受原生序列范围限制。"
+      },
+      "notes": [
+        "共享分类图标+独立中文标签；同图复用不等于已绘制该工具独有图标或地图Sprite。"
+      ],
+      "evidence": [
+        {
+          "path": "reference/OpenSC2K/native/core/sim/src/sim/tools/catalog.rs",
+          "line": 112,
+          "anchor": "entry(\"forest\", \"Forest Arcology\""
+        },
+        {
+          "path": "reference/OpenSC2K/native/core/sim/src/sim/tools/availability.rs",
+          "line": 125,
+          "anchor": "pub fn is_available"
+        }
+      ]
+    },
+    {
+      "id": "rewards.darco",
+      "group": "rewards",
+      "groupIndex": 5,
+      "subtoolIndex": 7,
+      "labelZh": "达尔科生态城",
+      "labelEn": "Darco Arcology",
+      "cost": 150000,
+      "costUnit": "source catalog currency integer",
+      "squareAreaTiles": 4,
+      "iconKey": "reward",
+      "iconPath": "assets/icons/reward.png",
+      "unlock": {
+        "kind": "arcology_progression",
+        "ruleZh": "PROGRESSION低16位至少为6，且发明索引12–15至少一项已释放。生态城选择数取这些已释放发明的数量；单项还受原生序列范围限制。"
+      },
+      "notes": [
+        "共享分类图标+独立中文标签；同图复用不等于已绘制该工具独有图标或地图Sprite。"
+      ],
+      "evidence": [
+        {
+          "path": "reference/OpenSC2K/native/core/sim/src/sim/tools/catalog.rs",
+          "line": 113,
+          "anchor": "entry(\"darco\", \"Darco Arcology\""
+        },
+        {
+          "path": "reference/OpenSC2K/native/core/sim/src/sim/tools/availability.rs",
+          "line": 125,
+          "anchor": "pub fn is_available"
+        }
+      ]
+    },
+    {
+      "id": "rewards.launch",
+      "group": "rewards",
+      "groupIndex": 5,
+      "subtoolIndex": 8,
+      "labelZh": "发射生态城",
+      "labelEn": "Launch Arcology",
+      "cost": 200000,
+      "costUnit": "source catalog currency integer",
+      "squareAreaTiles": 4,
+      "iconKey": "reward",
+      "iconPath": "assets/icons/reward.png",
+      "unlock": {
+        "kind": "arcology_progression",
+        "ruleZh": "PROGRESSION低16位至少为6，且发明索引12–15至少一项已释放。生态城选择数取这些已释放发明的数量；单项还受原生序列范围限制。"
+      },
+      "notes": [
+        "共享分类图标+独立中文标签；同图复用不等于已绘制该工具独有图标或地图Sprite。"
+      ],
+      "evidence": [
+        {
+          "path": "reference/OpenSC2K/native/core/sim/src/sim/tools/catalog.rs",
+          "line": 114,
+          "anchor": "entry(\"launch\", \"Launch Arcology\""
+        },
+        {
+          "path": "reference/OpenSC2K/native/core/sim/src/sim/tools/availability.rs",
+          "line": 125,
+          "anchor": "pub fn is_available"
+        }
+      ]
+    },
+    {
+      "id": "roads.road",
+      "group": "roads",
+      "groupIndex": 6,
+      "subtoolIndex": 0,
+      "labelZh": "道路",
+      "labelEn": "Road",
+      "cost": 10,
+      "costUnit": "source catalog currency integer",
+      "squareAreaTiles": 1,
+      "iconKey": "road",
+      "iconPath": "assets/icons/road.png",
+      "unlock": {
+        "kind": "base",
+        "ruleZh": "基础工具；还需满足资金、落点、占地与地形等实际命令条件。"
+      },
+      "notes": [
+        "cost为原生目录基准整数；拖拽格数、桥/隧道、地形及模式可能改变最终费用；金额用动态文字。",
+        "共享分类图标+独立中文标签；同图复用不等于已绘制该工具独有图标或地图Sprite。"
+      ],
+      "evidence": [
+        {
+          "path": "reference/OpenSC2K/native/core/sim/src/sim/tools/catalog.rs",
+          "line": 121,
+          "anchor": "entry(\"road\", \"Road\""
+        },
+        {
+          "path": "reference/OpenSC2K/native/core/sim/src/sim/tools/availability.rs",
+          "line": 125,
+          "anchor": "pub fn is_available"
+        }
+      ]
+    },
+    {
+      "id": "roads.highway",
+      "group": "roads",
+      "groupIndex": 6,
+      "subtoolIndex": 1,
+      "labelZh": "高速公路",
+      "labelEn": "Highway",
+      "cost": 100,
+      "costUnit": "source catalog currency integer",
+      "squareAreaTiles": 2,
+      "iconKey": "road",
+      "iconPath": "assets/icons/road.png",
+      "unlock": {
+        "kind": "released_invention",
+        "inventionIndex": 7,
+        "ruleZh": "MISC发明索引7已释放（INVENTION_YEARS对应项低16位为0）；不以固定UI等级替代。"
+      },
+      "notes": [
+        "cost为原生目录基准整数；拖拽格数、桥/隧道、地形及模式可能改变最终费用；金额用动态文字。",
+        "共享分类图标+独立中文标签；同图复用不等于已绘制该工具独有图标或地图Sprite。"
+      ],
+      "evidence": [
+        {
+          "path": "reference/OpenSC2K/native/core/sim/src/sim/tools/catalog.rs",
+          "line": 122,
+          "anchor": "entry(\"highway\", \"Highway\""
+        },
+        {
+          "path": "reference/OpenSC2K/native/core/sim/src/sim/tools/availability.rs",
+          "line": 125,
+          "anchor": "pub fn is_available"
+        }
+      ]
+    },
+    {
+      "id": "roads.tunnel",
+      "group": "roads",
+      "groupIndex": 6,
+      "subtoolIndex": 2,
+      "labelZh": "隧道",
+      "labelEn": "Tunnel",
+      "cost": 150,
+      "costUnit": "source catalog currency integer",
+      "squareAreaTiles": 1,
+      "iconKey": "underground",
+      "iconPath": "assets/icons/underground.png",
+      "unlock": {
+        "kind": "base",
+        "ruleZh": "基础工具；还需满足资金、落点、占地与地形等实际命令条件。"
+      },
+      "notes": [
+        "cost为原生目录基准整数；拖拽格数、桥/隧道、地形及模式可能改变最终费用；金额用动态文字。",
+        "共享分类图标+独立中文标签；同图复用不等于已绘制该工具独有图标或地图Sprite。"
+      ],
+      "evidence": [
+        {
+          "path": "reference/OpenSC2K/native/core/sim/src/sim/tools/catalog.rs",
+          "line": 123,
+          "anchor": "entry(\"tunnel\", \"Tunnel\""
+        },
+        {
+          "path": "reference/OpenSC2K/native/core/sim/src/sim/tools/availability.rs",
+          "line": 125,
+          "anchor": "pub fn is_available"
+        }
+      ]
+    },
+    {
+      "id": "roads.onramp",
+      "group": "roads",
+      "groupIndex": 6,
+      "subtoolIndex": 3,
+      "labelZh": "高速匝道",
+      "labelEn": "On-ramp",
+      "cost": 25,
+      "costUnit": "source catalog currency integer",
+      "squareAreaTiles": 1,
+      "iconKey": "road",
+      "iconPath": "assets/icons/road.png",
+      "unlock": {
+        "kind": "released_invention",
+        "inventionIndex": 7,
+        "ruleZh": "MISC发明索引7已释放（INVENTION_YEARS对应项低16位为0）；不以固定UI等级替代。"
+      },
+      "notes": [
+        "cost为原生目录基准整数；拖拽格数、桥/隧道、地形及模式可能改变最终费用；金额用动态文字。",
+        "共享分类图标+独立中文标签；同图复用不等于已绘制该工具独有图标或地图Sprite。"
+      ],
+      "evidence": [
+        {
+          "path": "reference/OpenSC2K/native/core/sim/src/sim/tools/catalog.rs",
+          "line": 124,
+          "anchor": "entry(\"onramp\", \"On-ramp\""
+        },
+        {
+          "path": "reference/OpenSC2K/native/core/sim/src/sim/tools/availability.rs",
+          "line": 125,
+          "anchor": "pub fn is_available"
+        }
+      ]
+    },
+    {
+      "id": "roads.bus_depot",
+      "group": "roads",
+      "groupIndex": 6,
+      "subtoolIndex": 4,
+      "labelZh": "公交车站场",
+      "labelEn": "Bus Depot",
+      "cost": 250,
+      "costUnit": "source catalog currency integer",
+      "squareAreaTiles": 2,
+      "iconKey": "road",
+      "iconPath": "assets/icons/road.png",
+      "unlock": {
+        "kind": "released_invention",
+        "inventionIndex": 8,
+        "ruleZh": "MISC发明索引8已释放（INVENTION_YEARS对应项低16位为0）；不以固定UI等级替代。"
+      },
+      "notes": [
+        "cost为原生目录基准整数；拖拽格数、桥/隧道、地形及模式可能改变最终费用；金额用动态文字。",
+        "共享分类图标+独立中文标签；同图复用不等于已绘制该工具独有图标或地图Sprite。"
+      ],
+      "evidence": [
+        {
+          "path": "reference/OpenSC2K/native/core/sim/src/sim/tools/catalog.rs",
+          "line": 125,
+          "anchor": "entry(\"bus_depot\", \"Bus Depot\""
+        },
+        {
+          "path": "reference/OpenSC2K/native/core/sim/src/sim/tools/availability.rs",
+          "line": 125,
+          "anchor": "pub fn is_available"
+        }
+      ]
+    },
+    {
+      "id": "rail.rail",
+      "group": "rail",
+      "groupIndex": 7,
+      "subtoolIndex": 0,
+      "labelZh": "铁路",
+      "labelEn": "Rail",
+      "cost": 25,
+      "costUnit": "source catalog currency integer",
+      "squareAreaTiles": 1,
+      "iconKey": "rail",
+      "iconPath": "assets/icons/rail.png",
+      "unlock": {
+        "kind": "base",
+        "ruleZh": "基础工具；还需满足资金、落点、占地与地形等实际命令条件。"
+      },
+      "notes": [
+        "cost为原生目录基准整数；拖拽格数、桥/隧道、地形及模式可能改变最终费用；金额用动态文字。",
+        "共享分类图标+独立中文标签；同图复用不等于已绘制该工具独有图标或地图Sprite。"
+      ],
+      "evidence": [
+        {
+          "path": "reference/OpenSC2K/native/core/sim/src/sim/tools/catalog.rs",
+          "line": 132,
+          "anchor": "entry(\"rail\", \"Rail\""
+        },
+        {
+          "path": "reference/OpenSC2K/native/core/sim/src/sim/tools/availability.rs",
+          "line": 125,
+          "anchor": "pub fn is_available"
+        }
+      ]
+    },
+    {
+      "id": "rail.subway",
+      "group": "rail",
+      "groupIndex": 7,
+      "subtoolIndex": 1,
+      "labelZh": "地铁",
+      "labelEn": "Subway",
+      "cost": 100,
+      "costUnit": "source catalog currency integer",
+      "squareAreaTiles": 1,
+      "iconKey": "underground",
+      "iconPath": "assets/icons/underground.png",
+      "unlock": {
+        "kind": "released_invention",
+        "inventionIndex": 9,
+        "ruleZh": "MISC发明索引9已释放（INVENTION_YEARS对应项低16位为0）；不以固定UI等级替代。"
+      },
+      "notes": [
+        "cost为原生目录基准整数；拖拽格数、桥/隧道、地形及模式可能改变最终费用；金额用动态文字。",
+        "共享分类图标+独立中文标签；同图复用不等于已绘制该工具独有图标或地图Sprite。"
+      ],
+      "evidence": [
+        {
+          "path": "reference/OpenSC2K/native/core/sim/src/sim/tools/catalog.rs",
+          "line": 133,
+          "anchor": "entry(\"subway\", \"Subway\""
+        },
+        {
+          "path": "reference/OpenSC2K/native/core/sim/src/sim/tools/availability.rs",
+          "line": 125,
+          "anchor": "pub fn is_available"
+        }
+      ]
+    },
+    {
+      "id": "rail.rail_depot",
+      "group": "rail",
+      "groupIndex": 7,
+      "subtoolIndex": 2,
+      "labelZh": "铁路车站",
+      "labelEn": "Rail Depot",
+      "cost": 500,
+      "costUnit": "source catalog currency integer",
+      "squareAreaTiles": 2,
+      "iconKey": "rail",
+      "iconPath": "assets/icons/rail.png",
+      "unlock": {
+        "kind": "base",
+        "ruleZh": "基础工具；还需满足资金、落点、占地与地形等实际命令条件。"
+      },
+      "notes": [
+        "cost为原生目录基准整数；拖拽格数、桥/隧道、地形及模式可能改变最终费用；金额用动态文字。",
+        "共享分类图标+独立中文标签；同图复用不等于已绘制该工具独有图标或地图Sprite。"
+      ],
+      "evidence": [
+        {
+          "path": "reference/OpenSC2K/native/core/sim/src/sim/tools/catalog.rs",
+          "line": 134,
+          "anchor": "entry(\"rail_depot\", \"Rail Depot\""
+        },
+        {
+          "path": "reference/OpenSC2K/native/core/sim/src/sim/tools/availability.rs",
+          "line": 125,
+          "anchor": "pub fn is_available"
+        }
+      ]
+    },
+    {
+      "id": "rail.subway_station",
+      "group": "rail",
+      "groupIndex": 7,
+      "subtoolIndex": 3,
+      "labelZh": "地铁站",
+      "labelEn": "Subway Station",
+      "cost": 250,
+      "costUnit": "source catalog currency integer",
+      "squareAreaTiles": 1,
+      "iconKey": "underground",
+      "iconPath": "assets/icons/underground.png",
+      "unlock": {
+        "kind": "released_invention",
+        "inventionIndex": 9,
+        "ruleZh": "MISC发明索引9已释放（INVENTION_YEARS对应项低16位为0）；不以固定UI等级替代。"
+      },
+      "notes": [
+        "cost为原生目录基准整数；拖拽格数、桥/隧道、地形及模式可能改变最终费用；金额用动态文字。",
+        "共享分类图标+独立中文标签；同图复用不等于已绘制该工具独有图标或地图Sprite。"
+      ],
+      "evidence": [
+        {
+          "path": "reference/OpenSC2K/native/core/sim/src/sim/tools/catalog.rs",
+          "line": 135,
+          "anchor": "entry(\"subway_station\", \"Subway Station\""
+        },
+        {
+          "path": "reference/OpenSC2K/native/core/sim/src/sim/tools/availability.rs",
+          "line": 125,
+          "anchor": "pub fn is_available"
+        }
+      ]
+    },
+    {
+      "id": "rail.subway_to_rail",
+      "group": "rail",
+      "groupIndex": 7,
+      "subtoolIndex": 4,
+      "labelZh": "地铁铁路连接",
+      "labelEn": "Subway-to-Rail Connection",
+      "cost": 250,
+      "costUnit": "source catalog currency integer",
+      "squareAreaTiles": 1,
+      "iconKey": "underground",
+      "iconPath": "assets/icons/underground.png",
+      "unlock": {
+        "kind": "released_invention",
+        "inventionIndex": 9,
+        "ruleZh": "MISC发明索引9已释放（INVENTION_YEARS对应项低16位为0）；不以固定UI等级替代。"
+      },
+      "notes": [
+        "cost为原生目录基准整数；拖拽格数、桥/隧道、地形及模式可能改变最终费用；金额用动态文字。",
+        "共享分类图标+独立中文标签；同图复用不等于已绘制该工具独有图标或地图Sprite。"
+      ],
+      "evidence": [
+        {
+          "path": "reference/OpenSC2K/native/core/sim/src/sim/tools/catalog.rs",
+          "line": 136,
+          "anchor": "entry(\"subway_to_rail\", \"Subway-to-Rail Connection\""
+        },
+        {
+          "path": "reference/OpenSC2K/native/core/sim/src/sim/tools/availability.rs",
+          "line": 125,
+          "anchor": "pub fn is_available"
+        }
+      ]
+    },
+    {
+      "id": "ports.seaport",
+      "group": "ports",
+      "groupIndex": 8,
+      "subtoolIndex": 0,
+      "labelZh": "海港分区",
+      "labelEn": "Seaport",
+      "cost": 150,
+      "costUnit": "source catalog currency integer",
+      "squareAreaTiles": 1,
+      "iconKey": "port",
+      "iconPath": "assets/icons/port.png",
+      "unlock": {
+        "kind": "base",
+        "ruleZh": "基础工具；还需满足资金、落点、占地与地形等实际命令条件。"
+      },
+      "notes": [
+        "cost为原生目录基准整数；拖拽格数、桥/隧道、地形及模式可能改变最终费用；金额用动态文字。",
+        "共享分类图标+独立中文标签；同图复用不等于已绘制该工具独有图标或地图Sprite。"
+      ],
+      "evidence": [
+        {
+          "path": "reference/OpenSC2K/native/core/sim/src/sim/tools/catalog.rs",
+          "line": 142,
+          "anchor": "entry(\"seaport\", \"Seaport\""
+        },
+        {
+          "path": "reference/OpenSC2K/native/core/sim/src/sim/tools/availability.rs",
+          "line": 125,
+          "anchor": "pub fn is_available"
+        }
+      ]
+    },
+    {
+      "id": "ports.airport",
+      "group": "ports",
+      "groupIndex": 8,
+      "subtoolIndex": 1,
+      "labelZh": "机场分区",
+      "labelEn": "Airport",
+      "cost": 250,
+      "costUnit": "source catalog currency integer",
+      "squareAreaTiles": 1,
+      "iconKey": "airport",
+      "iconPath": "assets/icons/airport.png",
+      "unlock": {
+        "kind": "released_invention",
+        "inventionIndex": 6,
+        "ruleZh": "MISC发明索引6已释放（INVENTION_YEARS对应项低16位为0）；不以固定UI等级替代。"
+      },
+      "notes": [
+        "cost为原生目录基准整数；拖拽格数、桥/隧道、地形及模式可能改变最终费用；金额用动态文字。",
+        "共享分类图标+独立中文标签；同图复用不等于已绘制该工具独有图标或地图Sprite。"
+      ],
+      "evidence": [
+        {
+          "path": "reference/OpenSC2K/native/core/sim/src/sim/tools/catalog.rs",
+          "line": 142,
+          "anchor": "entry(\"airport\", \"Airport\""
+        },
+        {
+          "path": "reference/OpenSC2K/native/core/sim/src/sim/tools/availability.rs",
+          "line": 125,
+          "anchor": "pub fn is_available"
+        }
+      ]
+    },
+    {
+      "id": "residential.light",
+      "group": "residential",
+      "groupIndex": 9,
+      "subtoolIndex": 0,
+      "labelZh": "低密住宅",
+      "labelEn": "Light Residential",
+      "cost": 5,
+      "costUnit": "source catalog currency integer",
+      "squareAreaTiles": 1,
+      "iconKey": "housing",
+      "iconPath": "assets/icons/housing.png",
+      "unlock": {
+        "kind": "base",
+        "ruleZh": "基础工具；还需满足资金、落点、占地与地形等实际命令条件。"
+      },
+      "notes": [
+        "cost为原生目录基准整数；拖拽格数、桥/隧道、地形及模式可能改变最终费用；金额用动态文字。",
+        "操作为分区，不是立即摆放最终成长建筑；轻/密语义保留。",
+        "共享分类图标+独立中文标签；同图复用不等于已绘制该工具独有图标或地图Sprite。"
+      ],
+      "evidence": [
+        {
+          "path": "reference/OpenSC2K/native/core/sim/src/sim/tools/catalog.rs",
+          "line": 148,
+          "anchor": "entry(\"light\", \"Light Residential\""
+        },
+        {
+          "path": "reference/OpenSC2K/native/core/sim/src/sim/tools/availability.rs",
+          "line": 125,
+          "anchor": "pub fn is_available"
+        }
+      ]
+    },
+    {
+      "id": "residential.dense",
+      "group": "residential",
+      "groupIndex": 9,
+      "subtoolIndex": 1,
+      "labelZh": "高密住宅",
+      "labelEn": "Dense Residential",
+      "cost": 10,
+      "costUnit": "source catalog currency integer",
+      "squareAreaTiles": 1,
+      "iconKey": "housing",
+      "iconPath": "assets/icons/housing.png",
+      "unlock": {
+        "kind": "base",
+        "ruleZh": "基础工具；还需满足资金、落点、占地与地形等实际命令条件。"
+      },
+      "notes": [
+        "cost为原生目录基准整数；拖拽格数、桥/隧道、地形及模式可能改变最终费用；金额用动态文字。",
+        "操作为分区，不是立即摆放最终成长建筑；轻/密语义保留。",
+        "共享分类图标+独立中文标签；同图复用不等于已绘制该工具独有图标或地图Sprite。"
+      ],
+      "evidence": [
+        {
+          "path": "reference/OpenSC2K/native/core/sim/src/sim/tools/catalog.rs",
+          "line": 149,
+          "anchor": "entry(\"dense\", \"Dense Residential\""
+        },
+        {
+          "path": "reference/OpenSC2K/native/core/sim/src/sim/tools/availability.rs",
+          "line": 125,
+          "anchor": "pub fn is_available"
+        }
+      ]
+    },
+    {
+      "id": "commercial.light",
+      "group": "commercial",
+      "groupIndex": 10,
+      "subtoolIndex": 0,
+      "labelZh": "低密商业",
+      "labelEn": "Light Commercial",
+      "cost": 5,
+      "costUnit": "source catalog currency integer",
+      "squareAreaTiles": 1,
+      "iconKey": "commerce",
+      "iconPath": "assets/icons/commerce.png",
+      "unlock": {
+        "kind": "base",
+        "ruleZh": "基础工具；还需满足资金、落点、占地与地形等实际命令条件。"
+      },
+      "notes": [
+        "cost为原生目录基准整数；拖拽格数、桥/隧道、地形及模式可能改变最终费用；金额用动态文字。",
+        "操作为分区，不是立即摆放最终成长建筑；轻/密语义保留。",
+        "共享分类图标+独立中文标签；同图复用不等于已绘制该工具独有图标或地图Sprite。"
+      ],
+      "evidence": [
+        {
+          "path": "reference/OpenSC2K/native/core/sim/src/sim/tools/catalog.rs",
+          "line": 155,
+          "anchor": "entry(\"light\", \"Light Commercial\""
+        },
+        {
+          "path": "reference/OpenSC2K/native/core/sim/src/sim/tools/availability.rs",
+          "line": 125,
+          "anchor": "pub fn is_available"
+        }
+      ]
+    },
+    {
+      "id": "commercial.dense",
+      "group": "commercial",
+      "groupIndex": 10,
+      "subtoolIndex": 1,
+      "labelZh": "高密商业",
+      "labelEn": "Dense Commercial",
+      "cost": 10,
+      "costUnit": "source catalog currency integer",
+      "squareAreaTiles": 1,
+      "iconKey": "commerce",
+      "iconPath": "assets/icons/commerce.png",
+      "unlock": {
+        "kind": "base",
+        "ruleZh": "基础工具；还需满足资金、落点、占地与地形等实际命令条件。"
+      },
+      "notes": [
+        "cost为原生目录基准整数；拖拽格数、桥/隧道、地形及模式可能改变最终费用；金额用动态文字。",
+        "操作为分区，不是立即摆放最终成长建筑；轻/密语义保留。",
+        "共享分类图标+独立中文标签；同图复用不等于已绘制该工具独有图标或地图Sprite。"
+      ],
+      "evidence": [
+        {
+          "path": "reference/OpenSC2K/native/core/sim/src/sim/tools/catalog.rs",
+          "line": 155,
+          "anchor": "entry(\"dense\", \"Dense Commercial\""
+        },
+        {
+          "path": "reference/OpenSC2K/native/core/sim/src/sim/tools/availability.rs",
+          "line": 125,
+          "anchor": "pub fn is_available"
+        }
+      ]
+    },
+    {
+      "id": "industrial.light",
+      "group": "industrial",
+      "groupIndex": 11,
+      "subtoolIndex": 0,
+      "labelZh": "低密工业",
+      "labelEn": "Light Industrial",
+      "cost": 5,
+      "costUnit": "source catalog currency integer",
+      "squareAreaTiles": 1,
+      "iconKey": "industry",
+      "iconPath": "assets/icons/industry.png",
+      "unlock": {
+        "kind": "base",
+        "ruleZh": "基础工具；还需满足资金、落点、占地与地形等实际命令条件。"
+      },
+      "notes": [
+        "cost为原生目录基准整数；拖拽格数、桥/隧道、地形及模式可能改变最终费用；金额用动态文字。",
+        "操作为分区，不是立即摆放最终成长建筑；轻/密语义保留。",
+        "共享分类图标+独立中文标签；同图复用不等于已绘制该工具独有图标或地图Sprite。"
+      ],
+      "evidence": [
+        {
+          "path": "reference/OpenSC2K/native/core/sim/src/sim/tools/catalog.rs",
+          "line": 160,
+          "anchor": "entry(\"light\", \"Light Industrial\""
+        },
+        {
+          "path": "reference/OpenSC2K/native/core/sim/src/sim/tools/availability.rs",
+          "line": 125,
+          "anchor": "pub fn is_available"
+        }
+      ]
+    },
+    {
+      "id": "industrial.dense",
+      "group": "industrial",
+      "groupIndex": 11,
+      "subtoolIndex": 1,
+      "labelZh": "高密工业",
+      "labelEn": "Dense Industrial",
+      "cost": 10,
+      "costUnit": "source catalog currency integer",
+      "squareAreaTiles": 1,
+      "iconKey": "industry",
+      "iconPath": "assets/icons/industry.png",
+      "unlock": {
+        "kind": "base",
+        "ruleZh": "基础工具；还需满足资金、落点、占地与地形等实际命令条件。"
+      },
+      "notes": [
+        "cost为原生目录基准整数；拖拽格数、桥/隧道、地形及模式可能改变最终费用；金额用动态文字。",
+        "操作为分区，不是立即摆放最终成长建筑；轻/密语义保留。",
+        "共享分类图标+独立中文标签；同图复用不等于已绘制该工具独有图标或地图Sprite。"
+      ],
+      "evidence": [
+        {
+          "path": "reference/OpenSC2K/native/core/sim/src/sim/tools/catalog.rs",
+          "line": 160,
+          "anchor": "entry(\"dense\", \"Dense Industrial\""
+        },
+        {
+          "path": "reference/OpenSC2K/native/core/sim/src/sim/tools/availability.rs",
+          "line": 125,
+          "anchor": "pub fn is_available"
+        }
+      ]
+    },
+    {
+      "id": "education.school",
+      "group": "education",
+      "groupIndex": 12,
+      "subtoolIndex": 0,
+      "labelZh": "学校",
+      "labelEn": "School",
+      "cost": 250,
+      "costUnit": "source catalog currency integer",
+      "squareAreaTiles": 3,
+      "iconKey": "education",
+      "iconPath": "assets/icons/education.png",
+      "unlock": {
+        "kind": "base",
+        "ruleZh": "基础工具；还需满足资金、落点、占地与地形等实际命令条件。"
+      },
+      "notes": [
+        "共享分类图标+独立中文标签；同图复用不等于已绘制该工具独有图标或地图Sprite。"
+      ],
+      "evidence": [
+        {
+          "path": "reference/OpenSC2K/native/core/sim/src/sim/tools/catalog.rs",
+          "line": 166,
+          "anchor": "entry(\"school\", \"School\""
+        },
+        {
+          "path": "reference/OpenSC2K/native/core/sim/src/sim/tools/availability.rs",
+          "line": 125,
+          "anchor": "pub fn is_available"
+        }
+      ]
+    },
+    {
+      "id": "education.college",
+      "group": "education",
+      "groupIndex": 12,
+      "subtoolIndex": 1,
+      "labelZh": "学院",
+      "labelEn": "College",
+      "cost": 1000,
+      "costUnit": "source catalog currency integer",
+      "squareAreaTiles": 4,
+      "iconKey": "education",
+      "iconPath": "assets/icons/education.png",
+      "unlock": {
+        "kind": "base",
+        "ruleZh": "基础工具；还需满足资金、落点、占地与地形等实际命令条件。"
+      },
+      "notes": [
+        "共享分类图标+独立中文标签；同图复用不等于已绘制该工具独有图标或地图Sprite。"
+      ],
+      "evidence": [
+        {
+          "path": "reference/OpenSC2K/native/core/sim/src/sim/tools/catalog.rs",
+          "line": 167,
+          "anchor": "entry(\"college\", \"College\""
+        },
+        {
+          "path": "reference/OpenSC2K/native/core/sim/src/sim/tools/availability.rs",
+          "line": 125,
+          "anchor": "pub fn is_available"
+        }
+      ]
+    },
+    {
+      "id": "education.library",
+      "group": "education",
+      "groupIndex": 12,
+      "subtoolIndex": 2,
+      "labelZh": "图书馆",
+      "labelEn": "Library",
+      "cost": 500,
+      "costUnit": "source catalog currency integer",
+      "squareAreaTiles": 2,
+      "iconKey": "education",
+      "iconPath": "assets/icons/education.png",
+      "unlock": {
+        "kind": "base",
+        "ruleZh": "基础工具；还需满足资金、落点、占地与地形等实际命令条件。"
+      },
+      "notes": [
+        "共享分类图标+独立中文标签；同图复用不等于已绘制该工具独有图标或地图Sprite。"
+      ],
+      "evidence": [
+        {
+          "path": "reference/OpenSC2K/native/core/sim/src/sim/tools/catalog.rs",
+          "line": 168,
+          "anchor": "entry(\"library\", \"Library\""
+        },
+        {
+          "path": "reference/OpenSC2K/native/core/sim/src/sim/tools/availability.rs",
+          "line": 125,
+          "anchor": "pub fn is_available"
+        }
+      ]
+    },
+    {
+      "id": "education.museum",
+      "group": "education",
+      "groupIndex": 12,
+      "subtoolIndex": 3,
+      "labelZh": "博物馆",
+      "labelEn": "Museum",
+      "cost": 1000,
+      "costUnit": "source catalog currency integer",
+      "squareAreaTiles": 3,
+      "iconKey": "education",
+      "iconPath": "assets/icons/education.png",
+      "unlock": {
+        "kind": "base",
+        "ruleZh": "基础工具；还需满足资金、落点、占地与地形等实际命令条件。"
+      },
+      "notes": [
+        "共享分类图标+独立中文标签；同图复用不等于已绘制该工具独有图标或地图Sprite。"
+      ],
+      "evidence": [
+        {
+          "path": "reference/OpenSC2K/native/core/sim/src/sim/tools/catalog.rs",
+          "line": 169,
+          "anchor": "entry(\"museum\", \"Museum\""
+        },
+        {
+          "path": "reference/OpenSC2K/native/core/sim/src/sim/tools/availability.rs",
+          "line": 125,
+          "anchor": "pub fn is_available"
+        }
+      ]
+    },
+    {
+      "id": "services.police_station",
+      "group": "services",
+      "groupIndex": 13,
+      "subtoolIndex": 0,
+      "labelZh": "警察局",
+      "labelEn": "Police Station",
+      "cost": 500,
+      "costUnit": "source catalog currency integer",
+      "squareAreaTiles": 3,
+      "iconKey": "police",
+      "iconPath": "assets/icons/police.png",
+      "unlock": {
+        "kind": "base",
+        "ruleZh": "基础工具；还需满足资金、落点、占地与地形等实际命令条件。"
+      },
+      "notes": [
+        "共享分类图标+独立中文标签；同图复用不等于已绘制该工具独有图标或地图Sprite。"
+      ],
+      "evidence": [
+        {
+          "path": "reference/OpenSC2K/native/core/sim/src/sim/tools/catalog.rs",
+          "line": 176,
+          "anchor": "entry(\"police_station\", \"Police Station\""
+        },
+        {
+          "path": "reference/OpenSC2K/native/core/sim/src/sim/tools/availability.rs",
+          "line": 125,
+          "anchor": "pub fn is_available"
+        }
+      ]
+    },
+    {
+      "id": "services.fire_station",
+      "group": "services",
+      "groupIndex": 13,
+      "subtoolIndex": 1,
+      "labelZh": "消防站",
+      "labelEn": "Fire Station",
+      "cost": 500,
+      "costUnit": "source catalog currency integer",
+      "squareAreaTiles": 3,
+      "iconKey": "fire",
+      "iconPath": "assets/icons/fire.png",
+      "unlock": {
+        "kind": "base",
+        "ruleZh": "基础工具；还需满足资金、落点、占地与地形等实际命令条件。"
+      },
+      "notes": [
+        "共享分类图标+独立中文标签；同图复用不等于已绘制该工具独有图标或地图Sprite。"
+      ],
+      "evidence": [
+        {
+          "path": "reference/OpenSC2K/native/core/sim/src/sim/tools/catalog.rs",
+          "line": 177,
+          "anchor": "entry(\"fire_station\", \"Fire Station\""
+        },
+        {
+          "path": "reference/OpenSC2K/native/core/sim/src/sim/tools/availability.rs",
+          "line": 125,
+          "anchor": "pub fn is_available"
+        }
+      ]
+    },
+    {
+      "id": "services.hospital",
+      "group": "services",
+      "groupIndex": 13,
+      "subtoolIndex": 2,
+      "labelZh": "医院",
+      "labelEn": "Hospital",
+      "cost": 500,
+      "costUnit": "source catalog currency integer",
+      "squareAreaTiles": 3,
+      "iconKey": "health",
+      "iconPath": "assets/icons/health.png",
+      "unlock": {
+        "kind": "base",
+        "ruleZh": "基础工具；还需满足资金、落点、占地与地形等实际命令条件。"
+      },
+      "notes": [
+        "共享分类图标+独立中文标签；同图复用不等于已绘制该工具独有图标或地图Sprite。"
+      ],
+      "evidence": [
+        {
+          "path": "reference/OpenSC2K/native/core/sim/src/sim/tools/catalog.rs",
+          "line": 178,
+          "anchor": "entry(\"hospital\", \"Hospital\""
+        },
+        {
+          "path": "reference/OpenSC2K/native/core/sim/src/sim/tools/availability.rs",
+          "line": 125,
+          "anchor": "pub fn is_available"
+        }
+      ]
+    },
+    {
+      "id": "services.prison",
+      "group": "services",
+      "groupIndex": 13,
+      "subtoolIndex": 3,
+      "labelZh": "监狱",
+      "labelEn": "Prison",
+      "cost": 3000,
+      "costUnit": "source catalog currency integer",
+      "squareAreaTiles": 4,
+      "iconKey": "police",
+      "iconPath": "assets/icons/police.png",
+      "unlock": {
+        "kind": "base",
+        "ruleZh": "基础工具；还需满足资金、落点、占地与地形等实际命令条件。"
+      },
+      "notes": [
+        "共享分类图标+独立中文标签；同图复用不等于已绘制该工具独有图标或地图Sprite。"
+      ],
+      "evidence": [
+        {
+          "path": "reference/OpenSC2K/native/core/sim/src/sim/tools/catalog.rs",
+          "line": 179,
+          "anchor": "entry(\"prison\", \"Prison\""
+        },
+        {
+          "path": "reference/OpenSC2K/native/core/sim/src/sim/tools/availability.rs",
+          "line": 125,
+          "anchor": "pub fn is_available"
+        }
+      ]
+    },
+    {
+      "id": "parks.small_park",
+      "group": "parks",
+      "groupIndex": 14,
+      "subtoolIndex": 0,
+      "labelZh": "小公园",
+      "labelEn": "Small Park",
+      "cost": 20,
+      "costUnit": "source catalog currency integer",
+      "squareAreaTiles": 1,
+      "iconKey": "park",
+      "iconPath": "assets/icons/park.png",
+      "unlock": {
+        "kind": "base",
+        "ruleZh": "基础工具；还需满足资金、落点、占地与地形等实际命令条件。"
+      },
+      "notes": [
+        "共享分类图标+独立中文标签；同图复用不等于已绘制该工具独有图标或地图Sprite。"
+      ],
+      "evidence": [
+        {
+          "path": "reference/OpenSC2K/native/core/sim/src/sim/tools/catalog.rs",
+          "line": 186,
+          "anchor": "entry(\"small_park\", \"Small Park\""
+        },
+        {
+          "path": "reference/OpenSC2K/native/core/sim/src/sim/tools/availability.rs",
+          "line": 125,
+          "anchor": "pub fn is_available"
+        }
+      ]
+    },
+    {
+      "id": "parks.big_park",
+      "group": "parks",
+      "groupIndex": 14,
+      "subtoolIndex": 1,
+      "labelZh": "大公园",
+      "labelEn": "Big Park",
+      "cost": 150,
+      "costUnit": "source catalog currency integer",
+      "squareAreaTiles": 3,
+      "iconKey": "park",
+      "iconPath": "assets/icons/park.png",
+      "unlock": {
+        "kind": "base",
+        "ruleZh": "基础工具；还需满足资金、落点、占地与地形等实际命令条件。"
+      },
+      "notes": [
+        "共享分类图标+独立中文标签；同图复用不等于已绘制该工具独有图标或地图Sprite。"
+      ],
+      "evidence": [
+        {
+          "path": "reference/OpenSC2K/native/core/sim/src/sim/tools/catalog.rs",
+          "line": 187,
+          "anchor": "entry(\"big_park\", \"Big Park\""
+        },
+        {
+          "path": "reference/OpenSC2K/native/core/sim/src/sim/tools/availability.rs",
+          "line": 125,
+          "anchor": "pub fn is_available"
+        }
+      ]
+    },
+    {
+      "id": "parks.zoo",
+      "group": "parks",
+      "groupIndex": 14,
+      "subtoolIndex": 2,
+      "labelZh": "动物园",
+      "labelEn": "Zoo",
+      "cost": 3000,
+      "costUnit": "source catalog currency integer",
+      "squareAreaTiles": 4,
+      "iconKey": "park",
+      "iconPath": "assets/icons/park.png",
+      "unlock": {
+        "kind": "base",
+        "ruleZh": "基础工具；还需满足资金、落点、占地与地形等实际命令条件。"
+      },
+      "notes": [
+        "共享分类图标+独立中文标签；同图复用不等于已绘制该工具独有图标或地图Sprite。"
+      ],
+      "evidence": [
+        {
+          "path": "reference/OpenSC2K/native/core/sim/src/sim/tools/catalog.rs",
+          "line": 188,
+          "anchor": "entry(\"zoo\", \"Zoo\""
+        },
+        {
+          "path": "reference/OpenSC2K/native/core/sim/src/sim/tools/availability.rs",
+          "line": 125,
+          "anchor": "pub fn is_available"
+        }
+      ]
+    },
+    {
+      "id": "parks.stadium",
+      "group": "parks",
+      "groupIndex": 14,
+      "subtoolIndex": 3,
+      "labelZh": "体育场",
+      "labelEn": "Stadium",
+      "cost": 5000,
+      "costUnit": "source catalog currency integer",
+      "squareAreaTiles": 4,
+      "iconKey": "park",
+      "iconPath": "assets/icons/park.png",
+      "unlock": {
+        "kind": "base",
+        "ruleZh": "基础工具；还需满足资金、落点、占地与地形等实际命令条件。"
+      },
+      "notes": [
+        "共享分类图标+独立中文标签；同图复用不等于已绘制该工具独有图标或地图Sprite。"
+      ],
+      "evidence": [
+        {
+          "path": "reference/OpenSC2K/native/core/sim/src/sim/tools/catalog.rs",
+          "line": 189,
+          "anchor": "entry(\"stadium\", \"Stadium\""
+        },
+        {
+          "path": "reference/OpenSC2K/native/core/sim/src/sim/tools/availability.rs",
+          "line": 125,
+          "anchor": "pub fn is_available"
+        }
+      ]
+    },
+    {
+      "id": "parks.marina",
+      "group": "parks",
+      "groupIndex": 14,
+      "subtoolIndex": 4,
+      "labelZh": "游艇码头",
+      "labelEn": "Marina",
+      "cost": 1000,
+      "costUnit": "source catalog currency integer",
+      "squareAreaTiles": 3,
+      "iconKey": "park",
+      "iconPath": "assets/icons/park.png",
+      "unlock": {
+        "kind": "base",
+        "ruleZh": "基础工具；还需满足资金、落点、占地与地形等实际命令条件。"
+      },
+      "notes": [
+        "共享分类图标+独立中文标签；同图复用不等于已绘制该工具独有图标或地图Sprite。"
+      ],
+      "evidence": [
+        {
+          "path": "reference/OpenSC2K/native/core/sim/src/sim/tools/catalog.rs",
+          "line": 190,
+          "anchor": "entry(\"marina\", \"Marina\""
+        },
+        {
+          "path": "reference/OpenSC2K/native/core/sim/src/sim/tools/availability.rs",
+          "line": 125,
+          "anchor": "pub fn is_available"
+        }
+      ]
+    },
+    {
+      "id": "signs.sign",
+      "group": "signs",
+      "groupIndex": 15,
+      "subtoolIndex": 0,
+      "labelZh": "放置标牌",
+      "labelEn": "Place Sign",
+      "cost": 0,
+      "costUnit": "source catalog currency integer",
+      "squareAreaTiles": 1,
+      "iconKey": "sign",
+      "iconPath": "assets/icons/sign.png",
+      "unlock": {
+        "kind": "direct_tool",
+        "ruleZh": "原生可用性函数直接开放；查询调试子项仍受前端Debug权限。"
+      },
+      "notes": [
+        "共享分类图标+独立中文标签；同图复用不等于已绘制该工具独有图标或地图Sprite。"
+      ],
+      "evidence": [
+        {
+          "path": "reference/OpenSC2K/native/core/sim/src/sim/tools/catalog.rs",
+          "line": 196,
+          "anchor": "entry(\"sign\", \"Place Sign\""
+        },
+        {
+          "path": "reference/OpenSC2K/native/core/sim/src/sim/tools/availability.rs",
+          "line": 125,
+          "anchor": "pub fn is_available"
+        }
+      ]
+    },
+    {
+      "id": "query.query",
+      "group": "query",
+      "groupIndex": 16,
+      "subtoolIndex": 0,
+      "labelZh": "查询",
+      "labelEn": "Query",
+      "cost": 0,
+      "costUnit": "source catalog currency integer",
+      "squareAreaTiles": 1,
+      "iconKey": "query",
+      "iconPath": "assets/icons/query.png",
+      "unlock": {
+        "kind": "direct_tool",
+        "ruleZh": "原生可用性函数直接开放；查询调试子项仍受前端Debug权限。"
+      },
+      "notes": [
+        "共享分类图标+独立中文标签；同图复用不等于已绘制该工具独有图标或地图Sprite。"
+      ],
+      "evidence": [
+        {
+          "path": "reference/OpenSC2K/native/core/sim/src/sim/tools/catalog.rs",
+          "line": 202,
+          "anchor": "entry(\"query\", \"Query\""
+        },
+        {
+          "path": "reference/OpenSC2K/native/core/sim/src/sim/tools/availability.rs",
+          "line": 125,
+          "anchor": "pub fn is_available"
+        }
+      ]
+    },
+    {
+      "id": "query.trip_reach",
+      "group": "query",
+      "groupIndex": 16,
+      "subtoolIndex": 1,
+      "labelZh": "出行查询",
+      "labelEn": "Trip Query",
+      "cost": 0,
+      "costUnit": "source catalog currency integer",
+      "squareAreaTiles": 1,
+      "iconKey": "query",
+      "iconPath": "assets/icons/query.png",
+      "unlock": {
+        "kind": "debug_mode",
+        "ruleZh": "仅启用Debug模式时允许；关闭Debug后退回普通查询。"
+      },
+      "notes": [
+        "共享分类图标+独立中文标签；同图复用不等于已绘制该工具独有图标或地图Sprite。"
+      ],
+      "evidence": [
+        {
+          "path": "reference/OpenSC2K/native/core/sim/src/sim/tools/catalog.rs",
+          "line": 203,
+          "anchor": "entry(\"trip_reach\", \"Trip Query\""
+        },
+        {
+          "path": "reference/OpenSC2K/native/core/sim/src/sim/tools/availability.rs",
+          "line": 125,
+          "anchor": "pub fn is_available"
+        },
+        {
+          "path": "reference/OpenSC2K/game/src/debug/debug_mode.gd",
+          "line": 17,
+          "anchor": "static func allows_tool"
+        }
+      ]
+    },
+    {
+      "id": "query.tile_inspector",
+      "group": "query",
+      "groupIndex": 16,
+      "subtoolIndex": 2,
+      "labelZh": "格子检查器",
+      "labelEn": "Tile Inspector",
+      "cost": 0,
+      "costUnit": "source catalog currency integer",
+      "squareAreaTiles": 1,
+      "iconKey": "query",
+      "iconPath": "assets/icons/query.png",
+      "unlock": {
+        "kind": "debug_mode",
+        "ruleZh": "仅启用Debug模式时允许；关闭Debug后退回普通查询。"
+      },
+      "notes": [
+        "共享分类图标+独立中文标签；同图复用不等于已绘制该工具独有图标或地图Sprite。"
+      ],
+      "evidence": [
+        {
+          "path": "reference/OpenSC2K/native/core/sim/src/sim/tools/catalog.rs",
+          "line": 204,
+          "anchor": "entry(\"tile_inspector\", \"Tile Inspector\""
+        },
+        {
+          "path": "reference/OpenSC2K/native/core/sim/src/sim/tools/availability.rs",
+          "line": 125,
+          "anchor": "pub fn is_available"
+        },
+        {
+          "path": "reference/OpenSC2K/game/src/debug/debug_mode.gd",
+          "line": 17,
+          "anchor": "static func allows_tool"
+        }
+      ]
+    },
+    {
+      "id": "centering.center",
+      "group": "centering",
+      "groupIndex": 17,
+      "subtoolIndex": 0,
+      "labelZh": "视角居中",
+      "labelEn": "Center View",
+      "cost": 0,
+      "costUnit": "source catalog currency integer",
+      "squareAreaTiles": 0,
+      "iconKey": "map",
+      "iconPath": "assets/icons/map.png",
+      "unlock": {
+        "kind": "direct_tool",
+        "ruleZh": "原生可用性函数直接开放；查询调试子项仍受前端Debug权限。"
+      },
+      "notes": [
+        "目录area=0表示选择器/相机操作，不是可建造零占地建筑。",
+        "共享分类图标+独立中文标签；同图复用不等于已绘制该工具独有图标或地图Sprite。"
+      ],
+      "evidence": [
+        {
+          "path": "reference/OpenSC2K/native/core/sim/src/sim/tools/catalog.rs",
+          "line": 210,
+          "anchor": "entry(\"center\", \"Center View\""
+        },
+        {
+          "path": "reference/OpenSC2K/native/core/sim/src/sim/tools/availability.rs",
+          "line": 125,
+          "anchor": "pub fn is_available"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,4504 @@
+{
+  "screens": [
+    {
+      "id": "T-bulldozer-1",
+      "title": "工具目录 · 拆除与整地 1/2",
+      "system": "全部施工工具",
+      "layout": "grid",
+      "scope": "implemented",
+      "subtitle": "选择项目并查看详情",
+      "actions": [
+        "选择工具",
+        "返回目录"
+      ],
+      "states": [],
+      "cards": [
+        {
+          "title": "拆除",
+          "description": "基准费用 $1",
+          "meta": "选择后在城市使用",
+          "icon": "bulldoze",
+          "toolId": "bulldozer.demolish"
+        },
+        {
+          "title": "平整地形",
+          "description": "基准费用 $25",
+          "meta": "选择后在城市使用",
+          "icon": "terrain",
+          "toolId": "bulldozer.level"
+        },
+        {
+          "title": "抬高地形",
+          "description": "基准费用 $25",
+          "meta": "选择后在城市使用",
+          "icon": "terrain",
+          "toolId": "bulldozer.raise"
+        },
+        {
+          "title": "降低地形",
+          "description": "基准费用 $25",
+          "meta": "选择后在城市使用",
+          "icon": "terrain",
+          "toolId": "bulldozer.lower"
+        },
+        {
+          "title": "取消分区",
+          "description": "基准费用 $1",
+          "meta": "选择后在城市使用",
+          "icon": "bulldoze",
+          "toolId": "bulldozer.dezone"
+        },
+        {
+          "title": "拉伸地形",
+          "description": "基准费用 $0",
+          "meta": "需满足解锁条件",
+          "icon": "terrain",
+          "toolId": "bulldozer.stretch"
+        }
+      ],
+      "evidence": [
+        "reference/OpenSC2K/native/core/sim/src/sim/tools/catalog.rs:44",
+        "reference/OpenSC2K/native/core/sim/src/sim/tools/availability.rs:125",
+        "reference/OpenSC2K/native/core/sim/src/sim/tools/catalog.rs:45",
+        "reference/OpenSC2K/native/core/sim/src/sim/tools/availability.rs:125",
+        "reference/OpenSC2K/native/core/sim/src/sim/tools/catalog.rs:46",
+        "reference/OpenSC2K/native/core/sim/src/sim/tools/availability.rs:125",
+        "reference/OpenSC2K/native/core/sim/src/sim/tools/catalog.rs:47",
+        "reference/OpenSC2K/native/core/sim/src/sim/tools/availability.rs:125",
+        "reference/OpenSC2K/native/core/sim/src/sim/tools/catalog.rs:48",
+        "reference/OpenSC2K/native/core/sim/src/sim/tools/availability.rs:125",
+        "reference/OpenSC2K/native/core/sim/src/sim/tools/catalog.rs:49",
+        "reference/OpenSC2K/native/core/sim/src/sim/tools/availability.rs:125",
+        "reference/OpenSC2K/game/src/ui/shell/city_toolbar.gd:25"
+      ],
+      "toolIds": [
+        "bulldozer.demolish",
+        "bulldozer.level",
+        "bulldozer.raise",
+        "bulldozer.lower",
+        "bulldozer.dezone",
+        "bulldozer.stretch"
+      ],
+      "notes": [
+        "共享分类图标与独立文字；并非每项均有独有图标。费用为目录基准，最终费用按命令。"
+      ]
+    },
+    {
+      "id": "T-bulldozer-2",
+      "title": "工具目录 · 拆除与整地 2/2",
+      "system": "全部施工工具",
+      "layout": "grid",
+      "scope": "implemented",
+      "subtitle": "选择项目并查看详情",
+      "actions": [
+        "选择工具",
+        "返回目录"
+      ],
+      "states": [],
+      "cards": [
+        {
+          "title": "升高海平面",
+          "description": "选择器或视角操作",
+          "meta": "需满足解锁条件",
+          "icon": "water",
+          "toolId": "bulldozer.raise_sea"
+        },
+        {
+          "title": "降低海平面",
+          "description": "选择器或视角操作",
+          "meta": "需满足解锁条件",
+          "icon": "water",
+          "toolId": "bulldozer.lower_sea"
+        }
+      ],
+      "evidence": [
+        "reference/OpenSC2K/native/core/sim/src/sim/tools/catalog.rs:50",
+        "reference/OpenSC2K/native/core/sim/src/sim/tools/availability.rs:125",
+        "reference/OpenSC2K/game/src/ui/shell/city_toolbar.gd:25",
+        "reference/OpenSC2K/native/core/sim/src/sim/tools/catalog.rs:51",
+        "reference/OpenSC2K/native/core/sim/src/sim/tools/availability.rs:125",
+        "reference/OpenSC2K/game/src/ui/shell/city_toolbar.gd:25"
+      ],
+      "toolIds": [
+        "bulldozer.raise_sea",
+        "bulldozer.lower_sea"
+      ],
+      "notes": [
+        "共享分类图标与独立文字；并非每项均有独有图标。费用为目录基准，最终费用按命令。"
+      ]
+    },
+    {
+      "id": "T-nature-1",
+      "title": "工具目录 · 自然景观",
+      "system": "全部施工工具",
+      "layout": "grid",
+      "scope": "implemented",
+      "subtitle": "选择项目并查看详情",
+      "actions": [
+        "选择工具",
+        "返回目录"
+      ],
+      "states": [],
+      "cards": [
+        {
+          "title": "植树",
+          "description": "基准费用 $3",
+          "meta": "选择后在城市使用",
+          "icon": "trees",
+          "toolId": "nature.trees"
+        },
+        {
+          "title": "放置水域",
+          "description": "基准费用 $100",
+          "meta": "选择后在城市使用",
+          "icon": "water",
+          "toolId": "nature.water"
+        },
+        {
+          "title": "放置溪流",
+          "description": "基准费用 $0",
+          "meta": "需满足解锁条件",
+          "icon": "water",
+          "toolId": "nature.stream"
+        },
+        {
+          "title": "栽植森林",
+          "description": "基准费用 $3",
+          "meta": "选择后在城市使用",
+          "icon": "trees",
+          "toolId": "nature.forest"
+        }
+      ],
+      "evidence": [
+        "reference/OpenSC2K/native/core/sim/src/sim/tools/catalog.rs:58",
+        "reference/OpenSC2K/native/core/sim/src/sim/tools/availability.rs:125",
+        "reference/OpenSC2K/native/core/sim/src/sim/tools/catalog.rs:59",
+        "reference/OpenSC2K/native/core/sim/src/sim/tools/availability.rs:125",
+        "reference/OpenSC2K/native/core/sim/src/sim/tools/catalog.rs:60",
+        "reference/OpenSC2K/native/core/sim/src/sim/tools/availability.rs:125",
+        "reference/OpenSC2K/game/src/ui/shell/city_toolbar.gd:25",
+        "reference/OpenSC2K/native/core/sim/src/sim/tools/catalog.rs:61",
+        "reference/OpenSC2K/native/core/sim/src/sim/tools/availability.rs:125"
+      ],
+      "toolIds": [
+        "nature.trees",
+        "nature.water",
+        "nature.stream",
+        "nature.forest"
+      ],
+      "notes": [
+        "共享分类图标与独立文字；并非每项均有独有图标。费用为目录基准，最终费用按命令。"
+      ]
+    },
+    {
+      "id": "T-dispatch-1",
+      "title": "工具目录 · 救灾派遣",
+      "system": "全部施工工具",
+      "layout": "grid",
+      "scope": "implemented",
+      "subtitle": "选择项目并查看详情",
+      "actions": [
+        "选择工具",
+        "返回目录"
+      ],
+      "states": [],
+      "cards": [
+        {
+          "title": "派遣警力",
+          "description": "基准费用 $0",
+          "meta": "需满足解锁条件",
+          "icon": "police",
+          "toolId": "dispatch.police"
+        },
+        {
+          "title": "派遣消防",
+          "description": "基准费用 $0",
+          "meta": "需满足解锁条件",
+          "icon": "fire",
+          "toolId": "dispatch.fire"
+        },
+        {
+          "title": "派遣军队",
+          "description": "基准费用 $0",
+          "meta": "需满足解锁条件",
+          "icon": "dispatch",
+          "toolId": "dispatch.military"
+        },
+        {
+          "title": "召回单位",
+          "description": "选择器或视角操作",
+          "meta": "需满足解锁条件",
+          "icon": "dispatch",
+          "toolId": "dispatch.recall"
+        }
+      ],
+      "evidence": [
+        "reference/OpenSC2K/native/core/sim/src/sim/tools/catalog.rs:68",
+        "reference/OpenSC2K/native/core/sim/src/sim/tools/availability.rs:125",
+        "reference/OpenSC2K/native/core/sim/src/sim/tools/catalog.rs:69",
+        "reference/OpenSC2K/native/core/sim/src/sim/tools/availability.rs:125",
+        "reference/OpenSC2K/native/core/sim/src/sim/tools/catalog.rs:70",
+        "reference/OpenSC2K/native/core/sim/src/sim/tools/availability.rs:125",
+        "reference/OpenSC2K/native/core/sim/src/sim/tools/catalog.rs:71",
+        "reference/OpenSC2K/native/core/sim/src/sim/tools/availability.rs:125"
+      ],
+      "toolIds": [
+        "dispatch.police",
+        "dispatch.fire",
+        "dispatch.military",
+        "dispatch.recall"
+      ],
+      "notes": [
+        "共享分类图标与独立文字；并非每项均有独有图标。费用为目录基准，最终费用按命令。"
+      ]
+    },
+    {
+      "id": "T-power-1",
+      "title": "工具目录 · 电力 1/2",
+      "system": "全部施工工具",
+      "layout": "grid",
+      "scope": "implemented",
+      "subtitle": "选择项目并查看详情",
+      "actions": [
+        "选择工具",
+        "返回目录"
+      ],
+      "states": [],
+      "cards": [
+        {
+          "title": "输电线",
+          "description": "基准费用 $2",
+          "meta": "选择后在城市使用",
+          "icon": "power",
+          "toolId": "power.wires"
+        },
+        {
+          "title": "选择电厂",
+          "description": "选择器或视角操作",
+          "meta": "选择后在城市使用",
+          "icon": "power",
+          "toolId": "power.plants"
+        },
+        {
+          "title": "燃煤电厂",
+          "description": "基准费用 $4,000",
+          "meta": "选择后在城市使用",
+          "icon": "power",
+          "toolId": "power.coal"
+        },
+        {
+          "title": "水力电厂",
+          "description": "基准费用 $400",
+          "meta": "选择后在城市使用",
+          "icon": "power",
+          "toolId": "power.hydro"
+        },
+        {
+          "title": "燃油电厂",
+          "description": "基准费用 $6,600",
+          "meta": "选择后在城市使用",
+          "icon": "power",
+          "toolId": "power.oil"
+        },
+        {
+          "title": "燃气电厂",
+          "description": "基准费用 $2,000",
+          "meta": "需满足解锁条件",
+          "icon": "power",
+          "toolId": "power.gas"
+        }
+      ],
+      "evidence": [
+        "reference/OpenSC2K/native/core/sim/src/sim/tools/catalog.rs:78",
+        "reference/OpenSC2K/native/core/sim/src/sim/tools/availability.rs:125",
+        "reference/OpenSC2K/native/core/sim/src/sim/tools/catalog.rs:79",
+        "reference/OpenSC2K/native/core/sim/src/sim/tools/availability.rs:125",
+        "reference/OpenSC2K/native/core/sim/src/sim/tools/catalog.rs:80",
+        "reference/OpenSC2K/native/core/sim/src/sim/tools/availability.rs:125",
+        "reference/OpenSC2K/native/core/sim/src/sim/tools/catalog.rs:81",
+        "reference/OpenSC2K/native/core/sim/src/sim/tools/availability.rs:125",
+        "reference/OpenSC2K/native/core/sim/src/sim/tools/catalog.rs:82",
+        "reference/OpenSC2K/native/core/sim/src/sim/tools/availability.rs:125",
+        "reference/OpenSC2K/native/core/sim/src/sim/tools/catalog.rs:83",
+        "reference/OpenSC2K/native/core/sim/src/sim/tools/availability.rs:125"
+      ],
+      "toolIds": [
+        "power.wires",
+        "power.plants",
+        "power.coal",
+        "power.hydro",
+        "power.oil",
+        "power.gas"
+      ],
+      "notes": [
+        "共享分类图标与独立文字；并非每项均有独有图标。费用为目录基准，最终费用按命令。"
+      ]
+    },
+    {
+      "id": "T-power-2",
+      "title": "工具目录 · 电力 2/2",
+      "system": "全部施工工具",
+      "layout": "grid",
+      "scope": "implemented",
+      "subtitle": "选择项目并查看详情",
+      "actions": [
+        "选择工具",
+        "返回目录"
+      ],
+      "states": [],
+      "cards": [
+        {
+          "title": "核电厂",
+          "description": "基准费用 $15,000",
+          "meta": "需满足解锁条件",
+          "icon": "power",
+          "toolId": "power.nuclear"
+        },
+        {
+          "title": "风力电厂",
+          "description": "基准费用 $100",
+          "meta": "需满足解锁条件",
+          "icon": "power",
+          "toolId": "power.wind"
+        },
+        {
+          "title": "太阳能电厂",
+          "description": "基准费用 $1,300",
+          "meta": "需满足解锁条件",
+          "icon": "power",
+          "toolId": "power.solar"
+        },
+        {
+          "title": "微波电厂",
+          "description": "基准费用 $28,000",
+          "meta": "需满足解锁条件",
+          "icon": "power",
+          "toolId": "power.microwave"
+        },
+        {
+          "title": "聚变电厂",
+          "description": "基准费用 $40,000",
+          "meta": "需满足解锁条件",
+          "icon": "power",
+          "toolId": "power.fusion"
+        }
+      ],
+      "evidence": [
+        "reference/OpenSC2K/native/core/sim/src/sim/tools/catalog.rs:84",
+        "reference/OpenSC2K/native/core/sim/src/sim/tools/availability.rs:125",
+        "reference/OpenSC2K/native/core/sim/src/sim/tools/catalog.rs:85",
+        "reference/OpenSC2K/native/core/sim/src/sim/tools/availability.rs:125",
+        "reference/OpenSC2K/native/core/sim/src/sim/tools/catalog.rs:86",
+        "reference/OpenSC2K/native/core/sim/src/sim/tools/availability.rs:125",
+        "reference/OpenSC2K/native/core/sim/src/sim/tools/catalog.rs:87",
+        "reference/OpenSC2K/native/core/sim/src/sim/tools/availability.rs:125",
+        "reference/OpenSC2K/native/core/sim/src/sim/tools/catalog.rs:88",
+        "reference/OpenSC2K/native/core/sim/src/sim/tools/availability.rs:125"
+      ],
+      "toolIds": [
+        "power.nuclear",
+        "power.wind",
+        "power.solar",
+        "power.microwave",
+        "power.fusion"
+      ],
+      "notes": [
+        "共享分类图标与独立文字；并非每项均有独有图标。费用为目录基准，最终费用按命令。"
+      ]
+    },
+    {
+      "id": "T-water-1",
+      "title": "工具目录 · 供水",
+      "system": "全部施工工具",
+      "layout": "grid",
+      "scope": "implemented",
+      "subtitle": "选择项目并查看详情",
+      "actions": [
+        "选择工具",
+        "返回目录"
+      ],
+      "states": [],
+      "cards": [
+        {
+          "title": "水管",
+          "description": "基准费用 $3",
+          "meta": "选择后在城市使用",
+          "icon": "water",
+          "toolId": "water.pipes"
+        },
+        {
+          "title": "水泵",
+          "description": "基准费用 $100",
+          "meta": "选择后在城市使用",
+          "icon": "water",
+          "toolId": "water.pump"
+        },
+        {
+          "title": "水塔",
+          "description": "基准费用 $250",
+          "meta": "选择后在城市使用",
+          "icon": "water",
+          "toolId": "water.tower"
+        },
+        {
+          "title": "污水处理厂",
+          "description": "基准费用 $500",
+          "meta": "需满足解锁条件",
+          "icon": "water",
+          "toolId": "water.treatment"
+        },
+        {
+          "title": "海水淡化厂",
+          "description": "基准费用 $1,000",
+          "meta": "需满足解锁条件",
+          "icon": "water",
+          "toolId": "water.desalinization"
+        }
+      ],
+      "evidence": [
+        "reference/OpenSC2K/native/core/sim/src/sim/tools/catalog.rs:95",
+        "reference/OpenSC2K/native/core/sim/src/sim/tools/availability.rs:125",
+        "reference/OpenSC2K/native/core/sim/src/sim/tools/catalog.rs:96",
+        "reference/OpenSC2K/native/core/sim/src/sim/tools/availability.rs:125",
+        "reference/OpenSC2K/native/core/sim/src/sim/tools/catalog.rs:97",
+        "reference/OpenSC2K/native/core/sim/src/sim/tools/availability.rs:125",
+        "reference/OpenSC2K/native/core/sim/src/sim/tools/catalog.rs:98",
+        "reference/OpenSC2K/native/core/sim/src/sim/tools/availability.rs:125",
+        "reference/OpenSC2K/native/core/sim/src/sim/tools/catalog.rs:99",
+        "reference/OpenSC2K/native/core/sim/src/sim/tools/availability.rs:125"
+      ],
+      "toolIds": [
+        "water.pipes",
+        "water.pump",
+        "water.tower",
+        "water.treatment",
+        "water.desalinization"
+      ],
+      "notes": [
+        "共享分类图标与独立文字；并非每项均有独有图标。费用为目录基准，最终费用按命令。"
+      ]
+    },
+    {
+      "id": "T-rewards-1",
+      "title": "工具目录 · 奖励建筑 1/2",
+      "system": "全部施工工具",
+      "layout": "grid",
+      "scope": "implemented",
+      "subtitle": "选择项目并查看详情",
+      "actions": [
+        "选择工具",
+        "返回目录"
+      ],
+      "states": [],
+      "cards": [
+        {
+          "title": "市长宅邸",
+          "description": "基准费用 $0",
+          "meta": "需满足解锁条件",
+          "icon": "reward",
+          "toolId": "rewards.mayors_house"
+        },
+        {
+          "title": "市政厅",
+          "description": "基准费用 $0",
+          "meta": "需满足解锁条件",
+          "icon": "reward",
+          "toolId": "rewards.city_hall"
+        },
+        {
+          "title": "雕像",
+          "description": "基准费用 $0",
+          "meta": "需满足解锁条件",
+          "icon": "reward",
+          "toolId": "rewards.statue"
+        },
+        {
+          "title": "布劳恩羊驼穹顶",
+          "description": "基准费用 $0",
+          "meta": "需满足解锁条件",
+          "icon": "reward",
+          "toolId": "rewards.llama_dome"
+        },
+        {
+          "title": "选择生态城",
+          "description": "选择器或视角操作",
+          "meta": "需满足解锁条件",
+          "icon": "reward",
+          "toolId": "rewards.arcologies"
+        },
+        {
+          "title": "普利茅斯生态城",
+          "description": "基准费用 $100,000",
+          "meta": "需满足解锁条件",
+          "icon": "reward",
+          "toolId": "rewards.plymouth"
+        }
+      ],
+      "evidence": [
+        "reference/OpenSC2K/native/core/sim/src/sim/tools/catalog.rs:106",
+        "reference/OpenSC2K/native/core/sim/src/sim/tools/availability.rs:125",
+        "reference/OpenSC2K/native/core/sim/src/sim/tools/catalog.rs:107",
+        "reference/OpenSC2K/native/core/sim/src/sim/tools/availability.rs:125",
+        "reference/OpenSC2K/native/core/sim/src/sim/tools/catalog.rs:108",
+        "reference/OpenSC2K/native/core/sim/src/sim/tools/availability.rs:125",
+        "reference/OpenSC2K/native/core/sim/src/sim/tools/catalog.rs:109",
+        "reference/OpenSC2K/native/core/sim/src/sim/tools/availability.rs:125",
+        "reference/OpenSC2K/native/core/sim/src/sim/tools/catalog.rs:110",
+        "reference/OpenSC2K/native/core/sim/src/sim/tools/availability.rs:125",
+        "reference/OpenSC2K/native/core/sim/src/sim/tools/catalog.rs:111",
+        "reference/OpenSC2K/native/core/sim/src/sim/tools/availability.rs:125"
+      ],
+      "toolIds": [
+        "rewards.mayors_house",
+        "rewards.city_hall",
+        "rewards.statue",
+        "rewards.llama_dome",
+        "rewards.arcologies",
+        "rewards.plymouth"
+      ],
+      "notes": [
+        "共享分类图标与独立文字；并非每项均有独有图标。费用为目录基准，最终费用按命令。"
+      ]
+    },
+    {
+      "id": "T-rewards-2",
+      "title": "工具目录 · 奖励建筑 2/2",
+      "system": "全部施工工具",
+      "layout": "grid",
+      "scope": "implemented",
+      "subtitle": "选择项目并查看详情",
+      "actions": [
+        "选择工具",
+        "返回目录"
+      ],
+      "states": [],
+      "cards": [
+        {
+          "title": "森林生态城",
+          "description": "基准费用 $120,000",
+          "meta": "需满足解锁条件",
+          "icon": "reward",
+          "toolId": "rewards.forest"
+        },
+        {
+          "title": "达尔科生态城",
+          "description": "基准费用 $150,000",
+          "meta": "需满足解锁条件",
+          "icon": "reward",
+          "toolId": "rewards.darco"
+        },
+        {
+          "title": "发射生态城",
+          "description": "基准费用 $200,000",
+          "meta": "需满足解锁条件",
+          "icon": "reward",
+          "toolId": "rewards.launch"
+        }
+      ],
+      "evidence": [
+        "reference/OpenSC2K/native/core/sim/src/sim/tools/catalog.rs:112",
+        "reference/OpenSC2K/native/core/sim/src/sim/tools/availability.rs:125",
+        "reference/OpenSC2K/native/core/sim/src/sim/tools/catalog.rs:113",
+        "reference/OpenSC2K/native/core/sim/src/sim/tools/availability.rs:125",
+        "reference/OpenSC2K/native/core/sim/src/sim/tools/catalog.rs:114",
+        "reference/OpenSC2K/native/core/sim/src/sim/tools/availability.rs:125"
+      ],
+      "toolIds": [
+        "rewards.forest",
+        "rewards.darco",
+        "rewards.launch"
+      ],
+      "notes": [
+        "共享分类图标与独立文字；并非每项均有独有图标。费用为目录基准，最终费用按命令。"
+      ]
+    },
+    {
+      "id": "T-roads-1",
+      "title": "工具目录 · 道路",
+      "system": "全部施工工具",
+      "layout": "grid",
+      "scope": "implemented",
+      "subtitle": "选择项目并查看详情",
+      "actions": [
+        "选择工具",
+        "返回目录"
+      ],
+      "states": [],
+      "cards": [
+        {
+          "title": "道路",
+          "description": "基准费用 $10",
+          "meta": "选择后在城市使用",
+          "icon": "road",
+          "toolId": "roads.road"
+        },
+        {
+          "title": "高速公路",
+          "description": "基准费用 $100",
+          "meta": "需满足解锁条件",
+          "icon": "road",
+          "toolId": "roads.highway"
+        },
+        {
+          "title": "隧道",
+          "description": "基准费用 $150",
+          "meta": "选择后在城市使用",
+          "icon": "underground",
+          "toolId": "roads.tunnel"
+        },
+        {
+          "title": "高速匝道",
+          "description": "基准费用 $25",
+          "meta": "需满足解锁条件",
+          "icon": "road",
+          "toolId": "roads.onramp"
+        },
+        {
+          "title": "公交车站场",
+          "description": "基准费用 $250",
+          "meta": "需满足解锁条件",
+          "icon": "road",
+          "toolId": "roads.bus_depot"
+        }
+      ],
+      "evidence": [
+        "reference/OpenSC2K/native/core/sim/src/sim/tools/catalog.rs:121",
+        "reference/OpenSC2K/native/core/sim/src/sim/tools/availability.rs:125",
+        "reference/OpenSC2K/native/core/sim/src/sim/tools/catalog.rs:122",
+        "reference/OpenSC2K/native/core/sim/src/sim/tools/availability.rs:125",
+        "reference/OpenSC2K/native/core/sim/src/sim/tools/catalog.rs:123",
+        "reference/OpenSC2K/native/core/sim/src/sim/tools/availability.rs:125",
+        "reference/OpenSC2K/native/core/sim/src/sim/tools/catalog.rs:124",
+        "reference/OpenSC2K/native/core/sim/src/sim/tools/availability.rs:125",
+        "reference/OpenSC2K/native/core/sim/src/sim/tools/catalog.rs:125",
+        "reference/OpenSC2K/native/core/sim/src/sim/tools/availability.rs:125"
+      ],
+      "toolIds": [
+        "roads.road",
+        "roads.highway",
+        "roads.tunnel",
+        "roads.onramp",
+        "roads.bus_depot"
+      ],
+      "notes": [
+        "共享分类图标与独立文字；并非每项均有独有图标。费用为目录基准，最终费用按命令。"
+      ]
+    },
+    {
+      "id": "T-rail-1",
+      "title": "工具目录 · 轨道交通",
+      "system": "全部施工工具",
+      "layout": "grid",
+      "scope": "implemented",
+      "subtitle": "选择项目并查看详情",
+      "actions": [
+        "选择工具",
+        "返回目录"
+      ],
+      "states": [],
+      "cards": [
+        {
+          "title": "铁路",
+          "description": "基准费用 $25",
+          "meta": "选择后在城市使用",
+          "icon": "rail",
+          "toolId": "rail.rail"
+        },
+        {
+          "title": "地铁",
+          "description": "基准费用 $100",
+          "meta": "需满足解锁条件",
+          "icon": "underground",
+          "toolId": "rail.subway"
+        },
+        {
+          "title": "铁路车站",
+          "description": "基准费用 $500",
+          "meta": "选择后在城市使用",
+          "icon": "rail",
+          "toolId": "rail.rail_depot"
+        },
+        {
+          "title": "地铁站",
+          "description": "基准费用 $250",
+          "meta": "需满足解锁条件",
+          "icon": "underground",
+          "toolId": "rail.subway_station"
+        },
+        {
+          "title": "地铁铁路连接",
+          "description": "基准费用 $250",
+          "meta": "需满足解锁条件",
+          "icon": "underground",
+          "toolId": "rail.subway_to_rail"
+        }
+      ],
+      "evidence": [
+        "reference/OpenSC2K/native/core/sim/src/sim/tools/catalog.rs:132",
+        "reference/OpenSC2K/native/core/sim/src/sim/tools/availability.rs:125",
+        "reference/OpenSC2K/native/core/sim/src/sim/tools/catalog.rs:133",
+        "reference/OpenSC2K/native/core/sim/src/sim/tools/availability.rs:125",
+        "reference/OpenSC2K/native/core/sim/src/sim/tools/catalog.rs:134",
+        "reference/OpenSC2K/native/core/sim/src/sim/tools/availability.rs:125",
+        "reference/OpenSC2K/native/core/sim/src/sim/tools/catalog.rs:135",
+        "reference/OpenSC2K/native/core/sim/src/sim/tools/availability.rs:125",
+        "reference/OpenSC2K/native/core/sim/src/sim/tools/catalog.rs:136",
+        "reference/OpenSC2K/native/core/sim/src/sim/tools/availability.rs:125"
+      ],
+      "toolIds": [
+        "rail.rail",
+        "rail.subway",
+        "rail.rail_depot",
+        "rail.subway_station",
+        "rail.subway_to_rail"
+      ],
+      "notes": [
+        "共享分类图标与独立文字；并非每项均有独有图标。费用为目录基准，最终费用按命令。"
+      ]
+    },
+    {
+      "id": "T-ports-1",
+      "title": "工具目录 · 港口与机场",
+      "system": "全部施工工具",
+      "layout": "grid",
+      "scope": "implemented",
+      "subtitle": "选择项目并查看详情",
+      "actions": [
+        "选择工具",
+        "返回目录"
+      ],
+      "states": [],
+      "cards": [
+        {
+          "title": "海港分区",
+          "description": "基准费用 $150",
+          "meta": "选择后在城市使用",
+          "icon": "port",
+          "toolId": "ports.seaport"
+        },
+        {
+          "title": "机场分区",
+          "description": "基准费用 $250",
+          "meta": "需满足解锁条件",
+          "icon": "airport",
+          "toolId": "ports.airport"
+        }
+      ],
+      "evidence": [
+        "reference/OpenSC2K/native/core/sim/src/sim/tools/catalog.rs:142",
+        "reference/OpenSC2K/native/core/sim/src/sim/tools/availability.rs:125",
+        "reference/OpenSC2K/native/core/sim/src/sim/tools/catalog.rs:142",
+        "reference/OpenSC2K/native/core/sim/src/sim/tools/availability.rs:125"
+      ],
+      "toolIds": [
+        "ports.seaport",
+        "ports.airport"
+      ],
+      "notes": [
+        "共享分类图标与独立文字；并非每项均有独有图标。费用为目录基准，最终费用按命令。"
+      ]
+    },
+    {
+      "id": "T-residential-1",
+      "title": "工具目录 · 住宅分区",
+      "system": "全部施工工具",
+      "layout": "grid",
+      "scope": "implemented",
+      "subtitle": "选择项目并查看详情",
+      "actions": [
+        "选择工具",
+        "返回目录"
+      ],
+      "states": [],
+      "cards": [
+        {
+          "title": "低密住宅",
+          "description": "基准费用 $5",
+          "meta": "选择后在城市使用",
+          "icon": "housing",
+          "toolId": "residential.light"
+        },
+        {
+          "title": "高密住宅",
+          "description": "基准费用 $10",
+          "meta": "选择后在城市使用",
+          "icon": "housing",
+          "toolId": "residential.dense"
+        }
+      ],
+      "evidence": [
+        "reference/OpenSC2K/native/core/sim/src/sim/tools/catalog.rs:148",
+        "reference/OpenSC2K/native/core/sim/src/sim/tools/availability.rs:125",
+        "reference/OpenSC2K/native/core/sim/src/sim/tools/catalog.rs:149",
+        "reference/OpenSC2K/native/core/sim/src/sim/tools/availability.rs:125"
+      ],
+      "toolIds": [
+        "residential.light",
+        "residential.dense"
+      ],
+      "notes": [
+        "共享分类图标与独立文字；并非每项均有独有图标。费用为目录基准，最终费用按命令。"
+      ]
+    },
+    {
+      "id": "T-commercial-1",
+      "title": "工具目录 · 商业分区",
+      "system": "全部施工工具",
+      "layout": "grid",
+      "scope": "implemented",
+      "subtitle": "选择项目并查看详情",
+      "actions": [
+        "选择工具",
+        "返回目录"
+      ],
+      "states": [],
+      "cards": [
+        {
+          "title": "低密商业",
+          "description": "基准费用 $5",
+          "meta": "选择后在城市使用",
+          "icon": "commerce",
+          "toolId": "commercial.light"
+        },
+        {
+          "title": "高密商业",
+          "description": "基准费用 $10",
+          "meta": "选择后在城市使用",
+          "icon": "commerce",
+          "toolId": "commercial.dense"
+        }
+      ],
+      "evidence": [
+        "reference/OpenSC2K/native/core/sim/src/sim/tools/catalog.rs:155",
+        "reference/OpenSC2K/native/core/sim/src/sim/tools/availability.rs:125",
+        "reference/OpenSC2K/native/core/sim/src/sim/tools/catalog.rs:155",
+        "reference/OpenSC2K/native/core/sim/src/sim/tools/availability.rs:125"
+      ],
+      "toolIds": [
+        "commercial.light",
+        "commercial.dense"
+      ],
+      "notes": [
+        "共享分类图标与独立文字；并非每项均有独有图标。费用为目录基准，最终费用按命令。"
+      ]
+    },
+    {
+      "id": "T-industrial-1",
+      "title": "工具目录 · 工业分区",
+      "system": "全部施工工具",
+      "layout": "grid",
+      "scope": "implemented",
+      "subtitle": "选择项目并查看详情",
+      "actions": [
+        "选择工具",
+        "返回目录"
+      ],
+      "states": [],
+      "cards": [
+        {
+          "title": "低密工业",
+          "description": "基准费用 $5",
+          "meta": "选择后在城市使用",
+          "icon": "industry",
+          "toolId": "industrial.light"
+        },
+        {
+          "title": "高密工业",
+          "description": "基准费用 $10",
+          "meta": "选择后在城市使用",
+          "icon": "industry",
+          "toolId": "industrial.dense"
+        }
+      ],
+      "evidence": [
+        "reference/OpenSC2K/native/core/sim/src/sim/tools/catalog.rs:160",
+        "reference/OpenSC2K/native/core/sim/src/sim/tools/availability.rs:125",
+        "reference/OpenSC2K/native/core/sim/src/sim/tools/catalog.rs:160",
+        "reference/OpenSC2K/native/core/sim/src/sim/tools/availability.rs:125"
+      ],
+      "toolIds": [
+        "industrial.light",
+        "industrial.dense"
+      ],
+      "notes": [
+        "共享分类图标与独立文字；并非每项均有独有图标。费用为目录基准，最终费用按命令。"
+      ]
+    },
+    {
+      "id": "T-education-1",
+      "title": "工具目录 · 教育",
+      "system": "全部施工工具",
+      "layout": "grid",
+      "scope": "implemented",
+      "subtitle": "选择项目并查看详情",
+      "actions": [
+        "选择工具",
+        "返回目录"
+      ],
+      "states": [],
+      "cards": [
+        {
+          "title": "学校",
+          "description": "基准费用 $250",
+          "meta": "选择后在城市使用",
+          "icon": "education",
+          "toolId": "education.school"
+        },
+        {
+          "title": "学院",
+          "description": "基准费用 $1,000",
+          "meta": "选择后在城市使用",
+          "icon": "education",
+          "toolId": "education.college"
+        },
+        {
+          "title": "图书馆",
+          "description": "基准费用 $500",
+          "meta": "选择后在城市使用",
+          "icon": "education",
+          "toolId": "education.library"
+        },
+        {
+          "title": "博物馆",
+          "description": "基准费用 $1,000",
+          "meta": "选择后在城市使用",
+          "icon": "education",
+          "toolId": "education.museum"
+        }
+      ],
+      "evidence": [
+        "reference/OpenSC2K/native/core/sim/src/sim/tools/catalog.rs:166",
+        "reference/OpenSC2K/native/core/sim/src/sim/tools/availability.rs:125",
+        "reference/OpenSC2K/native/core/sim/src/sim/tools/catalog.rs:167",
+        "reference/OpenSC2K/native/core/sim/src/sim/tools/availability.rs:125",
+        "reference/OpenSC2K/native/core/sim/src/sim/tools/catalog.rs:168",
+        "reference/OpenSC2K/native/core/sim/src/sim/tools/availability.rs:125",
+        "reference/OpenSC2K/native/core/sim/src/sim/tools/catalog.rs:169",
+        "reference/OpenSC2K/native/core/sim/src/sim/tools/availability.rs:125"
+      ],
+      "toolIds": [
+        "education.school",
+        "education.college",
+        "education.library",
+        "education.museum"
+      ],
+      "notes": [
+        "共享分类图标与独立文字；并非每项均有独有图标。费用为目录基准，最终费用按命令。"
+      ]
+    },
+    {
+      "id": "T-services-1",
+      "title": "工具目录 · 市政服务",
+      "system": "全部施工工具",
+      "layout": "grid",
+      "scope": "implemented",
+      "subtitle": "选择项目并查看详情",
+      "actions": [
+        "选择工具",
+        "返回目录"
+      ],
+      "states": [],
+      "cards": [
+        {
+          "title": "警察局",
+          "description": "基准费用 $500",
+          "meta": "选择后在城市使用",
+          "icon": "police",
+          "toolId": "services.police_station"
+        },
+        {
+          "title": "消防站",
+          "description": "基准费用 $500",
+          "meta": "选择后在城市使用",
+          "icon": "fire",
+          "toolId": "services.fire_station"
+        },
+        {
+          "title": "医院",
+          "description": "基准费用 $500",
+          "meta": "选择后在城市使用",
+          "icon": "health",
+          "toolId": "services.hospital"
+        },
+        {
+          "title": "监狱",
+          "description": "基准费用 $3,000",
+          "meta": "选择后在城市使用",
+          "icon": "police",
+          "toolId": "services.prison"
+        }
+      ],
+      "evidence": [
+        "reference/OpenSC2K/native/core/sim/src/sim/tools/catalog.rs:176",
+        "reference/OpenSC2K/native/core/sim/src/sim/tools/availability.rs:125",
+        "reference/OpenSC2K/native/core/sim/src/sim/tools/catalog.rs:177",
+        "reference/OpenSC2K/native/core/sim/src/sim/tools/availability.rs:125",
+        "reference/OpenSC2K/native/core/sim/src/sim/tools/catalog.rs:178",
+        "reference/OpenSC2K/native/core/sim/src/sim/tools/availability.rs:125",
+        "reference/OpenSC2K/native/core/sim/src/sim/tools/catalog.rs:179",
+        "reference/OpenSC2K/native/core/sim/src/sim/tools/availability.rs:125"
+      ],
+      "toolIds": [
+        "services.police_station",
+        "services.fire_station",
+        "services.hospital",
+        "services.prison"
+      ],
+      "notes": [
+        "共享分类图标与独立文字；并非每项均有独有图标。费用为目录基准，最终费用按命令。"
+      ]
+    },
+    {
+      "id": "T-parks-1",
+      "title": "工具目录 · 游憩设施",
+      "system": "全部施工工具",
+      "layout": "grid",
+      "scope": "implemented",
+      "subtitle": "选择项目并查看详情",
+      "actions": [
+        "选择工具",
+        "返回目录"
+      ],
+      "states": [],
+      "cards": [
+        {
+          "title": "小公园",
+          "description": "基准费用 $20",
+          "meta": "选择后在城市使用",
+          "icon": "park",
+          "toolId": "parks.small_park"
+        },
+        {
+          "title": "大公园",
+          "description": "基准费用 $150",
+          "meta": "选择后在城市使用",
+          "icon": "park",
+          "toolId": "parks.big_park"
+        },
+        {
+          "title": "动物园",
+          "description": "基准费用 $3,000",
+          "meta": "选择后在城市使用",
+          "icon": "park",
+          "toolId": "parks.zoo"
+        },
+        {
+          "title": "体育场",
+          "description": "基准费用 $5,000",
+          "meta": "选择后在城市使用",
+          "icon": "park",
+          "toolId": "parks.stadium"
+        },
+        {
+          "title": "游艇码头",
+          "description": "基准费用 $1,000",
+          "meta": "选择后在城市使用",
+          "icon": "park",
+          "toolId": "parks.marina"
+        }
+      ],
+      "evidence": [
+        "reference/OpenSC2K/native/core/sim/src/sim/tools/catalog.rs:186",
+        "reference/OpenSC2K/native/core/sim/src/sim/tools/availability.rs:125",
+        "reference/OpenSC2K/native/core/sim/src/sim/tools/catalog.rs:187",
+        "reference/OpenSC2K/native/core/sim/src/sim/tools/availability.rs:125",
+        "reference/OpenSC2K/native/core/sim/src/sim/tools/catalog.rs:188",
+        "reference/OpenSC2K/native/core/sim/src/sim/tools/availability.rs:125",
+        "reference/OpenSC2K/native/core/sim/src/sim/tools/catalog.rs:189",
+        "reference/OpenSC2K/native/core/sim/src/sim/tools/availability.rs:125",
+        "reference/OpenSC2K/native/core/sim/src/sim/tools/catalog.rs:190",
+        "reference/OpenSC2K/native/core/sim/src/sim/tools/availability.rs:125"
+      ],
+      "toolIds": [
+        "parks.small_park",
+        "parks.big_park",
+        "parks.zoo",
+        "parks.stadium",
+        "parks.marina"
+      ],
+      "notes": [
+        "共享分类图标与独立文字；并非每项均有独有图标。费用为目录基准，最终费用按命令。"
+      ]
+    },
+    {
+      "id": "T-signs-1",
+      "title": "工具目录 · 标牌",
+      "system": "全部施工工具",
+      "layout": "grid",
+      "scope": "implemented",
+      "subtitle": "选择项目并查看详情",
+      "actions": [
+        "选择工具",
+        "返回目录"
+      ],
+      "states": [],
+      "cards": [
+        {
+          "title": "放置标牌",
+          "description": "基准费用 $0",
+          "meta": "选择后在城市使用",
+          "icon": "sign",
+          "toolId": "signs.sign"
+        }
+      ],
+      "evidence": [
+        "reference/OpenSC2K/native/core/sim/src/sim/tools/catalog.rs:196",
+        "reference/OpenSC2K/native/core/sim/src/sim/tools/availability.rs:125"
+      ],
+      "toolIds": [
+        "signs.sign"
+      ],
+      "notes": [
+        "共享分类图标与独立文字；并非每项均有独有图标。费用为目录基准，最终费用按命令。"
+      ]
+    },
+    {
+      "id": "T-query-1",
+      "title": "工具目录 · 查询",
+      "system": "全部施工工具",
+      "layout": "grid",
+      "scope": "implemented",
+      "subtitle": "选择项目并查看详情",
+      "actions": [
+        "选择工具",
+        "返回目录"
+      ],
+      "states": [],
+      "cards": [
+        {
+          "title": "查询",
+          "description": "基准费用 $0",
+          "meta": "选择后在城市使用",
+          "icon": "query",
+          "toolId": "query.query"
+        },
+        {
+          "title": "出行查询",
+          "description": "基准费用 $0",
+          "meta": "调试模式专用",
+          "icon": "query",
+          "toolId": "query.trip_reach",
+          "locked": true
+        },
+        {
+          "title": "格子检查器",
+          "description": "基准费用 $0",
+          "meta": "调试模式专用",
+          "icon": "query",
+          "toolId": "query.tile_inspector",
+          "locked": true
+        }
+      ],
+      "evidence": [
+        "reference/OpenSC2K/native/core/sim/src/sim/tools/catalog.rs:202",
+        "reference/OpenSC2K/native/core/sim/src/sim/tools/availability.rs:125",
+        "reference/OpenSC2K/native/core/sim/src/sim/tools/catalog.rs:203",
+        "reference/OpenSC2K/native/core/sim/src/sim/tools/availability.rs:125",
+        "reference/OpenSC2K/game/src/debug/debug_mode.gd:17",
+        "reference/OpenSC2K/native/core/sim/src/sim/tools/catalog.rs:204",
+        "reference/OpenSC2K/native/core/sim/src/sim/tools/availability.rs:125",
+        "reference/OpenSC2K/game/src/debug/debug_mode.gd:17"
+      ],
+      "toolIds": [
+        "query.query",
+        "query.trip_reach",
+        "query.tile_inspector"
+      ],
+      "notes": [
+        "共享分类图标与独立文字；并非每项均有独有图标。费用为目录基准，最终费用按命令。"
+      ]
+    },
+    {
+      "id": "T-centering-1",
+      "title": "工具目录 · 视角",
+      "system": "全部施工工具",
+      "layout": "grid",
+      "scope": "implemented",
+      "subtitle": "选择项目并查看详情",
+      "actions": [
+        "选择工具",
+        "返回目录"
+      ],
+      "states": [],
+      "cards": [
+        {
+          "title": "视角居中",
+          "description": "选择器或视角操作",
+          "meta": "选择后在城市使用",
+          "icon": "map",
+          "toolId": "centering.center"
+        }
+      ],
+      "evidence": [
+        "reference/OpenSC2K/native/core/sim/src/sim/tools/catalog.rs:210",
+        "reference/OpenSC2K/native/core/sim/src/sim/tools/availability.rs:125"
+      ],
+      "toolIds": [
+        "centering.center"
+      ],
+      "notes": [
+        "共享分类图标与独立文字；并非每项均有独有图标。费用为目录基准，最终费用按命令。"
+      ]
+    },
+    {
+      "id": "M-structures",
+      "title": "城市地图 · 建筑结构",
+      "system": "地图子模式",
+      "layout": "map",
+      "scope": "implemented",
+      "subtitle": "选择项目并查看详情",
+      "actions": [
+        "应用视图",
+        "返回城市"
+      ],
+      "states": [],
+      "tabs": [
+        "城市",
+        "交通",
+        "电力",
+        "供水",
+        "人口",
+        "治安",
+        "污染",
+        "地价",
+        "服务"
+      ],
+      "active_tab": 0,
+      "mapMode": "structures",
+      "fields": [
+        {
+          "label": "当前图层",
+          "value": "建筑结构"
+        },
+        {
+          "label": "显示范围",
+          "value": "完整城市"
+        },
+        {
+          "label": "数据范围",
+          "value": "低 · 中 · 高"
+        },
+        {
+          "label": "定位",
+          "value": "点击地图重定位"
+        },
+        {
+          "label": "等距联动",
+          "value": "开启"
+        }
+      ],
+      "evidence": [
+        "reference/OpenSC2K/game/src/view/city_map_window_control.gd:28"
+      ]
+    },
+    {
+      "id": "M-zones",
+      "title": "城市地图 · 分区",
+      "system": "地图子模式",
+      "layout": "map",
+      "scope": "implemented",
+      "subtitle": "选择项目并查看详情",
+      "actions": [
+        "应用视图",
+        "返回城市"
+      ],
+      "states": [],
+      "tabs": [
+        "城市",
+        "交通",
+        "电力",
+        "供水",
+        "人口",
+        "治安",
+        "污染",
+        "地价",
+        "服务"
+      ],
+      "active_tab": 0,
+      "mapMode": "zones",
+      "fields": [
+        {
+          "label": "当前图层",
+          "value": "分区"
+        },
+        {
+          "label": "显示范围",
+          "value": "完整城市"
+        },
+        {
+          "label": "数据范围",
+          "value": "低 · 中 · 高"
+        },
+        {
+          "label": "定位",
+          "value": "点击地图重定位"
+        },
+        {
+          "label": "等距联动",
+          "value": "开启"
+        }
+      ],
+      "evidence": [
+        "reference/OpenSC2K/game/src/view/city_map_window_control.gd:29"
+      ]
+    },
+    {
+      "id": "M-roads",
+      "title": "城市地图 · 道路",
+      "system": "地图子模式",
+      "layout": "map",
+      "scope": "implemented",
+      "subtitle": "选择项目并查看详情",
+      "actions": [
+        "应用视图",
+        "返回城市"
+      ],
+      "states": [],
+      "tabs": [
+        "城市",
+        "交通",
+        "电力",
+        "供水",
+        "人口",
+        "治安",
+        "污染",
+        "地价",
+        "服务"
+      ],
+      "active_tab": 1,
+      "mapMode": "roads",
+      "fields": [
+        {
+          "label": "当前图层",
+          "value": "道路"
+        },
+        {
+          "label": "显示范围",
+          "value": "完整城市"
+        },
+        {
+          "label": "数据范围",
+          "value": "低 · 中 · 高"
+        },
+        {
+          "label": "定位",
+          "value": "点击地图重定位"
+        },
+        {
+          "label": "等距联动",
+          "value": "开启"
+        }
+      ],
+      "evidence": [
+        "reference/OpenSC2K/game/src/view/city_map_window_control.gd:30"
+      ]
+    },
+    {
+      "id": "M-rail",
+      "title": "城市地图 · 铁路",
+      "system": "地图子模式",
+      "layout": "map",
+      "scope": "implemented",
+      "subtitle": "选择项目并查看详情",
+      "actions": [
+        "应用视图",
+        "返回城市"
+      ],
+      "states": [],
+      "tabs": [
+        "城市",
+        "交通",
+        "电力",
+        "供水",
+        "人口",
+        "治安",
+        "污染",
+        "地价",
+        "服务"
+      ],
+      "active_tab": 1,
+      "mapMode": "rail",
+      "fields": [
+        {
+          "label": "当前图层",
+          "value": "铁路"
+        },
+        {
+          "label": "显示范围",
+          "value": "完整城市"
+        },
+        {
+          "label": "数据范围",
+          "value": "低 · 中 · 高"
+        },
+        {
+          "label": "定位",
+          "value": "点击地图重定位"
+        },
+        {
+          "label": "等距联动",
+          "value": "开启"
+        }
+      ],
+      "evidence": [
+        "reference/OpenSC2K/game/src/view/city_map_window_control.gd:31"
+      ]
+    },
+    {
+      "id": "M-traffic",
+      "title": "城市地图 · 交通量",
+      "system": "地图子模式",
+      "layout": "map",
+      "scope": "implemented",
+      "subtitle": "选择项目并查看详情",
+      "actions": [
+        "应用视图",
+        "返回城市"
+      ],
+      "states": [],
+      "tabs": [
+        "城市",
+        "交通",
+        "电力",
+        "供水",
+        "人口",
+        "治安",
+        "污染",
+        "地价",
+        "服务"
+      ],
+      "active_tab": 1,
+      "mapMode": "traffic",
+      "fields": [
+        {
+          "label": "当前图层",
+          "value": "交通量"
+        },
+        {
+          "label": "显示范围",
+          "value": "完整城市"
+        },
+        {
+          "label": "数据范围",
+          "value": "低 · 中 · 高"
+        },
+        {
+          "label": "定位",
+          "value": "点击地图重定位"
+        },
+        {
+          "label": "等距联动",
+          "value": "开启"
+        }
+      ],
+      "evidence": [
+        "reference/OpenSC2K/game/src/view/city_map_window_control.gd:32"
+      ]
+    },
+    {
+      "id": "M-power",
+      "title": "城市地图 · 供电",
+      "system": "地图子模式",
+      "layout": "map",
+      "scope": "implemented",
+      "subtitle": "选择项目并查看详情",
+      "actions": [
+        "应用视图",
+        "返回城市"
+      ],
+      "states": [],
+      "tabs": [
+        "城市",
+        "交通",
+        "电力",
+        "供水",
+        "人口",
+        "治安",
+        "污染",
+        "地价",
+        "服务"
+      ],
+      "active_tab": 2,
+      "mapMode": "power",
+      "fields": [
+        {
+          "label": "当前图层",
+          "value": "供电"
+        },
+        {
+          "label": "显示范围",
+          "value": "完整城市"
+        },
+        {
+          "label": "数据范围",
+          "value": "低 · 中 · 高"
+        },
+        {
+          "label": "定位",
+          "value": "点击地图重定位"
+        },
+        {
+          "label": "等距联动",
+          "value": "开启"
+        }
+      ],
+      "evidence": [
+        "reference/OpenSC2K/game/src/view/city_map_window_control.gd:33"
+      ]
+    },
+    {
+      "id": "M-water",
+      "title": "城市地图 · 供水",
+      "system": "地图子模式",
+      "layout": "map",
+      "scope": "implemented",
+      "subtitle": "选择项目并查看详情",
+      "actions": [
+        "应用视图",
+        "返回城市"
+      ],
+      "states": [],
+      "tabs": [
+        "城市",
+        "交通",
+        "电力",
+        "供水",
+        "人口",
+        "治安",
+        "污染",
+        "地价",
+        "服务"
+      ],
+      "active_tab": 3,
+      "mapMode": "water",
+      "fields": [
+        {
+          "label": "当前图层",
+          "value": "供水"
+        },
+        {
+          "label": "显示范围",
+          "value": "完整城市"
+        },
+        {
+          "label": "数据范围",
+          "value": "低 · 中 · 高"
+        },
+        {
+          "label": "定位",
+          "value": "点击地图重定位"
+        },
+        {
+          "label": "等距联动",
+          "value": "开启"
+        }
+      ],
+      "evidence": [
+        "reference/OpenSC2K/game/src/view/city_map_window_control.gd:34"
+      ]
+    },
+    {
+      "id": "M-density",
+      "title": "城市地图 · 人口密度",
+      "system": "地图子模式",
+      "layout": "map",
+      "scope": "implemented",
+      "subtitle": "选择项目并查看详情",
+      "actions": [
+        "应用视图",
+        "返回城市"
+      ],
+      "states": [],
+      "tabs": [
+        "城市",
+        "交通",
+        "电力",
+        "供水",
+        "人口",
+        "治安",
+        "污染",
+        "地价",
+        "服务"
+      ],
+      "active_tab": 4,
+      "mapMode": "density",
+      "fields": [
+        {
+          "label": "当前图层",
+          "value": "人口密度"
+        },
+        {
+          "label": "显示范围",
+          "value": "完整城市"
+        },
+        {
+          "label": "数据范围",
+          "value": "低 · 中 · 高"
+        },
+        {
+          "label": "定位",
+          "value": "点击地图重定位"
+        },
+        {
+          "label": "等距联动",
+          "value": "开启"
+        }
+      ],
+      "evidence": [
+        "reference/OpenSC2K/game/src/view/city_map_window_control.gd:35"
+      ]
+    },
+    {
+      "id": "M-growth",
+      "title": "城市地图 · 增长速度",
+      "system": "地图子模式",
+      "layout": "map",
+      "scope": "implemented",
+      "subtitle": "选择项目并查看详情",
+      "actions": [
+        "应用视图",
+        "返回城市"
+      ],
+      "states": [],
+      "tabs": [
+        "城市",
+        "交通",
+        "电力",
+        "供水",
+        "人口",
+        "治安",
+        "污染",
+        "地价",
+        "服务"
+      ],
+      "active_tab": 4,
+      "mapMode": "growth",
+      "fields": [
+        {
+          "label": "当前图层",
+          "value": "增长速度"
+        },
+        {
+          "label": "显示范围",
+          "value": "完整城市"
+        },
+        {
+          "label": "数据范围",
+          "value": "低 · 中 · 高"
+        },
+        {
+          "label": "定位",
+          "value": "点击地图重定位"
+        },
+        {
+          "label": "等距联动",
+          "value": "开启"
+        }
+      ],
+      "evidence": [
+        "reference/OpenSC2K/game/src/view/city_map_window_control.gd:36"
+      ]
+    },
+    {
+      "id": "M-crime",
+      "title": "城市地图 · 犯罪率",
+      "system": "地图子模式",
+      "layout": "map",
+      "scope": "implemented",
+      "subtitle": "选择项目并查看详情",
+      "actions": [
+        "应用视图",
+        "返回城市"
+      ],
+      "states": [],
+      "tabs": [
+        "城市",
+        "交通",
+        "电力",
+        "供水",
+        "人口",
+        "治安",
+        "污染",
+        "地价",
+        "服务"
+      ],
+      "active_tab": 5,
+      "mapMode": "crime",
+      "fields": [
+        {
+          "label": "当前图层",
+          "value": "犯罪率"
+        },
+        {
+          "label": "显示范围",
+          "value": "完整城市"
+        },
+        {
+          "label": "数据范围",
+          "value": "低 · 中 · 高"
+        },
+        {
+          "label": "定位",
+          "value": "点击地图重定位"
+        },
+        {
+          "label": "等距联动",
+          "value": "开启"
+        }
+      ],
+      "evidence": [
+        "reference/OpenSC2K/game/src/view/city_map_window_control.gd:37"
+      ]
+    },
+    {
+      "id": "M-police_power",
+      "title": "城市地图 · 警力覆盖",
+      "system": "地图子模式",
+      "layout": "map",
+      "scope": "implemented",
+      "subtitle": "选择项目并查看详情",
+      "actions": [
+        "应用视图",
+        "返回城市"
+      ],
+      "states": [],
+      "tabs": [
+        "城市",
+        "交通",
+        "电力",
+        "供水",
+        "人口",
+        "治安",
+        "污染",
+        "地价",
+        "服务"
+      ],
+      "active_tab": 5,
+      "mapMode": "police_power",
+      "fields": [
+        {
+          "label": "当前图层",
+          "value": "警力覆盖"
+        },
+        {
+          "label": "显示范围",
+          "value": "完整城市"
+        },
+        {
+          "label": "数据范围",
+          "value": "低 · 中 · 高"
+        },
+        {
+          "label": "定位",
+          "value": "点击地图重定位"
+        },
+        {
+          "label": "等距联动",
+          "value": "开启"
+        }
+      ],
+      "evidence": [
+        "reference/OpenSC2K/game/src/view/city_map_window_control.gd:38"
+      ]
+    },
+    {
+      "id": "M-police_stations",
+      "title": "城市地图 · 警察局",
+      "system": "地图子模式",
+      "layout": "map",
+      "scope": "implemented",
+      "subtitle": "选择项目并查看详情",
+      "actions": [
+        "应用视图",
+        "返回城市"
+      ],
+      "states": [],
+      "tabs": [
+        "城市",
+        "交通",
+        "电力",
+        "供水",
+        "人口",
+        "治安",
+        "污染",
+        "地价",
+        "服务"
+      ],
+      "active_tab": 5,
+      "mapMode": "police_stations",
+      "fields": [
+        {
+          "label": "当前图层",
+          "value": "警察局"
+        },
+        {
+          "label": "显示范围",
+          "value": "完整城市"
+        },
+        {
+          "label": "数据范围",
+          "value": "低 · 中 · 高"
+        },
+        {
+          "label": "定位",
+          "value": "点击地图重定位"
+        },
+        {
+          "label": "等距联动",
+          "value": "开启"
+        }
+      ],
+      "evidence": [
+        "reference/OpenSC2K/game/src/view/city_map_window_control.gd:39"
+      ]
+    },
+    {
+      "id": "M-pollution",
+      "title": "城市地图 · 污染",
+      "system": "地图子模式",
+      "layout": "map",
+      "scope": "implemented",
+      "subtitle": "选择项目并查看详情",
+      "actions": [
+        "应用视图",
+        "返回城市"
+      ],
+      "states": [],
+      "tabs": [
+        "城市",
+        "交通",
+        "电力",
+        "供水",
+        "人口",
+        "治安",
+        "污染",
+        "地价",
+        "服务"
+      ],
+      "active_tab": 6,
+      "mapMode": "pollution",
+      "fields": [
+        {
+          "label": "当前图层",
+          "value": "污染"
+        },
+        {
+          "label": "显示范围",
+          "value": "完整城市"
+        },
+        {
+          "label": "数据范围",
+          "value": "低 · 中 · 高"
+        },
+        {
+          "label": "定位",
+          "value": "点击地图重定位"
+        },
+        {
+          "label": "等距联动",
+          "value": "开启"
+        }
+      ],
+      "evidence": [
+        "reference/OpenSC2K/game/src/view/city_map_window_control.gd:40"
+      ]
+    },
+    {
+      "id": "M-land_value",
+      "title": "城市地图 · 地价",
+      "system": "地图子模式",
+      "layout": "map",
+      "scope": "implemented",
+      "subtitle": "选择项目并查看详情",
+      "actions": [
+        "应用视图",
+        "返回城市"
+      ],
+      "states": [],
+      "tabs": [
+        "城市",
+        "交通",
+        "电力",
+        "供水",
+        "人口",
+        "治安",
+        "污染",
+        "地价",
+        "服务"
+      ],
+      "active_tab": 7,
+      "mapMode": "land_value",
+      "fields": [
+        {
+          "label": "当前图层",
+          "value": "地价"
+        },
+        {
+          "label": "显示范围",
+          "value": "完整城市"
+        },
+        {
+          "label": "数据范围",
+          "value": "低 · 中 · 高"
+        },
+        {
+          "label": "定位",
+          "value": "点击地图重定位"
+        },
+        {
+          "label": "等距联动",
+          "value": "开启"
+        }
+      ],
+      "evidence": [
+        "reference/OpenSC2K/game/src/view/city_map_window_control.gd:41"
+      ]
+    },
+    {
+      "id": "M-fire_power",
+      "title": "城市地图 · 消防覆盖",
+      "system": "地图子模式",
+      "layout": "map",
+      "scope": "implemented",
+      "subtitle": "选择项目并查看详情",
+      "actions": [
+        "应用视图",
+        "返回城市"
+      ],
+      "states": [],
+      "tabs": [
+        "城市",
+        "交通",
+        "电力",
+        "供水",
+        "人口",
+        "治安",
+        "污染",
+        "地价",
+        "服务"
+      ],
+      "active_tab": 8,
+      "mapMode": "fire_power",
+      "fields": [
+        {
+          "label": "当前图层",
+          "value": "消防覆盖"
+        },
+        {
+          "label": "显示范围",
+          "value": "完整城市"
+        },
+        {
+          "label": "数据范围",
+          "value": "低 · 中 · 高"
+        },
+        {
+          "label": "定位",
+          "value": "点击地图重定位"
+        },
+        {
+          "label": "等距联动",
+          "value": "开启"
+        }
+      ],
+      "evidence": [
+        "reference/OpenSC2K/game/src/view/city_map_window_control.gd:42"
+      ]
+    },
+    {
+      "id": "M-fire_stations",
+      "title": "城市地图 · 消防站",
+      "system": "地图子模式",
+      "layout": "map",
+      "scope": "implemented",
+      "subtitle": "选择项目并查看详情",
+      "actions": [
+        "应用视图",
+        "返回城市"
+      ],
+      "states": [],
+      "tabs": [
+        "城市",
+        "交通",
+        "电力",
+        "供水",
+        "人口",
+        "治安",
+        "污染",
+        "地价",
+        "服务"
+      ],
+      "active_tab": 8,
+      "mapMode": "fire_stations",
+      "fields": [
+        {
+          "label": "当前图层",
+          "value": "消防站"
+        },
+        {
+          "label": "显示范围",
+          "value": "完整城市"
+        },
+        {
+          "label": "数据范围",
+          "value": "低 · 中 · 高"
+        },
+        {
+          "label": "定位",
+          "value": "点击地图重定位"
+        },
+        {
+          "label": "等距联动",
+          "value": "开启"
+        }
+      ],
+      "evidence": [
+        "reference/OpenSC2K/game/src/view/city_map_window_control.gd:43"
+      ]
+    },
+    {
+      "id": "M-schools",
+      "title": "城市地图 · 学校",
+      "system": "地图子模式",
+      "layout": "map",
+      "scope": "implemented",
+      "subtitle": "选择项目并查看详情",
+      "actions": [
+        "应用视图",
+        "返回城市"
+      ],
+      "states": [],
+      "tabs": [
+        "城市",
+        "交通",
+        "电力",
+        "供水",
+        "人口",
+        "治安",
+        "污染",
+        "地价",
+        "服务"
+      ],
+      "active_tab": 8,
+      "mapMode": "schools",
+      "fields": [
+        {
+          "label": "当前图层",
+          "value": "学校"
+        },
+        {
+          "label": "显示范围",
+          "value": "完整城市"
+        },
+        {
+          "label": "数据范围",
+          "value": "低 · 中 · 高"
+        },
+        {
+          "label": "定位",
+          "value": "点击地图重定位"
+        },
+        {
+          "label": "等距联动",
+          "value": "开启"
+        }
+      ],
+      "evidence": [
+        "reference/OpenSC2K/game/src/view/city_map_window_control.gd:44"
+      ]
+    },
+    {
+      "id": "M-colleges",
+      "title": "城市地图 · 学院",
+      "system": "地图子模式",
+      "layout": "map",
+      "scope": "implemented",
+      "subtitle": "选择项目并查看详情",
+      "actions": [
+        "应用视图",
+        "返回城市"
+      ],
+      "states": [],
+      "tabs": [
+        "城市",
+        "交通",
+        "电力",
+        "供水",
+        "人口",
+        "治安",
+        "污染",
+        "地价",
+        "服务"
+      ],
+      "active_tab": 8,
+      "mapMode": "colleges",
+      "fields": [
+        {
+          "label": "当前图层",
+          "value": "学院"
+        },
+        {
+          "label": "显示范围",
+          "value": "完整城市"
+        },
+        {
+          "label": "数据范围",
+          "value": "低 · 中 · 高"
+        },
+        {
+          "label": "定位",
+          "value": "点击地图重定位"
+        },
+        {
+          "label": "等距联动",
+          "value": "开启"
+        }
+      ],
+      "evidence": [
+        "reference/OpenSC2K/game/src/view/city_map_window_control.gd:45"
+      ]
+    },
+    {
+      "id": "V-city",
+      "title": "等距视图 · 城市",
+      "system": "等距视图",
+      "layout": "map",
+      "scope": "implemented",
+      "subtitle": "选择项目并查看详情",
+      "actions": [
+        "设为视图",
+        "关闭"
+      ],
+      "states": [],
+      "mapMode": "city",
+      "fields": [
+        {
+          "label": "显示模式",
+          "value": "城市"
+        },
+        {
+          "label": "图层选项",
+          "value": "建筑 · 道路 · 标牌"
+        },
+        {
+          "label": "颜色图例",
+          "value": "低 / 未连 → 高 / 供给"
+        },
+        {
+          "label": "范围",
+          "value": "当前城市"
+        }
+      ],
+      "evidence": [
+        "reference/OpenSC2K/game/src/view/city_view_mode.gd:11"
+      ]
+    },
+    {
+      "id": "V-underground",
+      "title": "等距视图 · 地下",
+      "system": "等距视图",
+      "layout": "map",
+      "scope": "implemented",
+      "subtitle": "选择项目并查看详情",
+      "actions": [
+        "设为视图",
+        "关闭"
+      ],
+      "states": [],
+      "mapMode": "underground",
+      "fields": [
+        {
+          "label": "显示模式",
+          "value": "地下"
+        },
+        {
+          "label": "图层选项",
+          "value": "建筑 · 道路 · 标牌"
+        },
+        {
+          "label": "颜色图例",
+          "value": "低 / 未连 → 高 / 供给"
+        },
+        {
+          "label": "范围",
+          "value": "当前城市"
+        }
+      ],
+      "evidence": [
+        "reference/OpenSC2K/game/src/view/city_view_mode.gd:11"
+      ]
+    },
+    {
+      "id": "V-density",
+      "title": "等距视图 · 人口密度",
+      "system": "等距视图",
+      "layout": "map",
+      "scope": "implemented",
+      "subtitle": "选择项目并查看详情",
+      "actions": [
+        "设为视图",
+        "关闭"
+      ],
+      "states": [],
+      "mapMode": "density",
+      "fields": [
+        {
+          "label": "显示模式",
+          "value": "人口密度"
+        },
+        {
+          "label": "图层选项",
+          "value": "建筑 · 道路 · 标牌"
+        },
+        {
+          "label": "颜色图例",
+          "value": "低 / 未连 → 高 / 供给"
+        },
+        {
+          "label": "范围",
+          "value": "当前城市"
+        }
+      ],
+      "evidence": [
+        "reference/OpenSC2K/game/src/view/city_view_mode.gd:11"
+      ]
+    },
+    {
+      "id": "V-growth",
+      "title": "等距视图 · 增长速度",
+      "system": "等距视图",
+      "layout": "map",
+      "scope": "implemented",
+      "subtitle": "选择项目并查看详情",
+      "actions": [
+        "设为视图",
+        "关闭"
+      ],
+      "states": [],
+      "mapMode": "growth",
+      "fields": [
+        {
+          "label": "显示模式",
+          "value": "增长速度"
+        },
+        {
+          "label": "图层选项",
+          "value": "建筑 · 道路 · 标牌"
+        },
+        {
+          "label": "颜色图例",
+          "value": "低 / 未连 → 高 / 供给"
+        },
+        {
+          "label": "范围",
+          "value": "当前城市"
+        }
+      ],
+      "evidence": [
+        "reference/OpenSC2K/game/src/view/city_view_mode.gd:11",
+        "reference/OpenSC2K/game/src/view/city_data_view.gd:23"
+      ]
+    },
+    {
+      "id": "V-traffic",
+      "title": "等距视图 · 交通",
+      "system": "等距视图",
+      "layout": "map",
+      "scope": "implemented",
+      "subtitle": "选择项目并查看详情",
+      "actions": [
+        "设为视图",
+        "关闭"
+      ],
+      "states": [],
+      "mapMode": "traffic",
+      "fields": [
+        {
+          "label": "显示模式",
+          "value": "交通"
+        },
+        {
+          "label": "图层选项",
+          "value": "建筑 · 道路 · 标牌"
+        },
+        {
+          "label": "颜色图例",
+          "value": "低 / 未连 → 高 / 供给"
+        },
+        {
+          "label": "范围",
+          "value": "当前城市"
+        }
+      ],
+      "evidence": [
+        "reference/OpenSC2K/game/src/view/city_view_mode.gd:11"
+      ]
+    },
+    {
+      "id": "V-pollution",
+      "title": "等距视图 · 污染",
+      "system": "等距视图",
+      "layout": "map",
+      "scope": "implemented",
+      "subtitle": "选择项目并查看详情",
+      "actions": [
+        "设为视图",
+        "关闭"
+      ],
+      "states": [],
+      "mapMode": "pollution",
+      "fields": [
+        {
+          "label": "显示模式",
+          "value": "污染"
+        },
+        {
+          "label": "图层选项",
+          "value": "建筑 · 道路 · 标牌"
+        },
+        {
+          "label": "颜色图例",
+          "value": "低 / 未连 → 高 / 供给"
+        },
+        {
+          "label": "范围",
+          "value": "当前城市"
+        }
+      ],
+      "evidence": [
+        "reference/OpenSC2K/game/src/view/city_view_mode.gd:11"
+      ]
+    },
+    {
+      "id": "V-crime",
+      "title": "等距视图 · 犯罪",
+      "system": "等距视图",
+      "layout": "map",
+      "scope": "implemented",
+      "subtitle": "选择项目并查看详情",
+      "actions": [
+        "设为视图",
+        "关闭"
+      ],
+      "states": [],
+      "mapMode": "crime",
+      "fields": [
+        {
+          "label": "显示模式",
+          "value": "犯罪"
+        },
+        {
+          "label": "图层选项",
+          "value": "建筑 · 道路 · 标牌"
+        },
+        {
+          "label": "颜色图例",
+          "value": "低 / 未连 → 高 / 供给"
+        },
+        {
+          "label": "范围",
+          "value": "当前城市"
+        }
+      ],
+      "evidence": [
+        "reference/OpenSC2K/game/src/view/city_view_mode.gd:11"
+      ]
+    },
+    {
+      "id": "V-police_power",
+      "title": "等距视图 · 警力覆盖",
+      "system": "等距视图",
+      "layout": "map",
+      "scope": "implemented",
+      "subtitle": "选择项目并查看详情",
+      "actions": [
+        "设为视图",
+        "关闭"
+      ],
+      "states": [],
+      "mapMode": "police_power",
+      "fields": [
+        {
+          "label": "显示模式",
+          "value": "警力覆盖"
+        },
+        {
+          "label": "图层选项",
+          "value": "建筑 · 道路 · 标牌"
+        },
+        {
+          "label": "颜色图例",
+          "value": "低 / 未连 → 高 / 供给"
+        },
+        {
+          "label": "范围",
+          "value": "当前城市"
+        }
+      ],
+      "evidence": [
+        "reference/OpenSC2K/game/src/view/city_view_mode.gd:12"
+      ]
+    },
+    {
+      "id": "V-fire_power",
+      "title": "等距视图 · 消防覆盖",
+      "system": "等距视图",
+      "layout": "map",
+      "scope": "implemented",
+      "subtitle": "选择项目并查看详情",
+      "actions": [
+        "设为视图",
+        "关闭"
+      ],
+      "states": [],
+      "mapMode": "fire_power",
+      "fields": [
+        {
+          "label": "显示模式",
+          "value": "消防覆盖"
+        },
+        {
+          "label": "图层选项",
+          "value": "建筑 · 道路 · 标牌"
+        },
+        {
+          "label": "颜色图例",
+          "value": "低 / 未连 → 高 / 供给"
+        },
+        {
+          "label": "范围",
+          "value": "当前城市"
+        }
+      ],
+      "evidence": [
+        "reference/OpenSC2K/game/src/view/city_view_mode.gd:12"
+      ]
+    },
+    {
+      "id": "V-land_value",
+      "title": "等距视图 · 地价",
+      "system": "等距视图",
+      "layout": "map",
+      "scope": "implemented",
+      "subtitle": "选择项目并查看详情",
+      "actions": [
+        "设为视图",
+        "关闭"
+      ],
+      "states": [],
+      "mapMode": "land_value",
+      "fields": [
+        {
+          "label": "显示模式",
+          "value": "地价"
+        },
+        {
+          "label": "图层选项",
+          "value": "建筑 · 道路 · 标牌"
+        },
+        {
+          "label": "颜色图例",
+          "value": "低 / 未连 → 高 / 供给"
+        },
+        {
+          "label": "范围",
+          "value": "当前城市"
+        }
+      ],
+      "evidence": [
+        "reference/OpenSC2K/game/src/view/city_view_mode.gd:12"
+      ]
+    },
+    {
+      "id": "V-water",
+      "title": "等距视图 · 供水",
+      "system": "等距视图",
+      "layout": "map",
+      "scope": "implemented",
+      "subtitle": "选择项目并查看详情",
+      "actions": [
+        "设为视图",
+        "关闭"
+      ],
+      "states": [],
+      "mapMode": "water",
+      "fields": [
+        {
+          "label": "显示模式",
+          "value": "供水"
+        },
+        {
+          "label": "图层选项",
+          "value": "建筑 · 道路 · 标牌"
+        },
+        {
+          "label": "颜色图例",
+          "value": "低 / 未连 → 高 / 供给"
+        },
+        {
+          "label": "范围",
+          "value": "当前城市"
+        }
+      ],
+      "evidence": [
+        "reference/OpenSC2K/game/src/view/city_view_mode.gd:12",
+        "reference/OpenSC2K/game/src/view/city_data_view.gd:42"
+      ]
+    },
+    {
+      "id": "V-power",
+      "title": "等距视图 · 供电",
+      "system": "等距视图",
+      "layout": "map",
+      "scope": "implemented",
+      "subtitle": "选择项目并查看详情",
+      "actions": [
+        "设为视图",
+        "关闭"
+      ],
+      "states": [],
+      "mapMode": "power",
+      "fields": [
+        {
+          "label": "显示模式",
+          "value": "供电"
+        },
+        {
+          "label": "图层选项",
+          "value": "建筑 · 道路 · 标牌"
+        },
+        {
+          "label": "颜色图例",
+          "value": "低 / 未连 → 高 / 供给"
+        },
+        {
+          "label": "范围",
+          "value": "当前城市"
+        }
+      ],
+      "evidence": [
+        "reference/OpenSC2K/game/src/view/city_view_mode.gd:12",
+        "reference/OpenSC2K/game/src/view/city_data_view.gd:42"
+      ]
+    },
+    {
+      "id": "V-height",
+      "title": "等距视图 · 高度图",
+      "system": "等距视图",
+      "layout": "map",
+      "scope": "implemented",
+      "subtitle": "选择项目并查看详情",
+      "actions": [
+        "设为视图",
+        "关闭"
+      ],
+      "states": [],
+      "mapMode": "height",
+      "fields": [
+        {
+          "label": "显示模式",
+          "value": "高度图"
+        },
+        {
+          "label": "图层选项",
+          "value": "建筑 · 道路 · 标牌"
+        },
+        {
+          "label": "颜色图例",
+          "value": "低 / 未连 → 高 / 供给"
+        },
+        {
+          "label": "范围",
+          "value": "当前城市"
+        }
+      ],
+      "evidence": [
+        "reference/OpenSC2K/game/src/view/city_view_mode.gd:12"
+      ]
+    },
+    {
+      "id": "G-00",
+      "title": "城市趋势 · 城市规模",
+      "system": "图表序列",
+      "layout": "chart",
+      "scope": "implemented",
+      "subtitle": "选择项目并查看详情",
+      "actions": [
+        "选择序列",
+        "关闭"
+      ],
+      "states": [],
+      "tabs": [
+        "一年",
+        "十年",
+        "百年"
+      ],
+      "active_tab": 0,
+      "seriesIndex": 0,
+      "seriesLabel": "城市规模",
+      "fields": [
+        {
+          "label": "显示序列",
+          "value": "城市规模"
+        },
+        {
+          "label": "时间范围",
+          "value": "一年"
+        },
+        {
+          "label": "图表数据",
+          "value": "美术示例，接入后动态绘制"
+        }
+      ],
+      "rows": [
+        [
+          "当前序列",
+          "城市规模"
+        ],
+        [
+          "比较序列",
+          "未选中"
+        ],
+        [
+          "时间刻度",
+          "月"
+        ]
+      ],
+      "evidence": [
+        "reference/OpenSC2K/game/src/view/city_graph_control.gd:12"
+      ]
+    },
+    {
+      "id": "G-01",
+      "title": "城市趋势 · 居民",
+      "system": "图表序列",
+      "layout": "chart",
+      "scope": "implemented",
+      "subtitle": "选择项目并查看详情",
+      "actions": [
+        "选择序列",
+        "关闭"
+      ],
+      "states": [],
+      "tabs": [
+        "一年",
+        "十年",
+        "百年"
+      ],
+      "active_tab": 0,
+      "seriesIndex": 1,
+      "seriesLabel": "居民",
+      "fields": [
+        {
+          "label": "显示序列",
+          "value": "居民"
+        },
+        {
+          "label": "时间范围",
+          "value": "一年"
+        },
+        {
+          "label": "图表数据",
+          "value": "美术示例，接入后动态绘制"
+        }
+      ],
+      "rows": [
+        [
+          "当前序列",
+          "居民"
+        ],
+        [
+          "比较序列",
+          "未选中"
+        ],
+        [
+          "时间刻度",
+          "月"
+        ]
+      ],
+      "evidence": [
+        "reference/OpenSC2K/game/src/view/city_graph_control.gd:13"
+      ]
+    },
+    {
+      "id": "G-02",
+      "title": "城市趋势 · 商业",
+      "system": "图表序列",
+      "layout": "chart",
+      "scope": "implemented",
+      "subtitle": "选择项目并查看详情",
+      "actions": [
+        "选择序列",
+        "关闭"
+      ],
+      "states": [],
+      "tabs": [
+        "一年",
+        "十年",
+        "百年"
+      ],
+      "active_tab": 0,
+      "seriesIndex": 2,
+      "seriesLabel": "商业",
+      "fields": [
+        {
+          "label": "显示序列",
+          "value": "商业"
+        },
+        {
+          "label": "时间范围",
+          "value": "一年"
+        },
+        {
+          "label": "图表数据",
+          "value": "美术示例，接入后动态绘制"
+        }
+      ],
+      "rows": [
+        [
+          "当前序列",
+          "商业"
+        ],
+        [
+          "比较序列",
+          "未选中"
+        ],
+        [
+          "时间刻度",
+          "月"
+        ]
+      ],
+      "evidence": [
+        "reference/OpenSC2K/game/src/view/city_graph_control.gd:14"
+      ]
+    },
+    {
+      "id": "G-03",
+      "title": "城市趋势 · 工业",
+      "system": "图表序列",
+      "layout": "chart",
+      "scope": "implemented",
+      "subtitle": "选择项目并查看详情",
+      "actions": [
+        "选择序列",
+        "关闭"
+      ],
+      "states": [],
+      "tabs": [
+        "一年",
+        "十年",
+        "百年"
+      ],
+      "active_tab": 0,
+      "seriesIndex": 3,
+      "seriesLabel": "工业",
+      "fields": [
+        {
+          "label": "显示序列",
+          "value": "工业"
+        },
+        {
+          "label": "时间范围",
+          "value": "一年"
+        },
+        {
+          "label": "图表数据",
+          "value": "美术示例，接入后动态绘制"
+        }
+      ],
+      "rows": [
+        [
+          "当前序列",
+          "工业"
+        ],
+        [
+          "比较序列",
+          "未选中"
+        ],
+        [
+          "时间刻度",
+          "月"
+        ]
+      ],
+      "evidence": [
+        "reference/OpenSC2K/game/src/view/city_graph_control.gd:15"
+      ]
+    },
+    {
+      "id": "G-04",
+      "title": "城市趋势 · 交通",
+      "system": "图表序列",
+      "layout": "chart",
+      "scope": "implemented",
+      "subtitle": "选择项目并查看详情",
+      "actions": [
+        "选择序列",
+        "关闭"
+      ],
+      "states": [],
+      "tabs": [
+        "一年",
+        "十年",
+        "百年"
+      ],
+      "active_tab": 0,
+      "seriesIndex": 4,
+      "seriesLabel": "交通",
+      "fields": [
+        {
+          "label": "显示序列",
+          "value": "交通"
+        },
+        {
+          "label": "时间范围",
+          "value": "一年"
+        },
+        {
+          "label": "图表数据",
+          "value": "美术示例，接入后动态绘制"
+        }
+      ],
+      "rows": [
+        [
+          "当前序列",
+          "交通"
+        ],
+        [
+          "比较序列",
+          "未选中"
+        ],
+        [
+          "时间刻度",
+          "月"
+        ]
+      ],
+      "evidence": [
+        "reference/OpenSC2K/game/src/view/city_graph_control.gd:16"
+      ]
+    },
+    {
+      "id": "G-05",
+      "title": "城市趋势 · 污染",
+      "system": "图表序列",
+      "layout": "chart",
+      "scope": "implemented",
+      "subtitle": "选择项目并查看详情",
+      "actions": [
+        "选择序列",
+        "关闭"
+      ],
+      "states": [],
+      "tabs": [
+        "一年",
+        "十年",
+        "百年"
+      ],
+      "active_tab": 0,
+      "seriesIndex": 5,
+      "seriesLabel": "污染",
+      "fields": [
+        {
+          "label": "显示序列",
+          "value": "污染"
+        },
+        {
+          "label": "时间范围",
+          "value": "一年"
+        },
+        {
+          "label": "图表数据",
+          "value": "美术示例，接入后动态绘制"
+        }
+      ],
+      "rows": [
+        [
+          "当前序列",
+          "污染"
+        ],
+        [
+          "比较序列",
+          "未选中"
+        ],
+        [
+          "时间刻度",
+          "月"
+        ]
+      ],
+      "evidence": [
+        "reference/OpenSC2K/game/src/view/city_graph_control.gd:17"
+      ]
+    },
+    {
+      "id": "G-06",
+      "title": "城市趋势 · 城市价值",
+      "system": "图表序列",
+      "layout": "chart",
+      "scope": "implemented",
+      "subtitle": "选择项目并查看详情",
+      "actions": [
+        "选择序列",
+        "关闭"
+      ],
+      "states": [],
+      "tabs": [
+        "一年",
+        "十年",
+        "百年"
+      ],
+      "active_tab": 0,
+      "seriesIndex": 6,
+      "seriesLabel": "城市价值",
+      "fields": [
+        {
+          "label": "显示序列",
+          "value": "城市价值"
+        },
+        {
+          "label": "时间范围",
+          "value": "一年"
+        },
+        {
+          "label": "图表数据",
+          "value": "美术示例，接入后动态绘制"
+        }
+      ],
+      "rows": [
+        [
+          "当前序列",
+          "城市价值"
+        ],
+        [
+          "比较序列",
+          "未选中"
+        ],
+        [
+          "时间刻度",
+          "月"
+        ]
+      ],
+      "evidence": [
+        "reference/OpenSC2K/game/src/view/city_graph_control.gd:18"
+      ]
+    },
+    {
+      "id": "G-07",
+      "title": "城市趋势 · 犯罪",
+      "system": "图表序列",
+      "layout": "chart",
+      "scope": "implemented",
+      "subtitle": "选择项目并查看详情",
+      "actions": [
+        "选择序列",
+        "关闭"
+      ],
+      "states": [],
+      "tabs": [
+        "一年",
+        "十年",
+        "百年"
+      ],
+      "active_tab": 0,
+      "seriesIndex": 7,
+      "seriesLabel": "犯罪",
+      "fields": [
+        {
+          "label": "显示序列",
+          "value": "犯罪"
+        },
+        {
+          "label": "时间范围",
+          "value": "一年"
+        },
+        {
+          "label": "图表数据",
+          "value": "美术示例，接入后动态绘制"
+        }
+      ],
+      "rows": [
+        [
+          "当前序列",
+          "犯罪"
+        ],
+        [
+          "比较序列",
+          "未选中"
+        ],
+        [
+          "时间刻度",
+          "月"
+        ]
+      ],
+      "evidence": [
+        "reference/OpenSC2K/game/src/view/city_graph_control.gd:19"
+      ]
+    },
+    {
+      "id": "G-08",
+      "title": "城市趋势 · 供电百分比",
+      "system": "图表序列",
+      "layout": "chart",
+      "scope": "implemented",
+      "subtitle": "选择项目并查看详情",
+      "actions": [
+        "选择序列",
+        "关闭"
+      ],
+      "states": [],
+      "tabs": [
+        "一年",
+        "十年",
+        "百年"
+      ],
+      "active_tab": 0,
+      "seriesIndex": 8,
+      "seriesLabel": "供电百分比",
+      "fields": [
+        {
+          "label": "显示序列",
+          "value": "供电百分比"
+        },
+        {
+          "label": "时间范围",
+          "value": "一年"
+        },
+        {
+          "label": "图表数据",
+          "value": "美术示例，接入后动态绘制"
+        }
+      ],
+      "rows": [
+        [
+          "当前序列",
+          "供电百分比"
+        ],
+        [
+          "比较序列",
+          "未选中"
+        ],
+        [
+          "时间刻度",
+          "月"
+        ]
+      ],
+      "evidence": [
+        "reference/OpenSC2K/game/src/view/city_graph_control.gd:20"
+      ]
+    },
+    {
+      "id": "G-09",
+      "title": "城市趋势 · 供水百分比",
+      "system": "图表序列",
+      "layout": "chart",
+      "scope": "implemented",
+      "subtitle": "选择项目并查看详情",
+      "actions": [
+        "选择序列",
+        "关闭"
+      ],
+      "states": [],
+      "tabs": [
+        "一年",
+        "十年",
+        "百年"
+      ],
+      "active_tab": 0,
+      "seriesIndex": 9,
+      "seriesLabel": "供水百分比",
+      "fields": [
+        {
+          "label": "显示序列",
+          "value": "供水百分比"
+        },
+        {
+          "label": "时间范围",
+          "value": "一年"
+        },
+        {
+          "label": "图表数据",
+          "value": "美术示例，接入后动态绘制"
+        }
+      ],
+      "rows": [
+        [
+          "当前序列",
+          "供水百分比"
+        ],
+        [
+          "比较序列",
+          "未选中"
+        ],
+        [
+          "时间刻度",
+          "月"
+        ]
+      ],
+      "evidence": [
+        "reference/OpenSC2K/game/src/view/city_graph_control.gd:21"
+      ]
+    },
+    {
+      "id": "G-10",
+      "title": "城市趋势 · 健康",
+      "system": "图表序列",
+      "layout": "chart",
+      "scope": "implemented",
+      "subtitle": "选择项目并查看详情",
+      "actions": [
+        "选择序列",
+        "关闭"
+      ],
+      "states": [],
+      "tabs": [
+        "一年",
+        "十年",
+        "百年"
+      ],
+      "active_tab": 0,
+      "seriesIndex": 10,
+      "seriesLabel": "健康",
+      "fields": [
+        {
+          "label": "显示序列",
+          "value": "健康"
+        },
+        {
+          "label": "时间范围",
+          "value": "一年"
+        },
+        {
+          "label": "图表数据",
+          "value": "美术示例，接入后动态绘制"
+        }
+      ],
+      "rows": [
+        [
+          "当前序列",
+          "健康"
+        ],
+        [
+          "比较序列",
+          "未选中"
+        ],
+        [
+          "时间刻度",
+          "月"
+        ]
+      ],
+      "evidence": [
+        "reference/OpenSC2K/game/src/view/city_graph_control.gd:22"
+      ]
+    },
+    {
+      "id": "G-11",
+      "title": "城市趋势 · 教育",
+      "system": "图表序列",
+      "layout": "chart",
+      "scope": "implemented",
+      "subtitle": "选择项目并查看详情",
+      "actions": [
+        "选择序列",
+        "关闭"
+      ],
+      "states": [],
+      "tabs": [
+        "一年",
+        "十年",
+        "百年"
+      ],
+      "active_tab": 0,
+      "seriesIndex": 11,
+      "seriesLabel": "教育",
+      "fields": [
+        {
+          "label": "显示序列",
+          "value": "教育"
+        },
+        {
+          "label": "时间范围",
+          "value": "一年"
+        },
+        {
+          "label": "图表数据",
+          "value": "美术示例，接入后动态绘制"
+        }
+      ],
+      "rows": [
+        [
+          "当前序列",
+          "教育"
+        ],
+        [
+          "比较序列",
+          "未选中"
+        ],
+        [
+          "时间刻度",
+          "月"
+        ]
+      ],
+      "evidence": [
+        "reference/OpenSC2K/game/src/view/city_graph_control.gd:23"
+      ]
+    },
+    {
+      "id": "G-12",
+      "title": "城市趋势 · 失业",
+      "system": "图表序列",
+      "layout": "chart",
+      "scope": "implemented",
+      "subtitle": "选择项目并查看详情",
+      "actions": [
+        "选择序列",
+        "关闭"
+      ],
+      "states": [],
+      "tabs": [
+        "一年",
+        "十年",
+        "百年"
+      ],
+      "active_tab": 0,
+      "seriesIndex": 12,
+      "seriesLabel": "失业",
+      "fields": [
+        {
+          "label": "显示序列",
+          "value": "失业"
+        },
+        {
+          "label": "时间范围",
+          "value": "一年"
+        },
+        {
+          "label": "图表数据",
+          "value": "美术示例，接入后动态绘制"
+        }
+      ],
+      "rows": [
+        [
+          "当前序列",
+          "失业"
+        ],
+        [
+          "比较序列",
+          "未选中"
+        ],
+        [
+          "时间刻度",
+          "月"
+        ]
+      ],
+      "evidence": [
+        "reference/OpenSC2K/game/src/view/city_graph_control.gd:24"
+      ]
+    },
+    {
+      "id": "G-13",
+      "title": "城市趋势 · 国民生产总值",
+      "system": "图表序列",
+      "layout": "chart",
+      "scope": "implemented",
+      "subtitle": "选择项目并查看详情",
+      "actions": [
+        "选择序列",
+        "关闭"
+      ],
+      "states": [],
+      "tabs": [
+        "一年",
+        "十年",
+        "百年"
+      ],
+      "active_tab": 0,
+      "seriesIndex": 13,
+      "seriesLabel": "国民生产总值",
+      "fields": [
+        {
+          "label": "显示序列",
+          "value": "国民生产总值"
+        },
+        {
+          "label": "时间范围",
+          "value": "一年"
+        },
+        {
+          "label": "图表数据",
+          "value": "美术示例，接入后动态绘制"
+        }
+      ],
+      "rows": [
+        [
+          "当前序列",
+          "国民生产总值"
+        ],
+        [
+          "比较序列",
+          "未选中"
+        ],
+        [
+          "时间刻度",
+          "月"
+        ]
+      ],
+      "evidence": [
+        "reference/OpenSC2K/game/src/view/city_graph_control.gd:25"
+      ]
+    },
+    {
+      "id": "G-14",
+      "title": "城市趋势 · 全国人口",
+      "system": "图表序列",
+      "layout": "chart",
+      "scope": "implemented",
+      "subtitle": "选择项目并查看详情",
+      "actions": [
+        "选择序列",
+        "关闭"
+      ],
+      "states": [],
+      "tabs": [
+        "一年",
+        "十年",
+        "百年"
+      ],
+      "active_tab": 0,
+      "seriesIndex": 14,
+      "seriesLabel": "全国人口",
+      "fields": [
+        {
+          "label": "显示序列",
+          "value": "全国人口"
+        },
+        {
+          "label": "时间范围",
+          "value": "一年"
+        },
+        {
+          "label": "图表数据",
+          "value": "美术示例，接入后动态绘制"
+        }
+      ],
+      "rows": [
+        [
+          "当前序列",
+          "全国人口"
+        ],
+        [
+          "比较序列",
+          "未选中"
+        ],
+        [
+          "时间刻度",
+          "月"
+        ]
+      ],
+      "evidence": [
+        "reference/OpenSC2K/game/src/view/city_graph_control.gd:26"
+      ]
+    },
+    {
+      "id": "G-15",
+      "title": "城市趋势 · 联邦利率",
+      "system": "图表序列",
+      "layout": "chart",
+      "scope": "implemented",
+      "subtitle": "选择项目并查看详情",
+      "actions": [
+        "选择序列",
+        "关闭"
+      ],
+      "states": [],
+      "tabs": [
+        "一年",
+        "十年",
+        "百年"
+      ],
+      "active_tab": 0,
+      "seriesIndex": 15,
+      "seriesLabel": "联邦利率",
+      "fields": [
+        {
+          "label": "显示序列",
+          "value": "联邦利率"
+        },
+        {
+          "label": "时间范围",
+          "value": "一年"
+        },
+        {
+          "label": "图表数据",
+          "value": "美术示例，接入后动态绘制"
+        }
+      ],
+      "rows": [
+        [
+          "当前序列",
+          "联邦利率"
+        ],
+        [
+          "比较序列",
+          "未选中"
+        ],
+        [
+          "时间刻度",
+          "月"
+        ]
+      ],
+      "evidence": [
+        "reference/OpenSC2K/game/src/view/city_graph_control.gd:27"
+      ]
+    },
+    {
+      "id": "O-0",
+      "title": "城市条例 · 财政",
+      "system": "条例分类",
+      "layout": "table",
+      "scope": "implemented",
+      "subtitle": "选择项目并查看详情",
+      "actions": [
+        "应用条例",
+        "返回城市"
+      ],
+      "states": [],
+      "tabs": [
+        "财政",
+        "安全与健康",
+        "教育",
+        "推广",
+        "其他"
+      ],
+      "active_tab": 0,
+      "columns": [
+        "条例",
+        "状态",
+        "费用或收入"
+      ],
+      "rows": [
+        [
+          "1%销售税",
+          "关闭",
+          "依城市计算"
+        ],
+        [
+          "1%所得税",
+          "关闭",
+          "依城市计算"
+        ],
+        [
+          "博彩合法化",
+          "关闭",
+          "依城市计算"
+        ],
+        [
+          "违停罚款",
+          "关闭",
+          "依城市计算"
+        ]
+      ],
+      "paragraphs": [
+        "1%销售税：增加收入；商业需求使用的税率增加1个百分点，抑制商业需求。",
+        "1%所得税：增加收入；住宅需求使用的税率增加1个百分点，抑制住宅需求。"
+      ],
+      "evidence": [
+        "reference/OpenSC2K/game/src/simulation/economy/ordinance_command.gd:25",
+        "reference/OpenSC2K/game/src/view/ordinance_window_control.gd:10",
+        "reference/OpenSC2K/native/core/sim/src/sim/economy/ordinances.rs:73",
+        "reference/OpenSC2K/game/src/simulation/economy/ordinance_command.gd:26",
+        "reference/OpenSC2K/game/src/view/ordinance_window_control.gd:10",
+        "reference/OpenSC2K/native/core/sim/src/sim/economy/ordinances.rs:73",
+        "reference/OpenSC2K/game/src/simulation/economy/ordinance_command.gd:27",
+        "reference/OpenSC2K/game/src/view/ordinance_window_control.gd:10",
+        "reference/OpenSC2K/native/core/sim/src/sim/economy/ordinances.rs:73",
+        "reference/OpenSC2K/game/src/simulation/economy/ordinance_command.gd:28",
+        "reference/OpenSC2K/game/src/view/ordinance_window_control.gd:10",
+        "reference/OpenSC2K/native/core/sim/src/sim/economy/ordinances.rs:73"
+      ]
+    },
+    {
+      "id": "O-1",
+      "title": "城市条例 · 安全与健康",
+      "system": "条例分类",
+      "layout": "table",
+      "scope": "implemented",
+      "subtitle": "选择项目并查看详情",
+      "actions": [
+        "应用条例",
+        "返回城市"
+      ],
+      "states": [],
+      "tabs": [
+        "财政",
+        "安全与健康",
+        "教育",
+        "推广",
+        "其他"
+      ],
+      "active_tab": 1,
+      "columns": [
+        "条例",
+        "状态",
+        "费用或收入"
+      ],
+      "rows": [
+        [
+          "志愿消防队",
+          "关闭",
+          "依城市计算"
+        ],
+        [
+          "公共场所禁烟",
+          "关闭",
+          "依城市计算"
+        ],
+        [
+          "免费诊所",
+          "关闭",
+          "依城市计算"
+        ],
+        [
+          "青少年体育",
+          "关闭",
+          "依城市计算"
+        ]
+      ],
+      "paragraphs": [
+        "志愿消防队：支出；在已开发住宅/商业/工业区周围增加消防覆盖。",
+        "公共场所禁烟：支出；新生人口预期寿命输入增加5年。"
+      ],
+      "evidence": [
+        "reference/OpenSC2K/game/src/simulation/economy/ordinance_command.gd:29",
+        "reference/OpenSC2K/game/src/view/ordinance_window_control.gd:10",
+        "reference/OpenSC2K/native/core/sim/src/sim/economy/ordinances.rs:73",
+        "reference/OpenSC2K/game/src/simulation/economy/ordinance_command.gd:30",
+        "reference/OpenSC2K/game/src/view/ordinance_window_control.gd:10",
+        "reference/OpenSC2K/native/core/sim/src/sim/economy/ordinances.rs:73",
+        "reference/OpenSC2K/game/src/simulation/economy/ordinance_command.gd:31",
+        "reference/OpenSC2K/game/src/view/ordinance_window_control.gd:10",
+        "reference/OpenSC2K/native/core/sim/src/sim/economy/ordinances.rs:73",
+        "reference/OpenSC2K/game/src/simulation/economy/ordinance_command.gd:32",
+        "reference/OpenSC2K/game/src/view/ordinance_window_control.gd:10",
+        "reference/OpenSC2K/native/core/sim/src/sim/economy/ordinances.rs:73"
+      ]
+    },
+    {
+      "id": "O-2",
+      "title": "城市条例 · 教育",
+      "system": "条例分类",
+      "layout": "table",
+      "scope": "implemented",
+      "subtitle": "选择项目并查看详情",
+      "actions": [
+        "应用条例",
+        "返回城市"
+      ],
+      "states": [],
+      "tabs": [
+        "财政",
+        "安全与健康",
+        "教育",
+        "推广",
+        "其他"
+      ],
+      "active_tab": 2,
+      "columns": [
+        "条例",
+        "状态",
+        "费用或收入"
+      ],
+      "rows": [
+        [
+          "推广阅读",
+          "关闭",
+          "依城市计算"
+        ],
+        [
+          "禁毒宣传",
+          "关闭",
+          "依城市计算"
+        ],
+        [
+          "心肺复苏培训",
+          "关闭",
+          "依城市计算"
+        ],
+        [
+          "邻里守望",
+          "关闭",
+          "依城市计算"
+        ]
+      ],
+      "paragraphs": [
+        "推广阅读：支出；避免年龄组迁移时的教育损失。",
+        "禁毒宣传：支出；新生人口预期寿命输入增加5年。"
+      ],
+      "evidence": [
+        "reference/OpenSC2K/game/src/simulation/economy/ordinance_command.gd:33",
+        "reference/OpenSC2K/game/src/view/ordinance_window_control.gd:10",
+        "reference/OpenSC2K/native/core/sim/src/sim/economy/ordinances.rs:73",
+        "reference/OpenSC2K/game/src/simulation/economy/ordinance_command.gd:34",
+        "reference/OpenSC2K/game/src/view/ordinance_window_control.gd:10",
+        "reference/OpenSC2K/native/core/sim/src/sim/economy/ordinances.rs:73",
+        "reference/OpenSC2K/game/src/simulation/economy/ordinance_command.gd:35",
+        "reference/OpenSC2K/game/src/view/ordinance_window_control.gd:10",
+        "reference/OpenSC2K/native/core/sim/src/sim/economy/ordinances.rs:73",
+        "reference/OpenSC2K/game/src/simulation/economy/ordinance_command.gd:36",
+        "reference/OpenSC2K/game/src/view/ordinance_window_control.gd:10",
+        "reference/OpenSC2K/native/core/sim/src/sim/economy/ordinances.rs:73"
+      ]
+    },
+    {
+      "id": "O-3",
+      "title": "城市条例 · 推广",
+      "system": "条例分类",
+      "layout": "table",
+      "scope": "implemented",
+      "subtitle": "选择项目并查看详情",
+      "actions": [
+        "应用条例",
+        "返回城市"
+      ],
+      "states": [],
+      "tabs": [
+        "财政",
+        "安全与健康",
+        "教育",
+        "推广",
+        "其他"
+      ],
+      "active_tab": 3,
+      "columns": [
+        "条例",
+        "状态",
+        "费用或收入"
+      ],
+      "rows": [
+        [
+          "旅游宣传",
+          "关闭",
+          "依城市计算"
+        ],
+        [
+          "商业宣传",
+          "关闭",
+          "依城市计算"
+        ],
+        [
+          "城市美化",
+          "关闭",
+          "依城市计算"
+        ],
+        [
+          "年度嘉年华",
+          "关闭",
+          "依城市计算"
+        ]
+      ],
+      "paragraphs": [
+        "旅游宣传：支出；有效商业税率降低1个百分点，提高商业需求。",
+        "商业宣传：支出；有效工业税率降低1个百分点，提高工业需求。"
+      ],
+      "evidence": [
+        "reference/OpenSC2K/game/src/simulation/economy/ordinance_command.gd:37",
+        "reference/OpenSC2K/game/src/view/ordinance_window_control.gd:10",
+        "reference/OpenSC2K/native/core/sim/src/sim/economy/ordinances.rs:73",
+        "reference/OpenSC2K/game/src/simulation/economy/ordinance_command.gd:38",
+        "reference/OpenSC2K/game/src/view/ordinance_window_control.gd:10",
+        "reference/OpenSC2K/native/core/sim/src/sim/economy/ordinances.rs:73",
+        "reference/OpenSC2K/game/src/simulation/economy/ordinance_command.gd:39",
+        "reference/OpenSC2K/game/src/view/ordinance_window_control.gd:10",
+        "reference/OpenSC2K/native/core/sim/src/sim/economy/ordinances.rs:73",
+        "reference/OpenSC2K/game/src/simulation/economy/ordinance_command.gd:40",
+        "reference/OpenSC2K/game/src/view/ordinance_window_control.gd:10",
+        "reference/OpenSC2K/native/core/sim/src/sim/economy/ordinances.rs:73"
+      ]
+    },
+    {
+      "id": "O-4",
+      "title": "城市条例 · 其他",
+      "system": "条例分类",
+      "layout": "table",
+      "scope": "implemented",
+      "subtitle": "选择项目并查看详情",
+      "actions": [
+        "应用条例",
+        "返回城市"
+      ],
+      "states": [],
+      "tabs": [
+        "财政",
+        "安全与健康",
+        "教育",
+        "推广",
+        "其他"
+      ],
+      "active_tab": 4,
+      "columns": [
+        "条例",
+        "状态",
+        "费用或收入"
+      ],
+      "rows": [
+        [
+          "节能计划",
+          "关闭",
+          "依城市计算"
+        ],
+        [
+          "无核区",
+          "关闭",
+          "依城市计算"
+        ],
+        [
+          "无家可归者庇护所",
+          "关闭",
+          "依城市计算"
+        ],
+        [
+          "污染管制",
+          "关闭",
+          "依城市计算"
+        ]
+      ],
+      "paragraphs": [
+        "节能计划：支出；可用电网容量增加十二分之一。",
+        "无核区：禁止选择新的核电厂。"
+      ],
+      "evidence": [
+        "reference/OpenSC2K/game/src/simulation/economy/ordinance_command.gd:41",
+        "reference/OpenSC2K/game/src/view/ordinance_window_control.gd:10",
+        "reference/OpenSC2K/native/core/sim/src/sim/economy/ordinances.rs:73",
+        "reference/OpenSC2K/game/src/simulation/economy/ordinance_command.gd:42",
+        "reference/OpenSC2K/game/src/view/ordinance_window_control.gd:10",
+        "reference/OpenSC2K/native/core/sim/src/sim/economy/ordinances.rs:73",
+        "reference/OpenSC2K/game/src/simulation/economy/ordinance_command.gd:43",
+        "reference/OpenSC2K/game/src/view/ordinance_window_control.gd:10",
+        "reference/OpenSC2K/native/core/sim/src/sim/economy/ordinances.rs:73",
+        "reference/OpenSC2K/game/src/simulation/economy/ordinance_command.gd:44",
+        "reference/OpenSC2K/game/src/view/ordinance_window_control.gd:10",
+        "reference/OpenSC2K/native/core/sim/src/sim/economy/ordinances.rs:73"
+      ]
+    },
+    {
+      "id": "G-selector-1",
+      "title": "图表指标选择 · 1 / 3",
+      "system": "图表序列",
+      "layout": "table",
+      "scope": "implemented",
+      "subtitle": "选择项目并查看详情",
+      "actions": [
+        "应用指标",
+        "取消"
+      ],
+      "states": [],
+      "columns": [
+        "指标",
+        "显示",
+        "颜色"
+      ],
+      "rows": [
+        [
+          "城市规模",
+          "已选",
+          "玉绿"
+        ],
+        [
+          "居民",
+          "已选",
+          "暖金"
+        ],
+        [
+          "商业",
+          "已选",
+          "玉绿"
+        ],
+        [
+          "工业",
+          "已选",
+          "暖金"
+        ],
+        [
+          "交通",
+          "未选",
+          "玉绿"
+        ],
+        [
+          "污染",
+          "未选",
+          "暖金"
+        ]
+      ],
+      "evidence": [
+        "reference/OpenSC2K/game/src/view/city_graph_control.gd:12",
+        "reference/OpenSC2K/game/src/view/city_graph_control.gd:13",
+        "reference/OpenSC2K/game/src/view/city_graph_control.gd:14",
+        "reference/OpenSC2K/game/src/view/city_graph_control.gd:15",
+        "reference/OpenSC2K/game/src/view/city_graph_control.gd:16",
+        "reference/OpenSC2K/game/src/view/city_graph_control.gd:17"
+      ]
+    },
+    {
+      "id": "G-selector-2",
+      "title": "图表指标选择 · 2 / 3",
+      "system": "图表序列",
+      "layout": "table",
+      "scope": "implemented",
+      "subtitle": "选择项目并查看详情",
+      "actions": [
+        "应用指标",
+        "取消"
+      ],
+      "states": [],
+      "columns": [
+        "指标",
+        "显示",
+        "颜色"
+      ],
+      "rows": [
+        [
+          "城市价值",
+          "未选",
+          "玉绿"
+        ],
+        [
+          "犯罪",
+          "未选",
+          "暖金"
+        ],
+        [
+          "供电百分比",
+          "未选",
+          "玉绿"
+        ],
+        [
+          "供水百分比",
+          "未选",
+          "暖金"
+        ],
+        [
+          "健康",
+          "未选",
+          "玉绿"
+        ],
+        [
+          "教育",
+          "未选",
+          "暖金"
+        ]
+      ],
+      "evidence": [
+        "reference/OpenSC2K/game/src/view/city_graph_control.gd:18",
+        "reference/OpenSC2K/game/src/view/city_graph_control.gd:19",
+        "reference/OpenSC2K/game/src/view/city_graph_control.gd:20",
+        "reference/OpenSC2K/game/src/view/city_graph_control.gd:21",
+        "reference/OpenSC2K/game/src/view/city_graph_control.gd:22",
+        "reference/OpenSC2K/game/src/view/city_graph_control.gd:23"
+      ]
+    },
+    {
+      "id": "G-selector-3",
+      "title": "图表指标选择 · 3 / 3",
+      "system": "图表序列",
+      "layout": "table",
+      "scope": "implemented",
+      "subtitle": "选择项目并查看详情",
+      "actions": [
+        "应用指标",
+        "取消"
+      ],
+      "states": [],
+      "columns": [
+        "指标",
+        "显示",
+        "颜色"
+      ],
+      "rows": [
+        [
+          "失业",
+          "未选",
+          "玉绿"
+        ],
+        [
+          "国民生产总值",
+          "未选",
+          "暖金"
+        ],
+        [
+          "全国人口",
+          "未选",
+          "玉绿"
+        ],
+        [
+          "联邦利率",
+          "未选",
+          "暖金"
+        ]
+      ],
+      "evidence": [
+        "reference/OpenSC2K/game/src/view/city_graph_control.gd:24",
+        "reference/OpenSC2K/game/src/view/city_graph_control.gd:25",
+        "reference/OpenSC2K/game/src/view/city_graph_control.gd:26",
+        "reference/OpenSC2K/game/src/view/city_graph_control.gd:27"
+      ]
+    },
+    {
+      "id": "G-time-10",
+      "title": "城市趋势 · 10年",
+      "system": "图表时间范围",
+      "layout": "chart",
+      "scope": "implemented",
+      "subtitle": "选择项目并查看详情",
+      "actions": [
+        "选择指标",
+        "关闭"
+      ],
+      "states": [],
+      "tabs": [
+        "一年",
+        "十年",
+        "百年"
+      ],
+      "active_tab": 1,
+      "seriesIndex": 0,
+      "seriesLabel": "城市规模",
+      "timeYears": 10,
+      "fields": [
+        {
+          "label": "指标",
+          "value": "城市规模"
+        },
+        {
+          "label": "时间范围",
+          "value": "10年"
+        }
+      ],
+      "evidence": [
+        "reference/OpenSC2K/game/src/view/city_graph_control.gd:11"
+      ]
+    },
+    {
+      "id": "G-time-100",
+      "title": "城市趋势 · 100年",
+      "system": "图表时间范围",
+      "layout": "chart",
+      "scope": "implemented",
+      "subtitle": "选择项目并查看详情",
+      "actions": [
+        "选择指标",
+        "关闭"
+      ],
+      "states": [],
+      "tabs": [
+        "一年",
+        "十年",
+        "百年"
+      ],
+      "active_tab": 2,
+      "seriesIndex": 0,
+      "seriesLabel": "城市规模",
+      "timeYears": 100,
+      "fields": [
+        {
+          "label": "指标",
+          "value": "城市规模"
+        },
+        {
+          "label": "时间范围",
+          "value": "100年"
+        }
+      ],
+      "evidence": [
+        "reference/OpenSC2K/game/src/view/city_graph_control.gd:11"
+      ]
+    },
+    {
+      "id": "I-ratios-1",
+      "title": "产业比例 · 1 / 2",
+      "system": "全部产业",
+      "layout": "chart",
+      "scope": "implemented",
+      "subtitle": "选择项目并查看详情",
+      "actions": [
+        "下一页",
+        "返回城市"
+      ],
+      "states": [],
+      "tabs": [
+        "比例",
+        "税率",
+        "需求"
+      ],
+      "active_tab": 0,
+      "chartMetric": "ratios",
+      "columns": [
+        "行业",
+        "产业比例"
+      ],
+      "rows": [
+        [
+          "钢铁/采矿",
+          "14%"
+        ],
+        [
+          "纺织",
+          "12%"
+        ],
+        [
+          "石油化工",
+          "9%"
+        ],
+        [
+          "食品",
+          "11%"
+        ],
+        [
+          "建筑",
+          "8%"
+        ],
+        [
+          "汽车",
+          "7%"
+        ]
+      ],
+      "evidence": [
+        "reference/OpenSC2K/game/src/view/industry_window_control.gd:21",
+        "reference/OpenSC2K/game/src/view/industry_window_control.gd:21",
+        "reference/OpenSC2K/game/src/view/industry_window_control.gd:21",
+        "reference/OpenSC2K/game/src/view/industry_window_control.gd:21",
+        "reference/OpenSC2K/game/src/view/industry_window_control.gd:21",
+        "reference/OpenSC2K/game/src/view/industry_window_control.gd:21"
+      ]
+    },
+    {
+      "id": "I-ratios-2",
+      "title": "产业比例 · 2 / 2",
+      "system": "全部产业",
+      "layout": "chart",
+      "scope": "implemented",
+      "subtitle": "选择项目并查看详情",
+      "actions": [
+        "上一页",
+        "返回城市"
+      ],
+      "states": [],
+      "tabs": [
+        "比例",
+        "税率",
+        "需求"
+      ],
+      "active_tab": 0,
+      "chartMetric": "ratios",
+      "columns": [
+        "行业",
+        "产业比例"
+      ],
+      "rows": [
+        [
+          "航空航天",
+          "13%"
+        ],
+        [
+          "金融",
+          "9%"
+        ],
+        [
+          "传媒",
+          "6%"
+        ],
+        [
+          "电子",
+          "5%"
+        ],
+        [
+          "旅游",
+          "6%"
+        ]
+      ],
+      "evidence": [
+        "reference/OpenSC2K/game/src/view/industry_window_control.gd:22",
+        "reference/OpenSC2K/game/src/view/industry_window_control.gd:22",
+        "reference/OpenSC2K/game/src/view/industry_window_control.gd:22",
+        "reference/OpenSC2K/game/src/view/industry_window_control.gd:22",
+        "reference/OpenSC2K/game/src/view/industry_window_control.gd:22"
+      ]
+    },
+    {
+      "id": "I-tax-1",
+      "title": "附加税率 · 1 / 2",
+      "system": "全部产业",
+      "layout": "chart",
+      "scope": "implemented",
+      "subtitle": "选择项目并查看详情",
+      "actions": [
+        "下一页",
+        "返回城市"
+      ],
+      "states": [],
+      "tabs": [
+        "比例",
+        "税率",
+        "需求"
+      ],
+      "active_tab": 1,
+      "chartMetric": "tax",
+      "columns": [
+        "行业",
+        "附加税率"
+      ],
+      "rows": [
+        [
+          "钢铁/采矿",
+          "0%"
+        ],
+        [
+          "纺织",
+          "0%"
+        ],
+        [
+          "石油化工",
+          "0%"
+        ],
+        [
+          "食品",
+          "0%"
+        ],
+        [
+          "建筑",
+          "0%"
+        ],
+        [
+          "汽车",
+          "0%"
+        ]
+      ],
+      "evidence": [
+        "reference/OpenSC2K/game/src/view/industry_window_control.gd:21",
+        "reference/OpenSC2K/game/src/view/industry_window_control.gd:21",
+        "reference/OpenSC2K/game/src/view/industry_window_control.gd:21",
+        "reference/OpenSC2K/game/src/view/industry_window_control.gd:21",
+        "reference/OpenSC2K/game/src/view/industry_window_control.gd:21",
+        "reference/OpenSC2K/game/src/view/industry_window_control.gd:21"
+      ]
+    },
+    {
+      "id": "I-tax-2",
+      "title": "附加税率 · 2 / 2",
+      "system": "全部产业",
+      "layout": "chart",
+      "scope": "implemented",
+      "subtitle": "选择项目并查看详情",
+      "actions": [
+        "上一页",
+        "返回城市"
+      ],
+      "states": [],
+      "tabs": [
+        "比例",
+        "税率",
+        "需求"
+      ],
+      "active_tab": 1,
+      "chartMetric": "tax",
+      "columns": [
+        "行业",
+        "附加税率"
+      ],
+      "rows": [
+        [
+          "航空航天",
+          "0%"
+        ],
+        [
+          "金融",
+          "0%"
+        ],
+        [
+          "传媒",
+          "0%"
+        ],
+        [
+          "电子",
+          "0%"
+        ],
+        [
+          "旅游",
+          "0%"
+        ]
+      ],
+      "evidence": [
+        "reference/OpenSC2K/game/src/view/industry_window_control.gd:22",
+        "reference/OpenSC2K/game/src/view/industry_window_control.gd:22",
+        "reference/OpenSC2K/game/src/view/industry_window_control.gd:22",
+        "reference/OpenSC2K/game/src/view/industry_window_control.gd:22",
+        "reference/OpenSC2K/game/src/view/industry_window_control.gd:22"
+      ]
+    },
+    {
+      "id": "I-demand-1",
+      "title": "产业需求 · 1 / 2",
+      "system": "全部产业",
+      "layout": "chart",
+      "scope": "implemented",
+      "subtitle": "选择项目并查看详情",
+      "actions": [
+        "下一页",
+        "返回城市"
+      ],
+      "states": [],
+      "tabs": [
+        "比例",
+        "税率",
+        "需求"
+      ],
+      "active_tab": 2,
+      "chartMetric": "demand",
+      "columns": [
+        "行业",
+        "产业需求"
+      ],
+      "rows": [
+        [
+          "钢铁/采矿",
+          "28%"
+        ],
+        [
+          "纺织",
+          "22%"
+        ],
+        [
+          "石油化工",
+          "45%"
+        ],
+        [
+          "食品",
+          "18%"
+        ],
+        [
+          "建筑",
+          "9%"
+        ],
+        [
+          "汽车",
+          "32%"
+        ]
+      ],
+      "evidence": [
+        "reference/OpenSC2K/game/src/view/industry_window_control.gd:21",
+        "reference/OpenSC2K/game/src/view/industry_window_control.gd:21",
+        "reference/OpenSC2K/game/src/view/industry_window_control.gd:21",
+        "reference/OpenSC2K/game/src/view/industry_window_control.gd:21",
+        "reference/OpenSC2K/game/src/view/industry_window_control.gd:21",
+        "reference/OpenSC2K/game/src/view/industry_window_control.gd:21"
+      ]
+    },
+    {
+      "id": "I-demand-2",
+      "title": "产业需求 · 2 / 2",
+      "system": "全部产业",
+      "layout": "chart",
+      "scope": "implemented",
+      "subtitle": "选择项目并查看详情",
+      "actions": [
+        "上一页",
+        "返回城市"
+      ],
+      "states": [],
+      "tabs": [
+        "比例",
+        "税率",
+        "需求"
+      ],
+      "active_tab": 2,
+      "chartMetric": "demand",
+      "columns": [
+        "行业",
+        "产业需求"
+      ],
+      "rows": [
+        [
+          "航空航天",
+          "16%"
+        ],
+        [
+          "金融",
+          "27%"
+        ],
+        [
+          "传媒",
+          "36%"
+        ],
+        [
+          "电子",
+          "19%"
+        ],
+        [
+          "旅游",
+          "30%"
+        ]
+      ],
+      "evidence": [
+        "reference/OpenSC2K/game/src/view/industry_window_control.gd:22",
+        "reference/OpenSC2K/game/src/view/industry_window_control.gd:22",
+        "reference/OpenSC2K/game/src/view/industry_window_control.gd:22",
+        "reference/OpenSC2K/game/src/view/industry_window_control.gd:22",
+        "reference/OpenSC2K/game/src/view/industry_window_control.gd:22"
+      ]
+    },
+    {
+      "id": "E-disasters-1",
+      "title": "灾害事件目录 · 1 / 3",
+      "system": "全部灾害菜单",
+      "layout": "grid",
+      "scope": "implemented",
+      "subtitle": "选择项目并查看详情",
+      "actions": [
+        "触发事件",
+        "返回城市"
+      ],
+      "states": [],
+      "cards": [
+        {
+          "title": "火灾",
+          "description": "选择后触发城市事件",
+          "meta": "普通灾害菜单",
+          "icon": "fire"
+        },
+        {
+          "title": "洪水",
+          "description": "选择后触发城市事件",
+          "meta": "普通灾害菜单",
+          "icon": "water"
+        },
+        {
+          "title": "空难",
+          "description": "选择后触发城市事件",
+          "meta": "普通灾害菜单",
+          "icon": "airport"
+        },
+        {
+          "title": "龙卷风",
+          "description": "选择后触发城市事件",
+          "meta": "普通灾害菜单",
+          "icon": "disaster"
+        },
+        {
+          "title": "地震",
+          "description": "选择后触发城市事件",
+          "meta": "普通灾害菜单",
+          "icon": "terrain"
+        },
+        {
+          "title": "怪兽",
+          "description": "选择后触发城市事件",
+          "meta": "普通灾害菜单",
+          "icon": "disaster"
+        }
+      ],
+      "evidence": [
+        "reference/OpenSC2K/game/src/ui/shell/city_menu_bar.gd:47"
+      ]
+    },
+    {
+      "id": "E-disasters-2",
+      "title": "灾害事件目录 · 2 / 3",
+      "system": "全部灾害菜单",
+      "layout": "grid",
+      "scope": "implemented",
+      "subtitle": "选择项目并查看详情",
+      "actions": [
+        "触发事件",
+        "返回城市"
+      ],
+      "states": [],
+      "cards": [
+        {
+          "title": "飓风",
+          "description": "选择后触发城市事件",
+          "meta": "菜单附加事件",
+          "icon": "disaster"
+        },
+        {
+          "title": "骚乱",
+          "description": "选择后触发城市事件",
+          "meta": "菜单附加事件",
+          "icon": "police"
+        },
+        {
+          "title": "堆芯熔毁",
+          "description": "选择后触发城市事件",
+          "meta": "菜单附加事件",
+          "icon": "power"
+        },
+        {
+          "title": "微波事故",
+          "description": "选择后触发城市事件",
+          "meta": "菜单附加事件",
+          "icon": "power"
+        },
+        {
+          "title": "火山",
+          "description": "选择后触发城市事件",
+          "meta": "菜单附加事件",
+          "icon": "terrain"
+        },
+        {
+          "title": "火风暴",
+          "description": "选择后触发城市事件",
+          "meta": "菜单附加事件",
+          "icon": "fire"
+        }
+      ],
+      "evidence": [
+        "reference/OpenSC2K/game/src/ui/shell/city_menu_bar.gd:47"
+      ]
+    },
+    {
+      "id": "E-disasters-3",
+      "title": "灾害事件目录 · 3 / 3",
+      "system": "全部灾害菜单",
+      "layout": "grid",
+      "scope": "implemented",
+      "subtitle": "选择项目并查看详情",
+      "actions": [
+        "触发事件",
+        "返回城市"
+      ],
+      "states": [],
+      "cards": [
+        {
+          "title": "大规模骚乱",
+          "description": "选择后触发城市事件",
+          "meta": "菜单附加事件",
+          "icon": "police"
+        },
+        {
+          "title": "特大洪水",
+          "description": "选择后触发城市事件",
+          "meta": "菜单附加事件",
+          "icon": "water"
+        },
+        {
+          "title": "有毒泄漏",
+          "description": "选择后触发城市事件",
+          "meta": "菜单附加事件",
+          "icon": "health"
+        },
+        {
+          "title": "污染事件",
+          "description": "选择后触发城市事件",
+          "meta": "菜单附加事件",
+          "icon": "industry"
+        }
+      ],
+      "evidence": [
+        "reference/OpenSC2K/game/src/ui/shell/city_menu_bar.gd:47"
+      ]
+    }
+  ],
+  "counts": {
+    "toolPages": 21,
+    "mapModes": 18,
+    "viewModes": 13,
+    "graphSeries": 16,
+    "ordinanceCategories": 5
+  }
+}

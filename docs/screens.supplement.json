@@ -1,0 +1,3367 @@
+{
+  "schemaVersion": 1,
+  "projectName": "云间城记",
+  "scope": "45 independent supplementary layout specs; no image/acceptance claim until rendered and inspected",
+  "screens": [
+    {
+      "id": "X01-land-use-first",
+      "title": "土地利用分析 · 1 / 2",
+      "subtitle": "了解城市用地与设施分布",
+      "system": "城市报告",
+      "layout": "table",
+      "scope": "implemented",
+      "sourceFeatureIds": [
+        "SRC-045"
+      ],
+      "evidence": [
+        "reference/OpenSC2K/native/core/sim/src/sim/tools/query/actions.rs:23"
+      ],
+      "actions": [
+        "下一页",
+        "返回市政厅查询"
+      ],
+      "states": [
+        {
+          "name": "无效城市",
+          "message": "尚未打开城市，打开后可查看用地统计。",
+          "action": "返回查询"
+        },
+        {
+          "name": "正常",
+          "message": "按土地用途查看面积与占比。",
+          "action": "返回查询"
+        }
+      ],
+      "render_hint": "本页只显示指定类别；两页合计11类。面积与百分比为独立右对齐列。",
+      "columns": [
+        "土地用途",
+        "面积（英亩）",
+        "占城市比例"
+      ],
+      "rows": [
+        [
+          "交通",
+          "1,000",
+          "10%"
+        ],
+        [
+          "电力",
+          "400",
+          "4%"
+        ],
+        [
+          "供水",
+          "300",
+          "3%"
+        ],
+        [
+          "住宅",
+          "3,500",
+          "35%"
+        ],
+        [
+          "商业",
+          "1,500",
+          "15%"
+        ],
+        [
+          "工业",
+          "1,200",
+          "12%"
+        ]
+      ],
+      "tabs": [
+        "交通与分区",
+        "设施与生态城"
+      ],
+      "active_tab": 0,
+      "notes": [
+        "动态城市、财政、工程与调色板数值为本项目原创演示数据，不代表真实存档或模拟回执；固定设施参数保留源码值。"
+      ]
+    },
+    {
+      "id": "X02-land-use-second",
+      "title": "土地利用分析 · 2 / 2",
+      "subtitle": "了解城市用地与设施分布",
+      "system": "城市报告",
+      "layout": "table",
+      "scope": "implemented",
+      "sourceFeatureIds": [
+        "SRC-045"
+      ],
+      "evidence": [
+        "reference/OpenSC2K/native/core/sim/src/sim/tools/query/actions.rs:23"
+      ],
+      "actions": [
+        "上一页",
+        "返回市政厅查询"
+      ],
+      "states": [
+        {
+          "name": "无效城市",
+          "message": "尚未打开城市，打开后可查看用地统计。",
+          "action": "返回查询"
+        },
+        {
+          "name": "正常",
+          "message": "按土地用途查看面积与占比。",
+          "action": "返回查询"
+        }
+      ],
+      "render_hint": "本页只显示指定类别；两页合计11类。面积与百分比为独立右对齐列。",
+      "columns": [
+        "土地用途",
+        "面积（英亩）",
+        "占城市比例"
+      ],
+      "rows": [
+        [
+          "港口 / 机场",
+          "600",
+          "6%"
+        ],
+        [
+          "教育",
+          "400",
+          "4%"
+        ],
+        [
+          "卫生 / 安全",
+          "400",
+          "4%"
+        ],
+        [
+          "游憩",
+          "700",
+          "7%"
+        ],
+        [
+          "生态城",
+          "0",
+          "0%"
+        ]
+      ],
+      "tabs": [
+        "交通与分区",
+        "设施与生态城"
+      ],
+      "active_tab": 1,
+      "notes": [
+        "动态城市、财政、工程与调色板数值为本项目原创演示数据，不代表真实存档或模拟回执；固定设施参数保留源码值。"
+      ]
+    },
+    {
+      "id": "X03-annual-budget",
+      "title": "年度预算 · 结算复核",
+      "subtitle": "查看城市收支，安排下一步建设",
+      "system": "财政与条例",
+      "layout": "table",
+      "scope": "implemented",
+      "sourceFeatureIds": [
+        "SRC-035"
+      ],
+      "evidence": [
+        "reference/OpenSC2K/game/src/ui/city_windows/budget_dialog.gd:202"
+      ],
+      "actions": [
+        "确认预算继续",
+        "查看预算明细"
+      ],
+      "states": [
+        {
+          "name": "复核中",
+          "message": "审阅上年累计，并显示结算后资金。",
+          "action": "确认预算继续"
+        },
+        {
+          "name": "资金告警",
+          "message": "负金额使用告警色，保留预算明细入口。",
+          "action": "查看预算"
+        }
+      ],
+      "render_hint": "按本页专项字段/行列真实排版；不是原70页缩略图加说明。",
+      "columns": [
+        "年度结算项目",
+        "金额 / 状态"
+      ],
+      "rows": [
+        [
+          "上一财政年度",
+          "1949年"
+        ],
+        [
+          "年初至今净现金流",
+          "+$2,940"
+        ],
+        [
+          "年度预测现金流",
+          "+$6,200"
+        ],
+        [
+          "当前资金",
+          "$18,420"
+        ],
+        [
+          "结算后资金",
+          "$21,360"
+        ],
+        [
+          "自动预算",
+          "关闭"
+        ],
+        [
+          "复核状态",
+          "等待确认"
+        ]
+      ],
+      "notes": [
+        "动态城市、财政、工程与调色板数值为本项目原创演示数据，不代表真实存档或模拟回执；固定设施参数保留源码值。"
+      ]
+    },
+    {
+      "id": "X04-monthly-budget-first",
+      "title": "财政逐月历史 · 上半年",
+      "subtitle": "查看城市收支，安排下一步建设",
+      "system": "财政与条例",
+      "layout": "table",
+      "scope": "implemented",
+      "sourceFeatureIds": [
+        "SRC-036"
+      ],
+      "evidence": [
+        "reference/OpenSC2K/game/src/ui/city_windows/budget_dialog.gd:353"
+      ],
+      "actions": [
+        "下半年",
+        "切换分类",
+        "返回预算"
+      ],
+      "states": [
+        {
+          "name": "已记录",
+          "message": "已发生月份标记为已记录。",
+          "action": "查看"
+        },
+        {
+          "name": "预测",
+          "message": "其后月份标记为预测，累计按月延续。",
+          "action": "查看"
+        }
+      ],
+      "render_hint": "债券分类按源码显示本金/利率/利息；其余分类切换为对应预算项金额。六列必须真实显示，不用去年/今年汇总代替。",
+      "columns": [
+        "月份",
+        "记录状态",
+        "本金",
+        "利率",
+        "利息",
+        "累计"
+      ],
+      "rows": [
+        [
+          "一月",
+          "已记录",
+          "$20,000",
+          "3.50%",
+          "−$58",
+          "−$58"
+        ],
+        [
+          "二月",
+          "已记录",
+          "$20,000",
+          "3.50%",
+          "−$58",
+          "−$116"
+        ],
+        [
+          "三月",
+          "已记录",
+          "$20,000",
+          "3.50%",
+          "−$58",
+          "−$174"
+        ],
+        [
+          "四月",
+          "预测",
+          "$20,000",
+          "3.50%",
+          "−$58",
+          "−$232"
+        ],
+        [
+          "五月",
+          "预测",
+          "$20,000",
+          "3.50%",
+          "−$58",
+          "−$290"
+        ],
+        [
+          "六月",
+          "预测",
+          "$20,000",
+          "3.50%",
+          "−$58",
+          "−$348"
+        ]
+      ],
+      "fields": [
+        {
+          "label": "当前分类",
+          "value": "债券支出"
+        },
+        {
+          "label": "当前月份",
+          "value": "1950年3月"
+        },
+        {
+          "label": "分类",
+          "value": "债券 / 税收 / 公共服务"
+        }
+      ],
+      "notes": [
+        "动态城市、财政、工程与调色板数值为本项目原创演示数据，不代表真实存档或模拟回执；固定设施参数保留源码值。"
+      ]
+    },
+    {
+      "id": "X05-monthly-budget-second",
+      "title": "财政逐月历史 · 下半年",
+      "subtitle": "查看城市收支，安排下一步建设",
+      "system": "财政与条例",
+      "layout": "table",
+      "scope": "implemented",
+      "sourceFeatureIds": [
+        "SRC-036"
+      ],
+      "evidence": [
+        "reference/OpenSC2K/game/src/ui/city_windows/budget_dialog.gd:353"
+      ],
+      "actions": [
+        "上半年",
+        "切换分类",
+        "返回预算"
+      ],
+      "states": [
+        {
+          "name": "已记录",
+          "message": "已发生月份标记为已记录。",
+          "action": "查看"
+        },
+        {
+          "name": "预测",
+          "message": "其后月份标记为预测，累计按月延续。",
+          "action": "查看"
+        }
+      ],
+      "render_hint": "债券分类按源码显示本金/利率/利息；其余分类切换为对应预算项金额。六列必须真实显示，不用去年/今年汇总代替。",
+      "columns": [
+        "月份",
+        "记录状态",
+        "本金",
+        "利率",
+        "利息",
+        "累计"
+      ],
+      "rows": [
+        [
+          "七月",
+          "预测",
+          "$20,000",
+          "3.50%",
+          "−$58",
+          "−$406"
+        ],
+        [
+          "八月",
+          "预测",
+          "$20,000",
+          "3.50%",
+          "−$58",
+          "−$464"
+        ],
+        [
+          "九月",
+          "预测",
+          "$20,000",
+          "3.50%",
+          "−$58",
+          "−$522"
+        ],
+        [
+          "十月",
+          "预测",
+          "$20,000",
+          "3.50%",
+          "−$58",
+          "−$580"
+        ],
+        [
+          "十一月",
+          "预测",
+          "$20,000",
+          "3.50%",
+          "−$58",
+          "−$638"
+        ],
+        [
+          "十二月",
+          "预测",
+          "$20,000",
+          "3.50%",
+          "−$58",
+          "−$696"
+        ]
+      ],
+      "fields": [
+        {
+          "label": "当前分类",
+          "value": "债券支出"
+        },
+        {
+          "label": "当前月份",
+          "value": "1950年3月"
+        },
+        {
+          "label": "分类",
+          "value": "债券 / 税收 / 公共服务"
+        }
+      ],
+      "notes": [
+        "动态城市、财政、工程与调色板数值为本项目原创演示数据，不代表真实存档或模拟回执；固定设施参数保留源码值。"
+      ]
+    },
+    {
+      "id": "X06-bonds-complete",
+      "title": "债券 · 本金与年利息",
+      "subtitle": "查看城市收支，安排下一步建设",
+      "system": "财政与条例",
+      "layout": "table",
+      "scope": "implemented",
+      "sourceFeatureIds": [
+        "SRC-037"
+      ],
+      "evidence": [
+        "reference/OpenSC2K/game/src/ui/city_windows/budget_dialog.gd:391"
+      ],
+      "actions": [
+        "发行债券",
+        "偿还最早债券",
+        "返回预算"
+      ],
+      "states": [
+        {
+          "name": "没有债务",
+          "message": "清空列表，禁用偿还入口。",
+          "action": "发行债券"
+        },
+        {
+          "name": "资金不足",
+          "message": "不足$10,000时禁用偿还。",
+          "action": "返回预算"
+        },
+        {
+          "name": "债券上限",
+          "message": "50笔时禁用发行入口。",
+          "action": "返回预算"
+        }
+      ],
+      "render_hint": "四列表；年利息以支出语义显示。顶部三个摘要卡必须包含信用/银行利率/下一笔利率/城市价值/总本金全部标签。",
+      "columns": [
+        "债券",
+        "本金",
+        "年利率",
+        "年利息"
+      ],
+      "rows": [
+        [
+          "01 · 最早",
+          "$10,000",
+          "3%",
+          "−$300"
+        ],
+        [
+          "02",
+          "$10,000",
+          "4%",
+          "−$400"
+        ]
+      ],
+      "fields": [
+        {
+          "label": "信用 / 银行利率",
+          "value": "AA / 4%"
+        },
+        {
+          "label": "下一笔利率",
+          "value": "5%"
+        },
+        {
+          "label": "城市价值 / 未偿本金",
+          "value": "$32,000,000 / $20,000"
+        }
+      ],
+      "notes": [
+        "动态城市、财政、工程与调色板数值为本项目原创演示数据，不代表真实存档或模拟回执；固定设施参数保留源码值。"
+      ]
+    },
+    {
+      "id": "X07-bond-issue",
+      "title": "确认发行债券",
+      "subtitle": "查看城市收支，安排下一步建设",
+      "system": "财政与条例",
+      "layout": "dialog",
+      "scope": "implemented",
+      "sourceFeatureIds": [
+        "SRC-038"
+      ],
+      "evidence": [
+        "reference/OpenSC2K/game/src/ui/city_windows/budget_dialog.gd:441"
+      ],
+      "actions": [
+        "确认发行",
+        "取消"
+      ],
+      "states": [
+        {
+          "name": "待确认",
+          "message": "保留当前请求的金额与利率。",
+          "action": "确认发行"
+        },
+        {
+          "name": "取消",
+          "message": "不执行本次债券操作。",
+          "action": "返回债券"
+        }
+      ],
+      "render_hint": "按本页专项字段/行列真实排版；不是原70页缩略图加说明。",
+      "fields": [
+        {
+          "label": "本金",
+          "value": "$10,000"
+        },
+        {
+          "label": "年利率",
+          "value": "5%"
+        }
+      ],
+      "paragraphs": [
+        "是否按本次利率发行一笔 $10,000 债券？"
+      ],
+      "notes": [
+        "动态城市、财政、工程与调色板数值为本项目原创演示数据，不代表真实存档或模拟回执；固定设施参数保留源码值。"
+      ]
+    },
+    {
+      "id": "X08-bond-repay",
+      "title": "确认偿还债券",
+      "subtitle": "查看城市收支，安排下一步建设",
+      "system": "财政与条例",
+      "layout": "dialog",
+      "scope": "implemented",
+      "sourceFeatureIds": [
+        "SRC-038"
+      ],
+      "evidence": [
+        "reference/OpenSC2K/game/src/ui/city_windows/budget_dialog.gd:441"
+      ],
+      "actions": [
+        "确认偿还",
+        "取消"
+      ],
+      "states": [
+        {
+          "name": "待确认",
+          "message": "保留当前请求的金额与利率。",
+          "action": "确认偿还"
+        },
+        {
+          "name": "取消",
+          "message": "不执行本次债券操作。",
+          "action": "返回债券"
+        }
+      ],
+      "render_hint": "按本页专项字段/行列真实排版；不是原70页缩略图加说明。",
+      "fields": [
+        {
+          "label": "本金",
+          "value": "$10,000"
+        },
+        {
+          "label": "年利率",
+          "value": "3%"
+        }
+      ],
+      "paragraphs": [
+        "是否偿还最早的一笔 $10,000 债券？"
+      ],
+      "notes": [
+        "动态城市、财政、工程与调色板数值为本项目原创演示数据，不代表真实存档或模拟回执；固定设施参数保留源码值。"
+      ]
+    },
+    {
+      "id": "X09-tile-set-load",
+      "title": "载入图块集 · Tile Set",
+      "subtitle": "选择和管理当前图块集",
+      "system": "资源与辅助",
+      "layout": "table",
+      "scope": "implemented",
+      "sourceFeatureIds": [
+        "SRC-013"
+      ],
+      "evidence": [
+        "reference/OpenSC2K/game/src/ui/shared/file_dialog_factory.gd:23"
+      ],
+      "actions": [
+        "载入所选",
+        "浏览目录",
+        "取消"
+      ],
+      "states": [
+        {
+          "name": "没有选择",
+          "message": "载入入口不可用。",
+          "action": "浏览目录"
+        },
+        {
+          "name": "读取失败",
+          "message": "显示原因并继续保留当前有效图集。",
+          "action": "重新选择"
+        },
+        {
+          "name": "成功",
+          "message": "更新当前城市外观与图集标识。",
+          "action": "返回城市"
+        }
+      ],
+      "render_hint": "按本页专项字段/行列真实排版；不是原70页缩略图加说明。",
+      "columns": [
+        "文件",
+        "类型",
+        "状态"
+      ],
+      "rows": [
+        [
+          "云岫营造.mif",
+          "MIF图块集",
+          "已选择"
+        ],
+        [
+          "已导入的原作图集",
+          "当前图集",
+          "使用中"
+        ]
+      ],
+      "fields": [
+        {
+          "label": "位置",
+          "value": "图块集"
+        },
+        {
+          "label": "文件名",
+          "value": "云岫营造.mif"
+        }
+      ],
+      "notes": [
+        "动态城市、财政、工程与调色板数值为本项目原创演示数据，不代表真实存档或模拟回执；固定设施参数保留源码值。"
+      ]
+    },
+    {
+      "id": "X10-tile-set-restore",
+      "title": "恢复原作图块集",
+      "subtitle": "选择和管理当前图块集",
+      "system": "资源与辅助",
+      "layout": "dialog",
+      "scope": "assumption",
+      "sourceFeatureIds": [
+        "SRC-013"
+      ],
+      "evidence": [
+        "reference/OpenSC2K/game/src/ui/shell/city_menu_bar.gd:118"
+      ],
+      "actions": [
+        "恢复图块集",
+        "取消"
+      ],
+      "states": [
+        {
+          "name": "原作包不可用",
+          "message": "资源未就绪时说明缺失类别。",
+          "action": "导入数据"
+        },
+        {
+          "name": "恢复成功",
+          "message": "使用原作图块集刷新城市视图。",
+          "action": "返回城市"
+        }
+      ],
+      "render_hint": "按本页专项字段/行列真实排版；不是原70页缩略图加说明。",
+      "paragraphs": [
+        "将当前外观切换回已导入的原作图块集。",
+        "自定义图块集文件保留在原位置；本操作不删除文件。"
+      ],
+      "fields": [
+        {
+          "label": "当前图块集",
+          "value": "云岫营造"
+        },
+        {
+          "label": "恢复目标",
+          "value": "已导入的原作图集"
+        }
+      ],
+      "source_note": "恢复动作源码已有；专属二次确认是本套美术补充方案，不能标成原作已有确认。",
+      "notes": [
+        "动态城市、财政、工程与调色板数值为本项目原创演示数据，不代表真实存档或模拟回执；固定设施参数保留源码值。"
+      ]
+    },
+    {
+      "id": "X11-power-coal",
+      "title": "燃煤电厂 · 设施详情",
+      "subtitle": "比较电力产能、环境影响与建造条件",
+      "system": "电力设施",
+      "layout": "table",
+      "scope": "implemented",
+      "sourceFeatureIds": [
+        "SRC-022"
+      ],
+      "evidence": [
+        "reference/OpenSC2K/native/core/sim/src/sim/tools/catalog.rs:216",
+        "reference/OpenSC2K/native/core/sim/src/sim/tools/catalog.rs:80"
+      ],
+      "actions": [
+        "选择建造",
+        "返回电厂目录"
+      ],
+      "states": [
+        {
+          "name": "可建造",
+          "message": "资金与地形满足后，选择建筑位置。",
+          "action": "选择建造"
+        },
+        {
+          "name": "资金不足",
+          "message": "当前资金不足以建造本设施。",
+          "action": "查看预算"
+        },
+        {
+          "name": "位置无效",
+          "message": "此处不满足占地或地形条件。",
+          "action": "调整位置"
+        }
+      ],
+      "render_hint": "七行真实参数表。基准费不是实际施工总价；MW、需求格、污染与寿命不得混合为等级或RPG属性。",
+      "columns": [
+        "参数",
+        "当前类型资料"
+      ],
+      "rows": [
+        [
+          "建造费用",
+          "$4,000"
+        ],
+        [
+          "占地",
+          "4 × 4 格"
+        ],
+        [
+          "标称输出",
+          "200 MW"
+        ],
+        [
+          "电网容量",
+          "44个需求格"
+        ],
+        [
+          "污染系数",
+          "50"
+        ],
+        [
+          "使用年限",
+          "50年"
+        ],
+        [
+          "特性",
+          "邻近住宅可能阻止建造。"
+        ]
+      ],
+      "parameterSource": {
+        "subtool": 2,
+        "outputMW": 200,
+        "gridCapacity": "44 demand tiles",
+        "pollution": 50,
+        "serviceLife": "50 years",
+        "note": "Can be blocked by nearby residential zones."
+      },
+      "notes": [
+        "动态城市、财政、工程与调色板数值为本项目原创演示数据，不代表真实存档或模拟回执；固定设施参数保留源码值。"
+      ]
+    },
+    {
+      "id": "X12-power-hydro",
+      "title": "水力电厂 · 设施详情",
+      "subtitle": "比较电力产能、环境影响与建造条件",
+      "system": "电力设施",
+      "layout": "table",
+      "scope": "implemented",
+      "sourceFeatureIds": [
+        "SRC-022"
+      ],
+      "evidence": [
+        "reference/OpenSC2K/native/core/sim/src/sim/tools/catalog.rs:224",
+        "reference/OpenSC2K/native/core/sim/src/sim/tools/catalog.rs:81"
+      ],
+      "actions": [
+        "选择建造",
+        "返回电厂目录"
+      ],
+      "states": [
+        {
+          "name": "可建造",
+          "message": "资金与地形满足后，选择建筑位置。",
+          "action": "选择建造"
+        },
+        {
+          "name": "资金不足",
+          "message": "当前资金不足以建造本设施。",
+          "action": "查看预算"
+        },
+        {
+          "name": "位置无效",
+          "message": "此处不满足占地或地形条件。",
+          "action": "调整位置"
+        }
+      ],
+      "render_hint": "七行真实参数表。基准费不是实际施工总价；MW、需求格、污染与寿命不得混合为等级或RPG属性。",
+      "columns": [
+        "参数",
+        "当前类型资料"
+      ],
+      "rows": [
+        [
+          "建造费用",
+          "$400"
+        ],
+        [
+          "占地",
+          "1 × 1 格"
+        ],
+        [
+          "标称输出",
+          "20 MW"
+        ],
+        [
+          "电网容量",
+          "40个需求格"
+        ],
+        [
+          "污染系数",
+          "0"
+        ],
+        [
+          "使用年限",
+          "不受年龄限制"
+        ],
+        [
+          "特性",
+          "必须位于未占用的瀑布格。"
+        ]
+      ],
+      "parameterSource": {
+        "subtool": 3,
+        "outputMW": 20,
+        "gridCapacity": "40 demand tiles",
+        "pollution": 0,
+        "serviceLife": "No age limit",
+        "note": "Must be built on an unused waterfall tile."
+      },
+      "notes": [
+        "动态城市、财政、工程与调色板数值为本项目原创演示数据，不代表真实存档或模拟回执；固定设施参数保留源码值。"
+      ]
+    },
+    {
+      "id": "X13-power-oil",
+      "title": "燃油电厂 · 设施详情",
+      "subtitle": "比较电力产能、环境影响与建造条件",
+      "system": "电力设施",
+      "layout": "table",
+      "scope": "implemented",
+      "sourceFeatureIds": [
+        "SRC-022"
+      ],
+      "evidence": [
+        "reference/OpenSC2K/native/core/sim/src/sim/tools/catalog.rs:232",
+        "reference/OpenSC2K/native/core/sim/src/sim/tools/catalog.rs:82"
+      ],
+      "actions": [
+        "选择建造",
+        "返回电厂目录"
+      ],
+      "states": [
+        {
+          "name": "可建造",
+          "message": "资金与地形满足后，选择建筑位置。",
+          "action": "选择建造"
+        },
+        {
+          "name": "资金不足",
+          "message": "当前资金不足以建造本设施。",
+          "action": "查看预算"
+        },
+        {
+          "name": "位置无效",
+          "message": "此处不满足占地或地形条件。",
+          "action": "调整位置"
+        }
+      ],
+      "render_hint": "七行真实参数表。基准费不是实际施工总价；MW、需求格、污染与寿命不得混合为等级或RPG属性。",
+      "columns": [
+        "参数",
+        "当前类型资料"
+      ],
+      "rows": [
+        [
+          "建造费用",
+          "$6,600"
+        ],
+        [
+          "占地",
+          "4 × 4 格"
+        ],
+        [
+          "标称输出",
+          "220 MW"
+        ],
+        [
+          "电网容量",
+          "48个需求格"
+        ],
+        [
+          "污染系数",
+          "25"
+        ],
+        [
+          "使用年限",
+          "50年"
+        ],
+        [
+          "特性",
+          "邻近住宅可能阻止建造。"
+        ]
+      ],
+      "parameterSource": {
+        "subtool": 4,
+        "outputMW": 220,
+        "gridCapacity": "48 demand tiles",
+        "pollution": 25,
+        "serviceLife": "50 years",
+        "note": "Can be blocked by nearby residential zones."
+      },
+      "notes": [
+        "动态城市、财政、工程与调色板数值为本项目原创演示数据，不代表真实存档或模拟回执；固定设施参数保留源码值。"
+      ]
+    },
+    {
+      "id": "X14-power-gas",
+      "title": "燃气电厂 · 设施详情",
+      "subtitle": "比较电力产能、环境影响与建造条件",
+      "system": "电力设施",
+      "layout": "table",
+      "scope": "implemented",
+      "sourceFeatureIds": [
+        "SRC-022"
+      ],
+      "evidence": [
+        "reference/OpenSC2K/native/core/sim/src/sim/tools/catalog.rs:240",
+        "reference/OpenSC2K/native/core/sim/src/sim/tools/catalog.rs:83"
+      ],
+      "actions": [
+        "选择建造",
+        "返回电厂目录"
+      ],
+      "states": [
+        {
+          "name": "条件可用",
+          "message": "检查资金、占地和地形后选位置。",
+          "action": "选择建造"
+        },
+        {
+          "name": "未解锁",
+          "message": "解锁对应科技后才能建造。",
+          "action": "返回"
+        },
+        {
+          "name": "落点无效",
+          "message": "按实际建造命令显示原因。",
+          "action": "调整位置"
+        }
+      ],
+      "render_hint": "七行真实参数表。基准费不是实际施工总价；MW、需求格、污染与寿命不得混合为等级或RPG属性。",
+      "columns": [
+        "参数",
+        "当前类型资料"
+      ],
+      "rows": [
+        [
+          "建造费用",
+          "$2,000"
+        ],
+        [
+          "占地",
+          "4 × 4 格"
+        ],
+        [
+          "标称输出",
+          "50 MW"
+        ],
+        [
+          "电网容量",
+          "11个需求格"
+        ],
+        [
+          "污染系数",
+          "10"
+        ],
+        [
+          "使用年限",
+          "50年"
+        ],
+        [
+          "特性",
+          "邻近住宅可能阻止建造。"
+        ]
+      ],
+      "parameterSource": {
+        "subtool": 5,
+        "outputMW": 50,
+        "gridCapacity": "11 demand tiles",
+        "pollution": 10,
+        "serviceLife": "50 years",
+        "note": "Can be blocked by nearby residential zones."
+      },
+      "notes": [
+        "动态城市、财政、工程与调色板数值为本项目原创演示数据，不代表真实存档或模拟回执；固定设施参数保留源码值。"
+      ]
+    },
+    {
+      "id": "X15-power-nuclear",
+      "title": "核电厂 · 设施详情",
+      "subtitle": "比较电力产能、环境影响与建造条件",
+      "system": "电力设施",
+      "layout": "table",
+      "scope": "implemented",
+      "sourceFeatureIds": [
+        "SRC-022"
+      ],
+      "evidence": [
+        "reference/OpenSC2K/native/core/sim/src/sim/tools/catalog.rs:248",
+        "reference/OpenSC2K/native/core/sim/src/sim/tools/catalog.rs:84"
+      ],
+      "actions": [
+        "选择建造",
+        "返回电厂目录"
+      ],
+      "states": [
+        {
+          "name": "条件可用",
+          "message": "检查资金、占地和地形后选位置。",
+          "action": "选择建造"
+        },
+        {
+          "name": "未解锁",
+          "message": "解锁对应科技后才能建造。无核区条例开启时无法新建核电厂。",
+          "action": "返回"
+        },
+        {
+          "name": "落点无效",
+          "message": "按实际建造命令显示原因。",
+          "action": "调整位置"
+        }
+      ],
+      "render_hint": "七行真实参数表。基准费不是实际施工总价；MW、需求格、污染与寿命不得混合为等级或RPG属性。",
+      "columns": [
+        "参数",
+        "当前类型资料"
+      ],
+      "rows": [
+        [
+          "建造费用",
+          "$15,000"
+        ],
+        [
+          "占地",
+          "4 × 4 格"
+        ],
+        [
+          "标称输出",
+          "500 MW"
+        ],
+        [
+          "电网容量",
+          "111个需求格"
+        ],
+        [
+          "污染系数",
+          "2"
+        ],
+        [
+          "使用年限",
+          "50年"
+        ],
+        [
+          "特性",
+          "无核区条例会禁用新建选择。"
+        ]
+      ],
+      "parameterSource": {
+        "subtool": 6,
+        "outputMW": 500,
+        "gridCapacity": "111 demand tiles",
+        "pollution": 2,
+        "serviceLife": "50 years",
+        "note": "The Nuclear-Free ordinance disables this plant."
+      },
+      "notes": [
+        "动态城市、财政、工程与调色板数值为本项目原创演示数据，不代表真实存档或模拟回执；固定设施参数保留源码值。"
+      ]
+    },
+    {
+      "id": "X16-power-wind",
+      "title": "风力电厂 · 设施详情",
+      "subtitle": "比较电力产能、环境影响与建造条件",
+      "system": "电力设施",
+      "layout": "table",
+      "scope": "implemented",
+      "sourceFeatureIds": [
+        "SRC-022"
+      ],
+      "evidence": [
+        "reference/OpenSC2K/native/core/sim/src/sim/tools/catalog.rs:256",
+        "reference/OpenSC2K/native/core/sim/src/sim/tools/catalog.rs:85"
+      ],
+      "actions": [
+        "选择建造",
+        "返回电厂目录"
+      ],
+      "states": [
+        {
+          "name": "条件可用",
+          "message": "检查资金、占地和地形后选位置。",
+          "action": "选择建造"
+        },
+        {
+          "name": "未解锁",
+          "message": "解锁对应科技后才能建造。",
+          "action": "返回"
+        },
+        {
+          "name": "落点无效",
+          "message": "按实际建造命令显示原因。",
+          "action": "调整位置"
+        }
+      ],
+      "render_hint": "七行真实参数表。基准费不是实际施工总价；MW、需求格、污染与寿命不得混合为等级或RPG属性。",
+      "columns": [
+        "参数",
+        "当前类型资料"
+      ],
+      "rows": [
+        [
+          "建造费用",
+          "$100"
+        ],
+        [
+          "占地",
+          "1 × 1 格"
+        ],
+        [
+          "标称输出",
+          "4 MW"
+        ],
+        [
+          "电网容量",
+          "随高度与风力变化"
+        ],
+        [
+          "污染系数",
+          "0"
+        ],
+        [
+          "使用年限",
+          "不受年龄限制"
+        ],
+        [
+          "特性",
+          "地势和风力增强可提高电网容量。"
+        ]
+      ],
+      "parameterSource": {
+        "subtool": 7,
+        "outputMW": 4,
+        "gridCapacity": "Varies with altitude and wind",
+        "pollution": 0,
+        "serviceLife": "No age limit",
+        "note": "Higher land and stronger wind increase grid capacity."
+      },
+      "notes": [
+        "动态城市、财政、工程与调色板数值为本项目原创演示数据，不代表真实存档或模拟回执；固定设施参数保留源码值。"
+      ]
+    },
+    {
+      "id": "X17-power-solar",
+      "title": "太阳能电厂 · 设施详情",
+      "subtitle": "比较电力产能、环境影响与建造条件",
+      "system": "电力设施",
+      "layout": "table",
+      "scope": "implemented",
+      "sourceFeatureIds": [
+        "SRC-022"
+      ],
+      "evidence": [
+        "reference/OpenSC2K/native/core/sim/src/sim/tools/catalog.rs:264",
+        "reference/OpenSC2K/native/core/sim/src/sim/tools/catalog.rs:86"
+      ],
+      "actions": [
+        "选择建造",
+        "返回电厂目录"
+      ],
+      "states": [
+        {
+          "name": "条件可用",
+          "message": "检查资金、占地和地形后选位置。",
+          "action": "选择建造"
+        },
+        {
+          "name": "未解锁",
+          "message": "解锁对应科技后才能建造。",
+          "action": "返回"
+        },
+        {
+          "name": "落点无效",
+          "message": "按实际建造命令显示原因。",
+          "action": "调整位置"
+        }
+      ],
+      "render_hint": "七行真实参数表。基准费不是实际施工总价；MW、需求格、污染与寿命不得混合为等级或RPG属性。",
+      "columns": [
+        "参数",
+        "当前类型资料"
+      ],
+      "rows": [
+        [
+          "建造费用",
+          "$1,300"
+        ],
+        [
+          "占地",
+          "4 × 4 格"
+        ],
+        [
+          "标称输出",
+          "50 MW"
+        ],
+        [
+          "电网容量",
+          "5至14需求格，随雨量变化"
+        ],
+        [
+          "污染系数",
+          "0"
+        ],
+        [
+          "使用年限",
+          "50年"
+        ],
+        [
+          "特性",
+          "天气越干燥，电网容量越高。"
+        ]
+      ],
+      "parameterSource": {
+        "subtool": 8,
+        "outputMW": 50,
+        "gridCapacity": "5 to 14 demand tiles; varies with rain",
+        "pollution": 0,
+        "serviceLife": "50 years",
+        "note": "Drier weather increases grid capacity."
+      },
+      "notes": [
+        "动态城市、财政、工程与调色板数值为本项目原创演示数据，不代表真实存档或模拟回执；固定设施参数保留源码值。"
+      ]
+    },
+    {
+      "id": "X18-power-microwave",
+      "title": "微波电厂 · 设施详情",
+      "subtitle": "比较电力产能、环境影响与建造条件",
+      "system": "电力设施",
+      "layout": "table",
+      "scope": "implemented",
+      "sourceFeatureIds": [
+        "SRC-022"
+      ],
+      "evidence": [
+        "reference/OpenSC2K/native/core/sim/src/sim/tools/catalog.rs:272",
+        "reference/OpenSC2K/native/core/sim/src/sim/tools/catalog.rs:87"
+      ],
+      "actions": [
+        "选择建造",
+        "返回电厂目录"
+      ],
+      "states": [
+        {
+          "name": "条件可用",
+          "message": "检查资金、占地和地形后选位置。",
+          "action": "选择建造"
+        },
+        {
+          "name": "未解锁",
+          "message": "解锁对应科技后才能建造。",
+          "action": "返回"
+        },
+        {
+          "name": "落点无效",
+          "message": "按实际建造命令显示原因。",
+          "action": "调整位置"
+        }
+      ],
+      "render_hint": "七行真实参数表。基准费不是实际施工总价；MW、需求格、污染与寿命不得混合为等级或RPG属性。",
+      "columns": [
+        "参数",
+        "当前类型资料"
+      ],
+      "rows": [
+        [
+          "建造费用",
+          "$28,000"
+        ],
+        [
+          "占地",
+          "4 × 4 格"
+        ],
+        [
+          "标称输出",
+          "1600 MW"
+        ],
+        [
+          "电网容量",
+          "355个需求格"
+        ],
+        [
+          "污染系数",
+          "0"
+        ],
+        [
+          "使用年限",
+          "50年"
+        ],
+        [
+          "特性",
+          "可能触发微波灾害。"
+        ]
+      ],
+      "parameterSource": {
+        "subtool": 9,
+        "outputMW": 1600,
+        "gridCapacity": "355 demand tiles",
+        "pollution": 0,
+        "serviceLife": "50 years",
+        "note": "A microwave disaster can start at this plant."
+      },
+      "notes": [
+        "动态城市、财政、工程与调色板数值为本项目原创演示数据，不代表真实存档或模拟回执；固定设施参数保留源码值。"
+      ]
+    },
+    {
+      "id": "X19-power-fusion",
+      "title": "聚变电厂 · 设施详情",
+      "subtitle": "比较电力产能、环境影响与建造条件",
+      "system": "电力设施",
+      "layout": "table",
+      "scope": "implemented",
+      "sourceFeatureIds": [
+        "SRC-022"
+      ],
+      "evidence": [
+        "reference/OpenSC2K/native/core/sim/src/sim/tools/catalog.rs:280",
+        "reference/OpenSC2K/native/core/sim/src/sim/tools/catalog.rs:88"
+      ],
+      "actions": [
+        "选择建造",
+        "返回电厂目录"
+      ],
+      "states": [
+        {
+          "name": "条件可用",
+          "message": "检查资金、占地和地形后选位置。",
+          "action": "选择建造"
+        },
+        {
+          "name": "未解锁",
+          "message": "解锁对应科技后才能建造。",
+          "action": "返回"
+        },
+        {
+          "name": "落点无效",
+          "message": "按实际建造命令显示原因。",
+          "action": "调整位置"
+        }
+      ],
+      "render_hint": "七行真实参数表。基准费不是实际施工总价；MW、需求格、污染与寿命不得混合为等级或RPG属性。",
+      "columns": [
+        "参数",
+        "当前类型资料"
+      ],
+      "rows": [
+        [
+          "建造费用",
+          "$40,000"
+        ],
+        [
+          "占地",
+          "4 × 4 格"
+        ],
+        [
+          "标称输出",
+          "2500 MW"
+        ],
+        [
+          "电网容量",
+          "555个需求格"
+        ],
+        [
+          "污染系数",
+          "2"
+        ],
+        [
+          "使用年限",
+          "50年"
+        ],
+        [
+          "特性",
+          "发明释放后才可建造。"
+        ]
+      ],
+      "parameterSource": {
+        "subtool": 10,
+        "outputMW": 2500,
+        "gridCapacity": "555 demand tiles",
+        "pollution": 2,
+        "serviceLife": "50 years",
+        "note": "This plant becomes available after its invention."
+      },
+      "notes": [
+        "动态城市、财政、工程与调色板数值为本项目原创演示数据，不代表真实存档或模拟回执；固定设施参数保留源码值。"
+      ]
+    },
+    {
+      "id": "X20-arcology-plymouth",
+      "title": "普利茅斯生态城 · 建造详情",
+      "subtitle": "查看发展条件与建造费用",
+      "system": "奖励与生态城",
+      "layout": "table",
+      "scope": "implemented",
+      "sourceFeatureIds": [
+        "SRC-023"
+      ],
+      "evidence": [
+        "reference/OpenSC2K/native/core/sim/src/sim/tools/catalog.rs:111"
+      ],
+      "actions": [
+        "选择位置",
+        "返回生态城"
+      ],
+      "states": [
+        {
+          "name": "未解锁",
+          "message": "城市发展与科技条件满足后可选择建造。",
+          "action": "返回"
+        },
+        {
+          "name": "资金不足",
+          "message": "列出所需建造费与当前资金。",
+          "action": "预算"
+        },
+        {
+          "name": "可建造",
+          "message": "检查占地后进入位置选择。",
+          "action": "选择位置"
+        }
+      ],
+      "render_hint": "按本页专项字段/行列真实排版；不是原70页缩略图加说明。",
+      "columns": [
+        "项目",
+        "条件 / 数值"
+      ],
+      "rows": [
+        [
+          "类型",
+          "普利茅斯生态城"
+        ],
+        [
+          "建造费用",
+          "$100,000"
+        ],
+        [
+          "占地",
+          "4 × 4 格"
+        ],
+        [
+          "发展条件",
+          "城市发展达到第6阶段"
+        ],
+        [
+          "科技条件",
+          "解锁生态城科技"
+        ],
+        [
+          "当前状态",
+          "尚未解锁"
+        ]
+      ],
+      "source_note": "只使用目录与availability明确的费用/占地/门槛；未编造容量、产出或建筑升级效果。",
+      "notes": [
+        "动态城市、财政、工程与调色板数值为本项目原创演示数据，不代表真实存档或模拟回执；固定设施参数保留源码值。"
+      ]
+    },
+    {
+      "id": "X21-arcology-forest",
+      "title": "森林生态城 · 建造详情",
+      "subtitle": "查看发展条件与建造费用",
+      "system": "奖励与生态城",
+      "layout": "table",
+      "scope": "implemented",
+      "sourceFeatureIds": [
+        "SRC-023"
+      ],
+      "evidence": [
+        "reference/OpenSC2K/native/core/sim/src/sim/tools/catalog.rs:61"
+      ],
+      "actions": [
+        "选择位置",
+        "返回生态城"
+      ],
+      "states": [
+        {
+          "name": "未解锁",
+          "message": "城市发展与科技条件满足后可选择建造。",
+          "action": "返回"
+        },
+        {
+          "name": "资金不足",
+          "message": "列出所需建造费与当前资金。",
+          "action": "预算"
+        },
+        {
+          "name": "可建造",
+          "message": "检查占地后进入位置选择。",
+          "action": "选择位置"
+        }
+      ],
+      "render_hint": "按本页专项字段/行列真实排版；不是原70页缩略图加说明。",
+      "columns": [
+        "项目",
+        "条件 / 数值"
+      ],
+      "rows": [
+        [
+          "类型",
+          "森林生态城"
+        ],
+        [
+          "建造费用",
+          "$120,000"
+        ],
+        [
+          "占地",
+          "4 × 4 格"
+        ],
+        [
+          "发展条件",
+          "城市发展达到第6阶段"
+        ],
+        [
+          "科技条件",
+          "解锁生态城科技"
+        ],
+        [
+          "当前状态",
+          "尚未解锁"
+        ]
+      ],
+      "source_note": "只使用目录与availability明确的费用/占地/门槛；未编造容量、产出或建筑升级效果。",
+      "notes": [
+        "动态城市、财政、工程与调色板数值为本项目原创演示数据，不代表真实存档或模拟回执；固定设施参数保留源码值。"
+      ]
+    },
+    {
+      "id": "X22-arcology-darco",
+      "title": "达尔科生态城 · 建造详情",
+      "subtitle": "查看发展条件与建造费用",
+      "system": "奖励与生态城",
+      "layout": "table",
+      "scope": "implemented",
+      "sourceFeatureIds": [
+        "SRC-023"
+      ],
+      "evidence": [
+        "reference/OpenSC2K/native/core/sim/src/sim/tools/catalog.rs:113"
+      ],
+      "actions": [
+        "选择位置",
+        "返回生态城"
+      ],
+      "states": [
+        {
+          "name": "未解锁",
+          "message": "城市发展与科技条件满足后可选择建造。",
+          "action": "返回"
+        },
+        {
+          "name": "资金不足",
+          "message": "列出所需建造费与当前资金。",
+          "action": "预算"
+        },
+        {
+          "name": "可建造",
+          "message": "检查占地后进入位置选择。",
+          "action": "选择位置"
+        }
+      ],
+      "render_hint": "按本页专项字段/行列真实排版；不是原70页缩略图加说明。",
+      "columns": [
+        "项目",
+        "条件 / 数值"
+      ],
+      "rows": [
+        [
+          "类型",
+          "达尔科生态城"
+        ],
+        [
+          "建造费用",
+          "$150,000"
+        ],
+        [
+          "占地",
+          "4 × 4 格"
+        ],
+        [
+          "发展条件",
+          "城市发展达到第6阶段"
+        ],
+        [
+          "科技条件",
+          "解锁生态城科技"
+        ],
+        [
+          "当前状态",
+          "尚未解锁"
+        ]
+      ],
+      "source_note": "只使用目录与availability明确的费用/占地/门槛；未编造容量、产出或建筑升级效果。",
+      "notes": [
+        "动态城市、财政、工程与调色板数值为本项目原创演示数据，不代表真实存档或模拟回执；固定设施参数保留源码值。"
+      ]
+    },
+    {
+      "id": "X23-arcology-launch",
+      "title": "发射生态城 · 建造详情",
+      "subtitle": "查看发展条件与建造费用",
+      "system": "奖励与生态城",
+      "layout": "table",
+      "scope": "implemented",
+      "sourceFeatureIds": [
+        "SRC-023"
+      ],
+      "evidence": [
+        "reference/OpenSC2K/native/core/sim/src/sim/tools/catalog.rs:114"
+      ],
+      "actions": [
+        "选择位置",
+        "返回生态城"
+      ],
+      "states": [
+        {
+          "name": "未解锁",
+          "message": "城市发展与科技条件满足后可选择建造。",
+          "action": "返回"
+        },
+        {
+          "name": "资金不足",
+          "message": "列出所需建造费与当前资金。",
+          "action": "预算"
+        },
+        {
+          "name": "可建造",
+          "message": "检查占地后进入位置选择。",
+          "action": "选择位置"
+        }
+      ],
+      "render_hint": "按本页专项字段/行列真实排版；不是原70页缩略图加说明。",
+      "columns": [
+        "项目",
+        "条件 / 数值"
+      ],
+      "rows": [
+        [
+          "类型",
+          "发射生态城"
+        ],
+        [
+          "建造费用",
+          "$200,000"
+        ],
+        [
+          "占地",
+          "4 × 4 格"
+        ],
+        [
+          "发展条件",
+          "城市发展达到第6阶段"
+        ],
+        [
+          "科技条件",
+          "解锁生态城科技"
+        ],
+        [
+          "当前状态",
+          "尚未解锁"
+        ]
+      ],
+      "source_note": "只使用目录与availability明确的费用/占地/门槛；未编造容量、产出或建筑升级效果。",
+      "notes": [
+        "动态城市、财政、工程与调色板数值为本项目原创演示数据，不代表真实存档或模拟回执；固定设施参数保留源码值。"
+      ]
+    },
+    {
+      "id": "X24-scurk-palette",
+      "title": "SCURK · 索引色与纹理",
+      "subtitle": "创作图块，整理并保存当前工程",
+      "system": "SCURK",
+      "layout": "settings",
+      "scope": "implemented",
+      "sourceFeatureIds": [
+        "SRC-065"
+      ],
+      "evidence": [
+        "reference/OpenSC2K/game/src/ui/scurk/scurk_editor_palette_panel.gd:33"
+      ],
+      "actions": [
+        "循环单步",
+        "清空色阶",
+        "返回编辑"
+      ],
+      "states": [
+        {
+          "name": "全部颜色",
+          "message": "显示256色索引矩阵。",
+          "action": "选择颜色"
+        },
+        {
+          "name": "空色阶",
+          "message": "尚未选色阶时提示Shift选择顺序。",
+          "action": "选择颜色"
+        },
+        {
+          "name": "循环停止",
+          "message": "停止自动循环后允许单步。",
+          "action": "单步"
+        }
+      ],
+      "render_hint": "必须专画256格色表+当前索引/色值+纹理矩阵+循环控件。不要沿用59通用8色块或只列六字段。色值为美术示例时明确示例，不冒充原作调色板。",
+      "fields": [
+        {
+          "label": "颜色范围",
+          "value": "全部颜色"
+        },
+        {
+          "label": "当前颜色",
+          "value": "64 / 0x40"
+        },
+        {
+          "label": "色阶",
+          "value": "Shift按深至浅添加"
+        },
+        {
+          "label": "收藏",
+          "value": "Ctrl/Cmd点击切换"
+        },
+        {
+          "label": "循环色",
+          "value": "已停止"
+        },
+        {
+          "label": "纹理",
+          "value": "纯色"
+        }
+      ],
+      "paletteGrid": {
+        "columns": 16,
+        "rows": 16,
+        "source": "当前256色调色板，缺包时不能伪造原作色值",
+        "selectedIndex": "由游戏提供",
+        "display": "index-decimal-and-hex"
+      },
+      "textureGrid": {
+        "source": "当前SCURK纹理patterns",
+        "selection": "由游戏提供"
+      },
+      "notes": [
+        "动态城市、财政、工程与调色板数值为本项目原创演示数据，不代表真实存档或模拟回执；固定设施参数保留源码值。"
+      ]
+    },
+    {
+      "id": "X25-scurk-layers",
+      "title": "SCURK · 图层管理",
+      "subtitle": "创作图块，整理并保存当前工程",
+      "system": "SCURK",
+      "layout": "table",
+      "scope": "implemented",
+      "sourceFeatureIds": [
+        "SRC-066"
+      ],
+      "evidence": [
+        "reference/OpenSC2K/game/src/ui/scurk/scurk_editor_studio.gd:7"
+      ],
+      "actions": [
+        "新增图层",
+        "删除图层",
+        "返回编辑"
+      ],
+      "states": [
+        {
+          "name": "已锁定",
+          "message": "保留显示，阻止该层像素编辑。",
+          "action": "解锁"
+        },
+        {
+          "name": "删除确认",
+          "message": "确认后删除所选图层。",
+          "action": "确认删除"
+        },
+        {
+          "name": "名称更改",
+          "message": "离开输入框后完成名称编辑。",
+          "action": "保存"
+        }
+      ],
+      "render_hint": "图层列表/可见复选/锁图标/顺序/上下移控件全部展示；新增/删除/重命名独立控件。",
+      "columns": [
+        "图层",
+        "显示",
+        "锁定",
+        "顺序"
+      ],
+      "rows": [
+        [
+          "高光层",
+          "显示",
+          "未锁定",
+          "顶部"
+        ],
+        [
+          "绘画层",
+          "显示",
+          "未锁定",
+          "中部"
+        ],
+        [
+          "底层",
+          "显示",
+          "已锁定",
+          "底部"
+        ]
+      ],
+      "fields": [
+        {
+          "label": "所选图层",
+          "value": "绘画层"
+        },
+        {
+          "label": "对象 / 视图",
+          "value": "玉瓦住宅 / 大图"
+        }
+      ],
+      "controls": [
+        {
+          "type": "button",
+          "label": "上移"
+        },
+        {
+          "type": "button",
+          "label": "下移"
+        },
+        {
+          "type": "checkbox",
+          "label": "显示"
+        },
+        {
+          "type": "checkbox",
+          "label": "锁定"
+        }
+      ],
+      "notes": [
+        "动态城市、财政、工程与调色板数值为本项目原创演示数据，不代表真实存档或模拟回执；固定设施参数保留源码值。"
+      ]
+    },
+    {
+      "id": "X26-scurk-stamps",
+      "title": "SCURK · 印章库",
+      "subtitle": "创作图块，整理并保存当前工程",
+      "system": "SCURK",
+      "layout": "table",
+      "scope": "implemented",
+      "sourceFeatureIds": [
+        "SRC-066"
+      ],
+      "evidence": [
+        "reference/OpenSC2K/game/src/ui/scurk/scurk_editor_studio.tscn:49"
+      ],
+      "actions": [
+        "保存选区",
+        "删除印章",
+        "返回编辑"
+      ],
+      "states": [
+        {
+          "name": "没有选区",
+          "message": "保存选区不可用，说明先建立选区。",
+          "action": "返回画布"
+        },
+        {
+          "name": "已选印章",
+          "message": "以当前间距绘制。",
+          "action": "使用印章"
+        },
+        {
+          "name": "库为空",
+          "message": "不显示虚构旧印章。",
+          "action": "返回画布"
+        }
+      ],
+      "render_hint": "按本页专项字段/行列真实排版；不是原70页缩略图加说明。",
+      "columns": [
+        "印章",
+        "来源",
+        "选择状态"
+      ],
+      "rows": [
+        [
+          "祥云窗饰",
+          "当前选区",
+          "已选择"
+        ],
+        [
+          "金边云纹",
+          "印章库",
+          "可选择"
+        ]
+      ],
+      "fields": [
+        {
+          "label": "印章名称",
+          "value": "祥云窗饰"
+        },
+        {
+          "label": "间距（像素）",
+          "value": "12"
+        }
+      ],
+      "notes": [
+        "动态城市、财政、工程与调色板数值为本项目原创演示数据，不代表真实存档或模拟回执；固定设施参数保留源码值。"
+      ]
+    },
+    {
+      "id": "X27-scurk-history",
+      "title": "SCURK · 编辑历史",
+      "subtitle": "创作图块，整理并保存当前工程",
+      "system": "SCURK",
+      "layout": "table",
+      "scope": "implemented",
+      "sourceFeatureIds": [
+        "SRC-066"
+      ],
+      "evidence": [
+        "reference/OpenSC2K/game/src/ui/scurk/scurk_editor_studio.gd:127"
+      ],
+      "actions": [
+        "撤销",
+        "重做",
+        "返回画布"
+      ],
+      "states": [
+        {
+          "name": "无可撤销",
+          "message": "位于最初历史时禁用撤销。",
+          "action": "返回"
+        },
+        {
+          "name": "无可重做",
+          "message": "没有后续历史时禁用重做。",
+          "action": "返回"
+        },
+        {
+          "name": "选择历史",
+          "message": "按历史游标更新画布。",
+          "action": "返回画布"
+        }
+      ],
+      "render_hint": "按本页专项字段/行列真实排版；不是原70页缩略图加说明。",
+      "columns": [
+        "历史步骤",
+        "对象 / 视图",
+        "当前游标"
+      ],
+      "rows": [
+        [
+          "打开工程",
+          "玉瓦住宅 / 大图",
+          ""
+        ],
+        [
+          "铅笔绘制",
+          "玉瓦住宅 / 大图",
+          ""
+        ],
+        [
+          "新增高光层",
+          "玉瓦住宅 / 大图",
+          "当前步骤"
+        ],
+        [
+          "调整图层顺序",
+          "玉瓦住宅 / 大图",
+          "可重做"
+        ]
+      ],
+      "source_note": "行内容是历史类型示意；实际命令名称和可撤销范围读当前项目。",
+      "notes": [
+        "动态城市、财政、工程与调色板数值为本项目原创演示数据，不代表真实存档或模拟回执；固定设施参数保留源码值。"
+      ]
+    },
+    {
+      "id": "X28-scurk-context",
+      "title": "SCURK · 环境上下文预览",
+      "subtitle": "创作图块，整理并保存当前工程",
+      "system": "SCURK",
+      "layout": "map",
+      "scope": "implemented",
+      "sourceFeatureIds": [
+        "SRC-070"
+      ],
+      "evidence": [
+        "reference/OpenSC2K/game/src/ui/scurk/scurk_editor_studio.tscn:253"
+      ],
+      "actions": [
+        "大中小对比",
+        "返回编辑"
+      ],
+      "states": [
+        {
+          "name": "仅对象",
+          "message": "关闭网络与邻接对象，保留地形基准。",
+          "action": "显示网络"
+        },
+        {
+          "name": "环境预览",
+          "message": "显示网络、邻接与地形，检查落脚。",
+          "action": "返回编辑"
+        }
+      ],
+      "render_hint": "把当前对象置于小型可辨的地形/邻接/路网示意，不重复整城背景；专画网络与邻接开关及大中小比较。",
+      "fields": [
+        {
+          "label": "对象",
+          "value": "玉瓦住宅"
+        },
+        {
+          "label": "视图",
+          "value": "大图"
+        },
+        {
+          "label": "网络",
+          "value": "显示"
+        },
+        {
+          "label": "邻接建筑",
+          "value": "显示"
+        },
+        {
+          "label": "比较",
+          "value": "当前图块 / 工作图块"
+        }
+      ],
+      "contextPreview": {
+        "objectSource": "当前对象图像",
+        "terrain": true,
+        "networksToggle": true,
+        "neighborsToggle": true,
+        "views": [
+          "large",
+          "medium",
+          "small"
+        ]
+      },
+      "notes": [
+        "动态城市、财政、工程与调色板数值为本项目原创演示数据，不代表真实存档或模拟回执；固定设施参数保留源码值。"
+      ]
+    },
+    {
+      "id": "X29-scurk-import-offset",
+      "title": "SCURK · 图像导入预览",
+      "subtitle": "创作图块，整理并保存当前工程",
+      "system": "SCURK",
+      "layout": "settings",
+      "scope": "implemented",
+      "sourceFeatureIds": [
+        "SRC-068"
+      ],
+      "evidence": [
+        "reference/OpenSC2K/game/src/ui/scurk/scurk_editor_studio.tscn:216"
+      ],
+      "actions": [
+        "确认导入",
+        "重新选择",
+        "取消"
+      ],
+      "states": [
+        {
+          "name": "落在画布内",
+          "message": "显示导入图与目标画布边界。",
+          "action": "确认导入"
+        },
+        {
+          "name": "发生裁切",
+          "message": "突出超出画布范围与裁切摘要。",
+          "action": "调整偏移"
+        },
+        {
+          "name": "格式错误",
+          "message": "保留原画布，显示读取原因。",
+          "action": "重新选择"
+        }
+      ],
+      "render_hint": "左侧必须显示导入图+目标画布边界+偏移示意，右侧X/Y和摘要；不能只有文件格式清单。",
+      "fields": [
+        {
+          "label": "来源文件",
+          "value": "玉瓦住宅.png"
+        },
+        {
+          "label": "导入视图",
+          "value": "大图"
+        },
+        {
+          "label": "水平偏移 X",
+          "value": "0"
+        },
+        {
+          "label": "垂直偏移 Y",
+          "value": "0"
+        },
+        {
+          "label": "图像",
+          "value": "128 × 128 · 无裁切"
+        }
+      ],
+      "importPreview": {
+        "showImage": true,
+        "showCanvasBounds": true,
+        "offsetFields": [
+          "X",
+          "Y"
+        ],
+        "summary": "由IndexedImageResult提供"
+      },
+      "notes": [
+        "动态城市、财政、工程与调色板数值为本项目原创演示数据，不代表真实存档或模拟回执；固定设施参数保留源码值。"
+      ]
+    },
+    {
+      "id": "X30-scurk-export-options",
+      "title": "SCURK · 导出格式与视图",
+      "subtitle": "创作图块，整理并保存当前工程",
+      "system": "SCURK",
+      "layout": "table",
+      "scope": "implemented",
+      "sourceFeatureIds": [
+        "SRC-068"
+      ],
+      "evidence": [
+        "reference/OpenSC2K/game/src/ui/scurk/scurk_editor_dialogs.gd:5"
+      ],
+      "actions": [
+        "导出所选格式",
+        "取消"
+      ],
+      "states": [
+        {
+          "name": "格式已选",
+          "message": "格式与扩展名保持一致。",
+          "action": "导出"
+        },
+        {
+          "name": "动画GIF",
+          "message": "将调色板循环导出为动画。",
+          "action": "导出动画"
+        },
+        {
+          "name": "失败",
+          "message": "显示写入或格式原因。",
+          "action": "重新选择"
+        }
+      ],
+      "render_hint": "按本页专项字段/行列真实排版；不是原70页缩略图加说明。",
+      "columns": [
+        "输出格式",
+        "文件扩展名",
+        "内容"
+      ],
+      "rows": [
+        [
+          "Indexed PNG",
+          ".png",
+          "256色索引图"
+        ],
+        [
+          "Indexed GIF",
+          ".gif",
+          "256色索引图"
+        ],
+        [
+          "Indexed BMP",
+          ".bmp",
+          "256色索引图"
+        ],
+        [
+          "Animated GIF",
+          ".gif",
+          "调色板循环动画"
+        ]
+      ],
+      "fields": [
+        {
+          "label": "输出视图",
+          "value": "大图"
+        },
+        {
+          "label": "目标文件",
+          "value": "玉瓦住宅.png"
+        }
+      ],
+      "notes": [
+        "动态城市、财政、工程与调色板数值为本项目原创演示数据，不代表真实存档或模拟回执；固定设施参数保留源码值。"
+      ]
+    },
+    {
+      "id": "X31-scurk-generate-views",
+      "title": "SCURK · 生成中小视图",
+      "subtitle": "创作图块，整理并保存当前工程",
+      "system": "SCURK",
+      "layout": "settings",
+      "scope": "implemented",
+      "sourceFeatureIds": [
+        "SRC-068"
+      ],
+      "evidence": [
+        "reference/OpenSC2K/game/src/ui/scurk/scurk_editor_dialogs.gd:59"
+      ],
+      "actions": [
+        "生成视图",
+        "取消"
+      ],
+      "states": [
+        {
+          "name": "未选择输出",
+          "message": "中图和小图都未勾选时禁用确认。",
+          "action": "返回"
+        },
+        {
+          "name": "仅中图",
+          "message": "仅更新中图视图。",
+          "action": "生成中图"
+        },
+        {
+          "name": "仅小图",
+          "message": "仅更新小图视图。",
+          "action": "生成小图"
+        },
+        {
+          "name": "两者",
+          "message": "更新两个目标视图。",
+          "action": "生成视图"
+        }
+      ],
+      "render_hint": "两复选框与确认按钮四种状态应可辨；是当前图像的确定性派生，不标新模型生成。",
+      "fields": [
+        {
+          "label": "输入",
+          "value": "玉瓦住宅 / 大图"
+        },
+        {
+          "label": "生成中图",
+          "value": "已勾选"
+        },
+        {
+          "label": "生成小图",
+          "value": "已勾选"
+        },
+        {
+          "label": "写入目标",
+          "value": "玉瓦住宅 / 中图与小图"
+        }
+      ],
+      "controls": [
+        {
+          "type": "checkbox",
+          "label": "生成中图"
+        },
+        {
+          "type": "checkbox",
+          "label": "生成小图"
+        }
+      ],
+      "notes": [
+        "动态城市、财政、工程与调色板数值为本项目原创演示数据，不代表真实存档或模拟回执；固定设施参数保留源码值。"
+      ]
+    },
+    {
+      "id": "X32-scurk-recover-confirm",
+      "title": "SCURK · 恢复自动保存工程",
+      "subtitle": "创作图块，整理并保存当前工程",
+      "system": "SCURK",
+      "layout": "dialog",
+      "scope": "implemented",
+      "sourceFeatureIds": [
+        "SRC-067"
+      ],
+      "evidence": [
+        "reference/OpenSC2K/game/src/ui/scurk/scurk_editor_studio.tscn:294",
+        "reference/OpenSC2K/game/src/ui/scurk/scurk_editor_studio.gd:290"
+      ],
+      "actions": [
+        "恢复工程",
+        "稍后保留",
+        "忽略"
+      ],
+      "states": [
+        {
+          "name": "恢复",
+          "message": "读取恢复文件并标记已恢复。",
+          "action": "恢复工程"
+        },
+        {
+          "name": "稍后保留",
+          "message": "本次不恢复，保留供稍后处理。",
+          "action": "继续编辑"
+        },
+        {
+          "name": "忽略",
+          "message": "不加载；保留手动Recover Autosave入口。",
+          "action": "继续编辑"
+        }
+      ],
+      "render_hint": "按本页专项字段/行列真实排版；不是原70页缩略图加说明。",
+      "paragraphs": [
+        "发现一个自动保存的SCURK工程。",
+        "选择恢复以继续编辑，也可稍后处理。忽略后仍可从“恢复自动保存”打开。"
+      ],
+      "fields": [
+        {
+          "label": "恢复工程",
+          "value": "recovery.scurk"
+        }
+      ],
+      "notes": [
+        "动态城市、财政、工程与调色板数值为本项目原创演示数据，不代表真实存档或模拟回执；固定设施参数保留源码值。"
+      ]
+    },
+    {
+      "id": "X33-scurk-drawing-options",
+      "title": "SCURK · 绘画与等距选项",
+      "subtitle": "创作图块，整理并保存当前工程",
+      "system": "SCURK",
+      "layout": "table",
+      "scope": "implemented",
+      "sourceFeatureIds": [
+        "SRC-064"
+      ],
+      "evidence": [
+        "reference/OpenSC2K/game/src/ui/scurk/scurk_editor_drawing_controls.tscn:329"
+      ],
+      "actions": [
+        "应用当前选项",
+        "返回画布"
+      ],
+      "states": [
+        {
+          "name": "锁定透明",
+          "message": "透明轮廓在绘画/擦除/选区编辑时保留。",
+          "action": "返回画布"
+        },
+        {
+          "name": "辅助线开启",
+          "message": "显示2:1等距参考。",
+          "action": "返回画布"
+        }
+      ],
+      "render_hint": "表格需同时配工具图标栏/开关；drawingTools是源码工具全集，不能仅8按钮或省略工具。",
+      "columns": [
+        "选项",
+        "当前值 / 作用"
+      ],
+      "rows": [
+        [
+          "画笔尺寸 / 圆笔",
+          "1像素 / 关闭"
+        ],
+        [
+          "形状吸附 / 线段吸附",
+          "开启 / 开启"
+        ],
+        [
+          "填充形状",
+          "关闭"
+        ],
+        [
+          "锁定透明像素",
+          "开启"
+        ],
+        [
+          "像素级铅笔",
+          "开启"
+        ],
+        [
+          "等距辅助线",
+          "开启 · 间距16 · 偏移0,0"
+        ],
+        [
+          "缩放与视图",
+          "4× / 大图"
+        ]
+      ],
+      "drawingTools": [
+        "铅笔",
+        "橡皮",
+        "直线",
+        "菱形",
+        "左墙面",
+        "右墙面",
+        "椭圆",
+        "矩形",
+        "填充",
+        "取色",
+        "色阶明暗",
+        "印章",
+        "矩形选区",
+        "套索",
+        "魔棒",
+        "移动",
+        "顺逆旋转",
+        "水平/竖直翻转"
+      ],
+      "notes": [
+        "动态城市、财政、工程与调色板数值为本项目原创演示数据，不代表真实存档或模拟回执；固定设施参数保留源码值。"
+      ]
+    },
+    {
+      "id": "X34-scurk-project-metadata",
+      "title": "SCURK · 工程元数据",
+      "subtitle": "创作图块，整理并保存当前工程",
+      "system": "SCURK",
+      "layout": "settings",
+      "scope": "implemented",
+      "sourceFeatureIds": [
+        "SRC-066"
+      ],
+      "evidence": [
+        "reference/OpenSC2K/game/src/ui/scurk/scurk_editor_studio.tscn:53"
+      ],
+      "actions": [
+        "应用元数据",
+        "返回编辑"
+      ],
+      "states": [
+        {
+          "name": "待应用",
+          "message": "输入完成后提交元数据。",
+          "action": "应用"
+        },
+        {
+          "name": "已应用",
+          "message": "工程资料已更新。请保存工程以保留本次更改。",
+          "action": "返回编辑"
+        }
+      ],
+      "render_hint": "作者和工程标题单行；备注必须为多行文本区；保留Apply按钮，不混入导出格式/对象名。",
+      "fields": [
+        {
+          "label": "作者",
+          "value": "云岫工坊"
+        },
+        {
+          "label": "工程标题",
+          "value": "云岫营造图集"
+        },
+        {
+          "label": "备注",
+          "value": "玉瓦、云纹与暖金边饰，营造山水之间的烟火人家。"
+        }
+      ],
+      "notes": [
+        "动态城市、财政、工程与调色板数值为本项目原创演示数据，不代表真实存档或模拟回执；固定设施参数保留源码值。"
+      ]
+    },
+    {
+      "id": "X35-scurk-copy-confirm",
+      "title": "SCURK · 复制全部确认",
+      "subtitle": "创作图块，整理并保存当前工程",
+      "system": "SCURK",
+      "layout": "dialog",
+      "scope": "implemented",
+      "sourceFeatureIds": [
+        "SRC-069"
+      ],
+      "evidence": [
+        "reference/OpenSC2K/game/src/ui/scurk/scurk_pick_copy_control.gd:624"
+      ],
+      "actions": [
+        "确认复制全部",
+        "返回差异"
+      ],
+      "states": [
+        {
+          "name": "存在差异",
+          "message": "差异图以粉色标出变化像素。",
+          "action": "确认复制全部"
+        },
+        {
+          "name": "无兼容目标",
+          "message": "不能以任意占地对象替换不兼容对象。",
+          "action": "返回选择"
+        }
+      ],
+      "render_hint": "专属覆盖确认；差异图由source/working真实或标明设计样本提供，不能用一行“差异预览”替代。",
+      "fields": [
+        {
+          "label": "来源组",
+          "value": "住宅"
+        },
+        {
+          "label": "工作图块集",
+          "value": "云岫营造.mif"
+        },
+        {
+          "label": "复制范围",
+          "value": "住宅组的匹配对象"
+        }
+      ],
+      "paragraphs": [
+        "是否将源图块集的住宅对象复制到云岫营造图块集？",
+        "确认后替换匹配对象。可先返回检查粉色标出的差异。"
+      ],
+      "notes": [
+        "动态城市、财政、工程与调色板数值为本项目原创演示数据，不代表真实存档或模拟回执；固定设施参数保留源码值。"
+      ]
+    },
+    {
+      "id": "X36-city-speed",
+      "title": "模拟速度 · 五档选择",
+      "subtitle": "调整城市视角与模拟节奏",
+      "system": "城市主界面",
+      "layout": "table",
+      "scope": "implemented",
+      "sourceFeatureIds": [
+        "SRC-017"
+      ],
+      "evidence": [
+        "reference/OpenSC2K/game/src/ui/shell/city_menu_bar.gd:122"
+      ],
+      "actions": [
+        "采用所选速度",
+        "返回城市"
+      ],
+      "states": [
+        {
+          "name": "暂停",
+          "message": "HUD明确显示暂停，恢复时保留选择。",
+          "action": "继续"
+        },
+        {
+          "name": "模态阻止",
+          "message": "预算或确认窗口打开期间，城市暂时停止推进。",
+          "action": "关闭窗口"
+        }
+      ],
+      "render_hint": "五项独立单选，不以×1/×2/×3猜测全部原速度；保留当前选中标记。",
+      "columns": [
+        "速度标识",
+        "中文呈现",
+        "选中状态"
+      ],
+      "rows": [
+        [
+          "Pause",
+          "暂停",
+          ""
+        ],
+        [
+          "Turtle",
+          "龟速",
+          ""
+        ],
+        [
+          "Llama",
+          "羊驼速度",
+          "当前选择"
+        ],
+        [
+          "Cheetah",
+          "猎豹速度",
+          ""
+        ],
+        [
+          "African Swallow",
+          "非洲燕速度",
+          ""
+        ]
+      ],
+      "fields": [
+        {
+          "label": "当前状态",
+          "value": "已暂停 · 关闭本窗口后继续"
+        }
+      ],
+      "notes": [
+        "动态城市、财政、工程与调色板数值为本项目原创演示数据，不代表真实存档或模拟回执；固定设施参数保留源码值。"
+      ]
+    },
+    {
+      "id": "X37-view-camera-layers",
+      "title": "视角、图层与缩放",
+      "subtitle": "调整城市视角与模拟节奏",
+      "system": "城市主界面",
+      "layout": "table",
+      "scope": "implemented",
+      "sourceFeatureIds": [
+        "SRC-018",
+        "SRC-031"
+      ],
+      "evidence": [
+        "reference/OpenSC2K/game/src/ui/shell/city_menu_bar.gd:39",
+        "reference/OpenSC2K/game/src/ui/shell/city_toolbar.gd:198"
+      ],
+      "actions": [
+        "应用可见性",
+        "返回城市"
+      ],
+      "states": [
+        {
+          "name": "缩放上限",
+          "message": "达到上限禁用放大。",
+          "action": "缩小"
+        },
+        {
+          "name": "缩放下限",
+          "message": "达到下限禁用缩小。",
+          "action": "放大"
+        },
+        {
+          "name": "地下视图",
+          "message": "地下层开关与地上层分开。",
+          "action": "城市视图"
+        }
+      ],
+      "render_hint": "这是操作面板，需要实际旋转/缩放/居中按钮和图层checkbox组，不能全部只排成说明表格。",
+      "columns": [
+        "控件组",
+        "独立操作"
+      ],
+      "rows": [
+        [
+          "旋转",
+          "逆时针 / 顺时针"
+        ],
+        [
+          "缩放",
+          "缩小 / 放大 / 100%"
+        ],
+        [
+          "居中",
+          "定位到所选中心"
+        ],
+        [
+          "地上图层",
+          "建筑 / 路网 / 水域 / 树木 / 标牌 / 车辆"
+        ],
+        [
+          "地下图层",
+          "水管 / 干管 / 地铁 / 隧道"
+        ],
+        [
+          "主要视图",
+          "城市 / 地下"
+        ],
+        [
+          "数据图层",
+          "供电 / 供水 / 人口 / 环境 / 分区"
+        ]
+      ],
+      "controls": [
+        {
+          "type": "button",
+          "label": "逆时针"
+        },
+        {
+          "type": "button",
+          "label": "顺时针"
+        },
+        {
+          "type": "button",
+          "label": "缩小"
+        },
+        {
+          "type": "button",
+          "label": "放大"
+        },
+        {
+          "type": "button",
+          "label": "居中"
+        }
+      ],
+      "notes": [
+        "动态城市、财政、工程与调色板数值为本项目原创演示数据，不代表真实存档或模拟回执；固定设施参数保留源码值。"
+      ]
+    },
+    {
+      "id": "X38-query-technical",
+      "title": "建筑查询 · 技术字段",
+      "subtitle": "尚未选择地块 · 选择后查看详细资料",
+      "system": "查询",
+      "layout": "table",
+      "scope": "implemented",
+      "sourceFeatureIds": [
+        "SRC-028"
+      ],
+      "evidence": [
+        "reference/OpenSC2K/game/src/ui/tools/city_query_dialog.gd:44"
+      ],
+      "actions": [
+        "返回概览",
+        "关闭"
+      ],
+      "states": [
+        {
+          "name": "无字段",
+          "message": "没有适用技术数据时显示空表。",
+          "action": "返回概览"
+        },
+        {
+          "name": "字段过长",
+          "message": "长文字支持完整tooltip。",
+          "action": "查看"
+        }
+      ],
+      "render_hint": "按本页专项字段/行列真实排版；不是原70页缩略图加说明。",
+      "columns": [
+        "字段",
+        "十进制",
+        "文字解释",
+        "十六进制"
+      ],
+      "rows": [
+        [
+          "XBLD",
+          "—",
+          "建筑编码",
+          "—"
+        ],
+        [
+          "XZON",
+          "—",
+          "分区编码",
+          "—"
+        ],
+        [
+          "XTER",
+          "—",
+          "地形编码",
+          "—"
+        ],
+        [
+          "XUND",
+          "—",
+          "地下编码",
+          "—"
+        ],
+        [
+          "ALTM",
+          "—",
+          "高度数据",
+          "—"
+        ],
+        [
+          "XBIT",
+          "—",
+          "格子标志",
+          "—"
+        ]
+      ],
+      "tabs": [
+        "概览",
+        "技术数据",
+        "对象详情"
+      ],
+      "active_tab": 1,
+      "notes": [
+        "动态城市、财政、工程与调色板数值为本项目原创演示数据，不代表真实存档或模拟回执；固定设施参数保留源码值。"
+      ]
+    },
+    {
+      "id": "X39-query-object",
+      "title": "建筑查询 · 移动对象",
+      "subtitle": "尚未选择地块 · 选择后查看详细资料",
+      "system": "查询",
+      "layout": "table",
+      "scope": "implemented",
+      "sourceFeatureIds": [
+        "SRC-028"
+      ],
+      "evidence": [
+        "reference/OpenSC2K/game/src/ui/tools/city_query_dialog.gd:32"
+      ],
+      "actions": [
+        "返回概览",
+        "关闭"
+      ],
+      "states": [
+        {
+          "name": "无移动对象",
+          "message": "当前格子没有移动对象记录。",
+          "action": "返回概览"
+        },
+        {
+          "name": "有对象",
+          "message": "字段和解释根据实际类型变化。",
+          "action": "查看"
+        }
+      ],
+      "render_hint": "按本页专项字段/行列真实排版；不是原70页缩略图加说明。",
+      "columns": [
+        "字段",
+        "十进制",
+        "文字解释",
+        "十六进制"
+      ],
+      "rows": [
+        [
+          "对象类型",
+          "—",
+          "当前移动对象",
+          "—"
+        ],
+        [
+          "当前位置",
+          "—",
+          "地块坐标",
+          "—"
+        ],
+        [
+          "目标位置",
+          "—",
+          "路径目标",
+          "—"
+        ],
+        [
+          "对象记录",
+          "—",
+          "—",
+          "—"
+        ]
+      ],
+      "tabs": [
+        "概览",
+        "技术数据",
+        "对象详情"
+      ],
+      "active_tab": 2,
+      "source_note": "列名准确，行是对象字段类型示意，实际行名称和值使用info.thing_rows；不把模板当作所有对象固定字段。",
+      "notes": [
+        "动态城市、财政、工程与调色板数值为本项目原创演示数据，不代表真实存档或模拟回执；固定设施参数保留源码值。"
+      ]
+    },
+    {
+      "id": "X40-city-rename",
+      "title": "重命名城市",
+      "subtitle": "管理城市名称、存档与导出图片",
+      "system": "启动与文件",
+      "layout": "settings",
+      "scope": "implemented",
+      "sourceFeatureIds": [
+        "SRC-010"
+      ],
+      "evidence": [
+        "reference/OpenSC2K/game/src/ui/shell/city_rename_dialog.gd:1",
+        "reference/OpenSC2K/game/src/formats/sc2_file.gd:628"
+      ],
+      "actions": [
+        "确认重命名",
+        "取消"
+      ],
+      "states": [
+        {
+          "name": "名称有效",
+          "message": "确认后更新城市显示名。",
+          "action": "确认重命名"
+        },
+        {
+          "name": "名称不可用",
+          "message": "保留输入并显示实际校验原因。",
+          "action": "修改名称"
+        }
+      ],
+      "render_hint": "按本页专项字段/行列真实排版；不是原70页缩略图加说明。",
+      "fields": [
+        {
+          "label": "当前城市名",
+          "value": "云岫城"
+        },
+        {
+          "label": "新城市名",
+          "value": "云岫新城"
+        },
+        {
+          "label": "当前格式",
+          "value": "SC2 · 最多30字符"
+        }
+      ],
+      "notes": [
+        "动态城市、财政、工程与调色板数值为本项目原创演示数据，不代表真实存档或模拟回执；固定设施参数保留源码值。"
+      ]
+    },
+    {
+      "id": "X41-city-export-png",
+      "title": "导出城市 PNG",
+      "subtitle": "管理城市名称、存档与导出图片",
+      "system": "启动与文件",
+      "layout": "table",
+      "scope": "implemented",
+      "sourceFeatureIds": [
+        "SRC-012"
+      ],
+      "evidence": [
+        "reference/OpenSC2K/game/src/ui/shell/city_png_export_dialog.gd:12"
+      ],
+      "actions": [
+        "导出PNG",
+        "浏览目录",
+        "取消"
+      ],
+      "states": [
+        {
+          "name": "没有HD包",
+          "message": "隐藏HD细节选项。",
+          "action": "导出原图"
+        },
+        {
+          "name": "地下视图",
+          "message": "禁用标牌和移动物。",
+          "action": "导出地下"
+        },
+        {
+          "name": "尺寸过大",
+          "message": "不允许超出输出限制的尺寸。",
+          "action": "降低尺寸"
+        },
+        {
+          "name": "正在导出",
+          "message": "显示真实任务进度。",
+          "action": "等待"
+        }
+      ],
+      "render_hint": "按源码明确限制呈现：只有已加载HD包时显示细节；地下导出HD因当前源码artwork_factor返回限制，保留实际结果，不保证地下HD可用。",
+      "columns": [
+        "导出选项",
+        "值 / 选择"
+      ],
+      "rows": [
+        [
+          "目录 / 文件名",
+          "图片导出 / 云岫城.png"
+        ],
+        [
+          "视图",
+          "城市"
+        ],
+        [
+          "图形尺寸",
+          "大"
+        ],
+        [
+          "细节",
+          "HD 2×"
+        ],
+        [
+          "背景",
+          "包含"
+        ],
+        [
+          "地表附加层",
+          "标牌、移动物：开启"
+        ],
+        [
+          "输出类型",
+          "PNG图片"
+        ]
+      ],
+      "notes": [
+        "动态城市、财政、工程与调色板数值为本项目原创演示数据，不代表真实存档或模拟回执；固定设施参数保留源码值。"
+      ]
+    },
+    {
+      "id": "X42-city-upgrade-sc2x",
+      "title": "确认升级为 SC2X",
+      "subtitle": "管理城市名称、存档与导出图片",
+      "system": "启动与文件",
+      "layout": "dialog",
+      "scope": "implemented",
+      "sourceFeatureIds": [
+        "SRC-011"
+      ],
+      "evidence": [
+        "reference/OpenSC2K/game/src/application/city_files.gd:143"
+      ],
+      "actions": [
+        "升级格式",
+        "取消"
+      ],
+      "states": [
+        {
+          "name": "已是SC2X",
+          "message": "已扩展城市不显示重复升级入口。",
+          "action": "返回城市"
+        },
+        {
+          "name": "转换成功",
+          "message": "进入另存副本流程。",
+          "action": "保存SC2X副本"
+        },
+        {
+          "name": "转换失败",
+          "message": "显示实际原因，保留当前城市。",
+          "action": "返回城市"
+        }
+      ],
+      "render_hint": "按本页专项字段/行列真实排版；不是原70页缩略图加说明。",
+      "paragraphs": [
+        "城市将永久转换为 SC2X，不能恢复为 SC2 原作兼容模式。",
+        "原版 SimCity 2000 无法打开 SC2X。请另存一份 SC2X 副本；原有 SC2 文件保持不变。"
+      ],
+      "notes": [
+        "动态城市、财政、工程与调色板数值为本项目原创演示数据，不代表真实存档或模拟回执；固定设施参数保留源码值。"
+      ]
+    },
+    {
+      "id": "X43-ordinances-1",
+      "title": "城市条例 · 1 / 3",
+      "subtitle": "选择条例，查看作用与财政影响",
+      "system": "财政与条例",
+      "layout": "table",
+      "scope": "implemented",
+      "sourceFeatureIds": [
+        "SRC-040"
+      ],
+      "evidence": [
+        "reference/OpenSC2K/game/src/simulation/economy/ordinance_command.gd:24"
+      ],
+      "actions": [
+        "切换所选",
+        "下一页",
+        "返回预算"
+      ],
+      "states": [
+        {
+          "name": "条款说明",
+          "message": "选择条款后查看作用及当前年度费用。",
+          "action": "查看说明"
+        },
+        {
+          "name": "写入失败",
+          "message": "保留原条例状态并显示原因。",
+          "action": "重试"
+        }
+      ],
+      "render_hint": "三页共20条例，分类按源码五类。状态用checkbox与选中行。效果应在所选条目说明中可见；违停罚款无额外交通效果，青少年体育无额外健康教育效果。",
+      "columns": [
+        "条例",
+        "分类",
+        "状态",
+        "预算影响"
+      ],
+      "rows": [
+        [
+          "1%销售税",
+          "财政",
+          "关闭",
+          "—"
+        ],
+        [
+          "1%所得税",
+          "财政",
+          "关闭",
+          "—"
+        ],
+        [
+          "博彩合法化",
+          "财政",
+          "关闭",
+          "—"
+        ],
+        [
+          "违停罚款",
+          "财政",
+          "关闭",
+          "—"
+        ],
+        [
+          "志愿消防队",
+          "安全与健康",
+          "关闭",
+          "—"
+        ],
+        [
+          "公共场所禁烟",
+          "安全与健康",
+          "关闭",
+          "—"
+        ],
+        [
+          "免费诊所",
+          "安全与健康",
+          "关闭",
+          "—"
+        ]
+      ],
+      "ordinanceIds": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6
+      ],
+      "ordinanceEffects": {
+        "0": "增加收入；商业需求使用的税率增加1个百分点，抑制商业需求。",
+        "1": "增加收入；住宅需求使用的税率增加1个百分点，抑制住宅需求。",
+        "2": "增加收入；平滑前的本地犯罪计算增加16。",
+        "3": "增加收入；源码明确未实现额外交通或需求效果。",
+        "4": "支出；在已开发住宅/商业/工业区周围增加消防覆盖。",
+        "5": "支出；新生人口预期寿命输入增加5年。",
+        "6": "支出；按住宅预算基数增加健康容量。"
+      },
+      "notes": [
+        "动态城市、财政、工程与调色板数值为本项目原创演示数据，不代表真实存档或模拟回执；固定设施参数保留源码值。"
+      ]
+    },
+    {
+      "id": "X44-ordinances-2",
+      "title": "城市条例 · 2 / 3",
+      "subtitle": "选择条例，查看作用与财政影响",
+      "system": "财政与条例",
+      "layout": "table",
+      "scope": "implemented",
+      "sourceFeatureIds": [
+        "SRC-040"
+      ],
+      "evidence": [
+        "reference/OpenSC2K/game/src/simulation/economy/ordinance_command.gd:24"
+      ],
+      "actions": [
+        "切换所选",
+        "下一页",
+        "返回预算"
+      ],
+      "states": [
+        {
+          "name": "条款说明",
+          "message": "选择条款后查看作用及当前年度费用。",
+          "action": "查看说明"
+        },
+        {
+          "name": "写入失败",
+          "message": "保留原条例状态并显示原因。",
+          "action": "重试"
+        }
+      ],
+      "render_hint": "三页共20条例，分类按源码五类。状态用checkbox与选中行。效果应在所选条目说明中可见；违停罚款无额外交通效果，青少年体育无额外健康教育效果。",
+      "columns": [
+        "条例",
+        "分类",
+        "状态",
+        "预算影响"
+      ],
+      "rows": [
+        [
+          "青少年体育",
+          "安全与健康",
+          "关闭",
+          "—"
+        ],
+        [
+          "推广阅读",
+          "教育",
+          "关闭",
+          "—"
+        ],
+        [
+          "禁毒宣传",
+          "教育",
+          "关闭",
+          "—"
+        ],
+        [
+          "心肺复苏培训",
+          "教育",
+          "关闭",
+          "—"
+        ],
+        [
+          "邻里守望",
+          "教育",
+          "关闭",
+          "—"
+        ],
+        [
+          "旅游宣传",
+          "推广",
+          "关闭",
+          "—"
+        ],
+        [
+          "商业宣传",
+          "推广",
+          "关闭",
+          "—"
+        ]
+      ],
+      "ordinanceIds": [
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13
+      ],
+      "ordinanceEffects": {
+        "7": "支出；源码明确未实现额外健康或教育效果。",
+        "8": "支出；避免年龄组迁移时的教育损失。",
+        "9": "支出；新生人口预期寿命输入增加5年。",
+        "10": "支出；新生人口预期寿命输入增加5年。",
+        "11": "支出；在已开发分区周围增加警力覆盖，降低犯罪。",
+        "12": "支出；有效商业税率降低1个百分点，提高商业需求。",
+        "13": "支出；有效工业税率降低1个百分点，提高工业需求。"
+      },
+      "notes": [
+        "动态城市、财政、工程与调色板数值为本项目原创演示数据，不代表真实存档或模拟回执；固定设施参数保留源码值。"
+      ]
+    },
+    {
+      "id": "X45-ordinances-3",
+      "title": "城市条例 · 3 / 3",
+      "subtitle": "选择条例，查看作用与财政影响",
+      "system": "财政与条例",
+      "layout": "table",
+      "scope": "implemented",
+      "sourceFeatureIds": [
+        "SRC-040"
+      ],
+      "evidence": [
+        "reference/OpenSC2K/game/src/simulation/economy/ordinance_command.gd:24"
+      ],
+      "actions": [
+        "切换所选",
+        "第一页",
+        "返回预算"
+      ],
+      "states": [
+        {
+          "name": "条款说明",
+          "message": "选择条款后查看作用及当前年度费用。",
+          "action": "查看说明"
+        },
+        {
+          "name": "写入失败",
+          "message": "保留原条例状态并显示原因。",
+          "action": "重试"
+        }
+      ],
+      "render_hint": "三页共20条例，分类按源码五类。状态用checkbox与选中行。效果应在所选条目说明中可见；违停罚款无额外交通效果，青少年体育无额外健康教育效果。",
+      "columns": [
+        "条例",
+        "分类",
+        "状态",
+        "预算影响"
+      ],
+      "rows": [
+        [
+          "城市美化",
+          "推广",
+          "关闭",
+          "—"
+        ],
+        [
+          "年度嘉年华",
+          "推广",
+          "关闭",
+          "—"
+        ],
+        [
+          "节能计划",
+          "其他",
+          "关闭",
+          "—"
+        ],
+        [
+          "无核区",
+          "其他",
+          "关闭",
+          "—"
+        ],
+        [
+          "无家可归者庇护所",
+          "其他",
+          "关闭",
+          "—"
+        ],
+        [
+          "污染管制",
+          "其他",
+          "关闭",
+          "—"
+        ]
+      ],
+      "ordinanceIds": [
+        14,
+        15,
+        16,
+        17,
+        18,
+        19
+      ],
+      "ordinanceEffects": {
+        "14": "支出；有效住宅税率降低1个百分点，提高住宅需求。",
+        "15": "支出；有效商业税率降低1个百分点，提高商业需求。",
+        "16": "支出；可用电网容量增加十二分之一。",
+        "17": "禁止选择新的核电厂；当前费用实际由原生计算返回，不写死费用。",
+        "18": "支出；有效商业税率降低1个百分点，提高商业需求。",
+        "19": "支出；减少污染行业污染与需求；有效工业税率增加1个百分点。"
+      },
+      "notes": [
+        "动态城市、财政、工程与调色板数值为本项目原创演示数据，不代表真实存档或模拟回执；固定设施参数保留源码值。"
+      ]
+    }
+  ]
+}

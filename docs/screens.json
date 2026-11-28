@@ -1,0 +1,4998 @@
+{
+  "schema_version": 1,
+  "reference_resolution": [
+    1920,
+    1080
+  ],
+  "notes": [
+    "所有数字、城市与文件名为排版示例；不作为业务配置。",
+    "implemented 指已核实源码有功能，未声称在本机运行或完成Unity验证。",
+    "assumption 表示美术整理或补充方案；developer 为开发者入口。"
+  ],
+  "screens": [
+    {
+      "id": "01-main-menu",
+      "title": "云间城记",
+      "subtitle": "城市经营 · 主菜单",
+      "system": "启动与文件",
+      "layout": "menu",
+      "scope": "implemented",
+      "cards": [
+        {
+          "title": "继续城市",
+          "description": "恢复最近打开的城市",
+          "meta": "最近城市：云岫城",
+          "icon": "save"
+        },
+        {
+          "title": "新建城市",
+          "description": "设置城市与地形",
+          "meta": "地形预览与重生成",
+          "icon": "terrain"
+        },
+        {
+          "title": "打开城市",
+          "description": "读取 SC2 / SC2X 文件",
+          "meta": "本地存档",
+          "icon": "housing"
+        },
+        {
+          "title": "挑战剧本",
+          "description": "阅读情境与目标",
+          "meta": "依导入资料提供",
+          "icon": "map"
+        },
+        {
+          "title": "SCURK",
+          "description": "图块创作与放置打印",
+          "meta": "独立创作工具",
+          "icon": "industry"
+        },
+        {
+          "title": "设置与关于",
+          "description": "界面、画面和操作",
+          "meta": "七类设置",
+          "icon": "settings"
+        }
+      ],
+      "actions": [
+        "新建城市",
+        "设置",
+        "退出"
+      ],
+      "states": [
+        {
+          "name": "无最近城市",
+          "message": "尚未打开城市，隐藏继续入口。",
+          "action": "新建城市"
+        },
+        {
+          "name": "素材未就绪",
+          "message": "先导入自有游戏数据，城市入口暂不可用。",
+          "action": "导入资源"
+        },
+        {
+          "name": "继续",
+          "message": "恢复最近城市，转入加载状态。",
+          "action": "继续城市"
+        }
+      ],
+      "evidence": [
+        "reference/OpenSC2K/game/src/ui/startup/main_menu_control.gd:15"
+      ],
+      "notes": [
+        "美术预览中的城市、文件、数值和内容为原创演示数据，未绑定运行游戏。"
+      ]
+    },
+    {
+      "id": "02-assets-required",
+      "title": "首次启动 · 资源未就绪",
+      "subtitle": "查看提示后选择下一步。",
+      "system": "启动与文件",
+      "layout": "dialog",
+      "scope": "implemented",
+      "paragraphs": [
+        "当前缺少运行所需的游戏资源包。",
+        "请选择自有游戏安装目录，导入图形、声音、音乐和数据。",
+        "导入完成后，即可开始建设城市。"
+      ],
+      "actions": [
+        "导入资源",
+        "打开设置",
+        "退出"
+      ],
+      "states": [
+        {
+          "name": "未导入",
+          "message": "开始、打开、剧本和 SCURK 暂不可用。",
+          "action": "导入资源"
+        },
+        {
+          "name": "部分资源",
+          "message": "查看导入报告，补充缺失类别。",
+          "action": "查看报告"
+        },
+        {
+          "name": "资源可用",
+          "message": "解除入口禁用，进入主菜单。",
+          "action": "返回主菜单"
+        }
+      ],
+      "evidence": [
+        "reference/OpenSC2K/game/src/ui/startup/main_menu_control.gd:112"
+      ],
+      "notes": [
+        "美术预览中的城市、文件、数值和内容为原创演示数据，未绑定运行游戏。"
+      ]
+    },
+    {
+      "id": "03-new-city",
+      "title": "新建城市 · 城市资料",
+      "subtitle": "选择选项并查看说明。",
+      "system": "新建城市",
+      "layout": "settings",
+      "scope": "implemented",
+      "fields": [
+        {
+          "label": "城市名",
+          "value": "云岫城"
+        },
+        {
+          "label": "市长名",
+          "value": "云岫"
+        },
+        {
+          "label": "难度",
+          "value": "简单 · 起始资金 $20,000"
+        },
+        {
+          "label": "起始年份",
+          "value": "1950"
+        },
+        {
+          "label": "地图尺寸",
+          "value": "128 × 128"
+        },
+        {
+          "label": "原作兼容",
+          "value": "开启 · SC2"
+        }
+      ],
+      "actions": [
+        "地形预览",
+        "随机名称",
+        "取消"
+      ],
+      "states": [
+        {
+          "name": "未填写",
+          "message": "填写城市与市长资料后继续。",
+          "action": "填写资料"
+        },
+        {
+          "name": "兼容约束",
+          "message": "原作兼容模式限制地图与扩展选项。",
+          "action": "查看兼容说明"
+        },
+        {
+          "name": "下一步",
+          "message": "保存本次设置并生成地形预览。",
+          "action": "地形预览"
+        },
+        {
+          "name": "取消",
+          "message": "取消后返回上一个入口。",
+          "action": "返回"
+        }
+      ],
+      "evidence": [
+        "reference/OpenSC2K/game/src/ui/startup/new_city_terrain_dialog.tscn:54"
+      ],
+      "notes": [
+        "美术预览中的城市、文件、数值和内容为原创演示数据，未绑定运行游戏。"
+      ]
+    },
+    {
+      "id": "04-terrain-preview",
+      "title": "新建城市 · 地形预览",
+      "subtitle": "切换图层，查看城市与区域情况。",
+      "system": "新建城市",
+      "layout": "map",
+      "scope": "implemented",
+      "tabs": [
+        "城市资料",
+        "地形预览"
+      ],
+      "active_tab": 1,
+      "fields": [
+        {
+          "label": "海洋",
+          "value": "开启"
+        },
+        {
+          "label": "河流",
+          "value": "开启"
+        },
+        {
+          "label": "丘陵",
+          "value": "45"
+        },
+        {
+          "label": "水量",
+          "value": "55"
+        },
+        {
+          "label": "树木",
+          "value": "40"
+        },
+        {
+          "label": "特征",
+          "value": "海湾 · 曲流 · 山谷"
+        }
+      ],
+      "actions": [
+        "建立城市",
+        "重新生成",
+        "返回资料"
+      ],
+      "states": [
+        {
+          "name": "参数变化",
+          "message": "设置已变化，请重新生成地形。",
+          "action": "重新生成"
+        },
+        {
+          "name": "生成中",
+          "message": "正在创建地形，暂时锁定提交。",
+          "action": "等待"
+        },
+        {
+          "name": "互斥特征",
+          "message": "岛屿、群岛与半岛等选项不可同时选中。",
+          "action": "调整特征"
+        },
+        {
+          "name": "生成失败",
+          "message": "保留参数并显示失败原因。",
+          "action": "重试"
+        }
+      ],
+      "evidence": [
+        "reference/OpenSC2K/game/src/ui/startup/new_city_terrain_dialog.gd:12"
+      ],
+      "notes": [
+        "美术预览中的城市、文件、数值和内容为原创演示数据，未绑定运行游戏。"
+      ]
+    },
+    {
+      "id": "05-open-city",
+      "title": "打开城市",
+      "subtitle": "选择一项，查看详情或继续。",
+      "system": "启动与文件",
+      "layout": "table",
+      "scope": "implemented",
+      "columns": [
+        "文件",
+        "格式",
+        "地图",
+        "最后修改"
+      ],
+      "rows": [
+        [
+          "云岫城.sc2",
+          "SC2",
+          "128 × 128",
+          "本地存档"
+        ],
+        [
+          "海湾新区.sc2x",
+          "SC2X",
+          "256 × 256",
+          "本地存档"
+        ],
+        [
+          "扩展城市.sc2x",
+          "SC2X v4",
+          "512 × 512",
+          "本地存档"
+        ]
+      ],
+      "fields": [
+        {
+          "label": "文件夹",
+          "value": "本地城市目录"
+        },
+        {
+          "label": "筛选",
+          "value": "SC2 / SC2X / SCN"
+        }
+      ],
+      "actions": [
+        "打开",
+        "最近自动存档",
+        "取消"
+      ],
+      "states": [
+        {
+          "name": "空目录",
+          "message": "所选目录中没有支持的城市文件。",
+          "action": "更换目录"
+        },
+        {
+          "name": "损坏文件",
+          "message": "文件未通过读取检查，显示具体原因。",
+          "action": "重新选择"
+        },
+        {
+          "name": "旧扩展存档",
+          "message": "旧版扩展城市另存为新副本。",
+          "action": "继续打开"
+        },
+        {
+          "name": "已选择",
+          "message": "确认文件后进入加载状态。",
+          "action": "打开"
+        }
+      ],
+      "evidence": [
+        "reference/OpenSC2K/game/src/application/menus.gd:54"
+      ],
+      "notes": [
+        "美术预览中的城市、文件、数值和内容为原创演示数据，未绑定运行游戏。"
+      ]
+    },
+    {
+      "id": "06-autosaves",
+      "title": "最近自动存档",
+      "subtitle": "选择一项，查看详情或继续。",
+      "system": "启动与文件",
+      "layout": "table",
+      "scope": "assumption",
+      "columns": [
+        "城市",
+        "存档时间",
+        "状态"
+      ],
+      "rows": [
+        [
+          "云岫城",
+          "06:18",
+          "最近一分钟"
+        ],
+        [
+          "云岫城",
+          "06:17",
+          "可恢复"
+        ],
+        [
+          "云岫城",
+          "06:16",
+          "可恢复"
+        ],
+        [
+          "云岫城",
+          "06:15",
+          "可恢复"
+        ]
+      ],
+      "paragraphs": [
+        "每分钟保留一份更改中的城市副本，可恢复最近十分钟的建设进度。",
+        "选择一份存档，继续此前的城市。"
+      ],
+      "actions": [
+        "恢复所选",
+        "打开文件夹",
+        "返回"
+      ],
+      "states": [
+        {
+          "name": "没有备份",
+          "message": "尚无最近自动存档。",
+          "action": "返回城市"
+        },
+        {
+          "name": "恢复确认",
+          "message": "打开所选副本前处理当前更改。",
+          "action": "继续"
+        },
+        {
+          "name": "读取失败",
+          "message": "保留原文件并显示读取原因。",
+          "action": "另选备份"
+        }
+      ],
+      "evidence": [
+        "reference/OpenSC2K/game/src/ui/shell/city_menu_bar.gd:117"
+      ],
+      "notes": [
+        "美术预览中的城市、文件、数值和内容为原创演示数据，未绑定运行游戏。"
+      ]
+    },
+    {
+      "id": "07-scenario-select",
+      "title": "挑战剧本 · 选择",
+      "subtitle": "选择剧本，查看情境与目标。",
+      "system": "剧本",
+      "layout": "table",
+      "scope": "implemented",
+      "columns": [
+        "剧本",
+        "年份",
+        "情境",
+        "来源"
+      ],
+      "rows": [
+        [
+          "山城初建",
+          "1950",
+          "完善基础设施",
+          "原创演示"
+        ],
+        [
+          "海湾重建",
+          "1960",
+          "灾后恢复",
+          "原创演示"
+        ],
+        [
+          "群岛新生",
+          "2000",
+          "发展新城",
+          "原创演示"
+        ]
+      ],
+      "paragraphs": [
+        "选择一段城市故事，以不同条件迎接建设挑战。"
+      ],
+      "actions": [
+        "阅读简报",
+        "浏览文件",
+        "取消"
+      ],
+      "states": [
+        {
+          "name": "无剧本",
+          "message": "尚未找到可读取的剧本文件。",
+          "action": "浏览文件"
+        },
+        {
+          "name": "资源缺失",
+          "message": "简报图片或正文不可用时显示来源说明。",
+          "action": "查看说明"
+        },
+        {
+          "name": "已选择",
+          "message": "先阅读简报与目标，再开始模拟。",
+          "action": "阅读简报"
+        }
+      ],
+      "evidence": [
+        "reference/OpenSC2K/game/src/ui/startup/main_menu_control.gd:9"
+      ],
+      "notes": [
+        "美术预览中的城市、文件、数值和内容为原创演示数据，未绑定运行游戏。",
+        "三个剧本名称及情境为原创美术演示，不代表已取得或可运行的原作SCN。",
+        "三个剧本名称及情境为原创美术演示，不代表已取得或可运行的原作SCN。"
+      ]
+    },
+    {
+      "id": "08-scenario-intro",
+      "title": "剧本简报",
+      "subtitle": "查看详情并选择下一步。",
+      "system": "剧本",
+      "layout": "detail",
+      "scope": "implemented",
+      "fields": [
+        {
+          "label": "剧本",
+          "value": "山城初建（原创演示）"
+        },
+        {
+          "label": "城市",
+          "value": "云岫城"
+        },
+        {
+          "label": "起始时间",
+          "value": "1950年"
+        }
+      ],
+      "paragraphs": [
+        "山城刚刚建立，居民正等待道路、电力与供水。",
+        "完善基础设施，让更多居民在期限内安居。"
+      ],
+      "actions": [
+        "开始剧本",
+        "返回选择"
+      ],
+      "states": [
+        {
+          "name": "开始前",
+          "message": "确认阅读目标后开启剧本。",
+          "action": "开始剧本"
+        },
+        {
+          "name": "正文缺失",
+          "message": "简报文本未取得，列出缺失资料。",
+          "action": "返回"
+        },
+        {
+          "name": "取消",
+          "message": "返回列表，尚未启动该剧本。",
+          "action": "返回选择"
+        }
+      ],
+      "evidence": [
+        "reference/OpenSC2K/game/src/ui/startup/scenario_intro_dialog.gd:33"
+      ],
+      "notes": [
+        "美术预览中的城市、文件、数值和内容为原创演示数据，未绑定运行游戏。",
+        "情境与正文为本项目原创演示，不冒称OpenSC2K附带的原作剧本。",
+        "情境与正文为本项目原创演示，不冒称OpenSC2K附带的原作剧本。"
+      ]
+    },
+    {
+      "id": "09-scenario-goals",
+      "title": "剧本目标 · 进度",
+      "subtitle": "选择一项，查看详情或继续。",
+      "system": "剧本",
+      "layout": "table",
+      "scope": "implemented",
+      "columns": [
+        "目标",
+        "当前",
+        "要求",
+        "状态"
+      ],
+      "rows": [
+        [
+          "人口",
+          "12,850",
+          "20,000",
+          "进行中"
+        ],
+        [
+          "供水覆盖",
+          "92%",
+          "90%",
+          "已达成"
+        ],
+        [
+          "期限",
+          "剩余两年",
+          "1960年",
+          "计时中"
+        ]
+      ],
+      "actions": [
+        "返回城市",
+        "查看简报"
+      ],
+      "states": [
+        {
+          "name": "无剧本",
+          "message": "当前城市没有启用剧本目标。",
+          "action": "返回城市"
+        },
+        {
+          "name": "进行中",
+          "message": "持续显示当前值、门槛和截止时间。",
+          "action": "继续模拟"
+        },
+        {
+          "name": "已达成",
+          "message": "满足所有条件后显示胜利结果。",
+          "action": "查看结果"
+        },
+        {
+          "name": "期限结束",
+          "message": "显示未达标项与失败结果。",
+          "action": "查看结果"
+        }
+      ],
+      "evidence": [
+        "reference/OpenSC2K/game/src/ui/startup/scenario_intro_dialog.gd:41"
+      ],
+      "notes": [
+        "美术预览中的城市、文件、数值和内容为原创演示数据，未绑定运行游戏。"
+      ]
+    },
+    {
+      "id": "10-scenario-result",
+      "title": "剧本结算与城市结局",
+      "subtitle": "查看详情并选择下一步。",
+      "system": "剧本",
+      "layout": "detail",
+      "scope": "implemented",
+      "fields": [
+        {
+          "label": "结果",
+          "value": "胜利"
+        },
+        {
+          "label": "城市",
+          "value": "云岫城"
+        },
+        {
+          "label": "目标完成",
+          "value": "3 / 3"
+        },
+        {
+          "label": "结束年份",
+          "value": "1960年"
+        }
+      ],
+      "paragraphs": [
+        "城市目标已经完成。你可以继续建设这座城市。"
+      ],
+      "actions": [
+        "继续查看城市",
+        "返回主菜单"
+      ],
+      "states": [
+        {
+          "name": "剧本胜利",
+          "message": "目标已完成，可以继续此城市。",
+          "action": "继续城市"
+        },
+        {
+          "name": "期限失败",
+          "message": "期限已到，按终局结果结束本次游戏。",
+          "action": "确认结束"
+        },
+        {
+          "name": "城市破产",
+          "message": "城市破产，市长被罢免；确认后结束游戏。",
+          "action": "返回主菜单"
+        }
+      ],
+      "evidence": [
+        "reference/OpenSC2K/game/src/ui/startup/scenario_intro_dialog.gd:41",
+        "reference/OpenSC2K/game/src/application/reports.gd:531"
+      ],
+      "tabs": [
+        "剧本胜利",
+        "期限失败",
+        "城市破产"
+      ],
+      "active_tab": 0,
+      "notes": [
+        "美术预览中的城市、文件、数值和内容为原创演示数据，未绑定运行游戏。",
+        "默认展示原创演示剧本的胜利版；失败和破产分支按各自终局流程处理。",
+        "默认展示原创演示剧本的胜利版；失败和破产分支按各自终局流程处理。"
+      ]
+    },
+    {
+      "id": "11-loading",
+      "title": "正在进入城市",
+      "subtitle": "城市正在准备中，请稍候。",
+      "system": "加载与过渡",
+      "layout": "dialog",
+      "scope": "assumption",
+      "fields": [
+        {
+          "label": "当前步骤",
+          "value": "读取城市数据"
+        }
+      ],
+      "paragraphs": [
+        "正在读取城市数据与资源。",
+        "准备完成后，将自动进入城市。"
+      ],
+      "actions": [
+        "请稍候"
+      ],
+      "states": [
+        {
+          "name": "进行中",
+          "message": "锁定重复打开入口，保留当前步骤。",
+          "action": "等待"
+        },
+        {
+          "name": "已完成",
+          "message": "完成后进入城市主界面。",
+          "action": "进入城市"
+        },
+        {
+          "name": "失败",
+          "message": "显示错误并提供返回或重试。",
+          "action": "重试"
+        }
+      ],
+      "evidence": [
+        "reference/OpenSC2K/game/src/ui/shared/progress_overlay.gd:1"
+      ],
+      "notes": [
+        "美术预览中的城市、文件、数值和内容为原创演示数据，未绑定运行游戏。"
+      ]
+    },
+    {
+      "id": "12-city-hud",
+      "title": "云岫城 · 城市主界面",
+      "subtitle": "规划街区，照顾市民的日常。",
+      "system": "城市主界面",
+      "layout": "hud",
+      "scope": "implemented",
+      "fields": [
+        {
+          "label": "日期",
+          "value": "1950年 3月"
+        },
+        {
+          "label": "资金",
+          "value": "$18,420"
+        },
+        {
+          "label": "人口",
+          "value": "12,850"
+        },
+        {
+          "label": "模拟速度",
+          "value": "正常"
+        },
+        {
+          "label": "当前工具",
+          "value": "查询"
+        },
+        {
+          "label": "缩放",
+          "value": "100%"
+        }
+      ],
+      "tabs": [
+        "文件",
+        "速度",
+        "选项",
+        "视图",
+        "灾害",
+        "窗口"
+      ],
+      "active_tab": 0,
+      "cards": [
+        {
+          "title": "分区",
+          "description": "住宅 · 商业 · 工业",
+          "meta": "密度选择",
+          "icon": "housing"
+        },
+        {
+          "title": "交通",
+          "description": "道路 · 铁路 · 高速",
+          "meta": "连接邻城",
+          "icon": "road"
+        },
+        {
+          "title": "电力与水",
+          "description": "网络与设施",
+          "meta": "供给覆盖",
+          "icon": "power"
+        },
+        {
+          "title": "公共服务",
+          "description": "安全 · 卫生 · 教育",
+          "meta": "覆盖查看",
+          "icon": "police"
+        },
+        {
+          "title": "景观与拆除",
+          "description": "地形 · 树木 · 水",
+          "meta": "施工预览",
+          "icon": "terrain"
+        },
+        {
+          "title": "报告",
+          "description": "预算 · 地图 · 图表",
+          "meta": "城市资料",
+          "icon": "chart"
+        }
+      ],
+      "actions": [
+        "暂停",
+        "城市地图",
+        "预算"
+      ],
+      "states": [
+        {
+          "name": "暂停",
+          "message": "模拟停止，显示暂停标记。",
+          "action": "继续"
+        },
+        {
+          "name": "施工中",
+          "message": "显示工具、预估费用与有效区域。",
+          "action": "取消工具"
+        },
+        {
+          "name": "通知",
+          "message": "状态条显示城市需求与操作回执。",
+          "action": "查看"
+        },
+        {
+          "name": "资金不足",
+          "message": "施工不可确认并显示所需资金。",
+          "action": "预算"
+        }
+      ],
+      "evidence": [
+        "reference/OpenSC2K/game/src/ui/shell/city_menu_bar.gd:99"
+      ],
+      "notes": [
+        "美术预览中的城市、文件、数值和内容为原创演示数据，未绑定运行游戏。"
+      ]
+    },
+    {
+      "id": "13-construction-zones",
+      "title": "施工目录 · 分区",
+      "subtitle": "选择工具，查看详情与建造条件。",
+      "system": "核心施工",
+      "layout": "grid",
+      "scope": "implemented",
+      "tabs": [
+        "分区",
+        "交通",
+        "公用设施",
+        "服务",
+        "景观",
+        "奖励"
+      ],
+      "active_tab": 0,
+      "cards": [
+        {
+          "title": "低密住宅",
+          "description": "划定低密度住宅区",
+          "meta": "拖拽选区",
+          "icon": "housing"
+        },
+        {
+          "title": "高密住宅",
+          "description": "划定高密度住宅区",
+          "meta": "拖拽选区",
+          "icon": "housing"
+        },
+        {
+          "title": "低密商业",
+          "description": "划定低密度商业区",
+          "meta": "拖拽选区",
+          "icon": "commerce"
+        },
+        {
+          "title": "高密商业",
+          "description": "划定高密度商业区",
+          "meta": "拖拽选区",
+          "icon": "commerce"
+        },
+        {
+          "title": "低密工业",
+          "description": "划定低密度工业区",
+          "meta": "拖拽选区",
+          "icon": "industry"
+        },
+        {
+          "title": "高密工业",
+          "description": "划定高密度工业区",
+          "meta": "拖拽选区",
+          "icon": "industry"
+        }
+      ],
+      "actions": [
+        "选择工具",
+        "返回城市"
+      ],
+      "states": [
+        {
+          "name": "已选中",
+          "message": "显示分区密度、范围和预估费用。",
+          "action": "开始划区"
+        },
+        {
+          "name": "不适用地块",
+          "message": "目标地块不可分区。",
+          "action": "调整范围"
+        },
+        {
+          "name": "资金不足",
+          "message": "费用超过当前资金，禁止提交。",
+          "action": "查看预算"
+        },
+        {
+          "name": "完成",
+          "message": "分区已更新，保留当前工具。",
+          "action": "继续划区"
+        }
+      ],
+      "evidence": [
+        "reference/OpenSC2K/native/core/sim/src/sim/tools/catalog.rs:1"
+      ],
+      "notes": [
+        "美术预览中的城市、文件、数值和内容为原创演示数据，未绑定运行游戏。"
+      ]
+    },
+    {
+      "id": "14-construction-transport",
+      "title": "施工目录 · 交通",
+      "subtitle": "选择工具，查看详情与建造条件。",
+      "system": "核心施工",
+      "layout": "grid",
+      "scope": "implemented",
+      "tabs": [
+        "分区",
+        "交通",
+        "公用设施",
+        "服务",
+        "景观",
+        "奖励"
+      ],
+      "active_tab": 1,
+      "cards": [
+        {
+          "title": "道路",
+          "description": "地面交通网络",
+          "meta": "道路 / 桥梁",
+          "icon": "road"
+        },
+        {
+          "title": "铁路",
+          "description": "铁路与车站",
+          "meta": "铁路 / 铁桥",
+          "icon": "rail"
+        },
+        {
+          "title": "高速公路",
+          "description": "高速与连接设施",
+          "meta": "匝道 / 桥梁",
+          "icon": "road"
+        },
+        {
+          "title": "地铁",
+          "description": "地下轨道与车站",
+          "meta": "切换地下视图",
+          "icon": "rail"
+        },
+        {
+          "title": "隧道",
+          "description": "穿越地形的通道",
+          "meta": "确认施工范围",
+          "icon": "terrain"
+        },
+        {
+          "title": "港口与机场",
+          "description": "货运与航空设施",
+          "meta": "选区建造",
+          "icon": "port"
+        }
+      ],
+      "actions": [
+        "选择工具",
+        "返回城市"
+      ],
+      "states": [
+        {
+          "name": "预览",
+          "message": "高亮路径及可建造段。",
+          "action": "确认"
+        },
+        {
+          "name": "跨水域",
+          "message": "选择桥型后继续施工。",
+          "action": "选择桥梁"
+        },
+        {
+          "name": "连接邻城",
+          "message": "显示连接确认与费用。",
+          "action": "确认连接"
+        },
+        {
+          "name": "受阻",
+          "message": "路线不满足地形或连接条件。",
+          "action": "调整路线"
+        }
+      ],
+      "evidence": [
+        "reference/OpenSC2K/game/src/application/menus.gd:8"
+      ],
+      "notes": [
+        "美术预览中的城市、文件、数值和内容为原创演示数据，未绑定运行游戏。"
+      ]
+    },
+    {
+      "id": "15-construction-utilities",
+      "title": "施工目录 · 电力与供水",
+      "subtitle": "选择工具，查看详情与建造条件。",
+      "system": "核心施工",
+      "layout": "grid",
+      "scope": "implemented",
+      "tabs": [
+        "全部",
+        "电力",
+        "供水"
+      ],
+      "active_tab": 0,
+      "cards": [
+        {
+          "title": "电线",
+          "description": "连接电力网络",
+          "meta": "网络工具",
+          "icon": "power"
+        },
+        {
+          "title": "发电厂",
+          "description": "按可用年份选择类型",
+          "meta": "九种类型",
+          "icon": "power"
+        },
+        {
+          "title": "水管",
+          "description": "铺设地下水管",
+          "meta": "地下施工",
+          "icon": "water"
+        },
+        {
+          "title": "水泵",
+          "description": "建立供水设施",
+          "meta": "设施工具",
+          "icon": "water"
+        },
+        {
+          "title": "水塔与处理",
+          "description": "储水及水处理设施",
+          "meta": "选择设施类型",
+          "icon": "water"
+        },
+        {
+          "title": "海水淡化",
+          "description": "供水设施类型",
+          "meta": "按年份解锁",
+          "icon": "water"
+        }
+      ],
+      "actions": [
+        "选择设施",
+        "供给数据图",
+        "返回"
+      ],
+      "states": [
+        {
+          "name": "未解锁",
+          "message": "年份或发明条件不足。",
+          "action": "查看条件"
+        },
+        {
+          "name": "类型可用",
+          "message": "显示类型、费用与设施说明。",
+          "action": "选择"
+        },
+        {
+          "name": "无可用类型",
+          "message": "没有满足条件的建筑类型。",
+          "action": "返回"
+        },
+        {
+          "name": "施工成功",
+          "message": "保留网络连接反馈。",
+          "action": "继续施工"
+        }
+      ],
+      "evidence": [
+        "reference/OpenSC2K/game/src/application/query_choices.gd:19"
+      ],
+      "notes": [
+        "美术预览中的城市、文件、数值和内容为原创演示数据，未绑定运行游戏。"
+      ]
+    },
+    {
+      "id": "16-construction-services",
+      "title": "施工目录 · 公共服务",
+      "subtitle": "选择工具，查看详情与建造条件。",
+      "system": "核心施工",
+      "layout": "grid",
+      "scope": "implemented",
+      "cards": [
+        {
+          "title": "警察局",
+          "description": "警务与治安覆盖",
+          "meta": "公共安全",
+          "icon": "police"
+        },
+        {
+          "title": "消防局",
+          "description": "消防覆盖与应急",
+          "meta": "公共安全",
+          "icon": "fire"
+        },
+        {
+          "title": "医院",
+          "description": "医疗设施",
+          "meta": "卫生",
+          "icon": "health"
+        },
+        {
+          "title": "学校与大学",
+          "description": "教育设施",
+          "meta": "教育",
+          "icon": "education"
+        },
+        {
+          "title": "图书馆与博物馆",
+          "description": "文化和教育设施",
+          "meta": "公共文化",
+          "icon": "education"
+        },
+        {
+          "title": "公园与体育场",
+          "description": "休闲与体育设施",
+          "meta": "公共设施",
+          "icon": "park"
+        }
+      ],
+      "actions": [
+        "选择设施",
+        "覆盖视图",
+        "返回"
+      ],
+      "states": [
+        {
+          "name": "选中",
+          "message": "显示建筑占地及费用。",
+          "action": "放置"
+        },
+        {
+          "name": "占地受阻",
+          "message": "目标范围不满足放置要求。",
+          "action": "重新选址"
+        },
+        {
+          "name": "未解锁",
+          "message": "显示解锁年份或条件。",
+          "action": "查看条件"
+        },
+        {
+          "name": "体育场队名",
+          "message": "新建体育场后选择或编辑队名。",
+          "action": "命名球队"
+        }
+      ],
+      "evidence": [
+        "reference/OpenSC2K/native/core/sim/src/sim/tools/catalog.rs:1"
+      ],
+      "notes": [
+        "美术预览中的城市、文件、数值和内容为原创演示数据，未绑定运行游戏。"
+      ]
+    },
+    {
+      "id": "17-landscape-tools",
+      "title": "地形与拆除",
+      "subtitle": "选择工具，查看详情与建造条件。",
+      "system": "核心施工",
+      "layout": "grid",
+      "scope": "implemented",
+      "cards": [
+        {
+          "title": "拆除",
+          "description": "移除所选设施",
+          "meta": "推土机",
+          "icon": "bulldoze"
+        },
+        {
+          "title": "平整地形",
+          "description": "统一目标区域高度",
+          "meta": "地形操作",
+          "icon": "terrain"
+        },
+        {
+          "title": "升高地形",
+          "description": "提高目标地面",
+          "meta": "地形操作",
+          "icon": "terrain"
+        },
+        {
+          "title": "降低地形",
+          "description": "降低目标地面",
+          "meta": "地形操作",
+          "icon": "terrain"
+        },
+        {
+          "title": "树木",
+          "description": "种植树木",
+          "meta": "景观",
+          "icon": "park"
+        },
+        {
+          "title": "水体",
+          "description": "创建水域",
+          "meta": "景观",
+          "icon": "water"
+        }
+      ],
+      "actions": [
+        "启用工具",
+        "取消"
+      ],
+      "states": [
+        {
+          "name": "预览",
+          "message": "高亮影响范围与预计费用。",
+          "action": "确认"
+        },
+        {
+          "name": "受保护对象",
+          "message": "显示不可操作原因。",
+          "action": "调整范围"
+        },
+        {
+          "name": "不足",
+          "message": "资金或地形条件不满足。",
+          "action": "返回"
+        },
+        {
+          "name": "取消",
+          "message": "放弃当前拖拽，不提交更改。",
+          "action": "取消工具"
+        }
+      ],
+      "evidence": [
+        "reference/OpenSC2K/native/core/sim/src/sim/tools/catalog.rs:1"
+      ],
+      "notes": [
+        "美术预览中的城市、文件、数值和内容为原创演示数据，未绑定运行游戏。"
+      ]
+    },
+    {
+      "id": "18-rewards-arcologies",
+      "title": "奖励与生态城",
+      "subtitle": "选择工具，查看详情与建造条件。",
+      "system": "发展奖励",
+      "layout": "grid",
+      "scope": "implemented",
+      "tabs": [
+        "全部",
+        "奖励建筑",
+        "生态城"
+      ],
+      "active_tab": 0,
+      "cards": [
+        {
+          "title": "市长住宅",
+          "description": "城市发展奖励",
+          "meta": "查看建造条件",
+          "icon": "housing"
+        },
+        {
+          "title": "市政厅",
+          "description": "城市发展奖励",
+          "meta": "查看建造条件",
+          "icon": "housing"
+        },
+        {
+          "title": "普利茅斯生态城",
+          "description": "大型一体化建筑",
+          "meta": "Plymouth",
+          "icon": "housing"
+        },
+        {
+          "title": "森林生态城",
+          "description": "大型一体化建筑",
+          "meta": "Forest",
+          "icon": "park"
+        },
+        {
+          "title": "达科生态城",
+          "description": "大型一体化建筑",
+          "meta": "Darco",
+          "icon": "industry"
+        },
+        {
+          "title": "发射生态城",
+          "description": "大型一体化建筑",
+          "meta": "Launch",
+          "icon": "airport"
+        }
+      ],
+      "actions": [
+        "查看条件",
+        "选择建筑",
+        "返回"
+      ],
+      "states": [
+        {
+          "name": "未解锁",
+          "message": "显示人口、年份等实际条件。",
+          "action": "查看条件"
+        },
+        {
+          "name": "可建造",
+          "message": "显示占地与价格后选择位置。",
+          "action": "选择建筑"
+        },
+        {
+          "name": "资金不足",
+          "message": "显示所需和现有资金。",
+          "action": "预算"
+        },
+        {
+          "name": "奖励通知",
+          "message": "新的奖励可用时显示通知。",
+          "action": "查看奖励"
+        }
+      ],
+      "evidence": [
+        "reference/OpenSC2K/game/src/application/query_choices.gd:23"
+      ],
+      "notes": [
+        "美术预览中的城市、文件、数值和内容为原创演示数据，未绑定运行游戏。"
+      ]
+    },
+    {
+      "id": "19-bridge-choice",
+      "title": "选择桥梁",
+      "subtitle": "选择工具，查看详情与建造条件。",
+      "system": "施工确认",
+      "layout": "grid",
+      "scope": "implemented",
+      "cards": [
+        {
+          "title": "堤桥",
+          "description": "较低的道路跨水桥",
+          "meta": "查看跨度与建造费用",
+          "icon": "road",
+          "artFile": "assets/world/networks/final-33-35/xbld-57.png"
+        },
+        {
+          "title": "开合桥",
+          "description": "可开启的道路桥梁",
+          "meta": "查看跨度与建造费用",
+          "icon": "road",
+          "artFile": "assets/world/networks/final-33-35/ui-lift.png"
+        },
+        {
+          "title": "悬索桥",
+          "description": "长跨道路桥梁",
+          "meta": "查看跨度与建造费用",
+          "icon": "road",
+          "artFile": "assets/world/networks/final-33-35/ui-suspension.png"
+        }
+      ],
+      "fields": [
+        {
+          "label": "施工类型",
+          "value": "道路桥"
+        },
+        {
+          "label": "跨度",
+          "value": "12格"
+        }
+      ],
+      "actions": [
+        "建造所选",
+        "取消"
+      ],
+      "states": [
+        {
+          "name": "可用桥型",
+          "message": "只列出当前跨度可用的选项。",
+          "action": "选择"
+        },
+        {
+          "name": "资金不足",
+          "message": "所选桥梁不可建造。",
+          "action": "另选桥型"
+        },
+        {
+          "name": "无可用桥型",
+          "message": "当前起止点或跨度不满足条件。",
+          "action": "调整路线"
+        },
+        {
+          "name": "取消",
+          "message": "不修改城市，返回路径工具。",
+          "action": "返回"
+        }
+      ],
+      "evidence": [
+        "reference/OpenSC2K/game/src/ui/tools/bridge_selection_dialog.gd:39"
+      ],
+      "notes": [
+        "美术预览中的城市、文件、数值和内容为原创演示数据，未绑定运行游戏。"
+      ]
+    },
+    {
+      "id": "20-route-confirm",
+      "title": "路线施工确认",
+      "subtitle": "查看提示后选择下一步。",
+      "system": "施工确认",
+      "layout": "dialog",
+      "scope": "implemented",
+      "fields": [
+        {
+          "label": "类型",
+          "value": "邻城道路连接"
+        },
+        {
+          "label": "起点",
+          "value": "城市东侧道路"
+        },
+        {
+          "label": "终点",
+          "value": "东侧邻城"
+        },
+        {
+          "label": "预计费用",
+          "value": "$1,250"
+        }
+      ],
+      "paragraphs": [
+        "这条道路将延伸至东侧邻城。",
+        "确认连接并支付施工费用，或取消并调整路线。"
+      ],
+      "actions": [
+        "确认施工",
+        "取消"
+      ],
+      "states": [
+        {
+          "name": "待确认",
+          "message": "范围与费用确认后方可施工。",
+          "action": "确认"
+        },
+        {
+          "name": "条件不足",
+          "message": "地形、连接或资金条件不足。",
+          "action": "返回调整"
+        },
+        {
+          "name": "失败",
+          "message": "保持城市原状态并显示原因。",
+          "action": "重试"
+        },
+        {
+          "name": "完成",
+          "message": "显示已连接或已建成反馈。",
+          "action": "返回城市"
+        }
+      ],
+      "evidence": [
+        "reference/OpenSC2K/game/src/ui/tools/route_confirmation_dialog.gd:5"
+      ],
+      "notes": [
+        "美术预览中的城市、文件、数值和内容为原创演示数据，未绑定运行游戏。"
+      ]
+    },
+    {
+      "id": "21-underground",
+      "title": "地下视图",
+      "subtitle": "切换图层，查看城市与区域情况。",
+      "system": "地图与视图",
+      "layout": "map",
+      "scope": "implemented",
+      "tabs": [
+        "城市",
+        "地下"
+      ],
+      "active_tab": 1,
+      "fields": [
+        {
+          "label": "显示主管",
+          "value": "开启"
+        },
+        {
+          "label": "显示水管",
+          "value": "开启"
+        },
+        {
+          "label": "显示地铁",
+          "value": "开启"
+        },
+        {
+          "label": "显示隧道",
+          "value": "开启"
+        },
+        {
+          "label": "地下暗色",
+          "value": "开启"
+        }
+      ],
+      "actions": [
+        "城市视图",
+        "地下施工",
+        "返回"
+      ],
+      "states": [
+        {
+          "name": "无地下设施",
+          "message": "保留地形轮廓与空态说明。",
+          "action": "铺设设施"
+        },
+        {
+          "name": "分层开关",
+          "message": "每类设施可独立隐藏。",
+          "action": "切换"
+        },
+        {
+          "name": "暗色模式",
+          "message": "地下底色与图例保持可读。",
+          "action": "画面设置"
+        },
+        {
+          "name": "返回地表",
+          "message": "恢复城市视图与原镜头。",
+          "action": "城市视图"
+        }
+      ],
+      "evidence": [
+        "reference/OpenSC2K/game/src/ui/shell/city_menu_bar.gd:39"
+      ],
+      "notes": [
+        "美术预览中的城市、文件、数值和内容为原创演示数据，未绑定运行游戏。"
+      ]
+    },
+    {
+      "id": "22-city-map",
+      "title": "城市地图",
+      "subtitle": "切换图层，查看城市与区域情况。",
+      "system": "地图与视图",
+      "layout": "map",
+      "scope": "implemented",
+      "tabs": [
+        "城市",
+        "交通",
+        "电力",
+        "供水",
+        "人口",
+        "警务",
+        "污染",
+        "地价",
+        "服务"
+      ],
+      "active_tab": 0,
+      "fields": [
+        {
+          "label": "当前位置",
+          "value": "云岫城"
+        },
+        {
+          "label": "地图范围",
+          "value": "128 × 128"
+        },
+        {
+          "label": "图例",
+          "value": "建筑 · 网络 · 水域"
+        }
+      ],
+      "actions": [
+        "定位所选",
+        "返回城市"
+      ],
+      "states": [
+        {
+          "name": "点击定位",
+          "message": "选择地图位置后移动主镜头。",
+          "action": "定位"
+        },
+        {
+          "name": "图层切换",
+          "message": "按所选主题更新地图与图例。",
+          "action": "切换"
+        },
+        {
+          "name": "无数据",
+          "message": "未取得城市数据时显示空态。",
+          "action": "返回"
+        },
+        {
+          "name": "关闭",
+          "message": "返回主界面保留原视图。",
+          "action": "返回城市"
+        }
+      ],
+      "evidence": [
+        "reference/OpenSC2K/game/src/ui/city_windows/city_map_window.gd:1",
+        "reference/OpenSC2K/game/src/view/city_map_window_control.gd:12"
+      ],
+      "variant_note": "城市地图有9类18种子模式，统一皮肤并按参数切换；此页不宣称18张独立整屏均已绘制。",
+      "submodes": {
+        "城市": [
+          "建筑",
+          "分区"
+        ],
+        "交通": [
+          "道路",
+          "铁路",
+          "交通量"
+        ],
+        "电力": [
+          "电力"
+        ],
+        "供水": [
+          "水源供应"
+        ],
+        "人口": [
+          "密度",
+          "增长率"
+        ],
+        "警务": [
+          "犯罪",
+          "警务覆盖",
+          "警察局"
+        ],
+        "污染": [
+          "污染"
+        ],
+        "地价": [
+          "地价"
+        ],
+        "服务": [
+          "消防覆盖",
+          "消防局",
+          "学校",
+          "大学"
+        ]
+      },
+      "notes": [
+        "美术预览中的城市、文件、数值和内容为原创演示数据，未绑定运行游戏。"
+      ]
+    },
+    {
+      "id": "23-power-data",
+      "title": "数据视图 · 电力供应",
+      "subtitle": "切换图层，查看城市与区域情况。",
+      "system": "地图与视图",
+      "layout": "map",
+      "scope": "implemented",
+      "tabs": [
+        "电力供应",
+        "水源供应",
+        "环境",
+        "城市指标"
+      ],
+      "active_tab": 0,
+      "fields": [
+        {
+          "label": "图例一",
+          "value": "已供电"
+        },
+        {
+          "label": "图例二",
+          "value": "未供电"
+        },
+        {
+          "label": "图例三",
+          "value": "电力网络与设施"
+        },
+        {
+          "label": "查看方式",
+          "value": "等距覆盖图"
+        }
+      ],
+      "actions": [
+        "电力施工",
+        "城市视图"
+      ],
+      "states": [
+        {
+          "name": "无供电",
+          "message": "清楚区分未接入与已供电区域。",
+          "action": "铺设电线"
+        },
+        {
+          "name": "查询地块",
+          "message": "悬停/查询显示地块供应状态。",
+          "action": "查询"
+        },
+        {
+          "name": "数据刷新",
+          "message": "随模拟结果更新覆盖层。",
+          "action": "继续模拟"
+        },
+        {
+          "name": "返回",
+          "message": "恢复普通城市画面。",
+          "action": "城市视图"
+        }
+      ],
+      "evidence": [
+        "reference/OpenSC2K/game/src/view/city_data_view.gd:12"
+      ],
+      "notes": [
+        "美术预览中的城市、文件、数值和内容为原创演示数据，未绑定运行游戏。"
+      ]
+    },
+    {
+      "id": "24-water-data",
+      "title": "数据视图 · 水源供应",
+      "subtitle": "切换图层，查看城市与区域情况。",
+      "system": "地图与视图",
+      "layout": "map",
+      "scope": "implemented",
+      "tabs": [
+        "电力供应",
+        "水源供应",
+        "环境",
+        "城市指标"
+      ],
+      "active_tab": 1,
+      "fields": [
+        {
+          "label": "图例一",
+          "value": "有水供应"
+        },
+        {
+          "label": "图例二",
+          "value": "缺水 / 未接入"
+        },
+        {
+          "label": "网络",
+          "value": "主管与水管"
+        },
+        {
+          "label": "查看方式",
+          "value": "等距覆盖图"
+        }
+      ],
+      "actions": [
+        "供水施工",
+        "地下视图",
+        "城市视图"
+      ],
+      "states": [
+        {
+          "name": "缺水",
+          "message": "缺水区域与已供水区域清楚区分。",
+          "action": "检查水管"
+        },
+        {
+          "name": "设施不可用",
+          "message": "显示设施与连接状态。",
+          "action": "查询"
+        },
+        {
+          "name": "供给恢复",
+          "message": "更新图例与当前覆盖。",
+          "action": "继续模拟"
+        }
+      ],
+      "evidence": [
+        "reference/OpenSC2K/game/src/view/city_data_view.gd:12"
+      ],
+      "notes": [
+        "美术预览中的城市、文件、数值和内容为原创演示数据，未绑定运行游戏。"
+      ]
+    },
+    {
+      "id": "25-environment-data",
+      "title": "数据视图 · 环境与交通",
+      "subtitle": "切换图层，查看城市与区域情况。",
+      "system": "地图与视图",
+      "layout": "map",
+      "scope": "implemented",
+      "tabs": [
+        "污染",
+        "交通",
+        "地价",
+        "高程"
+      ],
+      "active_tab": 0,
+      "fields": [
+        {
+          "label": "图例",
+          "value": "低 → 高"
+        },
+        {
+          "label": "当前图层",
+          "value": "污染"
+        },
+        {
+          "label": "地块提示",
+          "value": "污染：低"
+        }
+      ],
+      "actions": [
+        "切换图层",
+        "查询地块",
+        "城市视图"
+      ],
+      "states": [
+        {
+          "name": "数值图层",
+          "message": "污染、交通和地价使用各自图例。",
+          "action": "切换"
+        },
+        {
+          "name": "高程",
+          "message": "显示地面高度与高低端点。",
+          "action": "查看高程"
+        },
+        {
+          "name": "无值",
+          "message": "未知地块不绘制虚构数值。",
+          "action": "返回"
+        },
+        {
+          "name": "返回",
+          "message": "保留镜头并恢复普通视图。",
+          "action": "城市视图"
+        }
+      ],
+      "evidence": [
+        "reference/OpenSC2K/game/src/view/city_data_view.gd:10"
+      ],
+      "notes": [
+        "美术预览中的城市、文件、数值和内容为原创演示数据，未绑定运行游戏。"
+      ]
+    },
+    {
+      "id": "26-city-data",
+      "title": "数据视图 · 城市指标",
+      "subtitle": "切换图层，查看城市与区域情况。",
+      "system": "地图与视图",
+      "layout": "map",
+      "scope": "implemented",
+      "tabs": [
+        "密度",
+        "增长",
+        "犯罪",
+        "警务",
+        "消防",
+        "分区"
+      ],
+      "active_tab": 1,
+      "fields": [
+        {
+          "label": "当前图层",
+          "value": "增长率"
+        },
+        {
+          "label": "负向图例",
+          "value": "衰退"
+        },
+        {
+          "label": "中间图例",
+          "value": "稳定"
+        },
+        {
+          "label": "正向图例",
+          "value": "增长"
+        }
+      ],
+      "actions": [
+        "查询地块",
+        "城市视图"
+      ],
+      "states": [
+        {
+          "name": "增长",
+          "message": "衰退、稳定、增长使用独立语义。",
+          "action": "查询"
+        },
+        {
+          "name": "服务覆盖",
+          "message": "警务与消防图层分别显示。",
+          "action": "切换图层"
+        },
+        {
+          "name": "分区",
+          "message": "按住宅、商业、工业密度显示分区。",
+          "action": "切换图层"
+        },
+        {
+          "name": "返回",
+          "message": "恢复建筑与原可见性选项。",
+          "action": "城市视图"
+        }
+      ],
+      "evidence": [
+        "reference/OpenSC2K/game/src/view/city_data_view.gd:11"
+      ],
+      "notes": [
+        "美术预览中的城市、文件、数值和内容为原创演示数据，未绑定运行游戏。"
+      ]
+    },
+    {
+      "id": "27-query",
+      "title": "建筑与地块查询",
+      "subtitle": "查看详情并选择下一步。",
+      "system": "查询",
+      "layout": "detail",
+      "scope": "implemented",
+      "tabs": [
+        "概览",
+        "技术数据",
+        "对象"
+      ],
+      "active_tab": 0,
+      "fields": [
+        {
+          "label": "对象",
+          "value": "住宅楼"
+        },
+        {
+          "label": "位置",
+          "value": "64, 48"
+        },
+        {
+          "label": "人口",
+          "value": "128"
+        },
+        {
+          "label": "供给",
+          "value": "电力与供水均已接入"
+        },
+        {
+          "label": "名称",
+          "value": "桂灯街住宅"
+        }
+      ],
+      "paragraphs": [
+        "查看周围街区，或编辑设施名称。"
+      ],
+      "actions": [
+        "对象操作",
+        "保存名称",
+        "关闭"
+      ],
+      "states": [
+        {
+          "name": "普通地块",
+          "message": "只显示适用的地形与地块字段。",
+          "action": "关闭"
+        },
+        {
+          "name": "可命名设施",
+          "message": "允许输入并提交设施名称。",
+          "action": "保存名称"
+        },
+        {
+          "name": "专属操作",
+          "message": "按对象显示图书馆、分析等操作。",
+          "action": "执行"
+        },
+        {
+          "name": "提交失败",
+          "message": "保持输入并显示原因。",
+          "action": "重试"
+        }
+      ],
+      "evidence": [
+        "reference/OpenSC2K/game/src/ui/tools/city_query_dialog.gd:49"
+      ],
+      "notes": [
+        "美术预览中的城市、文件、数值和内容为原创演示数据，未绑定运行游戏。"
+      ]
+    },
+    {
+      "id": "28-naming",
+      "title": "标牌与体育场命名",
+      "subtitle": "查看详情并选择下一步。",
+      "system": "查询与命名",
+      "layout": "detail",
+      "scope": "implemented",
+      "tabs": [
+        "标牌",
+        "体育场球队"
+      ],
+      "active_tab": 0,
+      "fields": [
+        {
+          "label": "位置",
+          "value": "64, 48"
+        },
+        {
+          "label": "标牌内容",
+          "value": "桂灯街"
+        },
+        {
+          "label": "长度限制",
+          "value": "城市格式允许的字数"
+        },
+        {
+          "label": "球队选择",
+          "value": "云岫队"
+        },
+        {
+          "label": "球队名",
+          "value": "云岫队"
+        }
+      ],
+      "actions": [
+        "保存",
+        "删除标牌",
+        "取消"
+      ],
+      "states": [
+        {
+          "name": "新标牌",
+          "message": "在目标位置输入标签。",
+          "action": "保存"
+        },
+        {
+          "name": "清空标牌",
+          "message": "按实际规则移除标牌。",
+          "action": "删除"
+        },
+        {
+          "name": "球队空态",
+          "message": "没有可选球队时提供说明。",
+          "action": "取消"
+        },
+        {
+          "name": "取消队名",
+          "message": "体育场可保留为未命名状态。",
+          "action": "返回"
+        }
+      ],
+      "evidence": [
+        "reference/OpenSC2K/game/src/ui/tools/city_sign_dialog.gd:13",
+        "reference/OpenSC2K/game/src/ui/tools/stadium_team_dialog.gd:16",
+        "reference/OpenSC2K/game/src/application/query_choices.gd:81"
+      ],
+      "notes": [
+        "美术预览中的城市、文件、数值和内容为原创演示数据，未绑定运行游戏。"
+      ]
+    },
+    {
+      "id": "29-trip-query",
+      "title": "出行查询 · Trip Query",
+      "subtitle": "切换图层，查看城市与区域情况。",
+      "system": "开发者查询",
+      "layout": "map",
+      "scope": "developer",
+      "fields": [
+        {
+          "label": "起点",
+          "value": "桂灯街住宅"
+        },
+        {
+          "label": "目的地",
+          "value": "可达目的地"
+        },
+        {
+          "label": "路径",
+          "value": "道路 → 商业街"
+        },
+        {
+          "label": "入口条件",
+          "value": "调试模式已启用"
+        }
+      ],
+      "actions": [
+        "选择起点",
+        "清除覆盖",
+        "返回"
+      ],
+      "states": [
+        {
+          "name": "未选起点",
+          "message": "点击有效地块开始出行查询。",
+          "action": "选择"
+        },
+        {
+          "name": "可达",
+          "message": "高亮可达目的地与当前路径。",
+          "action": "查询目的地"
+        },
+        {
+          "name": "不可达",
+          "message": "显示无可用连接的地块。",
+          "action": "另选目标"
+        },
+        {
+          "name": "未启用",
+          "message": "开发者入口关闭时隐藏。",
+          "action": "返回"
+        }
+      ],
+      "evidence": [
+        "reference/OpenSC2K/docs/debug-tools.md:9"
+      ],
+      "notes": [
+        "美术预览中的城市、文件、数值和内容为原创演示数据，未绑定运行游戏。"
+      ]
+    },
+    {
+      "id": "30-tile-inspector",
+      "title": "地块检查 · Tile Inspector",
+      "subtitle": "选择一项，查看详情或继续。",
+      "system": "开发者查询",
+      "layout": "table",
+      "scope": "developer",
+      "columns": [
+        "字段",
+        "当前值",
+        "说明"
+      ],
+      "rows": [
+        [
+          "坐标",
+          "64, 48",
+          "演示位置"
+        ],
+        [
+          "地形",
+          "由城市读取",
+          "地形数据"
+        ],
+        [
+          "建筑",
+          "由城市读取",
+          "对象与图块"
+        ],
+        [
+          "网络",
+          "由城市读取",
+          "连接状态"
+        ],
+        [
+          "模拟值",
+          "由城市读取",
+          "当前数据层"
+        ]
+      ],
+      "actions": [
+        "锁定地块",
+        "跟随指针",
+        "关闭"
+      ],
+      "states": [
+        {
+          "name": "跟随",
+          "message": "指针移动时更新地块数据。",
+          "action": "锁定"
+        },
+        {
+          "name": "锁定",
+          "message": "固定目标地块，便于查看。",
+          "action": "解除锁定"
+        },
+        {
+          "name": "无城市",
+          "message": "没有可检查的地块。",
+          "action": "打开城市"
+        },
+        {
+          "name": "未启用",
+          "message": "开发者入口关闭时隐藏。",
+          "action": "返回"
+        }
+      ],
+      "evidence": [
+        "reference/OpenSC2K/docs/debug-tools.md:9"
+      ],
+      "notes": [
+        "美术预览中的城市、文件、数值和内容为原创演示数据，未绑定运行游戏。"
+      ]
+    },
+    {
+      "id": "31-budget",
+      "title": "预算总览",
+      "subtitle": "选择一项，查看详情或继续。",
+      "system": "财政与条例",
+      "layout": "table",
+      "scope": "implemented",
+      "tabs": [
+        "预算",
+        "历史",
+        "债券",
+        "条例"
+      ],
+      "active_tab": 0,
+      "columns": [
+        "分类",
+        "税率 / 经费",
+        "年初至今",
+        "年末预计"
+      ],
+      "rows": [
+        [
+          "住宅税",
+          "7%",
+          "$2,160",
+          "$8,640"
+        ],
+        [
+          "商业税",
+          "7%",
+          "$1,240",
+          "$4,960"
+        ],
+        [
+          "工业税",
+          "7%",
+          "$1,680",
+          "$6,720"
+        ],
+        [
+          "警务经费",
+          "100%",
+          "-$1,200",
+          "-$4,800"
+        ],
+        [
+          "消防经费",
+          "100%",
+          "-$800",
+          "-$3,200"
+        ],
+        [
+          "教育与卫生",
+          "100%",
+          "-$1,400",
+          "-$5,600"
+        ]
+      ],
+      "fields": [
+        {
+          "label": "当前资金",
+          "value": "$18,420"
+        },
+        {
+          "label": "预计年末资金",
+          "value": "$21,360"
+        },
+        {
+          "label": "自动预算",
+          "value": "关闭"
+        }
+      ],
+      "actions": [
+        "确认预算",
+        "顾问",
+        "关闭"
+      ],
+      "states": [
+        {
+          "name": "年度预算",
+          "message": "年终暂停时复核年度收支。",
+          "action": "确认预算"
+        },
+        {
+          "name": "混合税率",
+          "message": "类别税率不同时显示混合值。",
+          "action": "展开明细"
+        },
+        {
+          "name": "资金告警",
+          "message": "预测赤字时突出赤字与建议。",
+          "action": "查看顾问"
+        },
+        {
+          "name": "已确认",
+          "message": "按输入更新税率与服务经费。",
+          "action": "返回城市"
+        }
+      ],
+      "evidence": [
+        "reference/OpenSC2K/game/src/ui/city_windows/budget_dialog.gd:201"
+      ],
+      "notes": [
+        "美术预览中的城市、文件、数值和内容为原创演示数据，未绑定运行游戏。"
+      ]
+    },
+    {
+      "id": "32-budget-history",
+      "title": "财政历史与明细",
+      "subtitle": "选择一项，查看详情或继续。",
+      "system": "财政与条例",
+      "layout": "table",
+      "scope": "implemented",
+      "tabs": [
+        "预算",
+        "历史",
+        "债券",
+        "条例"
+      ],
+      "active_tab": 1,
+      "columns": [
+        "分类",
+        "去年",
+        "今年已发生",
+        "年末预计"
+      ],
+      "rows": [
+        [
+          "税收",
+          "$18,200",
+          "$5,080",
+          "$20,320"
+        ],
+        [
+          "服务经费",
+          "-$14,600",
+          "-$3,400",
+          "-$13,600"
+        ],
+        [
+          "条例",
+          "-$760",
+          "-$190",
+          "-$760"
+        ],
+        [
+          "债券利息",
+          "-$300",
+          "-$75",
+          "-$300"
+        ],
+        [
+          "其他收支",
+          "$0",
+          "$0",
+          "$0"
+        ]
+      ],
+      "actions": [
+        "切换分类",
+        "返回预算",
+        "关闭"
+      ],
+      "states": [
+        {
+          "name": "无历史",
+          "message": "新城尚无完整年度资料。",
+          "action": "返回预算"
+        },
+        {
+          "name": "明细展开",
+          "message": "展示所选预算类别。",
+          "action": "切换分类"
+        },
+        {
+          "name": "历史只读",
+          "message": "历史值与当前可编辑税率分开。",
+          "action": "返回预算"
+        }
+      ],
+      "evidence": [
+        "reference/OpenSC2K/game/src/ui/city_windows/budget_dialog.gd:81"
+      ],
+      "notes": [
+        "美术预览中的城市、文件、数值和内容为原创演示数据，未绑定运行游戏。"
+      ]
+    },
+    {
+      "id": "33-bonds",
+      "title": "债券管理",
+      "subtitle": "选择一项，查看详情或继续。",
+      "system": "财政与条例",
+      "layout": "table",
+      "scope": "implemented",
+      "tabs": [
+        "预算",
+        "历史",
+        "债券",
+        "条例"
+      ],
+      "active_tab": 2,
+      "columns": [
+        "债券",
+        "本金",
+        "利率",
+        "状态"
+      ],
+      "rows": [
+        [
+          "债券 01",
+          "$10,000",
+          "3%",
+          "未偿还"
+        ],
+        [
+          "债券 02",
+          "$10,000",
+          "4%",
+          "未偿还"
+        ]
+      ],
+      "fields": [
+        {
+          "label": "未偿本金",
+          "value": "$20,000"
+        },
+        {
+          "label": "银行利率",
+          "value": "4%"
+        },
+        {
+          "label": "信用等级",
+          "value": "良好"
+        },
+        {
+          "label": "下一笔利率",
+          "value": "4%"
+        }
+      ],
+      "actions": [
+        "发行债券",
+        "偿还债券",
+        "返回"
+      ],
+      "states": [
+        {
+          "name": "无债券",
+          "message": "当前没有未偿债券。",
+          "action": "发行债券"
+        },
+        {
+          "name": "发行确认",
+          "message": "确认金额和利率后发行。",
+          "action": "确认发行"
+        },
+        {
+          "name": "偿还确认",
+          "message": "确认偿还所选债券。",
+          "action": "确认偿还"
+        },
+        {
+          "name": "资金不足",
+          "message": "当前资金不足以偿还。",
+          "action": "返回预算"
+        }
+      ],
+      "evidence": [
+        "reference/OpenSC2K/game/src/ui/city_windows/budget_dialog.gd:329"
+      ],
+      "notes": [
+        "美术预览中的城市、文件、数值和内容为原创演示数据，未绑定运行游戏。"
+      ]
+    },
+    {
+      "id": "34-budget-advisor",
+      "title": "财政顾问",
+      "subtitle": "查看详情并选择下一步。",
+      "system": "财政与条例",
+      "layout": "detail",
+      "scope": "implemented",
+      "fields": [
+        {
+          "label": "顾问分类",
+          "value": "公共服务"
+        },
+        {
+          "label": "当前问题",
+          "value": "经费与覆盖情况"
+        },
+        {
+          "label": "财政状况",
+          "value": "预计收支结余"
+        }
+      ],
+      "paragraphs": [
+        "公共服务的覆盖与经费，会影响居民的日常生活。",
+        "先检查设施服务范围，再结合财政状况逐步调整经费。"
+      ],
+      "actions": [
+        "返回预算",
+        "关闭"
+      ],
+      "states": [
+        {
+          "name": "正常建议",
+          "message": "显示当前分类的建议内容。",
+          "action": "返回预算"
+        },
+        {
+          "name": "数据不足",
+          "message": "缺少必要城市资料时说明原因。",
+          "action": "返回"
+        },
+        {
+          "name": "调整后",
+          "message": "预算更改后重新取得建议。",
+          "action": "重新查看"
+        }
+      ],
+      "evidence": [
+        "reference/OpenSC2K/game/src/ui/city_windows/budget_dialog.gd:425"
+      ],
+      "notes": [
+        "美术预览中的城市、文件、数值和内容为原创演示数据，未绑定运行游戏。"
+      ]
+    },
+    {
+      "id": "35-ordinances",
+      "title": "城市条例",
+      "subtitle": "选择一项，查看详情或继续。",
+      "system": "财政与条例",
+      "layout": "table",
+      "scope": "implemented",
+      "tabs": [
+        "财政",
+        "卫生",
+        "安全",
+        "推广",
+        "其他"
+      ],
+      "active_tab": 0,
+      "columns": [
+        "条例",
+        "状态",
+        "年度预算影响"
+      ],
+      "rows": [
+        [
+          "1% 销售税",
+          "关闭",
+          "+$1,200"
+        ],
+        [
+          "1% 所得税",
+          "开启",
+          "+$1,200"
+        ],
+        [
+          "禁烟条例",
+          "开启",
+          "-$450"
+        ],
+        [
+          "免费诊所",
+          "关闭",
+          "-$900"
+        ],
+        [
+          "社区守望",
+          "开启",
+          "-$360"
+        ],
+        [
+          "旅游推广",
+          "关闭",
+          "-$600"
+        ]
+      ],
+      "actions": [
+        "切换所选",
+        "返回预算",
+        "关闭"
+      ],
+      "states": [
+        {
+          "name": "开启",
+          "message": "勾选后更新条例与预计费用。",
+          "action": "确认"
+        },
+        {
+          "name": "关闭",
+          "message": "取消后更新年度预算影响。",
+          "action": "确认"
+        },
+        {
+          "name": "失败",
+          "message": "未能写入城市条例，保留旧状态。",
+          "action": "重试"
+        },
+        {
+          "name": "说明",
+          "message": "查看条例作用与支出语义。",
+          "action": "查看说明"
+        }
+      ],
+      "evidence": [
+        "reference/OpenSC2K/game/src/simulation/economy/ordinance_command.gd:24"
+      ],
+      "notes": [
+        "美术预览中的城市、文件、数值和内容为原创演示数据，未绑定运行游戏。"
+      ]
+    },
+    {
+      "id": "36-population",
+      "title": "人口统计",
+      "subtitle": "切换指标，观察城市变化。",
+      "system": "城市报告",
+      "layout": "chart",
+      "scope": "implemented",
+      "tabs": [
+        "人口",
+        "卫生",
+        "教育"
+      ],
+      "active_tab": 0,
+      "columns": [
+        "年龄段",
+        "人数",
+        "占比"
+      ],
+      "rows": [
+        [
+          "0–19",
+          "2,570",
+          "20%"
+        ],
+        [
+          "20–39",
+          "4,498",
+          "35%"
+        ],
+        [
+          "40–59",
+          "3,855",
+          "30%"
+        ],
+        [
+          "60以上",
+          "1,927",
+          "15%"
+        ]
+      ],
+      "fields": [
+        {
+          "label": "总人口",
+          "value": "12,850"
+        },
+        {
+          "label": "统计来源",
+          "value": "当前城市"
+        }
+      ],
+      "actions": [
+        "卫生报告",
+        "教育报告",
+        "关闭"
+      ],
+      "states": [
+        {
+          "name": "空城",
+          "message": "人口为零时显示空态。",
+          "action": "返回城市"
+        },
+        {
+          "name": "查看分布",
+          "message": "按实际年龄组绘制分布。",
+          "action": "查看"
+        },
+        {
+          "name": "更新",
+          "message": "随城市模拟结果刷新。",
+          "action": "继续模拟"
+        }
+      ],
+      "evidence": [
+        "reference/OpenSC2K/game/src/ui/city_windows/city_population_window.gd:19"
+      ],
+      "notes": [
+        "美术预览中的城市、文件、数值和内容为原创演示数据，未绑定运行游戏。"
+      ]
+    },
+    {
+      "id": "37-health",
+      "title": "居民卫生",
+      "subtitle": "切换指标，观察城市变化。",
+      "system": "城市报告",
+      "layout": "chart",
+      "scope": "implemented",
+      "tabs": [
+        "人口",
+        "卫生",
+        "教育"
+      ],
+      "active_tab": 1,
+      "fields": [
+        {
+          "label": "卫生指标",
+          "value": "平均寿命 72岁"
+        },
+        {
+          "label": "年龄结构",
+          "value": "20组年龄统计"
+        },
+        {
+          "label": "查看重点",
+          "value": "医疗与寿命状况"
+        }
+      ],
+      "paragraphs": [
+        "查看不同年龄居民的寿命与卫生状况。"
+      ],
+      "actions": [
+        "人口报告",
+        "教育报告",
+        "关闭"
+      ],
+      "states": [
+        {
+          "name": "无人口",
+          "message": "暂未产生居民卫生资料。",
+          "action": "返回"
+        },
+        {
+          "name": "低指标",
+          "message": "保留明确指标和语义提示。",
+          "action": "查看医院"
+        },
+        {
+          "name": "刷新",
+          "message": "使用当前模拟快照更新图表。",
+          "action": "继续模拟"
+        }
+      ],
+      "evidence": [
+        "reference/OpenSC2K/game/src/view/population_window_control.gd:126"
+      ],
+      "notes": [
+        "美术预览中的城市、文件、数值和内容为原创演示数据，未绑定运行游戏。"
+      ]
+    },
+    {
+      "id": "38-education",
+      "title": "居民教育",
+      "subtitle": "切换指标，观察城市变化。",
+      "system": "城市报告",
+      "layout": "chart",
+      "scope": "implemented",
+      "tabs": [
+        "人口",
+        "卫生",
+        "教育"
+      ],
+      "active_tab": 2,
+      "fields": [
+        {
+          "label": "教育指标",
+          "value": "平均教育水平 EQ 105"
+        },
+        {
+          "label": "年龄结构",
+          "value": "20组年龄统计"
+        },
+        {
+          "label": "查看重点",
+          "value": "各年龄组教育水平"
+        }
+      ],
+      "paragraphs": [
+        "查看各年龄组的教育水平，了解城市的学习需求。"
+      ],
+      "actions": [
+        "人口报告",
+        "卫生报告",
+        "关闭"
+      ],
+      "states": [
+        {
+          "name": "无人口",
+          "message": "暂未产生居民教育资料。",
+          "action": "返回"
+        },
+        {
+          "name": "低指标",
+          "message": "保留明确指标和语义提示。",
+          "action": "查看学校"
+        },
+        {
+          "name": "刷新",
+          "message": "使用当前模拟快照更新图表。",
+          "action": "继续模拟"
+        }
+      ],
+      "evidence": [
+        "reference/OpenSC2K/game/src/view/population_window_control.gd:126"
+      ],
+      "notes": [
+        "美术预览中的城市、文件、数值和内容为原创演示数据，未绑定运行游戏。"
+      ]
+    },
+    {
+      "id": "39-industry-ratios",
+      "title": "产业结构",
+      "subtitle": "切换指标，观察城市变化。",
+      "system": "城市报告",
+      "layout": "chart",
+      "scope": "implemented",
+      "tabs": [
+        "产业比例",
+        "税率",
+        "需求"
+      ],
+      "active_tab": 0,
+      "columns": [
+        "行业",
+        "比例",
+        "趋势"
+      ],
+      "rows": [
+        [
+          "钢铁与采矿",
+          "18%",
+          "示例"
+        ],
+        [
+          "纺织",
+          "12%",
+          "示例"
+        ],
+        [
+          "石化",
+          "10%",
+          "示例"
+        ],
+        [
+          "食品",
+          "22%",
+          "示例"
+        ],
+        [
+          "建筑",
+          "20%",
+          "示例"
+        ],
+        [
+          "汽车",
+          "18%",
+          "示例"
+        ]
+      ],
+      "paragraphs": [
+        "行业还包括航空、金融、媒体、电子和旅游。向下滚动可查看完整产业列表。"
+      ],
+      "actions": [
+        "税率与需求",
+        "关闭"
+      ],
+      "states": [
+        {
+          "name": "无产业",
+          "message": "当前城市没有产业统计。",
+          "action": "返回"
+        },
+        {
+          "name": "滚动查看",
+          "message": "列出全部十一类行业。",
+          "action": "查看后续"
+        },
+        {
+          "name": "切换",
+          "message": "比例、税率和需求分别呈现。",
+          "action": "切换页签"
+        }
+      ],
+      "evidence": [
+        "reference/OpenSC2K/game/src/view/industry_window_control.gd:20"
+      ],
+      "notes": [
+        "美术预览中的城市、文件、数值和内容为原创演示数据，未绑定运行游戏。"
+      ]
+    },
+    {
+      "id": "40-industry-tax-demand",
+      "title": "产业税率与需求",
+      "subtitle": "切换指标，观察城市变化。",
+      "system": "城市报告",
+      "layout": "chart",
+      "scope": "implemented",
+      "tabs": [
+        "产业比例",
+        "税率",
+        "需求"
+      ],
+      "active_tab": 1,
+      "columns": [
+        "行业",
+        "附加税",
+        "需求"
+      ],
+      "rows": [
+        [
+          "钢铁与采矿",
+          "附税0%",
+          "需求28%"
+        ],
+        [
+          "纺织",
+          "附税0%",
+          "需求22%"
+        ],
+        [
+          "石化",
+          "附税0%",
+          "需求45%"
+        ],
+        [
+          "食品",
+          "附税0%",
+          "需求18%"
+        ],
+        [
+          "建筑",
+          "附税0%",
+          "需求9%"
+        ],
+        [
+          "汽车",
+          "附税0%",
+          "需求32%"
+        ]
+      ],
+      "paragraphs": [
+        "拖动柱条调整所选行业的附加税；按住 Alt 可同时调整全部行业。",
+        "切换需求页签，查看各行业当前的市场需求。"
+      ],
+      "actions": [
+        "需求视图",
+        "产业比例",
+        "关闭"
+      ],
+      "states": [
+        {
+          "name": "编辑税率",
+          "message": "拖动所选行业后更新税率。",
+          "action": "应用"
+        },
+        {
+          "name": "全部行业",
+          "message": "Alt 调整适用于所有行业。",
+          "action": "应用全部"
+        },
+        {
+          "name": "无数据",
+          "message": "显示空图与原因，保留页签。",
+          "action": "返回"
+        },
+        {
+          "name": "需求",
+          "message": "切换为当前行业需求。",
+          "action": "查看需求"
+        }
+      ],
+      "evidence": [
+        "reference/OpenSC2K/game/src/view/industry_window_control.gd:8"
+      ],
+      "variant_note": "税率与需求为不同参数状态；本页同时规定二者内容，不等于两张独立原画。",
+      "notes": [
+        "美术预览中的城市、文件、数值和内容为原创演示数据，未绑定运行游戏。"
+      ]
+    },
+    {
+      "id": "41-graphs",
+      "title": "城市趋势图",
+      "subtitle": "切换指标，观察城市变化。",
+      "system": "城市报告",
+      "layout": "chart",
+      "scope": "implemented",
+      "tabs": [
+        "一年",
+        "十年",
+        "百年"
+      ],
+      "active_tab": 0,
+      "fields": [
+        {
+          "label": "已选指标",
+          "value": "人口 · 商业 · 工业 · 城市规模"
+        },
+        {
+          "label": "其他指标",
+          "value": "交通 / 污染 / 地价 / 犯罪"
+        },
+        {
+          "label": "供给指标",
+          "value": "电力% / 水%"
+        },
+        {
+          "label": "社会指标",
+          "value": "卫生 / 教育 / 失业率"
+        },
+        {
+          "label": "全国指标",
+          "value": "GNP / 全国人口 / 联邦利率"
+        }
+      ],
+      "actions": [
+        "选择指标",
+        "关闭"
+      ],
+      "states": [
+        {
+          "name": "无历史",
+          "message": "历史点不足时显示空态。",
+          "action": "继续模拟"
+        },
+        {
+          "name": "无选中指标",
+          "message": "至少选择一项显示曲线。",
+          "action": "选择指标"
+        },
+        {
+          "name": "时间切换",
+          "message": "一年、十年、百年使用对应历史序列。",
+          "action": "切换"
+        },
+        {
+          "name": "多指标",
+          "message": "图例颜色与末端数值保持一致。",
+          "action": "查看"
+        }
+      ],
+      "evidence": [
+        "reference/OpenSC2K/game/src/view/city_graph_control.gd:11"
+      ],
+      "notes": [
+        "美术预览中的城市、文件、数值和内容为原创演示数据，未绑定运行游戏。"
+      ]
+    },
+    {
+      "id": "42-neighbors",
+      "title": "邻城与全国",
+      "subtitle": "切换图层，查看城市与区域情况。",
+      "system": "城市报告",
+      "layout": "map",
+      "scope": "implemented",
+      "fields": [
+        {
+          "label": "中心城市",
+          "value": "云岫城"
+        },
+        {
+          "label": "北侧邻城",
+          "value": "北辰城"
+        },
+        {
+          "label": "东侧邻城",
+          "value": "东湾城"
+        },
+        {
+          "label": "南侧邻城",
+          "value": "南麓城"
+        },
+        {
+          "label": "西侧邻城",
+          "value": "西岭城"
+        },
+        {
+          "label": "全国人口",
+          "value": "1,280万"
+        }
+      ],
+      "actions": [
+        "城市地图",
+        "关闭"
+      ],
+      "states": [
+        {
+          "name": "邻城资料",
+          "message": "以中心与四邻城关系展示人口。",
+          "action": "查看"
+        },
+        {
+          "name": "无城市",
+          "message": "没有邻城数据可显示。",
+          "action": "打开城市"
+        },
+        {
+          "name": "连接提示",
+          "message": "道路/高速连接通过施工确认完成。",
+          "action": "返回施工"
+        }
+      ],
+      "evidence": [
+        "reference/OpenSC2K/game/src/ui/city_windows/city_simnation_window.gd:17"
+      ],
+      "notes": [
+        "美术预览中的城市、文件、数值和内容为原创演示数据，未绑定运行游戏。"
+      ]
+    },
+    {
+      "id": "43-newspaper",
+      "title": "城市报纸",
+      "subtitle": "查看详情并选择下一步。",
+      "system": "城市资讯",
+      "layout": "detail",
+      "scope": "implemented",
+      "tabs": [
+        "当前报纸",
+        "往期",
+        "订阅",
+        "号外"
+      ],
+      "active_tab": 0,
+      "fields": [
+        {
+          "label": "报纸",
+          "value": "城市日报（原创演示）"
+        },
+        {
+          "label": "日期",
+          "value": "1950年 3月"
+        },
+        {
+          "label": "期号",
+          "value": "第12期"
+        }
+      ],
+      "paragraphs": [
+        "桂灯街新添居民，城市发展迎来新的机会。",
+        "市政提醒：建设新区时，请同步检查电力、水源和道路连接。",
+        "让街区通达，让生活便利。愿每位市民在这里安居。"
+      ],
+      "actions": [
+        "上一份",
+        "下一份",
+        "关闭"
+      ],
+      "states": [
+        {
+          "name": "没有报纸",
+          "message": "当前新闻队列为空。",
+          "action": "返回城市"
+        },
+        {
+          "name": "正文不可用",
+          "message": "未取得报纸文字或图片资源。",
+          "action": "导入数据"
+        },
+        {
+          "name": "订阅",
+          "message": "菜单分别控制订阅与号外。",
+          "action": "切换订阅"
+        },
+        {
+          "name": "新一期",
+          "message": "显示本期报纸标题与日期。",
+          "action": "阅读"
+        }
+      ],
+      "evidence": [
+        "reference/OpenSC2K/game/src/ui/newspaper/newspaper_dialog.gd:159"
+      ],
+      "notes": [
+        "美术预览中的城市、文件、数值和内容为原创演示数据，未绑定运行游戏。",
+        "报纸文章为原创演示，不复制或冒称原作新闻资料。",
+        "报纸文章为原创演示，不复制或冒称原作新闻资料。"
+      ]
+    },
+    {
+      "id": "44-settings-general",
+      "title": "设置 · 通用",
+      "subtitle": "选择选项并查看说明。",
+      "system": "设置",
+      "layout": "settings",
+      "scope": "implemented",
+      "tabs": [
+        "通用",
+        "界面",
+        "音频",
+        "画面",
+        "操作",
+        "导入数据",
+        "模组"
+      ],
+      "active_tab": 0,
+      "fields": [
+        {
+          "label": "默认市长名",
+          "value": "云岫"
+        },
+        {
+          "label": "语言",
+          "value": "简体中文"
+        },
+        {
+          "label": "最近自动存档",
+          "value": "开启 · 保留最近十分钟"
+        },
+        {
+          "label": "定期检查更新",
+          "value": "开启"
+        },
+        {
+          "label": "最近检查",
+          "value": "尚未检查"
+        }
+      ],
+      "actions": [
+        "立即检查",
+        "关闭"
+      ],
+      "states": [
+        {
+          "name": "已更改",
+          "message": "选项立即应用；文字离开输入框时保存。",
+          "action": "关闭"
+        },
+        {
+          "name": "检查中",
+          "message": "正在取得版本信息。",
+          "action": "等待"
+        },
+        {
+          "name": "检查失败",
+          "message": "未取得更新信息，可重试。",
+          "action": "重新检查"
+        }
+      ],
+      "evidence": [
+        "reference/OpenSC2K/game/src/ui/settings/app_settings_dialog.tscn:34"
+      ],
+      "notes": [
+        "美术预览中的城市、文件、数值和内容为原创演示数据，未绑定运行游戏。"
+      ]
+    },
+    {
+      "id": "45-settings-ui",
+      "title": "设置 · 界面",
+      "subtitle": "选择选项并查看说明。",
+      "system": "设置",
+      "layout": "settings",
+      "scope": "implemented",
+      "tabs": [
+        "通用",
+        "界面",
+        "音频",
+        "画面",
+        "操作",
+        "导入数据",
+        "模组"
+      ],
+      "active_tab": 1,
+      "fields": [
+        {
+          "label": "主题",
+          "value": "浅色"
+        },
+        {
+          "label": "半透明界面",
+          "value": "开启"
+        },
+        {
+          "label": "UI 缩放",
+          "value": "2.0"
+        },
+        {
+          "label": "全屏",
+          "value": "关闭"
+        }
+      ],
+      "actions": [
+        "关闭"
+      ],
+      "states": [
+        {
+          "name": "即时预览",
+          "message": "主题与缩放即时应用。",
+          "action": "关闭"
+        },
+        {
+          "name": "窄窗口",
+          "message": "内容允许滚动，主操作保持可见。",
+          "action": "继续"
+        },
+        {
+          "name": "返回",
+          "message": "关闭后保留所选界面设置。",
+          "action": "关闭"
+        }
+      ],
+      "evidence": [
+        "reference/OpenSC2K/game/src/ui/settings/app_settings_dialog.tscn:111"
+      ],
+      "notes": [
+        "美术预览中的城市、文件、数值和内容为原创演示数据，未绑定运行游戏。"
+      ]
+    },
+    {
+      "id": "46-settings-audio",
+      "title": "设置 · 音频",
+      "subtitle": "选择选项并查看说明。",
+      "system": "设置",
+      "layout": "settings",
+      "scope": "implemented",
+      "tabs": [
+        "通用",
+        "界面",
+        "音频",
+        "画面",
+        "操作",
+        "导入数据",
+        "模组"
+      ],
+      "active_tab": 2,
+      "fields": [
+        {
+          "label": "音乐音量",
+          "value": "70%"
+        },
+        {
+          "label": "音效音量",
+          "value": "80%"
+        },
+        {
+          "label": "城市声音",
+          "value": "默认"
+        },
+        {
+          "label": "后台播放",
+          "value": "关闭"
+        },
+        {
+          "label": "界面音效",
+          "value": "开启"
+        },
+        {
+          "label": "随机播放全部曲目",
+          "value": "开启"
+        },
+        {
+          "label": "SoundFont",
+          "value": "系统默认"
+        },
+        {
+          "label": "自定义音色文件",
+          "value": "未选择"
+        }
+      ],
+      "actions": [
+        "浏览音色",
+        "关闭"
+      ],
+      "states": [
+        {
+          "name": "音色未选",
+          "message": "使用可用的系统默认音色。",
+          "action": "关闭"
+        },
+        {
+          "name": "自定义失败",
+          "message": "音色路径或格式不可用时说明原因。",
+          "action": "重新选择"
+        },
+        {
+          "name": "静音",
+          "message": "音量为零时保持明确静音反馈。",
+          "action": "调整音量"
+        }
+      ],
+      "evidence": [
+        "reference/OpenSC2K/game/src/ui/settings/app_settings_dialog.tscn:186"
+      ],
+      "notes": [
+        "美术预览中的城市、文件、数值和内容为原创演示数据，未绑定运行游戏。"
+      ]
+    },
+    {
+      "id": "47-settings-graphics",
+      "title": "设置 · 画面",
+      "subtitle": "选择选项并查看说明。",
+      "system": "设置",
+      "layout": "settings",
+      "scope": "implemented",
+      "tabs": [
+        "通用",
+        "界面",
+        "音频",
+        "画面",
+        "操作",
+        "导入数据",
+        "模组"
+      ],
+      "active_tab": 3,
+      "fields": [
+        {
+          "label": "渲染器",
+          "value": "GPU"
+        },
+        {
+          "label": "图形尺寸",
+          "value": "按缩放级别设置"
+        },
+        {
+          "label": "概览 10%",
+          "value": "中"
+        },
+        {
+          "label": "普通 100%",
+          "value": "大"
+        },
+        {
+          "label": "高清图形包",
+          "value": "未加载"
+        },
+        {
+          "label": "原图修正",
+          "value": "开启"
+        },
+        {
+          "label": "暗色地下视图",
+          "value": "开启"
+        }
+      ],
+      "actions": [
+        "图形包设置",
+        "关闭"
+      ],
+      "states": [
+        {
+          "name": "GPU不可用",
+          "message": "初始化失败时使用 CPU 渲染回退。",
+          "action": "切换CPU"
+        },
+        {
+          "name": "高清包缺失",
+          "message": "未加载高清包时禁用高清开关。",
+          "action": "导入数据"
+        },
+        {
+          "name": "互斥选项",
+          "message": "高清图形与原图修正不能同时开启。",
+          "action": "调整"
+        },
+        {
+          "name": "缩放约束",
+          "message": "高缩放级别不能采用更小图形尺寸。",
+          "action": "调整"
+        }
+      ],
+      "evidence": [
+        "reference/OpenSC2K/game/src/ui/settings/app_settings_dialog.tscn:332"
+      ],
+      "notes": [
+        "美术预览中的城市、文件、数值和内容为原创演示数据，未绑定运行游戏。"
+      ]
+    },
+    {
+      "id": "48-settings-controls",
+      "title": "设置 · 操作",
+      "subtitle": "选择选项并查看说明。",
+      "system": "设置",
+      "layout": "settings",
+      "scope": "implemented",
+      "tabs": [
+        "通用",
+        "界面",
+        "音频",
+        "画面",
+        "操作",
+        "导入数据",
+        "模组"
+      ],
+      "active_tab": 4,
+      "fields": [
+        {
+          "label": "移动镜头",
+          "value": "方向键"
+        },
+        {
+          "label": "地图拖动",
+          "value": "鼠标中键"
+        },
+        {
+          "label": "缩放",
+          "value": "滚轮"
+        },
+        {
+          "label": "旋转",
+          "value": "未绑定"
+        },
+        {
+          "label": "暂停",
+          "value": "未绑定"
+        },
+        {
+          "label": "预算",
+          "value": "未绑定"
+        },
+        {
+          "label": "捕获输入",
+          "value": "选择操作后按键或鼠标键"
+        }
+      ],
+      "actions": [
+        "恢复默认",
+        "关闭"
+      ],
+      "states": [
+        {
+          "name": "等待绑定",
+          "message": "按下新按键或鼠标键完成绑定。",
+          "action": "按键"
+        },
+        {
+          "name": "取消捕获",
+          "message": "按实际取消键结束捕获。",
+          "action": "取消"
+        },
+        {
+          "name": "恢复默认",
+          "message": "确认后重置全部键盘和鼠标绑定。",
+          "action": "确认重置"
+        },
+        {
+          "name": "已保存",
+          "message": "绑定修改后立即保存。",
+          "action": "关闭"
+        }
+      ],
+      "evidence": [
+        "reference/OpenSC2K/game/src/ui/settings/controls_binding_list.gd:1"
+      ],
+      "notes": [
+        "美术预览中的城市、文件、数值和内容为原创演示数据，未绑定运行游戏。"
+      ]
+    },
+    {
+      "id": "49-settings-data",
+      "title": "设置 · 导入数据",
+      "subtitle": "选择选项并查看说明。",
+      "system": "设置",
+      "layout": "settings",
+      "scope": "implemented",
+      "tabs": [
+        "通用",
+        "界面",
+        "音频",
+        "画面",
+        "操作",
+        "导入数据",
+        "模组"
+      ],
+      "active_tab": 5,
+      "fields": [
+        {
+          "label": "图形包",
+          "value": "自动 pack.json"
+        },
+        {
+          "label": "音效包",
+          "value": "自动 pack.json"
+        },
+        {
+          "label": "音乐包",
+          "value": "自动 pack.json"
+        },
+        {
+          "label": "数据包",
+          "value": "自动 pack.json"
+        },
+        {
+          "label": "高清图块包",
+          "value": "未选择"
+        },
+        {
+          "label": "加载结果",
+          "value": "四类默认包已加载"
+        }
+      ],
+      "actions": [
+        "导入原作资料",
+        "选择资源包",
+        "关闭"
+      ],
+      "states": [
+        {
+          "name": "未加载",
+          "message": "显示缺失类别与可用入口。",
+          "action": "导入"
+        },
+        {
+          "name": "包无效",
+          "message": "显示格式、路径或资源检查错误。",
+          "action": "重新选择"
+        },
+        {
+          "name": "部分成功",
+          "message": "分别显示成功和失败的类别。",
+          "action": "查看报告"
+        },
+        {
+          "name": "已加载",
+          "message": "显示实际包名与生效状态。",
+          "action": "关闭"
+        }
+      ],
+      "evidence": [
+        "reference/OpenSC2K/game/src/ui/settings/app_settings_dialog.tscn:561"
+      ],
+      "notes": [
+        "美术预览中的城市、文件、数值和内容为原创演示数据，未绑定运行游戏。"
+      ]
+    },
+    {
+      "id": "50-settings-mods",
+      "title": "设置 · 模组",
+      "subtitle": "选择选项并查看说明。",
+      "system": "设置",
+      "layout": "table",
+      "scope": "implemented",
+      "tabs": [
+        "通用",
+        "界面",
+        "音频",
+        "画面",
+        "操作",
+        "导入数据",
+        "模组"
+      ],
+      "active_tab": 6,
+      "fields": [
+        {
+          "label": "模组目录",
+          "value": "mods"
+        }
+      ],
+      "actions": [
+        "刷新列表",
+        "关闭"
+      ],
+      "states": [
+        {
+          "name": "无模组",
+          "message": "mods 目录尚无可用模组。",
+          "action": "刷新"
+        },
+        {
+          "name": "已启用",
+          "message": "启用状态立即应用。",
+          "action": "关闭"
+        },
+        {
+          "name": "启动失败",
+          "message": "显示所属模组与错误原因。",
+          "action": "查看错误"
+        },
+        {
+          "name": "已停用",
+          "message": "关闭该模组并更新状态。",
+          "action": "关闭"
+        }
+      ],
+      "evidence": [
+        "reference/OpenSC2K/game/src/ui/settings/mods_settings_panel.gd:1"
+      ],
+      "notes": [
+        "美术预览中的城市、文件、数值和内容为原创演示数据，未绑定运行游戏。",
+        "三个模组为原创演示列表，不表示已安装或实际运行了这些模组。",
+        "三个模组为原创演示列表，不表示已安装或实际运行了这些模组。"
+      ],
+      "columns": [
+        "名称",
+        "版本",
+        "状态",
+        "启用"
+      ],
+      "rows": [
+        [
+          "城市小记",
+          "1.0",
+          "运行正常",
+          "开启"
+        ],
+        [
+          "税务便笺",
+          "1.0",
+          "已停用",
+          "关闭"
+        ],
+        [
+          "道路助手",
+          "0.2",
+          "载入错误",
+          "关闭"
+        ]
+      ]
+    },
+    {
+      "id": "51-import-assets",
+      "title": "资源导入 · 进度与结果",
+      "subtitle": "正在读取游戏文件，请稍候。",
+      "system": "资源与辅助",
+      "layout": "table",
+      "scope": "implemented",
+      "columns": [
+        "资源类别",
+        "选择",
+        "状态"
+      ],
+      "rows": [
+        [
+          "图形",
+          "已选",
+          "完成"
+        ],
+        [
+          "音效",
+          "已选",
+          "完成"
+        ],
+        [
+          "音乐",
+          "已选",
+          "读取中"
+        ],
+        [
+          "数据",
+          "已选",
+          "等待"
+        ]
+      ],
+      "fields": [
+        {
+          "label": "来源",
+          "value": "自有游戏目录"
+        },
+        {
+          "label": "目标",
+          "value": "本项目资源包目录"
+        }
+      ],
+      "actions": [
+        "正在导入"
+      ],
+      "states": [
+        {
+          "name": "无有效输入",
+          "message": "选择来源与至少一种资源类别。",
+          "action": "浏览"
+        },
+        {
+          "name": "导入中",
+          "message": "读取游戏文件并生成资源包，锁定重复提交。",
+          "action": "等待"
+        },
+        {
+          "name": "部分完成",
+          "message": "逐类别列出缺失与失败。",
+          "action": "查看报告"
+        },
+        {
+          "name": "导入失败",
+          "message": "保留来源选择并显示原因。",
+          "action": "重试"
+        },
+        {
+          "name": "成功",
+          "message": "列出已生成资源包与激活结果。",
+          "action": "返回主菜单"
+        }
+      ],
+      "evidence": [
+        "reference/OpenSC2K/game/src/ui/settings/sc2_asset_import_dialog.gd:36"
+      ],
+      "notes": [
+        "美术预览中的城市、文件、数值和内容为原创演示数据，未绑定运行游戏。",
+        "当前画面展示导入忙碌状态，按钮禁用；未执行真实资源导入。",
+        "当前画面展示导入忙碌状态，按钮禁用；未执行真实资源导入。"
+      ],
+      "actionsBusy": true
+    },
+    {
+      "id": "52-updates",
+      "title": "检查更新",
+      "subtitle": "查看提示后选择下一步。",
+      "system": "资源与辅助",
+      "layout": "dialog",
+      "scope": "implemented",
+      "fields": [
+        {
+          "label": "当前版本",
+          "value": "0.1（演示）"
+        },
+        {
+          "label": "可用版本",
+          "value": "0.2（演示）"
+        }
+      ],
+      "paragraphs": [
+        "发现可用的新版本。",
+        "打开下载页面，查看版本说明并下载安装。"
+      ],
+      "actions": [
+        "下载页面",
+        "跳过此版本",
+        "关闭"
+      ],
+      "states": [
+        {
+          "name": "检查中",
+          "message": "等待版本检查结果。",
+          "action": "等待"
+        },
+        {
+          "name": "发现更新",
+          "message": "显示当前与可用版本。",
+          "action": "下载页面"
+        },
+        {
+          "name": "已是最新",
+          "message": "显示已完成检查的结果。",
+          "action": "关闭"
+        },
+        {
+          "name": "失败",
+          "message": "显示检查失败原因。",
+          "action": "重试"
+        }
+      ],
+      "evidence": [
+        "reference/OpenSC2K/game/src/ui/settings/update_check_dialog.gd:27"
+      ],
+      "notes": [
+        "美术预览中的城市、文件、数值和内容为原创演示数据，未绑定运行游戏。",
+        "两个版本号是美术演示值，不是OpenSC2K的当前或可用版本。",
+        "两个版本号是美术演示值，不是OpenSC2K的当前或可用版本。"
+      ]
+    },
+    {
+      "id": "53-help-about",
+      "title": "帮助与关于",
+      "subtitle": "查看详情并选择下一步。",
+      "system": "资源与辅助",
+      "layout": "detail",
+      "scope": "implemented",
+      "tabs": [
+        "操作帮助",
+        "关于",
+        "来源与许可"
+      ],
+      "active_tab": 0,
+      "paragraphs": [
+        "建设分区、铺设道路，连接电力与水网，配置公共服务。",
+        "使用预算、条例、地图和图表，观察城市运行。",
+        "云间城记 · 城市经营。",
+        "功能参考 OpenSC2K。来源与许可见交付文档。"
+      ],
+      "actions": [
+        "控件帮助",
+        "关于项目",
+        "关闭"
+      ],
+      "states": [
+        {
+          "name": "控件帮助",
+          "message": "显示当前按钮与工具的用途。",
+          "action": "查看"
+        },
+        {
+          "name": "缺失文字",
+          "message": "说明帮助资料未导入。",
+          "action": "导入数据"
+        },
+        {
+          "name": "返回",
+          "message": "关闭后回到此前界面。",
+          "action": "关闭"
+        }
+      ],
+      "evidence": [
+        "reference/OpenSC2K/game/src/ui/settings/about_dialog.gd:1"
+      ],
+      "notes": [
+        "美术预览中的城市、文件、数值和内容为原创演示数据，未绑定运行游戏。"
+      ]
+    },
+    {
+      "id": "54-library",
+      "title": "图书馆 · 阅读与思考",
+      "subtitle": "查看详情并选择下一步。",
+      "system": "建筑专属操作",
+      "layout": "detail",
+      "scope": "implemented",
+      "tabs": [
+        "阅读",
+        "思考"
+      ],
+      "active_tab": 0,
+      "paragraphs": [
+        "城依山而筑，水绕街而行。让道路通达，也为树木留一片阴凉。",
+        "繁荣来自细处：可靠的电与水、安静的学堂、及时抵达的援助。",
+        "市民的日常，是这座城最重要的风景。"
+      ],
+      "actions": [
+        "思考",
+        "关闭"
+      ],
+      "states": [
+        {
+          "name": "资源可用",
+          "message": "展示实际取得的阅读内容。",
+          "action": "阅读"
+        },
+        {
+          "name": "文字缺失",
+          "message": "图书馆文字缺失或无效。",
+          "action": "返回查询"
+        },
+        {
+          "name": "多个窗口",
+          "message": "阅读与思考按实际窗口关系显示。",
+          "action": "切换"
+        },
+        {
+          "name": "关闭",
+          "message": "返回建筑查询或城市。",
+          "action": "关闭"
+        }
+      ],
+      "evidence": [
+        "reference/OpenSC2K/game/src/ui/city_windows/library_ruminate_windows.gd:1"
+      ],
+      "notes": [
+        "美术预览中的城市、文件、数值和内容为原创演示数据，未绑定运行游戏。",
+        "阅读内容为原创演示短文，不是原作图书馆文字。",
+        "阅读内容为原创演示短文，不是原作图书馆文字。"
+      ]
+    },
+    {
+      "id": "55-disasters",
+      "title": "灾害与应急调度",
+      "subtitle": "选择工具，查看详情与建造条件。",
+      "system": "灾害与事件",
+      "layout": "grid",
+      "scope": "implemented",
+      "cards": [
+        {
+          "title": "火灾",
+          "description": "灾害触发与消防调度",
+          "meta": "普通灾害",
+          "icon": "fire"
+        },
+        {
+          "title": "洪水",
+          "description": "查看淹没影响区域",
+          "meta": "普通灾害",
+          "icon": "water"
+        },
+        {
+          "title": "地震与龙卷风",
+          "description": "显示事件与破坏区域",
+          "meta": "普通灾害",
+          "icon": "disaster"
+        },
+        {
+          "title": "空难与飓风",
+          "description": "事件状态与定位",
+          "meta": "普通灾害",
+          "icon": "airport"
+        },
+        {
+          "title": "怪兽与骚乱",
+          "description": "应急调度与事件提示",
+          "meta": "普通灾害",
+          "icon": "police"
+        },
+        {
+          "title": "禁止灾害",
+          "description": "开关当前城市灾害规则",
+          "meta": "城市选项",
+          "icon": "settings"
+        }
+      ],
+      "actions": [
+        "选择事件",
+        "应急调度",
+        "返回"
+      ],
+      "states": [
+        {
+          "name": "事件开始",
+          "message": "显示事件类型和受影响位置。",
+          "action": "前往"
+        },
+        {
+          "name": "应急调度",
+          "message": "选择消防、警务等适用单位。",
+          "action": "部署"
+        },
+        {
+          "name": "禁止灾害",
+          "message": "勾选后显示当前城市选项。",
+          "action": "返回"
+        },
+        {
+          "name": "附加灾害",
+          "message": "普通灾害菜单可选择熔毁、微波、火山等附加事件。",
+          "action": "选择灾害"
+        }
+      ],
+      "evidence": [
+        "reference/OpenSC2K/game/src/ui/shell/city_menu_bar.gd:56"
+      ],
+      "notes": [
+        "美术预览中的城市、文件、数值和内容为原创演示数据，未绑定运行游戏。"
+      ]
+    },
+    {
+      "id": "56-citizen-objection",
+      "title": "市民异议与森林保护抗议",
+      "subtitle": "查看提示后选择下一步。",
+      "system": "灾害与事件",
+      "layout": "dialog",
+      "scope": "implemented",
+      "fields": [
+        {
+          "label": "事件",
+          "value": "建筑扰民"
+        },
+        {
+          "label": "对象",
+          "value": "本次建设位置"
+        }
+      ],
+      "paragraphs": [
+        "附近居民对本次建设提出异议。",
+        "请检查周围住宅与树木，再选择合适的位置。"
+      ],
+      "actions": [
+        "知道了"
+      ],
+      "states": [
+        {
+          "name": "建筑异议",
+          "message": "显示扰民提示与本次操作结果。",
+          "action": "知道了"
+        },
+        {
+          "name": "森林抗议",
+          "message": "显示砍伐森林引发的抗议说明。",
+          "action": "知道了"
+        },
+        {
+          "name": "资源缺失",
+          "message": "事件配图缺失时保留文字说明。",
+          "action": "关闭"
+        }
+      ],
+      "evidence": [
+        "reference/OpenSC2K/game/src/application/reports.gd:372",
+        "reference/OpenSC2K/game/src/application/reports.gd:380"
+      ],
+      "notes": [
+        "美术预览中的城市、文件、数值和内容为原创演示数据，未绑定运行游戏。"
+      ]
+    },
+    {
+      "id": "57-military-proposal",
+      "title": "军事基地提案",
+      "subtitle": "查看提示后选择下一步。",
+      "system": "灾害与事件",
+      "layout": "dialog",
+      "scope": "implemented",
+      "fields": [
+        {
+          "label": "提案",
+          "value": "在城市建立军事基地"
+        },
+        {
+          "label": "位置与类型",
+          "value": "接受后寻找合适地点"
+        }
+      ],
+      "paragraphs": [
+        "军方提议在城市建立军事基地，请决定是否接受。",
+        "接受后将寻找符合条件的地点；拒绝则继续当前建设。"
+      ],
+      "actions": [
+        "接受提案",
+        "拒绝提案"
+      ],
+      "states": [
+        {
+          "name": "待决定",
+          "message": "提案尚未处理，等待市长选择。",
+          "action": "选择"
+        },
+        {
+          "name": "已接受",
+          "message": "显示实际基地类型或无可用地点的结果。",
+          "action": "返回城市"
+        },
+        {
+          "name": "已拒绝",
+          "message": "记录拒绝并恢复模拟。",
+          "action": "返回城市"
+        },
+        {
+          "name": "处理失败",
+          "message": "保留待定提案并显示原因。",
+          "action": "重试"
+        }
+      ],
+      "evidence": [
+        "reference/OpenSC2K/game/src/application/budget.gd:243"
+      ],
+      "notes": [
+        "美术预览中的城市、文件、数值和内容为原创演示数据，未绑定运行游戏。"
+      ]
+    },
+    {
+      "id": "58-milestone",
+      "title": "城市里程碑与奖励通知",
+      "subtitle": "查看详情并选择下一步。",
+      "system": "发展奖励",
+      "layout": "detail",
+      "scope": "implemented",
+      "fields": [
+        {
+          "label": "通知",
+          "value": "新的奖励建筑已开放"
+        },
+        {
+          "label": "条件",
+          "value": "城市持续发展"
+        },
+        {
+          "label": "解锁",
+          "value": "市长住宅"
+        }
+      ],
+      "paragraphs": [
+        "城市发展迈入新的阶段。",
+        "新的奖励建筑已开放，请前往奖励目录查看。"
+      ],
+      "actions": [
+        "查看奖励建筑",
+        "继续建设"
+      ],
+      "states": [
+        {
+          "name": "新奖励",
+          "message": "显示解锁说明与建造入口。",
+          "action": "查看"
+        },
+        {
+          "name": "已通知",
+          "message": "同一事件不重复展示待领取文案。",
+          "action": "关闭"
+        },
+        {
+          "name": "条件不足",
+          "message": "奖励目录中显示真实未解锁条件。",
+          "action": "查看条件"
+        }
+      ],
+      "evidence": [
+        "reference/OpenSC2K/game/src/ui/shared/picture_notice_dialog.gd:1",
+        "reference/OpenSC2K/native/core/sim/src/sim/civic/milestones.rs:1"
+      ],
+      "notes": [
+        "美术预览中的城市、文件、数值和内容为原创演示数据，未绑定运行游戏。"
+      ],
+      "illustrationPicture": "407",
+      "illustrationUse": "Shared original city celebration scene for milestone/reward notice; independent scene art, not the trophy category icon."
+    },
+    {
+      "id": "59-scurk-editor",
+      "title": "SCURK · 图块编辑",
+      "subtitle": "选择对象，编辑并保存作品。",
+      "system": "SCURK",
+      "layout": "editor",
+      "scope": "implemented",
+      "tabs": [
+        "画布",
+        "颜色",
+        "图层",
+        "印章",
+        "历史",
+        "元数据"
+      ],
+      "active_tab": 0,
+      "fields": [
+        {
+          "label": "对象",
+          "value": "住宅图块"
+        },
+        {
+          "label": "视图",
+          "value": "大 / 中 / 小"
+        },
+        {
+          "label": "画笔",
+          "value": "铅笔"
+        },
+        {
+          "label": "当前颜色",
+          "value": "玉绿"
+        },
+        {
+          "label": "项目状态",
+          "value": "已修改"
+        }
+      ],
+      "actions": [
+        "保存项目",
+        "撤销",
+        "返回"
+      ],
+      "states": [
+        {
+          "name": "空项目",
+          "message": "打开图块集或新建编辑项目。",
+          "action": "打开"
+        },
+        {
+          "name": "已修改",
+          "message": "标题显示未保存标记。",
+          "action": "保存"
+        },
+        {
+          "name": "撤销重做",
+          "message": "按编辑历史更新画布。",
+          "action": "撤销"
+        },
+        {
+          "name": "退出确认",
+          "message": "未保存更改需要确认。",
+          "action": "保存并返回"
+        }
+      ],
+      "evidence": [
+        "reference/OpenSC2K/game/src/ui/scurk/scurk_editor_control.gd:178"
+      ],
+      "notes": [
+        "美术预览中的城市、文件、数值和内容为原创演示数据，未绑定运行游戏。"
+      ]
+    },
+    {
+      "id": "60-scurk-browser",
+      "title": "SCURK · 图块浏览",
+      "subtitle": "选择工具，查看详情与建造条件。",
+      "system": "SCURK",
+      "layout": "grid",
+      "scope": "implemented",
+      "cards": [
+        {
+          "title": "住宅",
+          "description": "浏览住宅类图块",
+          "meta": "对象列表",
+          "icon": "housing"
+        },
+        {
+          "title": "商业",
+          "description": "浏览商业类图块",
+          "meta": "对象列表",
+          "icon": "commerce"
+        },
+        {
+          "title": "工业",
+          "description": "浏览工业类图块",
+          "meta": "对象列表",
+          "icon": "industry"
+        },
+        {
+          "title": "基础设施",
+          "description": "道路与交通图块",
+          "meta": "对象列表",
+          "icon": "road"
+        },
+        {
+          "title": "公共服务",
+          "description": "城市服务图块",
+          "meta": "对象列表",
+          "icon": "education"
+        },
+        {
+          "title": "其他对象",
+          "description": "景观与特殊对象",
+          "meta": "对象列表",
+          "icon": "park"
+        }
+      ],
+      "fields": [
+        {
+          "label": "搜索",
+          "value": "输入对象名称"
+        },
+        {
+          "label": "视图尺寸",
+          "value": "大 / 中 / 小"
+        }
+      ],
+      "actions": [
+        "编辑所选",
+        "返回"
+      ],
+      "states": [
+        {
+          "name": "无匹配",
+          "message": "搜索没有匹配对象。",
+          "action": "清除搜索"
+        },
+        {
+          "name": "已选择",
+          "message": "显示对象名、编号与预览。",
+          "action": "编辑"
+        },
+        {
+          "name": "缺少图像",
+          "message": "对象图块资源不可用。",
+          "action": "查看说明"
+        }
+      ],
+      "evidence": [
+        "reference/OpenSC2K/game/src/ui/scurk/scurk_tile_browser.gd:1"
+      ],
+      "notes": [
+        "美术预览中的城市、文件、数值和内容为原创演示数据，未绑定运行游戏。"
+      ]
+    },
+    {
+      "id": "61-scurk-metadata",
+      "title": "SCURK · 图层与元数据",
+      "subtitle": "选择选项并查看说明。",
+      "system": "SCURK",
+      "layout": "settings",
+      "scope": "implemented",
+      "tabs": [
+        "颜色",
+        "图层",
+        "印章",
+        "历史",
+        "元数据"
+      ],
+      "active_tab": 4,
+      "fields": [
+        {
+          "label": "项目名称",
+          "value": "云岫图块集"
+        },
+        {
+          "label": "对象名称",
+          "value": "玉瓦住宅"
+        },
+        {
+          "label": "当前视图",
+          "value": "大图"
+        },
+        {
+          "label": "图层",
+          "value": "绘画层 01"
+        },
+        {
+          "label": "可见性",
+          "value": "显示"
+        },
+        {
+          "label": "导出格式",
+          "value": "索引 PNG / GIF / BMP"
+        },
+        {
+          "label": "调色板循环",
+          "value": "开启"
+        }
+      ],
+      "actions": [
+        "保存项目",
+        "导出图像",
+        "返回"
+      ],
+      "states": [
+        {
+          "name": "项目保存",
+          "message": "保留图层、历史与元数据。",
+          "action": "保存"
+        },
+        {
+          "name": "平面导出",
+          "message": "导出图像不等于保留完整编辑工程。",
+          "action": "导出"
+        },
+        {
+          "name": "名称变更",
+          "message": "对象名称提交后更新列表。",
+          "action": "保存名称"
+        },
+        {
+          "name": "格式错误",
+          "message": "显示不支持或不可读取的项目数据。",
+          "action": "返回"
+        }
+      ],
+      "evidence": [
+        "reference/OpenSC2K/docs/scurk-project-format.md:1"
+      ],
+      "notes": [
+        "美术预览中的城市、文件、数值和内容为原创演示数据，未绑定运行游戏。"
+      ]
+    },
+    {
+      "id": "62-scurk-pick-copy",
+      "title": "SCURK · 拾取与复制",
+      "subtitle": "选择一项，查看详情或继续。",
+      "system": "SCURK",
+      "layout": "table",
+      "scope": "implemented",
+      "columns": [
+        "对象",
+        "来源",
+        "处理"
+      ],
+      "rows": [
+        [
+          "住宅图块",
+          "源图块集",
+          "替换 / 跳过"
+        ],
+        [
+          "商业图块",
+          "源图块集",
+          "替换 / 跳过"
+        ],
+        [
+          "道路图块",
+          "源图块集",
+          "替换 / 跳过"
+        ]
+      ],
+      "fields": [
+        {
+          "label": "来源",
+          "value": "选择图块集"
+        },
+        {
+          "label": "目标",
+          "value": "当前图块集"
+        },
+        {
+          "label": "比较",
+          "value": "差异预览"
+        }
+      ],
+      "actions": [
+        "复制所选",
+        "查看差异",
+        "取消"
+      ],
+      "states": [
+        {
+          "name": "无来源",
+          "message": "先打开一个源图块集。",
+          "action": "选择来源"
+        },
+        {
+          "name": "存在差异",
+          "message": "比较源与目标后选择复制。",
+          "action": "查看差异"
+        },
+        {
+          "name": "复制完成",
+          "message": "更新目标对象与编辑历史。",
+          "action": "返回编辑"
+        },
+        {
+          "name": "取消",
+          "message": "保留原对象不变。",
+          "action": "取消"
+        }
+      ],
+      "evidence": [
+        "reference/OpenSC2K/game/src/ui/scurk/scurk_pick_copy_control.gd:1"
+      ],
+      "notes": [
+        "美术预览中的城市、文件、数值和内容为原创演示数据，未绑定运行游戏。"
+      ]
+    },
+    {
+      "id": "63-scurk-place-print",
+      "title": "SCURK · 放置与打印",
+      "subtitle": "选择对象，编辑并保存作品。",
+      "system": "SCURK",
+      "layout": "editor",
+      "scope": "implemented",
+      "tabs": [
+        "对象",
+        "编辑工具"
+      ],
+      "active_tab": 0,
+      "fields": [
+        {
+          "label": "当前对象",
+          "value": "住宅图块"
+        },
+        {
+          "label": "分区",
+          "value": "自动"
+        },
+        {
+          "label": "水平翻转",
+          "value": "关闭"
+        },
+        {
+          "label": "工作区域",
+          "value": "当前城市"
+        },
+        {
+          "label": "历史",
+          "value": "可撤销 / 可重做"
+        }
+      ],
+      "actions": [
+        "放置对象",
+        "打印预览",
+        "返回"
+      ],
+      "states": [
+        {
+          "name": "选中对象",
+          "message": "在城市中定位并放置所选对象。",
+          "action": "放置"
+        },
+        {
+          "name": "不可放置",
+          "message": "目标不满足对象放置规则。",
+          "action": "重新定位"
+        },
+        {
+          "name": "已放置",
+          "message": "更新城市图块并加入历史。",
+          "action": "继续放置"
+        },
+        {
+          "name": "无城市",
+          "message": "先打开或建立城市工作区。",
+          "action": "返回"
+        }
+      ],
+      "evidence": [
+        "reference/OpenSC2K/game/src/ui/scurk/scurk_place_print_control.gd:174"
+      ],
+      "notes": [
+        "美术预览中的城市、文件、数值和内容为原创演示数据，未绑定运行游戏。"
+      ]
+    },
+    {
+      "id": "64-scurk-print",
+      "title": "SCURK · 打印与 PDF",
+      "subtitle": "切换图层，查看城市与区域情况。",
+      "system": "SCURK",
+      "layout": "map",
+      "scope": "implemented",
+      "fields": [
+        {
+          "label": "放大倍率",
+          "value": "1× / 2× / 4×"
+        },
+        {
+          "label": "视图",
+          "value": "地表 / 地下"
+        },
+        {
+          "label": "颜色",
+          "value": "彩色"
+        },
+        {
+          "label": "打印范围",
+          "value": "选择页面"
+        },
+        {
+          "label": "包含图层",
+          "value": "建筑 · 设施 · 分区 · 标牌"
+        },
+        {
+          "label": "地下图层",
+          "value": "主管 · 水管"
+        }
+      ],
+      "actions": [
+        "保存PDF",
+        "全选页面",
+        "清空选择"
+      ],
+      "states": [
+        {
+          "name": "无页面",
+          "message": "尚未选择输出页面。",
+          "action": "选择页面"
+        },
+        {
+          "name": "预览更新",
+          "message": "设置变化后更新页数与预览。",
+          "action": "查看"
+        },
+        {
+          "name": "保存成功",
+          "message": "显示实际输出位置。",
+          "action": "关闭"
+        },
+        {
+          "name": "保存失败",
+          "message": "保留选项并显示错误原因。",
+          "action": "重试"
+        }
+      ],
+      "evidence": [
+        "reference/OpenSC2K/game/src/ui/scurk/scurk_print_control.gd:11"
+      ],
+      "notes": [
+        "美术预览中的城市、文件、数值和内容为原创演示数据，未绑定运行游戏。"
+      ]
+    },
+    {
+      "id": "65-scurk-recovery",
+      "title": "SCURK · 工程恢复与导入导出",
+      "subtitle": "选择一项，查看详情或继续。",
+      "system": "SCURK",
+      "layout": "table",
+      "scope": "implemented",
+      "columns": [
+        "项目 / 操作",
+        "内容",
+        "状态"
+      ],
+      "rows": [
+        [
+          "恢复工程",
+          "未保存编辑项目",
+          "等待确认"
+        ],
+        [
+          "导入图像",
+          "PNG / GIF / BMP",
+          "选择文件"
+        ],
+        [
+          "导出图像",
+          "索引 PNG / GIF / BMP",
+          "选择视图"
+        ],
+        [
+          "动画 GIF",
+          "调色板循环",
+          "格式选项"
+        ]
+      ],
+      "actions": [
+        "恢复项目",
+        "导入图像",
+        "取消"
+      ],
+      "states": [
+        {
+          "name": "可恢复",
+          "message": "恢复文件存在时提供恢复或忽略。",
+          "action": "恢复"
+        },
+        {
+          "name": "忽略恢复",
+          "message": "忽略会重命名恢复文件，保留后续手动恢复入口。",
+          "action": "忽略"
+        },
+        {
+          "name": "导入失败",
+          "message": "格式或调色板不满足时显示原因。",
+          "action": "重选"
+        },
+        {
+          "name": "导出完成",
+          "message": "显示所选视图与真实文件位置。",
+          "action": "返回编辑"
+        }
+      ],
+      "evidence": [
+        "reference/OpenSC2K/game/src/ui/scurk/scurk_editor_dialogs.gd:5",
+        "reference/OpenSC2K/docs/scurk-project-format.md:286"
+      ],
+      "notes": [
+        "美术预览中的城市、文件、数值和内容为原创演示数据，未绑定运行游戏。"
+      ]
+    },
+    {
+      "id": "66-debug",
+      "title": "调试窗口",
+      "subtitle": "选择一项，查看详情或继续。",
+      "system": "开发者工具",
+      "layout": "table",
+      "scope": "developer",
+      "tabs": [
+        "模拟",
+        "地块",
+        "资料块",
+        "步骤",
+        "剧本",
+        "其他"
+      ],
+      "active_tab": 0,
+      "columns": [
+        "指标",
+        "当前值",
+        "说明"
+      ],
+      "rows": [
+        [
+          "模拟用时",
+          "4.2 ms",
+          "排版示例"
+        ],
+        [
+          "渲染用时",
+          "8.1 ms",
+          "排版示例"
+        ],
+        [
+          "当前步骤",
+          "已暂停",
+          "手动推进"
+        ],
+        [
+          "活动对象",
+          "由运行读取",
+          "对象统计"
+        ],
+        [
+          "资料块",
+          "由城市读取",
+          "保存结构"
+        ]
+      ],
+      "actions": [
+        "单步模拟",
+        "刷新",
+        "关闭"
+      ],
+      "paragraphs": [
+        "查看模拟步骤、城市记录与性能指标。",
+        "执行调试编辑前，请注意这些更改会保存在城市中。"
+      ],
+      "states": [
+        {
+          "name": "未启用",
+          "message": "普通模式隐藏开发者入口。",
+          "action": "返回"
+        },
+        {
+          "name": "暂停单步",
+          "message": "手动推进并刷新指标。",
+          "action": "单步"
+        },
+        {
+          "name": "无城市",
+          "message": "城市相关页签显示不可用。",
+          "action": "打开城市"
+        },
+        {
+          "name": "错误",
+          "message": "显示具体调试操作回执。",
+          "action": "查看"
+        }
+      ],
+      "evidence": [
+        "reference/OpenSC2K/docs/debug-tools.md:1",
+        "reference/OpenSC2K/game/src/debug/debug_overlay.gd:70"
+      ],
+      "variant_note": "调试窗11页签为Simulation、Metrics、MicroSims、Moving Things、Tile Counts、State、Actions、Steps、Chunks、MISC、Scenario；统一皮肤，未逐标签单独生图。",
+      "notes": [
+        "美术预览中的城市、文件、数值和内容为原创演示数据，未绑定运行游戏。"
+      ]
+    },
+    {
+      "id": "67-console",
+      "title": "脚本控制台",
+      "subtitle": "查看详情并选择下一步。",
+      "system": "开发者工具",
+      "layout": "detail",
+      "scope": "developer",
+      "fields": [
+        {
+          "label": "上下文",
+          "value": "开发者脚本 / 模组"
+        },
+        {
+          "label": "输入",
+          "value": "输入 JavaScript 指令"
+        },
+        {
+          "label": "输出",
+          "value": "执行结果与日志"
+        }
+      ],
+      "paragraphs": [
+        "控制台保留最近5000条日志，可筛选、复制与保存。",
+        "Enter执行；Shift+Enter换行。支持命令与JavaScript。",
+        "控制台可从主菜单或城市打开，不要求先启用调试模式。"
+      ],
+      "actions": [
+        "执行",
+        "复制日志",
+        "保存日志"
+      ],
+      "states": [
+        {
+          "name": "空输出",
+          "message": "暂无控制台日志。",
+          "action": "输入指令"
+        },
+        {
+          "name": "执行成功",
+          "message": "显示返回值与执行来源。",
+          "action": "继续"
+        },
+        {
+          "name": "执行错误",
+          "message": "突出错误信息和所属上下文。",
+          "action": "查看错误"
+        },
+        {
+          "name": "上下文不可用",
+          "message": "脚本运行时或模组未加载。",
+          "action": "返回"
+        }
+      ],
+      "evidence": [
+        "reference/OpenSC2K/game/src/ui/console/console_window.gd:1",
+        "reference/OpenSC2K/docs/debug-tools.md:15"
+      ],
+      "notes": [
+        "美术预览中的城市、文件、数值和内容为原创演示数据，未绑定运行游戏。"
+      ]
+    },
+    {
+      "id": "68-file-operations",
+      "title": "保存、重命名与导出",
+      "subtitle": "选择选项并查看说明。",
+      "system": "启动与文件",
+      "layout": "settings",
+      "scope": "implemented",
+      "tabs": [
+        "保存城市",
+        "重命名",
+        "导出PNG",
+        "升级SC2X"
+      ],
+      "active_tab": 0,
+      "fields": [
+        {
+          "label": "城市名",
+          "value": "云岫城"
+        },
+        {
+          "label": "文件名",
+          "value": "云岫城.sc2"
+        },
+        {
+          "label": "保存格式",
+          "value": "SC2 / SC2X"
+        },
+        {
+          "label": "目标目录",
+          "value": "城市存档"
+        },
+        {
+          "label": "导出范围",
+          "value": "完整城市"
+        },
+        {
+          "label": "兼容提示",
+          "value": "SC2X 扩展城市无法由原作打开"
+        }
+      ],
+      "actions": [
+        "保存",
+        "另存为",
+        "取消"
+      ],
+      "states": [
+        {
+          "name": "首次保存",
+          "message": "选择目标路径与格式。",
+          "action": "保存"
+        },
+        {
+          "name": "覆盖确认",
+          "message": "目标文件存在时确认覆盖。",
+          "action": "确认覆盖"
+        },
+        {
+          "name": "升级确认",
+          "message": "明确升级为 SC2X 及兼容性变化。",
+          "action": "确认升级"
+        },
+        {
+          "name": "保存失败",
+          "message": "保留城市与输入，显示路径错误。",
+          "action": "重试"
+        },
+        {
+          "name": "保存成功",
+          "message": "显示实际保存路径和格式。",
+          "action": "返回城市"
+        }
+      ],
+      "evidence": [
+        "reference/OpenSC2K/game/src/application/menus.gd:57"
+      ],
+      "notes": [
+        "美术预览中的城市、文件、数值和内容为原创演示数据，未绑定运行游戏。"
+      ]
+    },
+    {
+      "id": "69-confirmation",
+      "title": "通用确认 · 未保存更改",
+      "subtitle": "查看提示后选择下一步。",
+      "system": "通用反馈",
+      "layout": "dialog",
+      "scope": "implemented",
+      "paragraphs": [
+        "继续前，是否保存对云岫城的更改？",
+        "你也可以不保存并继续，或取消操作留在当前城市。"
+      ],
+      "actions": [
+        "保存",
+        "不保存",
+        "取消"
+      ],
+      "states": [
+        {
+          "name": "保存",
+          "message": "保存成功后执行原操作。",
+          "action": "保存"
+        },
+        {
+          "name": "放弃",
+          "message": "丢弃未保存更改后继续。",
+          "action": "不保存"
+        },
+        {
+          "name": "取消",
+          "message": "留在当前城市或编辑器。",
+          "action": "取消"
+        },
+        {
+          "name": "保存失败",
+          "message": "保持确认流程，不继续离开。",
+          "action": "重试"
+        }
+      ],
+      "evidence": [
+        "reference/OpenSC2K/game/src/ui/shared/save_changes_dialog.gd:15"
+      ],
+      "notes": [
+        "美术预览中的城市、文件、数值和内容为原创演示数据，未绑定运行游戏。"
+      ]
+    },
+    {
+      "id": "70-errors",
+      "title": "异常、空态与条件不足",
+      "subtitle": "查看提示后选择下一步。",
+      "system": "通用反馈",
+      "layout": "dialog",
+      "scope": "assumption",
+      "fields": [
+        {
+          "label": "状态",
+          "value": "操作未完成"
+        },
+        {
+          "label": "原因",
+          "value": "无法读取所选文件"
+        },
+        {
+          "label": "影响",
+          "value": "当前城市未被替换"
+        }
+      ],
+      "paragraphs": [
+        "未能读取所选文件，请检查文件格式或重新选择。",
+        "你可以返回城市，或再次尝试打开文件。"
+      ],
+      "actions": [
+        "重试",
+        "返回城市"
+      ],
+      "states": [
+        {
+          "name": "空状态",
+          "message": "当前没有可展示的内容。",
+          "action": "返回"
+        },
+        {
+          "name": "未解锁",
+          "message": "明确显示年份或其他条件。",
+          "action": "查看条件"
+        },
+        {
+          "name": "资金不足",
+          "message": "列出所需与当前资金。",
+          "action": "查看预算"
+        },
+        {
+          "name": "不可恢复错误",
+          "message": "保留错误原因并提供安全返回。",
+          "action": "返回主菜单"
+        }
+      ],
+      "evidence": [
+        "reference/OpenSC2K/game/src/ui/shared/picture_notice_dialog.gd:1"
+      ],
+      "notes": [
+        "美术预览中的城市、文件、数值和内容为原创演示数据，未绑定运行游戏。"
+      ]
+    }
+  ],
+  "game_name": "云间城记",
+  "name_status": "formal",
+  "historical_names": [
+    "云岫城记（暂定）"
+  ]
+}

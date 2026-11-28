@@ -1,0 +1,1040 @@
+{
+  "checkedOn": "2026-10-26",
+  "entries": [
+    {
+      "source": "F:\\work\\image\\designs\\attribute-panels\\v2-painted\\unity-slices\\png\\window_frame.png",
+      "name": "window_frame",
+      "size": [
+        1546,
+        743
+      ],
+      "mode": "RGBA",
+      "alphaExtrema": [
+        0,
+        255
+      ],
+      "borderLeftBottomRightTop": [
+        97,
+        74,
+        97,
+        99
+      ],
+      "sha256": "7aba0f0d6834a5f70eeb29c4308d57f171594e3e9894921569fdd6a602720663",
+      "manifestHashMatches": true,
+      "containsDynamicText": false,
+      "processing": "Nine-part mechanical assembly from new text-free painted art, preserving original Unity destination borders; no legacy skin pixels."
+    },
+    {
+      "source": "F:\\work\\image\\designs\\attribute-panels\\v2-painted\\unity-slices\\png\\paper_tile.png",
+      "name": "paper_tile",
+      "size": [
+        375,
+        57
+      ],
+      "mode": "RGBA",
+      "alphaExtrema": [
+        255,
+        255
+      ],
+      "borderLeftBottomRightTop": [
+        11,
+        11,
+        11,
+        11
+      ],
+      "sha256": "1e49b07c8c1fd508ab4798d3b68c28dd827b2421afa6438a15f6c81175d26992",
+      "manifestHashMatches": true,
+      "containsDynamicText": false,
+      "processing": "Text-free paper texture cropped from the clean center of the new painted panel, resampled to the contracted tile size."
+    },
+    {
+      "source": "F:\\work\\image\\designs\\attribute-panels\\v2-painted\\unity-slices\\png\\title_plate.png",
+      "name": "title_plate",
+      "size": [
+        655,
+        110
+      ],
+      "mode": "RGBA",
+      "alphaExtrema": [
+        0,
+        255
+      ],
+      "borderLeftBottomRightTop": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "sha256": "b9a01536ef28813328ea538341925106c0b7fe84fe910af49e9b93abef8c96a8",
+      "manifestHashMatches": true,
+      "containsDynamicText": false,
+      "processing": "Nine-part assembly of the new title artwork with continuous painted ends, integrated tassels, separate fixed center stamps and a text-free jade middle. Original whole-title sprite remains non-sliced at runtime."
+    },
+    {
+      "source": "F:\\work\\image\\designs\\attribute-panels\\v2-painted\\unity-slices\\png\\title_character.png",
+      "name": "title_character",
+      "size": [
+        221,
+        48
+      ],
+      "mode": "RGBA",
+      "alphaExtrema": [
+        0,
+        255
+      ],
+      "borderLeftBottomRightTop": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "sha256": "fbadd8f375baced08becff9e6f100854f331dc1bb36029a7251e7ebd23407f2b",
+      "manifestHashMatches": true,
+      "containsDynamicText": false,
+      "processing": "Preserve the latest approved separate static calligraphy layer at native pixels. No resampling, recoloring, artificial pixel difference, or dynamic values."
+    },
+    {
+      "source": "F:\\work\\image\\designs\\attribute-panels\\v2-painted\\unity-slices\\png\\title_pet.png",
+      "name": "title_pet",
+      "size": [
+        212,
+        47
+      ],
+      "mode": "RGBA",
+      "alphaExtrema": [
+        0,
+        255
+      ],
+      "borderLeftBottomRightTop": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "sha256": "9da8791da335ece5dcbc2665b316944c2dd7fb4910e1eec2ddd1d93101099bc8",
+      "manifestHashMatches": true,
+      "containsDynamicText": false,
+      "processing": "Preserve the latest approved separate static calligraphy layer at native pixels. No resampling, recoloring, artificial pixel difference, or dynamic values."
+    },
+    {
+      "source": "F:\\work\\image\\designs\\attribute-panels\\v2-painted\\unity-slices\\png\\button_primary.png",
+      "name": "button_primary",
+      "size": [
+        376,
+        97
+      ],
+      "mode": "RGBA",
+      "alphaExtrema": [
+        0,
+        255
+      ],
+      "borderLeftBottomRightTop": [
+        66,
+        30,
+        66,
+        30
+      ],
+      "sha256": "e9e5ada2210d1f57741a3955b7166002c0a41142a92a40f089125678c1c5a24e",
+      "manifestHashMatches": true,
+      "containsDynamicText": false,
+      "processing": "Nine-part mechanical assembly from new text-free painted art, preserving original Unity destination borders; no legacy skin pixels."
+    },
+    {
+      "source": "F:\\work\\image\\designs\\attribute-panels\\v2-painted\\unity-slices\\png\\button_secondary.png",
+      "name": "button_secondary",
+      "size": [
+        271,
+        82
+      ],
+      "mode": "RGBA",
+      "alphaExtrema": [
+        0,
+        255
+      ],
+      "borderLeftBottomRightTop": [
+        30,
+        27,
+        30,
+        27
+      ],
+      "sha256": "96fe5fe53fb30def6e5ee8931179911cfd6a21be1d092359f69d5941cb2999f5",
+      "manifestHashMatches": true,
+      "containsDynamicText": false,
+      "processing": "Nine-part mechanical assembly from new text-free painted art, preserving original Unity destination borders; no legacy skin pixels."
+    },
+    {
+      "source": "F:\\work\\image\\designs\\attribute-panels\\v2-painted\\unity-slices\\png\\button_scheme.png",
+      "name": "button_scheme",
+      "size": [
+        389,
+        79
+      ],
+      "mode": "RGBA",
+      "alphaExtrema": [
+        0,
+        255
+      ],
+      "borderLeftBottomRightTop": [
+        30,
+        24,
+        30,
+        24
+      ],
+      "sha256": "451990db93a0bba54cf0dc7856196c215ba8cc348672b00bf107a464505f5a32",
+      "manifestHashMatches": true,
+      "containsDynamicText": false,
+      "processing": "Nine-part mechanical assembly from new text-free painted art, preserving original Unity destination borders; no legacy skin pixels."
+    },
+    {
+      "source": "F:\\work\\image\\designs\\attribute-panels\\v2-painted\\unity-slices\\png\\dropdown_arrow.png",
+      "name": "dropdown_arrow",
+      "size": [
+        36,
+        27
+      ],
+      "mode": "RGBA",
+      "alphaExtrema": [
+        0,
+        255
+      ],
+      "borderLeftBottomRightTop": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "sha256": "3e7782d11939e08db08a68ac58e750394ba59f5dc97b74779b8cfc82b239172e",
+      "manifestHashMatches": true,
+      "containsDynamicText": false,
+      "processing": "Proportional fit of complete newly painted element onto original transparent canvas; fixed ornament geometry preserved."
+    },
+    {
+      "source": "F:\\work\\image\\designs\\attribute-panels\\v2-painted\\unity-slices\\png\\tab_horizontal.png",
+      "name": "tab_horizontal",
+      "size": [
+        279,
+        71
+      ],
+      "mode": "RGBA",
+      "alphaExtrema": [
+        0,
+        255
+      ],
+      "borderLeftBottomRightTop": [
+        27,
+        24,
+        27,
+        24
+      ],
+      "sha256": "c5dda5483942a74e0a831f853b9ee5c10ffe46c778960b188fb909617a6aaa65",
+      "manifestHashMatches": true,
+      "containsDynamicText": false,
+      "processing": "Nine-part mechanical assembly from new text-free painted art, preserving original Unity destination borders; no legacy skin pixels."
+    },
+    {
+      "source": "F:\\work\\image\\designs\\attribute-panels\\v2-painted\\unity-slices\\png\\section_header.png",
+      "name": "section_header",
+      "size": [
+        422,
+        57
+      ],
+      "mode": "RGBA",
+      "alphaExtrema": [
+        0,
+        255
+      ],
+      "borderLeftBottomRightTop": [
+        42,
+        20,
+        42,
+        20
+      ],
+      "sha256": "98dc6c9898d54286999b7be1010e94019582b7232a24df8cfc714ecebbc0fbda",
+      "manifestHashMatches": true,
+      "containsDynamicText": false,
+      "processing": "Nine-part mechanical assembly from new text-free painted art, preserving original Unity destination borders; no legacy skin pixels."
+    },
+    {
+      "source": "F:\\work\\image\\designs\\attribute-panels\\v2-painted\\unity-slices\\png\\tab_vertical_normal.png",
+      "name": "tab_vertical_normal",
+      "size": [
+        92,
+        127
+      ],
+      "mode": "RGBA",
+      "alphaExtrema": [
+        0,
+        255
+      ],
+      "borderLeftBottomRightTop": [
+        13,
+        21,
+        24,
+        21
+      ],
+      "sha256": "1e2f8ff206c9e208c206ea94aab3befe965aefae05546a9b5eedfa1275b1f7bc",
+      "manifestHashMatches": true,
+      "containsDynamicText": false,
+      "processing": "Nine-part mechanical assembly from new text-free painted art, preserving original Unity destination borders; no legacy skin pixels."
+    },
+    {
+      "source": "F:\\work\\image\\designs\\attribute-panels\\v2-painted\\unity-slices\\png\\tab_vertical_selected.png",
+      "name": "tab_vertical_selected",
+      "size": [
+        97,
+        127
+      ],
+      "mode": "RGBA",
+      "alphaExtrema": [
+        0,
+        255
+      ],
+      "borderLeftBottomRightTop": [
+        13,
+        21,
+        24,
+        21
+      ],
+      "sha256": "67ac18f09129d07a0b52aabdf90e34ae62f3c16e7fb7b8730f10713d2f5f5fb9",
+      "manifestHashMatches": true,
+      "containsDynamicText": false,
+      "processing": "Nine-part mechanical assembly from new text-free painted art, preserving original Unity destination borders; no legacy skin pixels."
+    },
+    {
+      "source": "F:\\work\\image\\designs\\attribute-panels\\v2-painted\\unity-slices\\png\\close_button.png",
+      "name": "close_button",
+      "size": [
+        81,
+        80
+      ],
+      "mode": "RGBA",
+      "alphaExtrema": [
+        0,
+        255
+      ],
+      "borderLeftBottomRightTop": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "sha256": "7194b5d71bf37d999e16f28b5ed7da55ecd9d674b438254ea134a9283b498339",
+      "manifestHashMatches": true,
+      "containsDynamicText": false,
+      "processing": "New painted blank circular close-button skin with an antialiased native fixed close cross glyph."
+    },
+    {
+      "source": "F:\\work\\image\\designs\\attribute-panels\\v2-painted\\unity-slices\\png\\close_tassel.png",
+      "name": "close_tassel",
+      "size": [
+        30,
+        81
+      ],
+      "mode": "RGBA",
+      "alphaExtrema": [
+        0,
+        255
+      ],
+      "borderLeftBottomRightTop": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "sha256": "20abbf34762758034e2c87749111a3c06dedf74d013cadc7aa997502517776a5",
+      "manifestHashMatches": true,
+      "containsDynamicText": false,
+      "processing": "Proportional fit of complete newly painted element onto original transparent canvas; fixed ornament geometry preserved."
+    },
+    {
+      "source": "F:\\work\\image\\designs\\attribute-panels\\v2-painted\\unity-slices\\png\\step_minus.png",
+      "name": "step_minus",
+      "size": [
+        66,
+        65
+      ],
+      "mode": "RGBA",
+      "alphaExtrema": [
+        0,
+        255
+      ],
+      "borderLeftBottomRightTop": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "sha256": "e788695456c8d65c590bf0b35fbfc027b7baaccb4e42ae39983fb72e529feaa6",
+      "manifestHashMatches": true,
+      "containsDynamicText": false,
+      "processing": "New painted blank step button with an antialiased native fixed minus glyph; dynamic data remains separate."
+    },
+    {
+      "source": "F:\\work\\image\\designs\\attribute-panels\\v2-painted\\unity-slices\\png\\step_plus.png",
+      "name": "step_plus",
+      "size": [
+        66,
+        65
+      ],
+      "mode": "RGBA",
+      "alphaExtrema": [
+        0,
+        255
+      ],
+      "borderLeftBottomRightTop": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "sha256": "cc5a01c6224ab1d2c5b29e448ccd8a18d4fd30d431dd068c279d598f2237e71f",
+      "manifestHashMatches": true,
+      "containsDynamicText": false,
+      "processing": "New painted blank step button with an antialiased native fixed plus glyph; dynamic data remains separate."
+    },
+    {
+      "source": "F:\\work\\image\\designs\\attribute-panels\\v2-painted\\unity-slices\\png\\step_plate.png",
+      "name": "step_plate",
+      "size": [
+        66,
+        65
+      ],
+      "mode": "RGBA",
+      "alphaExtrema": [
+        0,
+        255
+      ],
+      "borderLeftBottomRightTop": [
+        15,
+        15,
+        15,
+        15
+      ],
+      "sha256": "e90a79a03cfc48f8716c57c39bfeb922e3d3f4c052642c8d1c1b90c5b5358033",
+      "manifestHashMatches": true,
+      "containsDynamicText": false,
+      "processing": "Nine-part mechanical assembly from new text-free painted art, preserving original Unity destination borders; no legacy skin pixels."
+    },
+    {
+      "source": "F:\\work\\image\\designs\\attribute-panels\\v2-painted\\unity-slices\\png\\slider_track.png",
+      "name": "slider_track",
+      "size": [
+        324,
+        23
+      ],
+      "mode": "RGBA",
+      "alphaExtrema": [
+        0,
+        255
+      ],
+      "borderLeftBottomRightTop": [
+        7,
+        7,
+        7,
+        7
+      ],
+      "sha256": "f35d337bd76d4481db6636aba64172c0d86621fbddc043f3af1c6f7e1ae9697f",
+      "manifestHashMatches": true,
+      "containsDynamicText": false,
+      "processing": "Nine-part mechanical assembly from new text-free painted art, preserving original Unity destination borders; no legacy skin pixels."
+    },
+    {
+      "source": "F:\\work\\image\\designs\\attribute-panels\\v2-painted\\unity-slices\\png\\slider_fill.png",
+      "name": "slider_fill",
+      "size": [
+        60,
+        23
+      ],
+      "mode": "RGBA",
+      "alphaExtrema": [
+        0,
+        255
+      ],
+      "borderLeftBottomRightTop": [
+        7,
+        7,
+        7,
+        7
+      ],
+      "sha256": "6613b6f5a4ac1d03e1e92082efc92fd61c339b98d04523ac2a289bdac75acf0f",
+      "manifestHashMatches": true,
+      "containsDynamicText": false,
+      "processing": "Nine-part mechanical assembly from new text-free painted art, preserving original Unity destination borders; no legacy skin pixels."
+    },
+    {
+      "source": "F:\\work\\image\\designs\\attribute-panels\\v2-painted\\unity-slices\\png\\slider_thumb.png",
+      "name": "slider_thumb",
+      "size": [
+        51,
+        51
+      ],
+      "mode": "RGBA",
+      "alphaExtrema": [
+        0,
+        255
+      ],
+      "borderLeftBottomRightTop": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "sha256": "9cab35f55f601663f5f0020600e5815b81de09e303262ddda4be2571207d2aef",
+      "manifestHashMatches": true,
+      "containsDynamicText": false,
+      "processing": "Proportional fit of complete newly painted element onto original transparent canvas; fixed ornament geometry preserved."
+    },
+    {
+      "source": "F:\\work\\image\\designs\\attribute-panels\\v2-painted\\unity-slices\\png\\notice_icon.png",
+      "name": "notice_icon",
+      "size": [
+        47,
+        47
+      ],
+      "mode": "RGBA",
+      "alphaExtrema": [
+        0,
+        255
+      ],
+      "borderLeftBottomRightTop": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "sha256": "cbf6754ffe44bbbbf2c6fc31e27153e22b07debcd9072ac55188ed388aff510b",
+      "manifestHashMatches": true,
+      "containsDynamicText": false,
+      "processing": "New painted blank circular knob skin with a native fixed notice exclamation glyph."
+    },
+    {
+      "source": "F:\\work\\image\\designs\\attribute-panels\\v2-painted\\unity-slices\\png\\stat_field.png",
+      "name": "stat_field",
+      "size": [
+        273,
+        62
+      ],
+      "mode": "RGBA",
+      "alphaExtrema": [
+        0,
+        255
+      ],
+      "borderLeftBottomRightTop": [
+        12,
+        12,
+        12,
+        12
+      ],
+      "sha256": "c175e6e627776393cb7371df797ebe88bdfa0916769829269089ee22ac9b8c46",
+      "manifestHashMatches": true,
+      "containsDynamicText": false,
+      "processing": "Nine-part mechanical assembly from new text-free painted art, preserving original Unity destination borders; no legacy skin pixels."
+    },
+    {
+      "source": "F:\\work\\image\\designs\\attribute-panels\\v2-painted\\unity-slices\\png\\divider.png",
+      "name": "divider",
+      "size": [
+        34,
+        661
+      ],
+      "mode": "RGBA",
+      "alphaExtrema": [
+        0,
+        255
+      ],
+      "borderLeftBottomRightTop": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "sha256": "628ddbfc48a51b5c7e0375ad4fd25d734e559c051c5b69b41963fc9c3a40bbe3",
+      "manifestHashMatches": true,
+      "containsDynamicText": false,
+      "processing": "Rotate new horizontal painted divider 90 degrees; preserve both fixed end ornaments and the round crescent center, stretching only the unornamented rails to the original vertical canvas."
+    },
+    {
+      "source": "F:\\work\\image\\designs\\attribute-panels\\v2-painted\\unity-slices\\png\\pet_card_normal.png",
+      "name": "pet_card_normal",
+      "size": [
+        419,
+        135
+      ],
+      "mode": "RGBA",
+      "alphaExtrema": [
+        0,
+        255
+      ],
+      "borderLeftBottomRightTop": [
+        21,
+        21,
+        21,
+        21
+      ],
+      "sha256": "ad58f542cacdea60ef0e9bbae2d40819c7fa39a8a4ebedc1fc46d8d675ee27fa",
+      "manifestHashMatches": true,
+      "containsDynamicText": false,
+      "processing": "Nine-part mechanical assembly from new text-free painted art, preserving original Unity destination borders; no legacy skin pixels."
+    },
+    {
+      "source": "F:\\work\\image\\designs\\attribute-panels\\v2-painted\\unity-slices\\png\\pet_card_selected.png",
+      "name": "pet_card_selected",
+      "size": [
+        419,
+        135
+      ],
+      "mode": "RGBA",
+      "alphaExtrema": [
+        0,
+        255
+      ],
+      "borderLeftBottomRightTop": [
+        21,
+        21,
+        21,
+        21
+      ],
+      "sha256": "f8ad6f7d944af4f7c5b5c8daeb2d62ec45f977e579656fee7759d99f7b793260",
+      "manifestHashMatches": true,
+      "containsDynamicText": false,
+      "processing": "Nine-part mechanical assembly from new text-free painted art, preserving original Unity destination borders; no legacy skin pixels."
+    },
+    {
+      "source": "F:\\work\\image\\designs\\attribute-panels\\v2-painted\\unity-slices\\png\\portrait_lingyue.png",
+      "name": "portrait_lingyue",
+      "size": [
+        160,
+        160
+      ],
+      "mode": "RGBA",
+      "alphaExtrema": [
+        0,
+        255
+      ],
+      "borderLeftBottomRightTop": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "sha256": "f0506e1ea727f492ab9b316ada94794d96fa7a78031861a7c2639868778172ae",
+      "manifestHashMatches": true,
+      "containsDynamicText": false,
+      "processing": "Square head recrop from latest approved transparent pet artwork using original crop bounds; Lanczos resample to 160x160. No painted alteration, stretched anatomy, or baked level."
+    },
+    {
+      "source": "F:\\work\\image\\designs\\attribute-panels\\v2-painted\\unity-slices\\png\\portrait_hutuantuan.png",
+      "name": "portrait_hutuantuan",
+      "size": [
+        160,
+        160
+      ],
+      "mode": "RGBA",
+      "alphaExtrema": [
+        0,
+        255
+      ],
+      "borderLeftBottomRightTop": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "sha256": "dd62e68f9ebce2bf9c53c2008a1322dfcb016f7fd82e41bff7be323646323c81",
+      "manifestHashMatches": true,
+      "containsDynamicText": false,
+      "processing": "Square head recrop from latest approved transparent pet artwork using original crop bounds; Lanczos resample to 160x160. No painted alteration, stretched anatomy, or baked level."
+    },
+    {
+      "source": "F:\\work\\image\\designs\\attribute-panels\\v2-painted\\unity-slices\\png\\portrait_fuxiaohu.png",
+      "name": "portrait_fuxiaohu",
+      "size": [
+        160,
+        160
+      ],
+      "mode": "RGBA",
+      "alphaExtrema": [
+        0,
+        255
+      ],
+      "borderLeftBottomRightTop": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "sha256": "e20c92128ec0ab1156c61ed0344fa386f1ab0a9f714eb2612585d03caeb6b9df",
+      "manifestHashMatches": true,
+      "containsDynamicText": false,
+      "processing": "Square head recrop from latest approved transparent pet artwork using original crop bounds; Lanczos resample to 160x160. No painted alteration, stretched anatomy, or baked level."
+    },
+    {
+      "source": "F:\\work\\image\\designs\\attribute-panels\\v2-painted\\unity-slices\\png\\portrait_yunjiujiu.png",
+      "name": "portrait_yunjiujiu",
+      "size": [
+        160,
+        160
+      ],
+      "mode": "RGBA",
+      "alphaExtrema": [
+        0,
+        255
+      ],
+      "borderLeftBottomRightTop": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "sha256": "5fa824d73f866a24475dd28cc849261fcdcdf0cc966784e1fbd9824fc2028d86",
+      "manifestHashMatches": true,
+      "containsDynamicText": false,
+      "processing": "Square head recrop from latest approved transparent pet artwork using original crop bounds; Lanczos resample to 160x160. No painted alteration, stretched anatomy, or baked level."
+    },
+    {
+      "source": "F:\\work\\image\\designs\\attribute-panels\\v2-painted\\unity-slices\\png\\portrait_frame.png",
+      "name": "portrait_frame",
+      "size": [
+        134,
+        115
+      ],
+      "mode": "RGBA",
+      "alphaExtrema": [
+        0,
+        255
+      ],
+      "borderLeftBottomRightTop": [
+        11,
+        11,
+        11,
+        11
+      ],
+      "sha256": "fab13d1b2dd5bef7260209fc22fcbd15c9e5a835b83d359ed0d3b5b9d5a0e4a0",
+      "manifestHashMatches": true,
+      "containsDynamicText": false,
+      "processing": "Nine-part mechanical assembly from new text-free painted art, preserving original Unity destination borders; no legacy skin pixels."
+    },
+    {
+      "source": "F:\\work\\image\\designs\\team-ui-v2\\unity-slices\\png\\main_frame.png",
+      "name": "main_frame",
+      "size": [
+        1664,
+        705
+      ],
+      "mode": "RGBA",
+      "alphaExtrema": [
+        0,
+        255
+      ],
+      "borderLeftBottomRightTop": [
+        76.0,
+        79.0,
+        76.0,
+        79.0
+      ],
+      "sha256": "6a378f42223fe31a264837bbb48cf7612ec558edc3edab36a211360c4f243330",
+      "manifestHashMatches": true,
+      "containsDynamicText": false,
+      "processing": "Nine-part frame reconstructed from original clean paper, edges and corners."
+    },
+    {
+      "source": "F:\\work\\image\\designs\\team-ui-v2\\unity-slices\\png\\title_plate.png",
+      "name": "title_plate",
+      "size": [
+        716,
+        145
+      ],
+      "mode": "RGBA",
+      "alphaExtrema": [
+        0,
+        255
+      ],
+      "borderLeftBottomRightTop": [
+        142.0,
+        29.0,
+        142.0,
+        35.0
+      ],
+      "sha256": "7b81c7b17fa7d219f181c3edc1fa40412fe34a39e0bbe0e77b25088c83707871",
+      "manifestHashMatches": true,
+      "containsDynamicText": false,
+      "processing": "Original cloud plaque silhouette; baked title/subtitle replaced with adjacent jade; boundary-connected pale sky removed through official MCP."
+    },
+    {
+      "source": "F:\\work\\image\\designs\\team-ui-v2\\unity-slices\\png\\section_plate.png",
+      "name": "section_plate",
+      "size": [
+        433,
+        72
+      ],
+      "mode": "RGBA",
+      "alphaExtrema": [
+        0,
+        255
+      ],
+      "borderLeftBottomRightTop": [
+        76.0,
+        16.0,
+        72.0,
+        21.0
+      ],
+      "sha256": "0233d6e1ba16bd2b4b7c11a5a4680ef61fae9b1c6b161c3f3d28f047d23c305f",
+      "manifestHashMatches": true,
+      "containsDynamicText": false,
+      "processing": "Original jade section plaque, text cleared with original jade."
+    },
+    {
+      "source": "F:\\work\\image\\designs\\team-ui-v2\\unity-slices\\png\\member_row.png",
+      "name": "member_row",
+      "size": [
+        851,
+        97
+      ],
+      "mode": "RGBA",
+      "alphaExtrema": [
+        0,
+        255
+      ],
+      "borderLeftBottomRightTop": [
+        24.0,
+        19.0,
+        24.0,
+        19.0
+      ],
+      "sha256": "706797419d8d1d8daa67b3915af7b53a01f760ae5590ed5214655985a79a155b",
+      "manifestHashMatches": true,
+      "containsDynamicText": false,
+      "processing": "Original empty-member border, clean source paper replaces plus/text."
+    },
+    {
+      "source": "F:\\work\\image\\designs\\team-ui-v2\\unity-slices\\png\\application_card.png",
+      "name": "application_card",
+      "size": [
+        631,
+        198
+      ],
+      "mode": "RGBA",
+      "alphaExtrema": [
+        0,
+        255
+      ],
+      "borderLeftBottomRightTop": [
+        27.0,
+        24.0,
+        27.0,
+        24.0
+      ],
+      "sha256": "3296c51cee62208be6f4af16d5009999384edb2dacaa6ef88f52eda2192e6d2e",
+      "manifestHashMatches": true,
+      "containsDynamicText": false,
+      "processing": "Original application card border and source paper, portrait/text removed."
+    },
+    {
+      "source": "F:\\work\\image\\designs\\team-ui-v2\\unity-slices\\png\\button_primary.png",
+      "name": "button_primary",
+      "size": [
+        225,
+        66
+      ],
+      "mode": "RGBA",
+      "alphaExtrema": [
+        0,
+        255
+      ],
+      "borderLeftBottomRightTop": [
+        45.0,
+        16.0,
+        45.0,
+        16.0
+      ],
+      "sha256": "601439876422eb7cc1375b40960702c46e16728025d979d8d30b9b3dd4e1c4ea",
+      "manifestHashMatches": true,
+      "containsDynamicText": false,
+      "processing": "Original jade action skin with text removed and silhouette alpha."
+    },
+    {
+      "source": "F:\\work\\image\\designs\\team-ui-v2\\unity-slices\\png\\button_secondary.png",
+      "name": "button_secondary",
+      "size": [
+        220,
+        66
+      ],
+      "mode": "RGBA",
+      "alphaExtrema": [
+        0,
+        255
+      ],
+      "borderLeftBottomRightTop": [
+        45.0,
+        16.0,
+        45.0,
+        16.0
+      ],
+      "sha256": "d1703b1c9ea3bb659addd4682a76d7955d045ddd6652e9312769352dc2fcdecc",
+      "manifestHashMatches": true,
+      "containsDynamicText": false,
+      "processing": "Original paper action skin with text removed and silhouette alpha."
+    },
+    {
+      "source": "F:\\work\\image\\designs\\team-ui-v2\\unity-slices\\png\\close.png",
+      "name": "close",
+      "size": [
+        82,
+        82
+      ],
+      "mode": "RGBA",
+      "alphaExtrema": [
+        0,
+        255
+      ],
+      "borderLeftBottomRightTop": [
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "sha256": "26b3ccd040e44df84573174ab22bbfe72bceacc35dd96f5538c879ccfb8df3cc",
+      "manifestHashMatches": true,
+      "containsDynamicText": false,
+      "processing": "Original fixed X button with circular alpha."
+    },
+    {
+      "source": "F:\\work\\image\\designs\\team-ui-v2\\unity-slices\\png\\portrait_frame.png",
+      "name": "portrait_frame",
+      "size": [
+        91,
+        91
+      ],
+      "mode": "RGBA",
+      "alphaExtrema": [
+        0,
+        255
+      ],
+      "borderLeftBottomRightTop": [
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "sha256": "920d271ede006157ef337f2467f666d5189f5ee9d7ec4d0cde9ac5626a35d945",
+      "manifestHashMatches": true,
+      "containsDynamicText": false,
+      "processing": "Gold rim from the empty-slot circle; inner pixels removed, transparent ring."
+    },
+    {
+      "source": "F:\\work\\image\\designs\\team-ui-v2\\unity-slices\\png\\empty_slot.png",
+      "name": "empty_slot",
+      "size": [
+        91,
+        91
+      ],
+      "mode": "RGBA",
+      "alphaExtrema": [
+        0,
+        255
+      ],
+      "borderLeftBottomRightTop": [
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "sha256": "f5277030ba66d149d3ae6c0fac47cdf30efc4d551a9c6d840404057fd876f0f6",
+      "manifestHashMatches": true,
+      "containsDynamicText": false,
+      "processing": "Original fixed plus symbol with circular alpha."
+    },
+    {
+      "source": "F:\\work\\image\\designs\\team-ui-v2\\unity-slices\\png\\badge_leader.png",
+      "name": "badge_leader",
+      "size": [
+        124,
+        45
+      ],
+      "mode": "RGBA",
+      "alphaExtrema": [
+        0,
+        255
+      ],
+      "borderLeftBottomRightTop": [
+        27.0,
+        13.0,
+        27.0,
+        13.0
+      ],
+      "sha256": "b97d61bb84e60f2a250e88948097ed048ebbaef8f8cf686868813724a9bea7e6",
+      "manifestHashMatches": true,
+      "containsDynamicText": false,
+      "processing": "Original gold role badge, source material replaces baked label."
+    },
+    {
+      "source": "F:\\work\\image\\designs\\team-ui-v2\\unity-slices\\png\\badge_self.png",
+      "name": "badge_self",
+      "size": [
+        91,
+        44
+      ],
+      "mode": "RGBA",
+      "alphaExtrema": [
+        0,
+        255
+      ],
+      "borderLeftBottomRightTop": [
+        27.0,
+        13.0,
+        27.0,
+        13.0
+      ],
+      "sha256": "149751d40ab008d2cfd99f2cf24d218ccb9174789f6ccb6e4bbf6a2b8f9d275b",
+      "manifestHashMatches": true,
+      "containsDynamicText": false,
+      "processing": "Original jade self badge, source material replaces baked label."
+    },
+    {
+      "source": "F:\\work\\image\\designs\\team-ui-v2\\unity-slices\\png\\status_online.png",
+      "name": "status_online",
+      "size": [
+        30,
+        33
+      ],
+      "mode": "RGBA",
+      "alphaExtrema": [
+        0,
+        255
+      ],
+      "borderLeftBottomRightTop": [
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "sha256": "9a953fce2f65e4189086d692d9671df706898fe0fa2883b44837fe72ec254011",
+      "manifestHashMatches": true,
+      "containsDynamicText": false,
+      "processing": "Original fixed online indicator with circular alpha."
+    },
+    {
+      "source": "F:\\work\\image\\designs\\team-ui-v2\\unity-slices\\png\\status_offline.png",
+      "name": "status_offline",
+      "size": [
+        30,
+        30
+      ],
+      "mode": "RGBA",
+      "alphaExtrema": [
+        0,
+        255
+      ],
+      "borderLeftBottomRightTop": [
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "sha256": "0a821ae6ec37a9713a2d8a2bbacda259e185e10590b39b3e8893da0feb047263",
+      "manifestHashMatches": true,
+      "containsDynamicText": false,
+      "processing": "Original fixed offline indicator with circular alpha."
+    }
+  ]
+}

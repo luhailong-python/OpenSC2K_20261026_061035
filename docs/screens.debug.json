@@ -1,0 +1,1357 @@
+{
+  "schemaVersion": 1,
+  "projectName": "云间城记",
+  "screens": [
+    {
+      "id": "D-simulation",
+      "title": "调试 · 模拟耗时",
+      "subtitle": "调试工作区 · 当前未连接运行会话",
+      "system": "开发者工具",
+      "scope": "developer",
+      "layout": "table",
+      "tabs": [
+        "模拟",
+        "指标",
+        "微模拟",
+        "移动物",
+        "图块统计",
+        "状态",
+        "操作",
+        "步骤",
+        "资料块",
+        "MISC",
+        "剧本"
+      ],
+      "active_tab": 0,
+      "sourceFeatureIds": [
+        "SRC-073"
+      ],
+      "evidence": [
+        "reference/OpenSC2K/game/src/debug/debug_overlay.gd:57",
+        "reference/OpenSC2K/game/src/debug/simulation_timing_history.gd:8"
+      ],
+      "actions": [
+        "清空均值",
+        "关闭"
+      ],
+      "states": [
+        {
+          "name": "尚无样本",
+          "message": "运行模拟后记录各日任务的耗时。",
+          "action": "关闭"
+        },
+        {
+          "name": "详细计时",
+          "message": "逐格计时会增加成长扫描的开销。",
+          "action": "关闭详细计时"
+        }
+      ],
+      "notes": [
+        "本页为静态美术规格；动态数值是原创演示或缺数据状态，未运行Godot或Unity。",
+        "每个调试页签都有独立行列和操作，不以更换标题代替内容变化。",
+        "目录规格不是已通过图像或运行验收，root完成渲染后回填。"
+      ],
+      "columns": [
+        "日序",
+        "执行内容",
+        "均值ms",
+        "最近ms",
+        "最大ms",
+        "样本",
+        "含等待ms"
+      ],
+      "rows": [
+        [
+          "01",
+          "预算与月初",
+          "—",
+          "—",
+          "—",
+          "0",
+          "—"
+        ],
+        [
+          "02",
+          "供电与服务覆盖",
+          "—",
+          "—",
+          "—",
+          "0",
+          "—"
+        ],
+        [
+          "03",
+          "地价/人口/犯罪",
+          "—",
+          "—",
+          "—",
+          "0",
+          "—"
+        ],
+        [
+          "04",
+          "成长扫描 1/16",
+          "—",
+          "—",
+          "—",
+          "0",
+          "—"
+        ],
+        [
+          "05",
+          "成长扫描 2/16",
+          "—",
+          "—",
+          "—",
+          "0",
+          "—"
+        ],
+        [
+          "06",
+          "成长扫描 3/16",
+          "—",
+          "—",
+          "—",
+          "0",
+          "—"
+        ]
+      ],
+      "controls": [
+        {
+          "type": "checkbox",
+          "label": "逐格详细计时",
+          "checked": false
+        }
+      ],
+      "render_hint": "七列性能表；执行内容列明显更宽，数值列紧凑。保留详细计时复选框、清空均值、表内展开树和垂直滚动。",
+      "columnWeights": [
+        0.5,
+        2.5,
+        0.8,
+        0.8,
+        0.8,
+        0.5,
+        1.0
+      ]
+    },
+    {
+      "id": "D-metrics",
+      "title": "调试 · 指标与内存",
+      "subtitle": "调试工作区 · 当前未连接运行会话",
+      "system": "开发者工具",
+      "scope": "developer",
+      "layout": "table",
+      "tabs": [
+        "模拟",
+        "指标",
+        "微模拟",
+        "移动物",
+        "图块统计",
+        "状态",
+        "操作",
+        "步骤",
+        "资料块",
+        "MISC",
+        "剧本"
+      ],
+      "active_tab": 1,
+      "sourceFeatureIds": [
+        "SRC-073"
+      ],
+      "evidence": [
+        "reference/OpenSC2K/game/src/debug/debug_metrics_tree.gd:116"
+      ],
+      "actions": [
+        "刷新指标",
+        "关闭"
+      ],
+      "states": [
+        {
+          "name": "无运行数据",
+          "message": "尚未连接城市模拟，数值显示为—。",
+          "action": "关闭"
+        }
+      ],
+      "notes": [
+        "本页为静态美术规格；动态数值是原创演示或缺数据状态，未运行Godot或Unity。",
+        "每个调试页签都有独立行列和操作，不以更换标题代替内容变化。",
+        "目录规格不是已通过图像或运行验收，root完成渲染后回填。"
+      ],
+      "columns": [
+        "指标",
+        "当前值",
+        "含义"
+      ],
+      "rows": [
+        [
+          "人口",
+          "12,850",
+          "当前城市人口"
+        ],
+        [
+          "资金",
+          "$18,420",
+          "城市金库"
+        ],
+        [
+          "模拟工作线程",
+          "—",
+          "任务与等待状态"
+        ],
+        [
+          "地图区域",
+          "—",
+          "已缓存 / 可见区域"
+        ],
+        [
+          "GPU图集内存",
+          "—",
+          "区域纹理占用"
+        ],
+        [
+          "动态对象",
+          "—",
+          "移动物与动画数量"
+        ],
+        [
+          "声音请求",
+          "—",
+          "接受与抑制计数"
+        ]
+      ],
+      "metricGroups": [
+        "城市与视图",
+        "模拟工作线程",
+        "渲染与内存",
+        "地图活动",
+        "音频",
+        "内部标识"
+      ],
+      "render_hint": "三列树状指标表，分组可展开；值缺失明确—，不得用模拟时间表替代。人口/资金为本项目演示值。"
+    },
+    {
+      "id": "D-microsims",
+      "title": "调试 · MicroSims",
+      "subtitle": "调试工作区 · 当前未连接运行会话",
+      "system": "开发者工具",
+      "scope": "developer",
+      "layout": "table",
+      "tabs": [
+        "模拟",
+        "指标",
+        "微模拟",
+        "移动物",
+        "图块统计",
+        "状态",
+        "操作",
+        "步骤",
+        "资料块",
+        "MISC",
+        "剧本"
+      ],
+      "active_tab": 2,
+      "sourceFeatureIds": [
+        "SRC-073"
+      ],
+      "evidence": [
+        "reference/OpenSC2K/game/src/debug/debug_record_table.gd:60",
+        "reference/OpenSC2K/game/src/debug/debug_city_tables.gd:10",
+        "reference/OpenSC2K/game/src/debug/debug_city_tables.gd:208"
+      ],
+      "actions": [
+        "定位记录",
+        "撤销编辑",
+        "刷新"
+      ],
+      "states": [
+        {
+          "name": "记录展开",
+          "message": "按设施类型显示各统计字段。",
+          "action": "收起"
+        },
+        {
+          "name": "编辑值",
+          "message": "双击可编辑字段后提交，范围错误保留原值。",
+          "action": "撤销编辑"
+        },
+        {
+          "name": "没有匹配",
+          "message": "筛选结果为空。",
+          "action": "清除筛选"
+        }
+      ],
+      "notes": [
+        "本页为静态美术规格；动态数值是原创演示或缺数据状态，未运行Godot或Unity。",
+        "每个调试页签都有独立行列和操作，不以更换标题代替内容变化。",
+        "目录规格不是已通过图像或运行验收，root完成渲染后回填。"
+      ],
+      "columns": [
+        "记录 / 字段",
+        "值",
+        "十六进制",
+        "位置",
+        "详情"
+      ],
+      "rows": [
+        [
+          "Record 1",
+          "医院",
+          "0xD1",
+          "64,48 · 3×3",
+          "玉露医馆"
+        ],
+        [
+          "  stat_0",
+          "—",
+          "—",
+          "—",
+          "评分"
+        ],
+        [
+          "  stat_1",
+          "—",
+          "—",
+          "—",
+          "患者数"
+        ],
+        [
+          "  stat_2",
+          "—",
+          "—",
+          "—",
+          "职员数"
+        ],
+        [
+          "  stat_3",
+          "—",
+          "—",
+          "—",
+          "半额经费"
+        ]
+      ],
+      "fields": [
+        {
+          "label": "记录范围",
+          "value": "当前城市MicroSim记录"
+        },
+        {
+          "label": "所选记录",
+          "value": "Record 1"
+        }
+      ],
+      "controls": [
+        {
+          "type": "search",
+          "label": "筛选记录、字段或值"
+        },
+        {
+          "type": "checkbox",
+          "label": "包含空记录",
+          "checked": false
+        },
+        {
+          "type": "checkbox",
+          "label": "实时刷新",
+          "checked": true
+        }
+      ],
+      "render_hint": "父记录+缩进统计字段树，不用一般城市指标表代替。位置旁保留定位图标。设施身份和字段来自STAT_LABELS。"
+    },
+    {
+      "id": "D-moving-things",
+      "title": "调试 · 移动物记录",
+      "subtitle": "调试工作区 · 当前未连接运行会话",
+      "system": "开发者工具",
+      "scope": "developer",
+      "layout": "table",
+      "tabs": [
+        "模拟",
+        "指标",
+        "微模拟",
+        "移动物",
+        "图块统计",
+        "状态",
+        "操作",
+        "步骤",
+        "资料块",
+        "MISC",
+        "剧本"
+      ],
+      "active_tab": 3,
+      "sourceFeatureIds": [
+        "SRC-073"
+      ],
+      "evidence": [
+        "reference/OpenSC2K/game/src/debug/debug_record_table.gd:78",
+        "reference/OpenSC2K/game/src/debug/debug_object_fields.gd:18",
+        "reference/OpenSC2K/game/src/debug/debug_object_fields.gd:20"
+      ],
+      "actions": [
+        "定位对象",
+        "撤销编辑",
+        "刷新"
+      ],
+      "states": [
+        {
+          "name": "对象选中",
+          "message": "定位到移动物所在的地图格。",
+          "action": "定位对象"
+        },
+        {
+          "name": "字段编辑",
+          "message": "类型、方向与状态按对象类型解释。",
+          "action": "提交"
+        },
+        {
+          "name": "空记录",
+          "message": "包含空记录时显示未使用槽位。",
+          "action": "隐藏空记录"
+        }
+      ],
+      "notes": [
+        "本页为静态美术规格；动态数值是原创演示或缺数据状态，未运行Godot或Unity。",
+        "每个调试页签都有独立行列和操作，不以更换标题代替内容变化。",
+        "目录规格不是已通过图像或运行验收，root完成渲染后回填。"
+      ],
+      "columns": [
+        "记录",
+        "类型",
+        "状态",
+        "方向",
+        "目标",
+        "X",
+        "Y"
+      ],
+      "rows": [
+        [
+          "Object 1",
+          "火车",
+          "下一车厢：2",
+          "E",
+          "未使用",
+          "64",
+          "48"
+        ],
+        [
+          "Object 2",
+          "火车",
+          "尾车厢",
+          "E",
+          "未使用",
+          "63",
+          "48"
+        ]
+      ],
+      "controls": [
+        {
+          "type": "search",
+          "label": "筛选记录、字段或值"
+        },
+        {
+          "type": "checkbox",
+          "label": "包含空记录",
+          "checked": false
+        },
+        {
+          "type": "checkbox",
+          "label": "实时刷新",
+          "checked": true
+        }
+      ],
+      "allSourceColumns": [
+        "Object",
+        "type",
+        "state",
+        "direction",
+        "goal",
+        "x",
+        "y",
+        "z",
+        "px",
+        "py",
+        "dx",
+        "dy",
+        "label"
+      ],
+      "horizontalScroll": {
+        "position": 0,
+        "remainingColumns": [
+          "Z",
+          "Px",
+          "Py",
+          "Dx",
+          "Dy",
+          "Label"
+        ]
+      },
+      "render_hint": "移动物是横向宽表；主视口显示记录至Y，底部画水平滚动条及后续列标记。不能把省略列误称不存在。两节火车为原创演示记录。"
+    },
+    {
+      "id": "D-tile-counts",
+      "title": "调试 · 图块数量",
+      "subtitle": "调试工作区 · 当前未连接运行会话",
+      "system": "开发者工具",
+      "scope": "developer",
+      "layout": "table",
+      "tabs": [
+        "模拟",
+        "指标",
+        "微模拟",
+        "移动物",
+        "图块统计",
+        "状态",
+        "操作",
+        "步骤",
+        "资料块",
+        "MISC",
+        "剧本"
+      ],
+      "active_tab": 4,
+      "sourceFeatureIds": [
+        "SRC-073"
+      ],
+      "evidence": [
+        "reference/OpenSC2K/game/src/debug/debug_record_table.gd:64",
+        "reference/OpenSC2K/game/src/debug/debug_city_tables.gd:301",
+        "reference/OpenSC2K/game/src/debug/debug_city_tables.gd:121"
+      ],
+      "actions": [
+        "定位所选",
+        "刷新",
+        "关闭"
+      ],
+      "states": [
+        {
+          "name": "计数一致",
+          "message": "地图格数与保存计数一致。",
+          "action": "查看"
+        },
+        {
+          "name": "计数差异",
+          "message": "突出差异行，保留两份数值。",
+          "action": "查看说明"
+        },
+        {
+          "name": "隐藏空项",
+          "message": "未使用图块不显示。",
+          "action": "包含空项"
+        }
+      ],
+      "notes": [
+        "本页为静态美术规格；动态数值是原创演示或缺数据状态，未运行Godot或Unity。",
+        "每个调试页签都有独立行列和操作，不以更换标题代替内容变化。",
+        "目录规格不是已通过图像或运行验收，root完成渲染后回填。"
+      ],
+      "columns": [
+        "图块ID",
+        "常量",
+        "名称",
+        "建筑实例",
+        "地图格数",
+        "保存计数"
+      ],
+      "rows": [
+        [
+          "13 / 0x0D",
+          "SMALL_PARK",
+          "小公园",
+          "30",
+          "30",
+          "30"
+        ],
+        [
+          "29 / 0x1D",
+          "ROAD_STRAIGHT_1",
+          "道路",
+          "1,000",
+          "1,000",
+          "1,000"
+        ],
+        [
+          "200 / 0xC8",
+          "WIND_POWER",
+          "风电",
+          "10",
+          "10",
+          "10"
+        ],
+        [
+          "209 / 0xD1",
+          "HOSPITAL",
+          "医院",
+          "5",
+          "45",
+          "45"
+        ],
+        [
+          "214 / 0xD6",
+          "SCHOOL",
+          "学校",
+          "10",
+          "90",
+          "90"
+        ]
+      ],
+      "controls": [
+        {
+          "type": "search",
+          "label": "筛选记录、字段或值"
+        },
+        {
+          "type": "checkbox",
+          "label": "包含空记录",
+          "checked": false
+        },
+        {
+          "type": "checkbox",
+          "label": "实时刷新",
+          "checked": true
+        }
+      ],
+      "render_hint": "实例数与格子数分开，3×3医院45格=5栋；不能把地图格数当建筑数量。常量长文本可省略并有tooltip。"
+    },
+    {
+      "id": "D-state",
+      "title": "调试 · 模拟内部状态",
+      "subtitle": "调试工作区 · 当前未连接运行会话",
+      "system": "开发者工具",
+      "scope": "developer",
+      "layout": "table",
+      "tabs": [
+        "模拟",
+        "指标",
+        "微模拟",
+        "移动物",
+        "图块统计",
+        "状态",
+        "操作",
+        "步骤",
+        "资料块",
+        "MISC",
+        "剧本"
+      ],
+      "active_tab": 5,
+      "sourceFeatureIds": [
+        "SRC-073"
+      ],
+      "evidence": [
+        "reference/OpenSC2K/game/src/debug/debug_record_table.gd:58",
+        "reference/OpenSC2K/game/src/debug/debug_city_tables.gd:22",
+        "reference/OpenSC2K/game/src/debug/debug_city_tables.gd:51",
+        "reference/OpenSC2K/game/src/debug/debug_city_tables.gd:69"
+      ],
+      "actions": [
+        "刷新状态",
+        "关闭"
+      ],
+      "states": [
+        {
+          "name": "尚未首次扫描",
+          "message": "初始扫描前，部分使用率为−1。",
+          "action": "继续模拟"
+        },
+        {
+          "name": "阻塞提示",
+          "message": "pending_interaction非空时等待玩家处理。",
+          "action": "查看提示"
+        },
+        {
+          "name": "终局",
+          "message": "terminal_state为真时不再推进。",
+          "action": "关闭"
+        }
+      ],
+      "notes": [
+        "本页为静态美术规格；动态数值是原创演示或缺数据状态，未运行Godot或Unity。",
+        "每个调试页签都有独立行列和操作，不以更换标题代替内容变化。",
+        "目录规格不是已通过图像或运行验收，root完成渲染后回填。"
+      ],
+      "columns": [
+        "字段",
+        "值",
+        "十六进制",
+        "说明"
+      ],
+      "rows": [
+        [
+          "developed_tiles",
+          "10,000",
+          "0x2710",
+          "上次扫描的已开发格"
+        ],
+        [
+          "power_usage_percent",
+          "68",
+          "0x44",
+          "上次供电使用率"
+        ],
+        [
+          "water_usage_percent",
+          "74",
+          "0x4A",
+          "上次供水使用率"
+        ],
+        [
+          "commerce_connections",
+          "2",
+          "0x02",
+          "商业邻城连接数"
+        ],
+        [
+          "industry_connections",
+          "1",
+          "0x01",
+          "工业邻城连接数"
+        ],
+        [
+          "pending_interaction",
+          "空",
+          "—",
+          "当前阻塞提示"
+        ],
+        [
+          "terminal_state",
+          "false",
+          "—",
+          "模拟尚未结束"
+        ]
+      ],
+      "controls": [
+        {
+          "type": "search",
+          "label": "筛选字段或值"
+        },
+        {
+          "type": "checkbox",
+          "label": "实时刷新",
+          "checked": true
+        }
+      ],
+      "stateFieldGroups": [
+        "引擎字段",
+        "速度控制器",
+        "下一日任务",
+        "剧本状态",
+        "随机状态"
+      ],
+      "render_hint": "四列只读状态表，保留原始字段名和人类可读解释；本页不提供MicroSim式编辑按钮。"
+    },
+    {
+      "id": "D-actions",
+      "title": "调试 · 模拟与测试操作",
+      "subtitle": "调试工作区 · 当前未连接运行会话",
+      "system": "开发者工具",
+      "scope": "developer",
+      "layout": "settings",
+      "tabs": [
+        "模拟",
+        "指标",
+        "微模拟",
+        "移动物",
+        "图块统计",
+        "状态",
+        "操作",
+        "步骤",
+        "资料块",
+        "MISC",
+        "剧本"
+      ],
+      "active_tab": 6,
+      "sourceFeatureIds": [
+        "SRC-073"
+      ],
+      "evidence": [
+        "reference/OpenSC2K/game/src/debug/debug_overlay.gd:131"
+      ],
+      "actions": [
+        "暂停 / 继续",
+        "运行到日期",
+        "结束当前灾害"
+      ],
+      "states": [
+        {
+          "name": "指定日期",
+          "message": "到达目标日期后暂停；提前暂停则取消运行。",
+          "action": "运行到日期"
+        },
+        {
+          "name": "调试改动",
+          "message": "更改会进入当前城市保存。",
+          "action": "关闭"
+        },
+        {
+          "name": "无城市",
+          "message": "依赖城市的操作不可用。",
+          "action": "打开城市"
+        }
+      ],
+      "notes": [
+        "本页为静态美术规格；动态数值是原创演示或缺数据状态，未运行Godot或Unity。",
+        "每个调试页签都有独立行列和操作，不以更换标题代替内容变化。",
+        "目录规格不是已通过图像或运行验收，root完成渲染后回填。"
+      ],
+      "fields": [
+        {
+          "label": "调试模式",
+          "value": "开启"
+        },
+        {
+          "label": "运行到日期",
+          "value": "1950年4月1日"
+        },
+        {
+          "label": "设置资金",
+          "value": "$18,420"
+        },
+        {
+          "label": "移动物类型",
+          "value": "火车"
+        },
+        {
+          "label": "灾害类型",
+          "value": "火灾"
+        },
+        {
+          "label": "可见地形高度",
+          "value": "32 / 32"
+        }
+      ],
+      "actionGroups": [
+        {
+          "title": "模拟与视图",
+          "actions": [
+            "地图居中",
+            "全部重绘",
+            "清除渲染缓存",
+            "输出指标"
+          ]
+        },
+        {
+          "title": "资金与解锁",
+          "actions": [
+            "+$10,000",
+            "+$100,000",
+            "+$1,000,000",
+            "设置资金",
+            "解锁全部",
+            "呼叫Maxis Man"
+          ]
+        },
+        {
+          "title": "军事基地",
+          "actions": [
+            "按规则提案",
+            "陆军基地",
+            "空军基地",
+            "海军基地",
+            "导弹发射井"
+          ]
+        },
+        {
+          "title": "移动物",
+          "actions": [
+            "在视图附近添加",
+            "删除所选类型",
+            "召唤Nessie"
+          ]
+        },
+        {
+          "title": "灾害",
+          "actions": [
+            "从视图中心开始",
+            "结束当前灾害",
+            "禁止随机灾害"
+          ]
+        }
+      ],
+      "controls": [
+        {
+          "type": "checkbox",
+          "label": "启用调试模式",
+          "checked": true
+        },
+        {
+          "type": "checkbox",
+          "label": "禁止随机灾害",
+          "checked": false
+        }
+      ],
+      "render_hint": "左右分组的操作台；字段配输入控件，actionGroups配真正按钮组，可滚动。不是把操作名字写成一张普通表。"
+    },
+    {
+      "id": "D-steps",
+      "title": "调试 · 单步日志",
+      "subtitle": "调试工作区 · 当前未连接运行会话",
+      "system": "开发者工具",
+      "scope": "developer",
+      "layout": "table",
+      "tabs": [
+        "模拟",
+        "指标",
+        "微模拟",
+        "移动物",
+        "图块统计",
+        "状态",
+        "操作",
+        "步骤",
+        "资料块",
+        "MISC",
+        "剧本"
+      ],
+      "active_tab": 7,
+      "sourceFeatureIds": [
+        "SRC-073"
+      ],
+      "evidence": [
+        "reference/OpenSC2K/game/src/debug/tabs/steps_tab.gd:6"
+      ],
+      "actions": [
+        "推进一个阶段",
+        "推进一天",
+        "清空日志"
+      ],
+      "states": [
+        {
+          "name": "未暂停",
+          "message": "先暂停模拟再执行单步。",
+          "action": "暂停"
+        },
+        {
+          "name": "阶段完成",
+          "message": "记录耗时、变化格与资料块。",
+          "action": "下一阶段"
+        },
+        {
+          "name": "没有日志",
+          "message": "尚未执行单步。",
+          "action": "推进一个阶段"
+        }
+      ],
+      "notes": [
+        "本页为静态美术规格；动态数值是原创演示或缺数据状态，未运行Godot或Unity。",
+        "每个调试页签都有独立行列和操作，不以更换标题代替内容变化。",
+        "目录规格不是已通过图像或运行验收，root完成渲染后回填。"
+      ],
+      "columns": [
+        "日期",
+        "执行步骤",
+        "ms",
+        "变化格数",
+        "变化资料块"
+      ],
+      "rows": [
+        [
+          "1950-03-05",
+          "成长扫描",
+          "—",
+          "—",
+          "XBLD, XZON"
+        ],
+        [
+          "1950-03-04",
+          "地价与人口",
+          "—",
+          "—",
+          "XVAL, XPOP"
+        ],
+        [
+          "1950-03-03",
+          "供电与污染",
+          "—",
+          "—",
+          "XBIT, XPLT"
+        ]
+      ],
+      "fields": [
+        {
+          "label": "下一步",
+          "value": "成长扫描 3/16"
+        },
+        {
+          "label": "模拟状态",
+          "value": "已暂停"
+        }
+      ],
+      "render_hint": "五列执行日志，下一步标签与三个单步按钮固定。资料块名字是演示变化清单，—不是测得耗时。"
+    },
+    {
+      "id": "D-chunks",
+      "title": "调试 · 资料块与字节差异",
+      "subtitle": "调试工作区 · 当前未连接运行会话",
+      "system": "开发者工具",
+      "scope": "developer",
+      "layout": "table",
+      "tabs": [
+        "模拟",
+        "指标",
+        "微模拟",
+        "移动物",
+        "图块统计",
+        "状态",
+        "操作",
+        "步骤",
+        "资料块",
+        "MISC",
+        "剧本"
+      ],
+      "active_tab": 8,
+      "sourceFeatureIds": [
+        "SRC-073"
+      ],
+      "evidence": [
+        "reference/OpenSC2K/game/src/debug/tabs/chunks_tab.gd:10"
+      ],
+      "actions": [
+        "标记当前字节",
+        "导出资料块",
+        "关闭"
+      ],
+      "states": [
+        {
+          "name": "没有标记",
+          "message": "建立标记后才比较变化字节。",
+          "action": "标记当前字节"
+        },
+        {
+          "name": "发现变化",
+          "message": "高亮变化字节，可跳到前后变化。",
+          "action": "下一个变化"
+        },
+        {
+          "name": "导出完成",
+          "message": "文件写入调试资料块目录。",
+          "action": "关闭"
+        }
+      ],
+      "notes": [
+        "本页为静态美术规格；动态数值是原创演示或缺数据状态，未运行Godot或Unity。",
+        "每个调试页签都有独立行列和操作，不以更换标题代替内容变化。",
+        "目录规格不是已通过图像或运行验收，root完成渲染后回填。"
+      ],
+      "columns": [
+        "资料块",
+        "字节数",
+        "修订",
+        "类型",
+        "变化字节"
+      ],
+      "rows": [
+        [
+          "ALTM",
+          "—",
+          "0",
+          "已知",
+          "未标记"
+        ],
+        [
+          "XBLD",
+          "—",
+          "0",
+          "已知",
+          "未标记"
+        ],
+        [
+          "XZON",
+          "—",
+          "0",
+          "已知",
+          "未标记"
+        ],
+        [
+          "XUND",
+          "—",
+          "0",
+          "已知",
+          "未标记"
+        ],
+        [
+          "MISC",
+          "—",
+          "0",
+          "已知",
+          "未标记"
+        ]
+      ],
+      "fields": [
+        {
+          "label": "所选资料块",
+          "value": "XBLD"
+        },
+        {
+          "label": "偏移",
+          "value": "0"
+        }
+      ],
+      "chunkHexPreview": {
+        "selectedChunk": "XBLD",
+        "offset": 0,
+        "rowBytes": 16,
+        "dataState": "no_sample",
+        "message": "尚无字节快照",
+        "controls": [
+          "上一个变化",
+          "下一个变化"
+        ]
+      },
+      "render_hint": "必须左资料块列表+右侧等宽十六进制视窗（无数据则明确空态）、偏移与前后变化按钮；不要仅5列表。"
+    },
+    {
+      "id": "D-misc",
+      "title": "调试 · MISC字值编辑",
+      "subtitle": "调试工作区 · 当前未连接运行会话",
+      "system": "开发者工具",
+      "scope": "developer",
+      "layout": "table",
+      "tabs": [
+        "模拟",
+        "指标",
+        "微模拟",
+        "移动物",
+        "图块统计",
+        "状态",
+        "操作",
+        "步骤",
+        "资料块",
+        "MISC",
+        "剧本"
+      ],
+      "active_tab": 9,
+      "sourceFeatureIds": [
+        "SRC-073"
+      ],
+      "evidence": [
+        "reference/OpenSC2K/game/src/debug/tabs/misc_tab.gd:10",
+        "reference/OpenSC2K/game/src/formats/sc2_misc_layout.gd:10",
+        "reference/OpenSC2K/game/src/debug/tabs/misc_tab.gd:17"
+      ],
+      "actions": [
+        "撤销字值编辑",
+        "关闭"
+      ],
+      "states": [
+        {
+          "name": "只改字值",
+          "message": "修改不移动水面、地形或建筑格。",
+          "action": "确认编辑"
+        },
+        {
+          "name": "输入超范围",
+          "message": "保留旧值并显示错误。",
+          "action": "重新输入"
+        },
+        {
+          "name": "撤销",
+          "message": "恢复上次字节编辑。",
+          "action": "撤销编辑"
+        }
+      ],
+      "notes": [
+        "本页为静态美术规格；动态数值是原创演示或缺数据状态，未运行Godot或Unity。",
+        "每个调试页签都有独立行列和操作，不以更换标题代替内容变化。",
+        "目录规格不是已通过图像或运行验收，root完成渲染后回填。"
+      ],
+      "columns": [
+        "字段",
+        "偏移",
+        "值",
+        "十六进制",
+        "读取说明"
+      ],
+      "rows": [
+        [
+          "CITY_DAYS",
+          "0x0010",
+          "—",
+          "—",
+          "时钟写回"
+        ],
+        [
+          "FUNDS",
+          "0x0014",
+          "18420",
+          "0x47F4",
+          "金库与预算"
+        ],
+        [
+          "DEMAND[0]",
+          "0x0718",
+          "—",
+          "—",
+          "住宅需求"
+        ],
+        [
+          "WATER_LEVEL",
+          "0x0E40",
+          "—",
+          "—",
+          "海平面记录"
+        ],
+        [
+          "MILITARY_BASE_TYPE",
+          "0x0E4C",
+          "0",
+          "0x00",
+          "无基地"
+        ],
+        [
+          "NO_DISASTERS",
+          "0x1000",
+          "0",
+          "0x00",
+          "允许随机灾害"
+        ]
+      ],
+      "fields": [
+        {
+          "label": "筛选字段",
+          "value": "全部"
+        },
+        {
+          "label": "编辑方式",
+          "value": "双击字值"
+        }
+      ],
+      "render_hint": "MISC有只读城市组和可编辑字值组；本页为字值组视口，偏移/值/hex为不同列，不能混为State表。"
+    },
+    {
+      "id": "D-scenario",
+      "title": "调试 · 剧本目标与灾害预览",
+      "subtitle": "调试工作区 · 当前未连接运行会话",
+      "system": "开发者工具",
+      "scope": "developer",
+      "layout": "table",
+      "tabs": [
+        "模拟",
+        "指标",
+        "微模拟",
+        "移动物",
+        "图块统计",
+        "状态",
+        "操作",
+        "步骤",
+        "资料块",
+        "MISC",
+        "剧本"
+      ],
+      "active_tab": 10,
+      "sourceFeatureIds": [
+        "SRC-073"
+      ],
+      "evidence": [
+        "reference/OpenSC2K/game/src/debug/tabs/scenario_tab.gd:7"
+      ],
+      "actions": [
+        "定位剧本灾害",
+        "在视图中心预览",
+        "关闭"
+      ],
+      "states": [
+        {
+          "name": "没有剧本",
+          "message": "当前城市没有启用剧本。",
+          "action": "返回城市"
+        },
+        {
+          "name": "目标未达成",
+          "message": "逐行突出尚未满足的要求。",
+          "action": "查看"
+        },
+        {
+          "name": "预览完成",
+          "message": "预览在模拟副本中执行，当前城市不改变。",
+          "action": "查看预览"
+        }
+      ],
+      "notes": [
+        "本页为静态美术规格；动态数值是原创演示或缺数据状态，未运行Godot或Unity。",
+        "每个调试页签都有独立行列和操作，不以更换标题代替内容变化。",
+        "目录规格不是已通过图像或运行验收，root完成渲染后回填。"
+      ],
+      "columns": [
+        "目标",
+        "当前",
+        "要求",
+        "状态"
+      ],
+      "rows": [
+        [
+          "城市规模",
+          "12,850",
+          "至少15,000",
+          "未达成"
+        ],
+        [
+          "住宅",
+          "—",
+          "至少1,000",
+          "—"
+        ],
+        [
+          "商业",
+          "—",
+          "至少500",
+          "—"
+        ],
+        [
+          "工业",
+          "—",
+          "至少500",
+          "—"
+        ],
+        [
+          "扣债后资金",
+          "−$1,580",
+          "至少$0",
+          "未达成"
+        ],
+        [
+          "地价",
+          "—",
+          "未启用",
+          "关闭"
+        ],
+        [
+          "预期寿命",
+          "—",
+          "未启用",
+          "关闭"
+        ]
+      ],
+      "fields": [
+        {
+          "label": "剩余时间",
+          "value": "24个月"
+        },
+        {
+          "label": "剧本灾害",
+          "value": "火灾 · 64,48"
+        },
+        {
+          "label": "预览",
+          "value": "火灾 / 20 ticks"
+        }
+      ],
+      "allGoalFields": [
+        "city_size",
+        "residential",
+        "commercial",
+        "industrial",
+        "cash",
+        "land_value",
+        "life_expectancy",
+        "education",
+        "pollution",
+        "crime",
+        "traffic",
+        "first_building",
+        "second_building"
+      ],
+      "disasterPreview": {
+        "type": "fire",
+        "ticks": 20,
+        "copyOnly": true
+      },
+      "render_hint": "目标表下必须带灾害类型选择、tick数与预览操作；表内首7行视口，余目标可滚动。当前值/门槛为原创剧本演示。"
+    }
+  ]
+}

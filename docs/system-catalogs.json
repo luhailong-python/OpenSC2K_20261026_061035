@@ -1,0 +1,5521 @@
+{
+  "schemaVersion": 1,
+  "projectName": "云间城记",
+  "referenceCommit": "7b38850dc0520279f60023e7ad41fc461c118f0a",
+  "translationPolicy": "Chinese labels are this project functional translations; English strings and IDs are copied from the inspected source. No claim of an upstream Chinese locale.",
+  "viewModes": [
+    {
+      "id": "city",
+      "index": 0,
+      "labelZh": "城市",
+      "labelEn": "City View",
+      "kind": "map",
+      "evidence": [
+        {
+          "path": "reference/OpenSC2K/game/src/view/city_view_mode.gd",
+          "line": 11,
+          "anchor": "\"city\""
+        }
+      ]
+    },
+    {
+      "id": "underground",
+      "index": 1,
+      "labelZh": "地下",
+      "labelEn": "Underground View",
+      "kind": "map",
+      "evidence": [
+        {
+          "path": "reference/OpenSC2K/game/src/view/city_view_mode.gd",
+          "line": 11,
+          "anchor": "\"underground\""
+        }
+      ]
+    },
+    {
+      "id": "density",
+      "index": 2,
+      "labelZh": "人口密度",
+      "labelEn": "Density",
+      "kind": "data",
+      "evidence": [
+        {
+          "path": "reference/OpenSC2K/game/src/view/city_view_mode.gd",
+          "line": 11,
+          "anchor": "\"density\""
+        }
+      ]
+    },
+    {
+      "id": "growth",
+      "index": 3,
+      "labelZh": "增长速度",
+      "labelEn": "Rate of Growth",
+      "kind": "data",
+      "evidence": [
+        {
+          "path": "reference/OpenSC2K/game/src/view/city_view_mode.gd",
+          "line": 11,
+          "anchor": "\"growth\""
+        },
+        {
+          "path": "reference/OpenSC2K/game/src/view/city_data_view.gd",
+          "line": 23,
+          "anchor": "const RANGE_LABELS"
+        }
+      ],
+      "legend": [
+        "衰退",
+        "稳定",
+        "增长"
+      ]
+    },
+    {
+      "id": "traffic",
+      "index": 4,
+      "labelZh": "交通",
+      "labelEn": "Traffic",
+      "kind": "data",
+      "evidence": [
+        {
+          "path": "reference/OpenSC2K/game/src/view/city_view_mode.gd",
+          "line": 11,
+          "anchor": "\"traffic\""
+        }
+      ]
+    },
+    {
+      "id": "pollution",
+      "index": 5,
+      "labelZh": "污染",
+      "labelEn": "Pollution",
+      "kind": "data",
+      "evidence": [
+        {
+          "path": "reference/OpenSC2K/game/src/view/city_view_mode.gd",
+          "line": 11,
+          "anchor": "\"pollution\""
+        }
+      ]
+    },
+    {
+      "id": "crime",
+      "index": 6,
+      "labelZh": "犯罪",
+      "labelEn": "Crime",
+      "kind": "data",
+      "evidence": [
+        {
+          "path": "reference/OpenSC2K/game/src/view/city_view_mode.gd",
+          "line": 11,
+          "anchor": "\"crime\""
+        }
+      ]
+    },
+    {
+      "id": "police_power",
+      "index": 7,
+      "labelZh": "警力覆盖",
+      "labelEn": "Police Power",
+      "kind": "data",
+      "evidence": [
+        {
+          "path": "reference/OpenSC2K/game/src/view/city_view_mode.gd",
+          "line": 12,
+          "anchor": "\"police_power\""
+        }
+      ]
+    },
+    {
+      "id": "fire_power",
+      "index": 8,
+      "labelZh": "消防覆盖",
+      "labelEn": "Fire Power",
+      "kind": "data",
+      "evidence": [
+        {
+          "path": "reference/OpenSC2K/game/src/view/city_view_mode.gd",
+          "line": 12,
+          "anchor": "\"fire_power\""
+        }
+      ]
+    },
+    {
+      "id": "land_value",
+      "index": 9,
+      "labelZh": "地价",
+      "labelEn": "Land Value",
+      "kind": "data",
+      "evidence": [
+        {
+          "path": "reference/OpenSC2K/game/src/view/city_view_mode.gd",
+          "line": 12,
+          "anchor": "\"land_value\""
+        }
+      ]
+    },
+    {
+      "id": "water",
+      "index": 10,
+      "labelZh": "供水",
+      "labelEn": "Water Supply",
+      "kind": "data",
+      "evidence": [
+        {
+          "path": "reference/OpenSC2K/game/src/view/city_view_mode.gd",
+          "line": 12,
+          "anchor": "\"water\""
+        },
+        {
+          "path": "reference/OpenSC2K/game/src/view/city_data_view.gd",
+          "line": 42,
+          "anchor": "const STATE_LABELS"
+        }
+      ],
+      "states": [
+        {
+          "labelEn": "No link",
+          "labelZh": "未连接"
+        },
+        {
+          "labelEn": "No supply",
+          "labelZh": "无供给"
+        },
+        {
+          "labelEn": "Supplied",
+          "labelZh": "有供给"
+        }
+      ]
+    },
+    {
+      "id": "power",
+      "index": 11,
+      "labelZh": "供电",
+      "labelEn": "Power Supply",
+      "kind": "data",
+      "evidence": [
+        {
+          "path": "reference/OpenSC2K/game/src/view/city_view_mode.gd",
+          "line": 12,
+          "anchor": "\"power\""
+        },
+        {
+          "path": "reference/OpenSC2K/game/src/view/city_data_view.gd",
+          "line": 42,
+          "anchor": "const STATE_LABELS"
+        }
+      ],
+      "states": [
+        {
+          "labelEn": "No link",
+          "labelZh": "未连接"
+        },
+        {
+          "labelEn": "No supply",
+          "labelZh": "无供给"
+        },
+        {
+          "labelEn": "Supplied",
+          "labelZh": "有供给"
+        }
+      ]
+    },
+    {
+      "id": "height",
+      "index": 12,
+      "labelZh": "高度图",
+      "labelEn": "Heightmap",
+      "kind": "data",
+      "evidence": [
+        {
+          "path": "reference/OpenSC2K/game/src/view/city_view_mode.gd",
+          "line": 12,
+          "anchor": "\"height\""
+        }
+      ]
+    }
+  ],
+  "viewModeCount": 13,
+  "zoneView": {
+    "labelZh": "分区显示",
+    "labelEn": "Zones",
+    "note": "额外的城市显示覆盖状态；不增加到13个CityViewMode枚举中。",
+    "evidence": [
+      {
+        "path": "reference/OpenSC2K/game/src/ui/shell/city_toolbar.gd",
+        "line": 58,
+        "anchor": "const ZONES_VIEW_ID"
+      }
+    ]
+  },
+  "cityMapTabs": [
+    {
+      "index": 0,
+      "labelEn": "City",
+      "labelZh": "城市",
+      "modes": [
+        {
+          "id": "structures",
+          "labelEn": "Structures",
+          "labelZh": "建筑结构",
+          "evidence": [
+            {
+              "path": "reference/OpenSC2K/game/src/view/city_map_window_control.gd",
+              "line": 28,
+              "anchor": "\"structures\":"
+            }
+          ]
+        },
+        {
+          "id": "zones",
+          "labelEn": "Zones",
+          "labelZh": "分区",
+          "evidence": [
+            {
+              "path": "reference/OpenSC2K/game/src/view/city_map_window_control.gd",
+              "line": 29,
+              "anchor": "\"zones\":"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "index": 1,
+      "labelEn": "Transit",
+      "labelZh": "交通",
+      "modes": [
+        {
+          "id": "roads",
+          "labelEn": "Roads",
+          "labelZh": "道路",
+          "evidence": [
+            {
+              "path": "reference/OpenSC2K/game/src/view/city_map_window_control.gd",
+              "line": 30,
+              "anchor": "\"roads\":"
+            }
+          ]
+        },
+        {
+          "id": "rail",
+          "labelEn": "Rail",
+          "labelZh": "铁路",
+          "evidence": [
+            {
+              "path": "reference/OpenSC2K/game/src/view/city_map_window_control.gd",
+              "line": 31,
+              "anchor": "\"rail\":"
+            }
+          ]
+        },
+        {
+          "id": "traffic",
+          "labelEn": "Traffic",
+          "labelZh": "交通量",
+          "evidence": [
+            {
+              "path": "reference/OpenSC2K/game/src/view/city_map_window_control.gd",
+              "line": 32,
+              "anchor": "\"traffic\":"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "index": 2,
+      "labelEn": "Power",
+      "labelZh": "电力",
+      "modes": [
+        {
+          "id": "power",
+          "labelEn": "Power",
+          "labelZh": "供电",
+          "evidence": [
+            {
+              "path": "reference/OpenSC2K/game/src/view/city_map_window_control.gd",
+              "line": 33,
+              "anchor": "\"power\":"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "index": 3,
+      "labelEn": "Water",
+      "labelZh": "供水",
+      "modes": [
+        {
+          "id": "water",
+          "labelEn": "Water Supply",
+          "labelZh": "供水",
+          "evidence": [
+            {
+              "path": "reference/OpenSC2K/game/src/view/city_map_window_control.gd",
+              "line": 34,
+              "anchor": "\"water\":"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "index": 4,
+      "labelEn": "Population",
+      "labelZh": "人口",
+      "modes": [
+        {
+          "id": "density",
+          "labelEn": "Density",
+          "labelZh": "人口密度",
+          "evidence": [
+            {
+              "path": "reference/OpenSC2K/game/src/view/city_map_window_control.gd",
+              "line": 35,
+              "anchor": "\"density\":"
+            }
+          ]
+        },
+        {
+          "id": "growth",
+          "labelEn": "Rate of Growth",
+          "labelZh": "增长速度",
+          "evidence": [
+            {
+              "path": "reference/OpenSC2K/game/src/view/city_map_window_control.gd",
+              "line": 36,
+              "anchor": "\"growth\":"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "index": 5,
+      "labelEn": "Police",
+      "labelZh": "治安",
+      "modes": [
+        {
+          "id": "crime",
+          "labelEn": "Crime Rate",
+          "labelZh": "犯罪率",
+          "evidence": [
+            {
+              "path": "reference/OpenSC2K/game/src/view/city_map_window_control.gd",
+              "line": 37,
+              "anchor": "\"crime\":"
+            }
+          ]
+        },
+        {
+          "id": "police_power",
+          "labelEn": "Police Power",
+          "labelZh": "警力覆盖",
+          "evidence": [
+            {
+              "path": "reference/OpenSC2K/game/src/view/city_map_window_control.gd",
+              "line": 38,
+              "anchor": "\"police_power\":"
+            }
+          ]
+        },
+        {
+          "id": "police_stations",
+          "labelEn": "Police Depts",
+          "labelZh": "警察局",
+          "evidence": [
+            {
+              "path": "reference/OpenSC2K/game/src/view/city_map_window_control.gd",
+              "line": 39,
+              "anchor": "\"police_stations\":"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "index": 6,
+      "labelEn": "Pollution",
+      "labelZh": "污染",
+      "modes": [
+        {
+          "id": "pollution",
+          "labelEn": "Pollution",
+          "labelZh": "污染",
+          "evidence": [
+            {
+              "path": "reference/OpenSC2K/game/src/view/city_map_window_control.gd",
+              "line": 40,
+              "anchor": "\"pollution\":"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "index": 7,
+      "labelEn": "Land Value",
+      "labelZh": "地价",
+      "modes": [
+        {
+          "id": "land_value",
+          "labelEn": "Land Value",
+          "labelZh": "地价",
+          "evidence": [
+            {
+              "path": "reference/OpenSC2K/game/src/view/city_map_window_control.gd",
+              "line": 41,
+              "anchor": "\"land_value\":"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "index": 8,
+      "labelEn": "Services",
+      "labelZh": "服务",
+      "modes": [
+        {
+          "id": "fire_power",
+          "labelEn": "Fire Power",
+          "labelZh": "消防覆盖",
+          "evidence": [
+            {
+              "path": "reference/OpenSC2K/game/src/view/city_map_window_control.gd",
+              "line": 42,
+              "anchor": "\"fire_power\":"
+            }
+          ]
+        },
+        {
+          "id": "fire_stations",
+          "labelEn": "Fire Depts",
+          "labelZh": "消防站",
+          "evidence": [
+            {
+              "path": "reference/OpenSC2K/game/src/view/city_map_window_control.gd",
+              "line": 43,
+              "anchor": "\"fire_stations\":"
+            }
+          ]
+        },
+        {
+          "id": "schools",
+          "labelEn": "Schools",
+          "labelZh": "学校",
+          "evidence": [
+            {
+              "path": "reference/OpenSC2K/game/src/view/city_map_window_control.gd",
+              "line": 44,
+              "anchor": "\"schools\":"
+            }
+          ]
+        },
+        {
+          "id": "colleges",
+          "labelEn": "Colleges",
+          "labelZh": "学院",
+          "evidence": [
+            {
+              "path": "reference/OpenSC2K/game/src/view/city_map_window_control.gd",
+              "line": 45,
+              "anchor": "\"colleges\":"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "cityMapTabCount": 9,
+  "cityMapSubModeCount": 18,
+  "ordinances": [
+    {
+      "id": 0,
+      "labelEn": "1% Sales Tax",
+      "labelZh": "1%销售税",
+      "categoryIndex": 0,
+      "categoryEn": "Finance",
+      "categoryZh": "财政",
+      "effectZh": "增加收入；商业需求使用的税率增加1个百分点，抑制商业需求。",
+      "amountPolicy": "由城市预算/人口原生计算并动态显示，不是固定美术文案",
+      "evidence": [
+        {
+          "path": "reference/OpenSC2K/game/src/simulation/economy/ordinance_command.gd",
+          "line": 25,
+          "anchor": "\"1% Sales Tax\""
+        },
+        {
+          "path": "reference/OpenSC2K/game/src/view/ordinance_window_control.gd",
+          "line": 10,
+          "anchor": "const EFFECTS"
+        },
+        {
+          "path": "reference/OpenSC2K/native/core/sim/src/sim/economy/ordinances.rs",
+          "line": 73,
+          "anchor": "pub const ORDINANCES_PER_CATEGORY"
+        }
+      ]
+    },
+    {
+      "id": 1,
+      "labelEn": "1% Income Tax",
+      "labelZh": "1%所得税",
+      "categoryIndex": 0,
+      "categoryEn": "Finance",
+      "categoryZh": "财政",
+      "effectZh": "增加收入；住宅需求使用的税率增加1个百分点，抑制住宅需求。",
+      "amountPolicy": "由城市预算/人口原生计算并动态显示，不是固定美术文案",
+      "evidence": [
+        {
+          "path": "reference/OpenSC2K/game/src/simulation/economy/ordinance_command.gd",
+          "line": 26,
+          "anchor": "\"1% Income Tax\""
+        },
+        {
+          "path": "reference/OpenSC2K/game/src/view/ordinance_window_control.gd",
+          "line": 10,
+          "anchor": "const EFFECTS"
+        },
+        {
+          "path": "reference/OpenSC2K/native/core/sim/src/sim/economy/ordinances.rs",
+          "line": 73,
+          "anchor": "pub const ORDINANCES_PER_CATEGORY"
+        }
+      ]
+    },
+    {
+      "id": 2,
+      "labelEn": "Legalized Gambling",
+      "labelZh": "博彩合法化",
+      "categoryIndex": 0,
+      "categoryEn": "Finance",
+      "categoryZh": "财政",
+      "effectZh": "增加收入；平滑前的本地犯罪计算增加16。",
+      "amountPolicy": "由城市预算/人口原生计算并动态显示，不是固定美术文案",
+      "evidence": [
+        {
+          "path": "reference/OpenSC2K/game/src/simulation/economy/ordinance_command.gd",
+          "line": 27,
+          "anchor": "\"Legalized Gambling\""
+        },
+        {
+          "path": "reference/OpenSC2K/game/src/view/ordinance_window_control.gd",
+          "line": 10,
+          "anchor": "const EFFECTS"
+        },
+        {
+          "path": "reference/OpenSC2K/native/core/sim/src/sim/economy/ordinances.rs",
+          "line": 73,
+          "anchor": "pub const ORDINANCES_PER_CATEGORY"
+        }
+      ]
+    },
+    {
+      "id": 3,
+      "labelEn": "Parking Fines",
+      "labelZh": "违停罚款",
+      "categoryIndex": 0,
+      "categoryEn": "Finance",
+      "categoryZh": "财政",
+      "effectZh": "增加收入；源码明确未实现额外交通或需求效果。",
+      "amountPolicy": "由城市预算/人口原生计算并动态显示，不是固定美术文案",
+      "evidence": [
+        {
+          "path": "reference/OpenSC2K/game/src/simulation/economy/ordinance_command.gd",
+          "line": 28,
+          "anchor": "\"Parking Fines\""
+        },
+        {
+          "path": "reference/OpenSC2K/game/src/view/ordinance_window_control.gd",
+          "line": 10,
+          "anchor": "const EFFECTS"
+        },
+        {
+          "path": "reference/OpenSC2K/native/core/sim/src/sim/economy/ordinances.rs",
+          "line": 73,
+          "anchor": "pub const ORDINANCES_PER_CATEGORY"
+        }
+      ]
+    },
+    {
+      "id": 4,
+      "labelEn": "Volunteer Fire Dept.",
+      "labelZh": "志愿消防队",
+      "categoryIndex": 1,
+      "categoryEn": "Safety & Health",
+      "categoryZh": "安全与健康",
+      "effectZh": "支出；在已开发住宅/商业/工业区周围增加消防覆盖。",
+      "amountPolicy": "由城市预算/人口原生计算并动态显示，不是固定美术文案",
+      "evidence": [
+        {
+          "path": "reference/OpenSC2K/game/src/simulation/economy/ordinance_command.gd",
+          "line": 29,
+          "anchor": "\"Volunteer Fire Dept.\""
+        },
+        {
+          "path": "reference/OpenSC2K/game/src/view/ordinance_window_control.gd",
+          "line": 10,
+          "anchor": "const EFFECTS"
+        },
+        {
+          "path": "reference/OpenSC2K/native/core/sim/src/sim/economy/ordinances.rs",
+          "line": 73,
+          "anchor": "pub const ORDINANCES_PER_CATEGORY"
+        }
+      ]
+    },
+    {
+      "id": 5,
+      "labelEn": "Public Smoking Ban",
+      "labelZh": "公共场所禁烟",
+      "categoryIndex": 1,
+      "categoryEn": "Safety & Health",
+      "categoryZh": "安全与健康",
+      "effectZh": "支出；新生人口预期寿命输入增加5年。",
+      "amountPolicy": "由城市预算/人口原生计算并动态显示，不是固定美术文案",
+      "evidence": [
+        {
+          "path": "reference/OpenSC2K/game/src/simulation/economy/ordinance_command.gd",
+          "line": 30,
+          "anchor": "\"Public Smoking Ban\""
+        },
+        {
+          "path": "reference/OpenSC2K/game/src/view/ordinance_window_control.gd",
+          "line": 10,
+          "anchor": "const EFFECTS"
+        },
+        {
+          "path": "reference/OpenSC2K/native/core/sim/src/sim/economy/ordinances.rs",
+          "line": 73,
+          "anchor": "pub const ORDINANCES_PER_CATEGORY"
+        }
+      ]
+    },
+    {
+      "id": 6,
+      "labelEn": "Free Clinics",
+      "labelZh": "免费诊所",
+      "categoryIndex": 1,
+      "categoryEn": "Safety & Health",
+      "categoryZh": "安全与健康",
+      "effectZh": "支出；按住宅预算基数增加健康容量。",
+      "amountPolicy": "由城市预算/人口原生计算并动态显示，不是固定美术文案",
+      "evidence": [
+        {
+          "path": "reference/OpenSC2K/game/src/simulation/economy/ordinance_command.gd",
+          "line": 31,
+          "anchor": "\"Free Clinics\""
+        },
+        {
+          "path": "reference/OpenSC2K/game/src/view/ordinance_window_control.gd",
+          "line": 10,
+          "anchor": "const EFFECTS"
+        },
+        {
+          "path": "reference/OpenSC2K/native/core/sim/src/sim/economy/ordinances.rs",
+          "line": 73,
+          "anchor": "pub const ORDINANCES_PER_CATEGORY"
+        }
+      ]
+    },
+    {
+      "id": 7,
+      "labelEn": "Junior Sports",
+      "labelZh": "青少年体育",
+      "categoryIndex": 1,
+      "categoryEn": "Safety & Health",
+      "categoryZh": "安全与健康",
+      "effectZh": "支出；源码明确未实现额外健康或教育效果。",
+      "amountPolicy": "由城市预算/人口原生计算并动态显示，不是固定美术文案",
+      "evidence": [
+        {
+          "path": "reference/OpenSC2K/game/src/simulation/economy/ordinance_command.gd",
+          "line": 32,
+          "anchor": "\"Junior Sports\""
+        },
+        {
+          "path": "reference/OpenSC2K/game/src/view/ordinance_window_control.gd",
+          "line": 10,
+          "anchor": "const EFFECTS"
+        },
+        {
+          "path": "reference/OpenSC2K/native/core/sim/src/sim/economy/ordinances.rs",
+          "line": 73,
+          "anchor": "pub const ORDINANCES_PER_CATEGORY"
+        }
+      ]
+    },
+    {
+      "id": 8,
+      "labelEn": "Pro-Reading Campaign",
+      "labelZh": "推广阅读",
+      "categoryIndex": 2,
+      "categoryEn": "Education",
+      "categoryZh": "教育",
+      "effectZh": "支出；避免年龄组迁移时的教育损失。",
+      "amountPolicy": "由城市预算/人口原生计算并动态显示，不是固定美术文案",
+      "evidence": [
+        {
+          "path": "reference/OpenSC2K/game/src/simulation/economy/ordinance_command.gd",
+          "line": 33,
+          "anchor": "\"Pro-Reading Campaign\""
+        },
+        {
+          "path": "reference/OpenSC2K/game/src/view/ordinance_window_control.gd",
+          "line": 10,
+          "anchor": "const EFFECTS"
+        },
+        {
+          "path": "reference/OpenSC2K/native/core/sim/src/sim/economy/ordinances.rs",
+          "line": 73,
+          "anchor": "pub const ORDINANCES_PER_CATEGORY"
+        }
+      ]
+    },
+    {
+      "id": 9,
+      "labelEn": "Anti-Drug Campaign",
+      "labelZh": "禁毒宣传",
+      "categoryIndex": 2,
+      "categoryEn": "Education",
+      "categoryZh": "教育",
+      "effectZh": "支出；新生人口预期寿命输入增加5年。",
+      "amountPolicy": "由城市预算/人口原生计算并动态显示，不是固定美术文案",
+      "evidence": [
+        {
+          "path": "reference/OpenSC2K/game/src/simulation/economy/ordinance_command.gd",
+          "line": 34,
+          "anchor": "\"Anti-Drug Campaign\""
+        },
+        {
+          "path": "reference/OpenSC2K/game/src/view/ordinance_window_control.gd",
+          "line": 10,
+          "anchor": "const EFFECTS"
+        },
+        {
+          "path": "reference/OpenSC2K/native/core/sim/src/sim/economy/ordinances.rs",
+          "line": 73,
+          "anchor": "pub const ORDINANCES_PER_CATEGORY"
+        }
+      ]
+    },
+    {
+      "id": 10,
+      "labelEn": "CPR Training",
+      "labelZh": "心肺复苏培训",
+      "categoryIndex": 2,
+      "categoryEn": "Education",
+      "categoryZh": "教育",
+      "effectZh": "支出；新生人口预期寿命输入增加5年。",
+      "amountPolicy": "由城市预算/人口原生计算并动态显示，不是固定美术文案",
+      "evidence": [
+        {
+          "path": "reference/OpenSC2K/game/src/simulation/economy/ordinance_command.gd",
+          "line": 35,
+          "anchor": "\"CPR Training\""
+        },
+        {
+          "path": "reference/OpenSC2K/game/src/view/ordinance_window_control.gd",
+          "line": 10,
+          "anchor": "const EFFECTS"
+        },
+        {
+          "path": "reference/OpenSC2K/native/core/sim/src/sim/economy/ordinances.rs",
+          "line": 73,
+          "anchor": "pub const ORDINANCES_PER_CATEGORY"
+        }
+      ]
+    },
+    {
+      "id": 11,
+      "labelEn": "Neighborhood Watch",
+      "labelZh": "邻里守望",
+      "categoryIndex": 2,
+      "categoryEn": "Education",
+      "categoryZh": "教育",
+      "effectZh": "支出；在已开发分区周围增加警力覆盖，降低犯罪。",
+      "amountPolicy": "由城市预算/人口原生计算并动态显示，不是固定美术文案",
+      "evidence": [
+        {
+          "path": "reference/OpenSC2K/game/src/simulation/economy/ordinance_command.gd",
+          "line": 36,
+          "anchor": "\"Neighborhood Watch\""
+        },
+        {
+          "path": "reference/OpenSC2K/game/src/view/ordinance_window_control.gd",
+          "line": 10,
+          "anchor": "const EFFECTS"
+        },
+        {
+          "path": "reference/OpenSC2K/native/core/sim/src/sim/economy/ordinances.rs",
+          "line": 73,
+          "anchor": "pub const ORDINANCES_PER_CATEGORY"
+        }
+      ]
+    },
+    {
+      "id": 12,
+      "labelEn": "Tourist Advertising",
+      "labelZh": "旅游宣传",
+      "categoryIndex": 3,
+      "categoryEn": "Promotional",
+      "categoryZh": "推广",
+      "effectZh": "支出；有效商业税率降低1个百分点，提高商业需求。",
+      "amountPolicy": "由城市预算/人口原生计算并动态显示，不是固定美术文案",
+      "evidence": [
+        {
+          "path": "reference/OpenSC2K/game/src/simulation/economy/ordinance_command.gd",
+          "line": 37,
+          "anchor": "\"Tourist Advertising\""
+        },
+        {
+          "path": "reference/OpenSC2K/game/src/view/ordinance_window_control.gd",
+          "line": 10,
+          "anchor": "const EFFECTS"
+        },
+        {
+          "path": "reference/OpenSC2K/native/core/sim/src/sim/economy/ordinances.rs",
+          "line": 73,
+          "anchor": "pub const ORDINANCES_PER_CATEGORY"
+        }
+      ]
+    },
+    {
+      "id": 13,
+      "labelEn": "Business Advertising",
+      "labelZh": "商业宣传",
+      "categoryIndex": 3,
+      "categoryEn": "Promotional",
+      "categoryZh": "推广",
+      "effectZh": "支出；有效工业税率降低1个百分点，提高工业需求。",
+      "amountPolicy": "由城市预算/人口原生计算并动态显示，不是固定美术文案",
+      "evidence": [
+        {
+          "path": "reference/OpenSC2K/game/src/simulation/economy/ordinance_command.gd",
+          "line": 38,
+          "anchor": "\"Business Advertising\""
+        },
+        {
+          "path": "reference/OpenSC2K/game/src/view/ordinance_window_control.gd",
+          "line": 10,
+          "anchor": "const EFFECTS"
+        },
+        {
+          "path": "reference/OpenSC2K/native/core/sim/src/sim/economy/ordinances.rs",
+          "line": 73,
+          "anchor": "pub const ORDINANCES_PER_CATEGORY"
+        }
+      ]
+    },
+    {
+      "id": 14,
+      "labelEn": "City Beautification",
+      "labelZh": "城市美化",
+      "categoryIndex": 3,
+      "categoryEn": "Promotional",
+      "categoryZh": "推广",
+      "effectZh": "支出；有效住宅税率降低1个百分点，提高住宅需求。",
+      "amountPolicy": "由城市预算/人口原生计算并动态显示，不是固定美术文案",
+      "evidence": [
+        {
+          "path": "reference/OpenSC2K/game/src/simulation/economy/ordinance_command.gd",
+          "line": 39,
+          "anchor": "\"City Beautification\""
+        },
+        {
+          "path": "reference/OpenSC2K/game/src/view/ordinance_window_control.gd",
+          "line": 10,
+          "anchor": "const EFFECTS"
+        },
+        {
+          "path": "reference/OpenSC2K/native/core/sim/src/sim/economy/ordinances.rs",
+          "line": 73,
+          "anchor": "pub const ORDINANCES_PER_CATEGORY"
+        }
+      ]
+    },
+    {
+      "id": 15,
+      "labelEn": "Annual Carnival",
+      "labelZh": "年度嘉年华",
+      "categoryIndex": 3,
+      "categoryEn": "Promotional",
+      "categoryZh": "推广",
+      "effectZh": "支出；有效商业税率降低1个百分点，提高商业需求。",
+      "amountPolicy": "由城市预算/人口原生计算并动态显示，不是固定美术文案",
+      "evidence": [
+        {
+          "path": "reference/OpenSC2K/game/src/simulation/economy/ordinance_command.gd",
+          "line": 40,
+          "anchor": "\"Annual Carnival\""
+        },
+        {
+          "path": "reference/OpenSC2K/game/src/view/ordinance_window_control.gd",
+          "line": 10,
+          "anchor": "const EFFECTS"
+        },
+        {
+          "path": "reference/OpenSC2K/native/core/sim/src/sim/economy/ordinances.rs",
+          "line": 73,
+          "anchor": "pub const ORDINANCES_PER_CATEGORY"
+        }
+      ]
+    },
+    {
+      "id": 16,
+      "labelEn": "Energy Conservation",
+      "labelZh": "节能计划",
+      "categoryIndex": 4,
+      "categoryEn": "Other",
+      "categoryZh": "其他",
+      "effectZh": "支出；可用电网容量增加十二分之一。",
+      "amountPolicy": "由城市预算/人口原生计算并动态显示，不是固定美术文案",
+      "evidence": [
+        {
+          "path": "reference/OpenSC2K/game/src/simulation/economy/ordinance_command.gd",
+          "line": 41,
+          "anchor": "\"Energy Conservation\""
+        },
+        {
+          "path": "reference/OpenSC2K/game/src/view/ordinance_window_control.gd",
+          "line": 10,
+          "anchor": "const EFFECTS"
+        },
+        {
+          "path": "reference/OpenSC2K/native/core/sim/src/sim/economy/ordinances.rs",
+          "line": 73,
+          "anchor": "pub const ORDINANCES_PER_CATEGORY"
+        }
+      ]
+    },
+    {
+      "id": 17,
+      "labelEn": "Nuclear Free Zone",
+      "labelZh": "无核区",
+      "categoryIndex": 4,
+      "categoryEn": "Other",
+      "categoryZh": "其他",
+      "effectZh": "禁止选择新的核电厂。",
+      "amountPolicy": "由城市预算/人口原生计算并动态显示，不是固定美术文案",
+      "evidence": [
+        {
+          "path": "reference/OpenSC2K/game/src/simulation/economy/ordinance_command.gd",
+          "line": 42,
+          "anchor": "\"Nuclear Free Zone\""
+        },
+        {
+          "path": "reference/OpenSC2K/game/src/view/ordinance_window_control.gd",
+          "line": 10,
+          "anchor": "const EFFECTS"
+        },
+        {
+          "path": "reference/OpenSC2K/native/core/sim/src/sim/economy/ordinances.rs",
+          "line": 73,
+          "anchor": "pub const ORDINANCES_PER_CATEGORY"
+        }
+      ]
+    },
+    {
+      "id": 18,
+      "labelEn": "Homeless Shelter",
+      "labelZh": "无家可归者庇护所",
+      "categoryIndex": 4,
+      "categoryEn": "Other",
+      "categoryZh": "其他",
+      "effectZh": "支出；有效商业税率降低1个百分点，提高商业需求。",
+      "amountPolicy": "由城市预算/人口原生计算并动态显示，不是固定美术文案",
+      "evidence": [
+        {
+          "path": "reference/OpenSC2K/game/src/simulation/economy/ordinance_command.gd",
+          "line": 43,
+          "anchor": "\"Homeless Shelter\""
+        },
+        {
+          "path": "reference/OpenSC2K/game/src/view/ordinance_window_control.gd",
+          "line": 10,
+          "anchor": "const EFFECTS"
+        },
+        {
+          "path": "reference/OpenSC2K/native/core/sim/src/sim/economy/ordinances.rs",
+          "line": 73,
+          "anchor": "pub const ORDINANCES_PER_CATEGORY"
+        }
+      ]
+    },
+    {
+      "id": 19,
+      "labelEn": "Pollution Controls",
+      "labelZh": "污染管制",
+      "categoryIndex": 4,
+      "categoryEn": "Other",
+      "categoryZh": "其他",
+      "effectZh": "支出；减少污染行业污染与需求；有效工业税率增加1个百分点。",
+      "amountPolicy": "由城市预算/人口原生计算并动态显示，不是固定美术文案",
+      "evidence": [
+        {
+          "path": "reference/OpenSC2K/game/src/simulation/economy/ordinance_command.gd",
+          "line": 44,
+          "anchor": "\"Pollution Controls\""
+        },
+        {
+          "path": "reference/OpenSC2K/game/src/view/ordinance_window_control.gd",
+          "line": 10,
+          "anchor": "const EFFECTS"
+        },
+        {
+          "path": "reference/OpenSC2K/native/core/sim/src/sim/economy/ordinances.rs",
+          "line": 73,
+          "anchor": "pub const ORDINANCES_PER_CATEGORY"
+        }
+      ]
+    }
+  ],
+  "ordinanceCount": 20,
+  "graphSeries": [
+    {
+      "id": 0,
+      "labelEn": "City Size",
+      "labelZh": "城市规模",
+      "evidence": [
+        {
+          "path": "reference/OpenSC2K/game/src/view/city_graph_control.gd",
+          "line": 12,
+          "anchor": "\"City Size\""
+        }
+      ]
+    },
+    {
+      "id": 1,
+      "labelEn": "Residents",
+      "labelZh": "居民",
+      "evidence": [
+        {
+          "path": "reference/OpenSC2K/game/src/view/city_graph_control.gd",
+          "line": 13,
+          "anchor": "\"Residents\""
+        }
+      ]
+    },
+    {
+      "id": 2,
+      "labelEn": "Commerce",
+      "labelZh": "商业",
+      "evidence": [
+        {
+          "path": "reference/OpenSC2K/game/src/view/city_graph_control.gd",
+          "line": 14,
+          "anchor": "\"Commerce\""
+        }
+      ]
+    },
+    {
+      "id": 3,
+      "labelEn": "Industry",
+      "labelZh": "工业",
+      "evidence": [
+        {
+          "path": "reference/OpenSC2K/game/src/view/city_graph_control.gd",
+          "line": 15,
+          "anchor": "\"Industry\""
+        }
+      ]
+    },
+    {
+      "id": 4,
+      "labelEn": "Traffic",
+      "labelZh": "交通",
+      "evidence": [
+        {
+          "path": "reference/OpenSC2K/game/src/view/city_graph_control.gd",
+          "line": 16,
+          "anchor": "\"Traffic\""
+        }
+      ]
+    },
+    {
+      "id": 5,
+      "labelEn": "Pollution",
+      "labelZh": "污染",
+      "evidence": [
+        {
+          "path": "reference/OpenSC2K/game/src/view/city_graph_control.gd",
+          "line": 17,
+          "anchor": "\"Pollution\""
+        }
+      ]
+    },
+    {
+      "id": 6,
+      "labelEn": "Value",
+      "labelZh": "城市价值",
+      "evidence": [
+        {
+          "path": "reference/OpenSC2K/game/src/view/city_graph_control.gd",
+          "line": 18,
+          "anchor": "\"Value\""
+        }
+      ]
+    },
+    {
+      "id": 7,
+      "labelEn": "Crime",
+      "labelZh": "犯罪",
+      "evidence": [
+        {
+          "path": "reference/OpenSC2K/game/src/view/city_graph_control.gd",
+          "line": 19,
+          "anchor": "\"Crime\""
+        }
+      ]
+    },
+    {
+      "id": 8,
+      "labelEn": "Power %",
+      "labelZh": "供电百分比",
+      "evidence": [
+        {
+          "path": "reference/OpenSC2K/game/src/view/city_graph_control.gd",
+          "line": 20,
+          "anchor": "\"Power %\""
+        }
+      ]
+    },
+    {
+      "id": 9,
+      "labelEn": "Water %",
+      "labelZh": "供水百分比",
+      "evidence": [
+        {
+          "path": "reference/OpenSC2K/game/src/view/city_graph_control.gd",
+          "line": 21,
+          "anchor": "\"Water %\""
+        }
+      ]
+    },
+    {
+      "id": 10,
+      "labelEn": "Health",
+      "labelZh": "健康",
+      "evidence": [
+        {
+          "path": "reference/OpenSC2K/game/src/view/city_graph_control.gd",
+          "line": 22,
+          "anchor": "\"Health\""
+        }
+      ]
+    },
+    {
+      "id": 11,
+      "labelEn": "Education",
+      "labelZh": "教育",
+      "evidence": [
+        {
+          "path": "reference/OpenSC2K/game/src/view/city_graph_control.gd",
+          "line": 23,
+          "anchor": "\"Education\""
+        }
+      ]
+    },
+    {
+      "id": 12,
+      "labelEn": "Unemployment",
+      "labelZh": "失业",
+      "evidence": [
+        {
+          "path": "reference/OpenSC2K/game/src/view/city_graph_control.gd",
+          "line": 24,
+          "anchor": "\"Unemployment\""
+        }
+      ]
+    },
+    {
+      "id": 13,
+      "labelEn": "GNP",
+      "labelZh": "国民生产总值",
+      "evidence": [
+        {
+          "path": "reference/OpenSC2K/game/src/view/city_graph_control.gd",
+          "line": 25,
+          "anchor": "\"GNP\""
+        }
+      ]
+    },
+    {
+      "id": 14,
+      "labelEn": "Nat'n Pop.",
+      "labelZh": "全国人口",
+      "evidence": [
+        {
+          "path": "reference/OpenSC2K/game/src/view/city_graph_control.gd",
+          "line": 26,
+          "anchor": "\"Nat'n Pop.\""
+        }
+      ]
+    },
+    {
+      "id": 15,
+      "labelEn": "Fed Rate",
+      "labelZh": "联邦利率",
+      "evidence": [
+        {
+          "path": "reference/OpenSC2K/game/src/view/city_graph_control.gd",
+          "line": 27,
+          "anchor": "\"Fed Rate\""
+        }
+      ]
+    }
+  ],
+  "graphSeriesCount": 16,
+  "graphTimeScales": [
+    {
+      "id": 0,
+      "labelEn": "Year",
+      "labelZh": "一年"
+    },
+    {
+      "id": 1,
+      "labelEn": "Decade",
+      "labelZh": "十年"
+    },
+    {
+      "id": 2,
+      "labelEn": "Century",
+      "labelZh": "百年"
+    }
+  ],
+  "graphTimeScaleEvidence": [
+    {
+      "path": "reference/OpenSC2K/game/src/view/city_graph_control.gd",
+      "line": 8,
+      "anchor": "const TIME_YEAR"
+    }
+  ],
+  "industries": [
+    {
+      "id": 0,
+      "labelEn": "Steel/Mining",
+      "labelZh": "钢铁/采矿",
+      "evidence": [
+        {
+          "path": "reference/OpenSC2K/game/src/view/industry_window_control.gd",
+          "line": 21,
+          "anchor": "\"Steel/Mining\""
+        }
+      ]
+    },
+    {
+      "id": 1,
+      "labelEn": "Textiles",
+      "labelZh": "纺织",
+      "evidence": [
+        {
+          "path": "reference/OpenSC2K/game/src/view/industry_window_control.gd",
+          "line": 21,
+          "anchor": "\"Textiles\""
+        }
+      ]
+    },
+    {
+      "id": 2,
+      "labelEn": "Petrochemical",
+      "labelZh": "石油化工",
+      "evidence": [
+        {
+          "path": "reference/OpenSC2K/game/src/view/industry_window_control.gd",
+          "line": 21,
+          "anchor": "\"Petrochemical\""
+        }
+      ]
+    },
+    {
+      "id": 3,
+      "labelEn": "Food",
+      "labelZh": "食品",
+      "evidence": [
+        {
+          "path": "reference/OpenSC2K/game/src/view/industry_window_control.gd",
+          "line": 21,
+          "anchor": "\"Food\""
+        }
+      ]
+    },
+    {
+      "id": 4,
+      "labelEn": "Construction",
+      "labelZh": "建筑",
+      "evidence": [
+        {
+          "path": "reference/OpenSC2K/game/src/view/industry_window_control.gd",
+          "line": 21,
+          "anchor": "\"Construction\""
+        }
+      ]
+    },
+    {
+      "id": 5,
+      "labelEn": "Automotive",
+      "labelZh": "汽车",
+      "evidence": [
+        {
+          "path": "reference/OpenSC2K/game/src/view/industry_window_control.gd",
+          "line": 21,
+          "anchor": "\"Automotive\""
+        }
+      ]
+    },
+    {
+      "id": 6,
+      "labelEn": "Aerospace",
+      "labelZh": "航空航天",
+      "evidence": [
+        {
+          "path": "reference/OpenSC2K/game/src/view/industry_window_control.gd",
+          "line": 22,
+          "anchor": "\"Aerospace\""
+        }
+      ]
+    },
+    {
+      "id": 7,
+      "labelEn": "Finance",
+      "labelZh": "金融",
+      "evidence": [
+        {
+          "path": "reference/OpenSC2K/game/src/view/industry_window_control.gd",
+          "line": 22,
+          "anchor": "\"Finance\""
+        }
+      ]
+    },
+    {
+      "id": 8,
+      "labelEn": "Media",
+      "labelZh": "传媒",
+      "evidence": [
+        {
+          "path": "reference/OpenSC2K/game/src/view/industry_window_control.gd",
+          "line": 22,
+          "anchor": "\"Media\""
+        }
+      ]
+    },
+    {
+      "id": 9,
+      "labelEn": "Electronics",
+      "labelZh": "电子",
+      "evidence": [
+        {
+          "path": "reference/OpenSC2K/game/src/view/industry_window_control.gd",
+          "line": 22,
+          "anchor": "\"Electronics\""
+        }
+      ]
+    },
+    {
+      "id": 10,
+      "labelEn": "Tourism",
+      "labelZh": "旅游",
+      "evidence": [
+        {
+          "path": "reference/OpenSC2K/game/src/view/industry_window_control.gd",
+          "line": 22,
+          "anchor": "\"Tourism\""
+        }
+      ]
+    }
+  ],
+  "industryCount": 11,
+  "worldCodeCatalogs": {
+    "buildingPlaneXBLD": [
+      {
+        "code": 0,
+        "hex": "0x00",
+        "sourceName": "EMPTY",
+        "unused": false,
+        "evidence": {
+          "path": "reference/OpenSC2K/game/src/tools/shared/building_tile_ids.gd",
+          "line": 6,
+          "anchor": "const EMPTY :="
+        }
+      },
+      {
+        "code": 1,
+        "hex": "0x01",
+        "sourceName": "RUBBLE_1",
+        "unused": false,
+        "evidence": {
+          "path": "reference/OpenSC2K/game/src/tools/shared/building_tile_ids.gd",
+          "line": 7,
+          "anchor": "const RUBBLE_1 :="
+        }
+      },
+      {
+        "code": 2,
+        "hex": "0x02",
+        "sourceName": "RUBBLE_2",
+        "unused": false,
+        "evidence": {
+          "path": "reference/OpenSC2K/game/src/tools/shared/building_tile_ids.gd",
+          "line": 8,
+          "anchor": "const RUBBLE_2 :="
+        }
+      },
+      {
+        "code": 3,
+        "hex": "0x03",
+        "sourceName": "RUBBLE_3",
+        "unused": false,
+        "evidence": {
+          "path": "reference/OpenSC2K/game/src/tools/shared/building_tile_ids.gd",
+          "line": 9,
+          "anchor": "const RUBBLE_3 :="
+        }
+      },
+      {
+        "code": 4,
+        "hex": "0x04",
+        "sourceName": "RUBBLE_4",
+        "unused": false,
+        "evidence": {
+          "path": "reference/OpenSC2K/game/src/tools/shared/building_tile_ids.gd",
+          "line": 10,
+          "anchor": "const RUBBLE_4 :="
+        }
+      },
+      {
+        "code": 5,
+        "hex": "0x05",
+        "sourceName": "RADIOACTIVE_WASTE",
+        "unused": false,
+        "evidence": {
+          "path": "reference/OpenSC2K/game/src/tools/shared/building_tile_ids.gd",
+          "line": 11,
+          "anchor": "const RADIOACTIVE_WASTE :="
+        }
+      },
+      {
+        "code": 6,
+        "hex": "0x06",
+        "sourceName": "TREES_1",
+        "unused": false,
+        "evidence": {
+          "path": "reference/OpenSC2K/game/src/tools/shared/building_tile_ids.gd",
+          "line": 12,
+          "anchor": "const TREES_1 :="
+        }
+      },
+      {
+        "code": 7,
+        "hex": "0x07",
+        "sourceName": "TREES_2",
+        "unused": false,
+        "evidence": {
+          "path": "reference/OpenSC2K/game/src/tools/shared/building_tile_ids.gd",
+          "line": 13,
+          "anchor": "const TREES_2 :="
+        }
+      },
+      {
+        "code": 8,
+        "hex": "0x08",
+        "sourceName": "TREES_3",
+        "unused": false,
+        "evidence": {
+          "path": "reference/OpenSC2K/game/src/tools/shared/building_tile_ids.gd",
+          "line": 14,
+          "anchor": "const TREES_3 :="
+        }
+      },
+      {
+        "code": 9,
+        "hex": "0x09",
+        "sourceName": "TREES_4",
+        "unused": false,
+        "evidence": {
+          "path": "reference/OpenSC2K/game/src/tools/shared/building_tile_ids.gd",
+          "line": 15,
+          "anchor": "const TREES_4 :="
+        }
+      },
+      {
+        "code": 10,
+        "hex": "0x0a",
+        "sourceName": "TREES_5",
+        "unused": false,
+        "evidence": {
+          "path": "reference/OpenSC2K/game/src/tools/shared/building_tile_ids.gd",
+          "line": 16,
+          "anchor": "const TREES_5 :="
+        }
+      },
+      {
+        "code": 11,
+        "hex": "0x0b",
+        "sourceName": "TREES_6",
+        "unused": false,
+        "evidence": {
+          "path": "reference/OpenSC2K/game/src/tools/shared/building_tile_ids.gd",
+          "line": 17,
+          "anchor": "const TREES_6 :="
+        }
+      },
+      {
+        "code": 12,
+        "hex": "0x0c",
+        "sourceName": "TREES_7",
+        "unused": false,
+        "evidence": {
+          "path": "reference/OpenSC2K/game/src/tools/shared/building_tile_ids.gd",
+          "line": 18,
+          "anchor": "const TREES_7 :="
+        }
+      },
+      {
+        "code": 13,
+        "hex": "0x0d",
+        "sourceName": "SMALL_PARK",
+        "unused": false,
+        "evidence": {
+          "path": "reference/OpenSC2K/game/src/tools/shared/building_tile_ids.gd",
+          "line": 19,
+          "anchor": "const SMALL_PARK :="
+        }
+      },
+      {
+        "code": 14,
+        "hex": "0x0e",
+        "sourceName": "POWER_LINE_STRAIGHT_1",
+        "unused": false,
+        "evidence": {
+          "path": "reference/OpenSC2K/game/src/tools/shared/building_tile_ids.gd",
+          "line": 20,
+          "anchor": "const POWER_LINE_STRAIGHT_1 :="
+        }
+      },
+      {
+        "code": 15,
+        "hex": "0x0f",
+        "sourceName": "POWER_LINE_STRAIGHT_2",
+        "unused": false,
+        "evidence": {
+          "path": "reference/OpenSC2K/game/src/tools/shared/building_tile_ids.gd",
+          "line": 21,
+          "anchor": "const POWER_LINE_STRAIGHT_2 :="
+        }
+      },
+      {
+        "code": 16,
+        "hex": "0x10",
+        "sourceName": "POWER_LINE_SLOPE_1",
+        "unused": false,
+        "evidence": {
+          "path": "reference/OpenSC2K/game/src/tools/shared/building_tile_ids.gd",
+          "line": 22,
+          "anchor": "const POWER_LINE_SLOPE_1 :="
+        }
+      },
+      {
+        "code": 17,
+        "hex": "0x11",
+        "sourceName": "POWER_LINE_SLOPE_2",
+        "unused": false,
+        "evidence": {
+          "path": "reference/OpenSC2K/game/src/tools/shared/building_tile_ids.gd",
+          "line": 23,
+          "anchor": "const POWER_LINE_SLOPE_2 :="
+        }
+      },
+      {
+        "code": 18,
+        "hex": "0x12",
+        "sourceName": "POWER_LINE_SLOPE_3",
+        "unused": false,
+        "evidence": {
+          "path": "reference/OpenSC2K/game/src/tools/shared/building_tile_ids.gd",
+          "line": 24,
+          "anchor": "const POWER_LINE_SLOPE_3 :="
+        }
+      },
+      {
+        "code": 19,
+        "hex": "0x13",
+        "sourceName": "POWER_LINE_SLOPE_4",
+        "unused": false,
+        "evidence": {
+          "path": "reference/OpenSC2K/game/src/tools/shared/building_tile_ids.gd",
+          "line": 25,
+          "anchor": "const POWER_LINE_SLOPE_4 :="
+        }
+      },
+      {
+        "code": 20,
+        "hex": "0x14",
+        "sourceName": "POWER_LINE_CURVE_1",
+        "unused": false,
+        "evidence": {
+          "path": "reference/OpenSC2K/game/src/tools/shared/building_tile_ids.gd",
+          "line": 26,
+          "anchor": "const POWER_LINE_CURVE_1 :="
+        }
+      },
+      {
+        "code": 21,
+        "hex": "0x15",
+        "sourceName": "POWER_LINE_CURVE_2",
+        "unused": false,
+        "evidence": {
+          "path": "reference/OpenSC2K/game/src/tools/shared/building_tile_ids.gd",
+          "line": 27,
+          "anchor": "const POWER_LINE_CURVE_2 :="
+        }
+      },
+      {
+        "code": 22,
+        "hex": "0x16",
+        "sourceName": "POWER_LINE_CURVE_3",
+        "unused": false,
+        "evidence": {
+          "path": "reference/OpenSC2K/game/src/tools/shared/building_tile_ids.gd",
+          "line": 28,
+          "anchor": "const POWER_LINE_CURVE_3 :="
+        }
+      },
+      {
+        "code": 23,
+        "hex": "0x17",
+        "sourceName": "POWER_LINE_CURVE_4",
+        "unused": false,
+        "evidence": {
+          "path": "reference/OpenSC2K/game/src/tools/shared/building_tile_ids.gd",
+          "line": 29,
+          "anchor": "const POWER_LINE_CURVE_4 :="
+        }
+      },
+      {
+        "code": 24,
+        "hex": "0x18",
+        "sourceName": "POWER_LINE_JUNCTION_1",
+        "unused": false,
+        "evidence": {
+          "path": "reference/OpenSC2K/game/src/tools/shared/building_tile_ids.gd",
+          "line": 30,
+          "anchor": "const POWER_LINE_JUNCTION_1 :="
+        }
+      },
+      {
+        "code": 25,
+        "hex": "0x19",
+        "sourceName": "POWER_LINE_JUNCTION_2",
+        "unused": false,
+        "evidence": {
+          "path": "reference/OpenSC2K/game/src/tools/shared/building_tile_ids.gd",
+          "line": 31,
+          "anchor": "const POWER_LINE_JUNCTION_2 :="
+        }
+      },
+      {
+        "code": 26,
+        "hex": "0x1a",
+        "sourceName": "POWER_LINE_JUNCTION_3",
+        "unused": false,
+        "evidence": {
+          "path": "reference/OpenSC2K/game/src/tools/shared/building_tile_ids.gd",
+          "line": 32,
+          "anchor": "const POWER_LINE_JUNCTION_3 :="
+        }
+      },
+      {
+        "code": 27,
+        "hex": "0x1b",
+        "sourceName": "POWER_LINE_JUNCTION_4",
+        "unused": false,
+        "evidence": {
+          "path": "reference/OpenSC2K/game/src/tools/shared/building_tile_ids.gd",
+          "line": 33,
+          "anchor": "const POWER_LINE_JUNCTION_4 :="
+        }
+      },
+      {
+        "code": 28,
+        "hex": "0x1c",
+        "sourceName": "POWER_LINE_CROSSROADS",
+        "unused": false,
+        "evidence": {
+          "path": "reference/OpenSC2K/game/src/tools/shared/building_tile_ids.gd",
+          "line": 34,
+          "anchor": "const POWER_LINE_CROSSROADS :="
+        }
+      },
+      {
+        "code": 29,
+        "hex": "0x1d",
+        "sourceName": "ROAD_STRAIGHT_1",
+        "unused": false,
+        "evidence": {
+          "path": "reference/OpenSC2K/game/src/tools/shared/building_tile_ids.gd",
+          "line": 35,
+          "anchor": "const ROAD_STRAIGHT_1 :="
+        }
+      },
+      {
+        "code": 30,
+        "hex": "0x1e",
+        "sourceName": "ROAD_STRAIGHT_2",
+        "unused": false,
+        "evidence": {
+          "path": "reference/OpenSC2K/game/src/tools/shared/building_tile_ids.gd",
+          "line": 36,
+          "anchor": "const ROAD_STRAIGHT_2 :="
+        }
+      },
+      {
+        "code": 31,
+        "hex": "0x1f",
+        "sourceName": "ROAD_SLOPE_1",
+        "unused": false,
+        "evidence": {
+          "path": "reference/OpenSC2K/game/src/tools/shared/building_tile_ids.gd",
+          "line": 37,
+          "anchor": "const ROAD_SLOPE_1 :="
+        }
+      },
+      {
+        "code": 32,
+        "hex": "0x20",
+        "sourceName": "ROAD_SLOPE_2",
+        "unused": false,
+        "evidence": {
+          "path": "reference/OpenSC2K/game/src/tools/shared/building_tile_ids.gd",
+          "line": 38,
+          "anchor": "const ROAD_SLOPE_2 :="
+        }
+      },
+      {
+        "code": 33,
+        "hex": "0x21",
+        "sourceName": "ROAD_SLOPE_3",
+        "unused": false,
+        "evidence": {
+          "path": "reference/OpenSC2K/game/src/tools/shared/building_tile_ids.gd",
+          "line": 39,
+          "anchor": "const ROAD_SLOPE_3 :="
+        }
+      },
+      {
+        "code": 34,
+        "hex": "0x22",
+        "sourceName": "ROAD_SLOPE_4",
+        "unused": false,
+        "evidence": {
+          "path": "reference/OpenSC2K/game/src/tools/shared/building_tile_ids.gd",
+          "line": 40,
+          "anchor": "const ROAD_SLOPE_4 :="
+        }
+      },
+      {
+        "code": 35,
+        "hex": "0x23",
+        "sourceName": "ROAD_CURVE_1",
+        "unused": false,
+        "evidence": {
+          "path": "reference/OpenSC2K/game/src/tools/shared/building_tile_ids.gd",
+          "line": 41,
+          "anchor": "const ROAD_CURVE_1 :="
+        }
+      },
+      {
+        "code": 36,
+        "hex": "0x24",
+        "sourceName": "ROAD_CURVE_2",
+        "unused": false,
+        "evidence": {
+          "path": "reference/OpenSC2K/game/src/tools/shared/building_tile_ids.gd",
+          "line": 42,
+          "anchor": "const ROAD_CURVE_2 :="
+        }
+      },
+      {
+        "code": 37,
+        "hex": "0x25",
+        "sourceName": "ROAD_CURVE_3",
+        "unused": false,
+        "evidence": {
+          "path": "reference/OpenSC2K/game/src/tools/shared/building_tile_ids.gd",
+          "line": 43,
+          "anchor": "const ROAD_CURVE_3 :="
+        }
+      },
+      {
+        "code": 38,
+        "hex": "0x26",
+        "sourceName": "ROAD_CURVE_4",
+        "unused": false,
+        "evidence": {
+          "path": "reference/OpenSC2K/game/src/tools/shared/building_tile_ids.gd",
+          "line": 44,
+          "anchor": "const ROAD_CURVE_4 :="
+        }
+      },
+      {
+        "code": 39,
+        "hex": "0x27",
+        "sourceName": "ROAD_JUNCTION_1",
+        "unused": false,
+        "evidence": {
+          "path": "reference/OpenSC2K/game/src/tools/shared/building_tile_ids.gd",
+          "line": 45,
+          "anchor": "const ROAD_JUNCTION_1 :="
+        }
+      },
+      {
+        "code": 40,
+        "hex": "0x28",
+        "sourceName": "ROAD_JUNCTION_2",
+        "unused": false,
+        "evidence": {
+          "path": "reference/OpenSC2K/game/src/tools/shared/building_tile_ids.gd",
+          "line": 46,
+          "anchor": "const ROAD_JUNCTION_2 :="
+        }
+      },
+      {
+        "code": 41,
+        "hex": "0x29",
+        "sourceName": "ROAD_JUNCTION_3",
+        "unused": false,
+        "evidence": {
+          "path": "reference/OpenSC2K/game/src/tools/shared/building_tile_ids.gd",
+          "line": 47,
+          "anchor": "const ROAD_JUNCTION_3 :="
+        }
+      },
+      {
+        "code": 42,
+        "hex": "0x2a",
+        "sourceName": "ROAD_JUNCTION_4",
+        "unused": false,
+        "evidence": {
+          "path": "reference/OpenSC2K/game/src/tools/shared/building_tile_ids.gd",
+          "line": 48,
+          "anchor": "const ROAD_JUNCTION_4 :="
+        }
+      },
+      {
+        "code": 43,
+        "hex": "0x2b",
+        "sourceName": "ROAD_CROSSROADS",
+        "unused": false,
+        "evidence": {
+          "path": "reference/OpenSC2K/game/src/tools/shared/building_tile_ids.gd",
+          "line": 49,
+          "anchor": "const ROAD_CROSSROADS :="
+        }
+      },
+      {
+        "code": 44,
+        "hex": "0x2c",
+        "sourceName": "RAIL_STRAIGHT_1",
+        "unused": false,
+        "evidence": {
+          "path": "reference/OpenSC2K/game/src/tools/shared/building_tile_ids.gd",
+          "line": 50,
+          "anchor": "const RAIL_STRAIGHT_1 :="
+        }
+      },
+      {
+        "code": 45,
+        "hex": "0x2d",
+        "sourceName": "RAIL_STRAIGHT_2",
+        "unused": false,
+        "evidence": {
+          "path": "reference/OpenSC2K/game/src/tools/shared/building_tile_ids.gd",
+          "line": 51,
+          "anchor": "const RAIL_STRAIGHT_2 :="
+        }
+      },
+      {
+        "code": 46,
+        "hex": "0x2e",
+        "sourceName": "RAIL_SLOPE_1",
+        "unused": false,
+        "evidence": {
+          "path": "reference/OpenSC2K/game/src/tools/shared/building_tile_ids.gd",
+          "line": 52,
+          "anchor": "const RAIL_SLOPE_1 :="
+        }
+      },
+      {
+        "code": 47,
+        "hex": "0x2f",
+        "sourceName": "RAIL_SLOPE_2",
+        "unused": false,
+        "evidence": {
+          "path": "reference/OpenSC2K/game/src/tools/shared/building_tile_ids.gd",
+          "line": 53,
+          "anchor": "const RAIL_SLOPE_2 :="
+        }
+      },
+      {
+        "code": 48,
+        "hex": "0x30",
+        "sourceName": "RAIL_SLOPE_3",
+        "unused": false,
+        "evidence": {
+          "path": "reference/OpenSC2K/game/src/tools/shared/building_tile_ids.gd",
+          "line": 54,
+          "anchor": "const RAIL_SLOPE_3 :="
+        }
+      },
+      {
+        "code": 49,
+        "hex": "0x31",
+        "sourceName": "RAIL_SLOPE_4",
+        "unused": false,
+        "evidence": {
+          "path": "reference/OpenSC2K/game/src/tools/shared/building_tile_ids.gd",
+          "line": 55,
+          "anchor": "const RAIL_SLOPE_4 :="
+        }
+      },
+      {
+        "code": 50,
+        "hex": "0x32",
+        "sourceName": "RAIL_CURVE_1",
+        "unused": false,
+        "evidence": {
+          "path": "reference/OpenSC2K/game/src/tools/shared/building_tile_ids.gd",
+          "line": 56,
+          "anchor": "const RAIL_CURVE_1 :="
+        }
+      },
+      {
+        "code": 51,
+        "hex": "0x33",
+        "sourceName": "RAIL_CURVE_2",
+        "unused": false,
+        "evidence": {
+          "path": "reference/OpenSC2K/game/src/tools/shared/building_tile_ids.gd",
+          "line": 57,
+          "anchor": "const RAIL_CURVE_2 :="
+        }
+      },
+      {
+        "code": 52,
+        "hex": "0x34",
+        "sourceName": "RAIL_CURVE_3",
+        "unused": false,
+        "evidence": {
+          "path": "reference/OpenSC2K/game/src/tools/shared/building_tile_ids.gd",
+          "line": 58,
+          "anchor": "const RAIL_CURVE_3 :="
+        }
+      },
+      {
+        "code": 53,
+        "hex": "0x35",
+        "sourceName": "RAIL_CURVE_4",
+        "unused": false,
+        "evidence": {
+          "path": "reference/OpenSC2K/game/src/tools/shared/building_tile_ids.gd",
+          "line": 59,
+          "anchor": "const RAIL_CURVE_4 :="
+        }
+      },
+      {
+        "code": 54,
+        "hex": "0x36",
+        "sourceName": "RAIL_JUNCTION_1",
+        "unused": false,
+        "evidence": {
+          "path": "reference/OpenSC2K/game/src/tools/shared/building_tile_ids.gd",
+          "line": 60,
+          "anchor": "const RAIL_JUNCTION_1 :="
+        }
+      },
+      {
+        "code": 55,
+        "hex": "0x37",
+        "sourceName": "RAIL_JUNCTION_2",
+        "unused": false,
+        "evidence": {
+          "path": "reference/OpenSC2K/game/src/tools/shared/building_tile_ids.gd",
+          "line": 61,
+          "anchor": "const RAIL_JUNCTION_2 :="
+        }
+      },
+      {
+        "code": 56,
+        "hex": "0x38",
+        "sourceName": "RAIL_JUNCTION_3",
+        "unused": false,
+        "evidence": {
+          "path": "reference/OpenSC2K/game/src/tools/shared/building_tile_ids.gd",
+          "line": 62,
+          "anchor": "const RAIL_JUNCTION_3 :="
+        }
+      },
+      {
+        "code": 57,
+        "hex": "0x39",
+        "sourceName": "RAIL_JUNCTION_4",
+        "unused": false,
+        "evidence": {
+          "path": "reference/OpenSC2K/game/src/tools/shared/building_tile_ids.gd",
+          "line": 63,
+          "anchor": "const RAIL_JUNCTION_4 :="
+        }
+      },
+      {
+        "code": 58,
+        "hex": "0x3a",
+        "sourceName": "RAIL_CROSSROADS",
+        "unused": false,
+        "evidence": {
+          "path": "reference/OpenSC2K/game/src/tools/shared/building_tile_ids.gd",
+          "line": 64,
+          "anchor": "const RAIL_CROSSROADS :="
+        }
+      },
+      {
+        "code": 59,
+        "hex": "0x3b",
+        "sourceName": "RAIL_SLOPE_5",
+        "unused": false,
+        "evidence": {
+          "path": "reference/OpenSC2K/game/src/tools/shared/building_tile_ids.gd",
+          "line": 65,
+          "anchor": "const RAIL_SLOPE_5 :="
+        }
+      },
+      {
+        "code": 60,
+        "hex": "0x3c",
+        "sourceName": "RAIL_SLOPE_6",
+        "unused": false,
+        "evidence": {
+          "path": "reference/OpenSC2K/game/src/tools/shared/building_tile_ids.gd",
+          "line": 66,
+          "anchor": "const RAIL_SLOPE_6 :="
+        }
+      },
+      {
+        "code": 61,
+        "hex": "0x3d",
+        "sourceName": "RAIL_SLOPE_7",
+        "unused": false,
+        "evidence": {
+          "path": "reference/OpenSC2K/game/src/tools/shared/building_tile_ids.gd",
+          "line": 67,
+          "anchor": "const RAIL_SLOPE_7 :="
+        }
+      },
+      {
+        "code": 62,
+        "hex": "0x3e",
+        "sourceName": "RAIL_SLOPE_8",
+        "unused": false,
+        "evidence": {
+          "path": "reference/OpenSC2K/game/src/tools/shared/building_tile_ids.gd",
+          "line": 68,
+          "anchor": "const RAIL_SLOPE_8 :="
+        }
+      },
+      {
+        "code": 63,
+        "hex": "0x3f",
+        "sourceName": "TUNNEL_ENTRANCE_1",
+        "unused": false,
+        "evidence": {
+          "path": "reference/OpenSC2K/game/src/tools/shared/building_tile_ids.gd",
+          "line": 69,
+          "anchor": "const TUNNEL_ENTRANCE_1 :="
+        }
+      },
+      {
+        "code": 64,
+        "hex": "0x40",
+        "sourceName": "TUNNEL_ENTRANCE_2",
+        "unused": false,
+        "evidence": {
+          "path": "reference/OpenSC2K/game/src/tools/shared/building_tile_ids.gd",
+          "line": 70,
+          "anchor": "const TUNNEL_ENTRANCE_2 :="
+        }
+      },
+      {
+        "code": 65,
+        "hex": "0x41",
+        "sourceName": "TUNNEL_ENTRANCE_3",
+        "unused": false,
+        "evidence": {
+          "path": "reference/OpenSC2K/game/src/tools/shared/building_tile_ids.gd",
+          "line": 71,
+          "anchor": "const TUNNEL_ENTRANCE_3 :="
+        }
+      },
+      {
+        "code": 66,
+        "hex": "0x42",
+        "sourceName": "TUNNEL_ENTRANCE_4",
+        "unused": false,
+        "evidence": {
+          "path": "reference/OpenSC2K/game/src/tools/shared/building_tile_ids.gd",
+          "line": 72,
+          "anchor": "const TUNNEL_ENTRANCE_4 :="
+        }
+      },
+      {
+        "code": 67,
+        "hex": "0x43",
+        "sourceName": "ROAD_POWER_CROSSING_1",
+        "unused": false,
+        "evidence": {
+          "path": "reference/OpenSC2K/game/src/tools/shared/building_tile_ids.gd",
+          "line": 73,
+          "anchor": "const ROAD_POWER_CROSSING_1 :="
+        }
+      },
+      {
+        "code": 68,
+        "hex": "0x44",
+        "sourceName": "ROAD_POWER_CROSSING_2",
+        "unused": false,
+        "evidence": {
+          "path": "reference/OpenSC2K/game/src/tools/shared/building_tile_ids.gd",
+          "line": 74,
+          "anchor": "const ROAD_POWER_CROSSING_2 :="
+        }
+      },
+      {
+        "code": 69,
+        "hex": "0x45",
+        "sourceName": "ROAD_RAIL_CROSSING_1",
+        "unused": false,
+        "evidence": {
+          "path": "reference/OpenSC2K/game/src/tools/shared/building_tile_ids.gd",
+          "line": 75,
+          "anchor": "const ROAD_RAIL_CROSSING_1 :="
+        }
+      },
+      {
+        "code": 70,
+        "hex": "0x46",
+        "sourceName": "ROAD_RAIL_CROSSING_2",
+        "unused": false,
+        "evidence": {
+          "path": "reference/OpenSC2K/game/src/tools/shared/building_tile_ids.gd",
+          "line": 76,
+          "anchor": "const ROAD_RAIL_CROSSING_2 :="
+        }
+      },
+      {
+        "code": 71,
+        "hex": "0x47",
+        "sourceName": "RAIL_POWER_CROSSING_1",
+        "unused": false,
+        "evidence": {
+          "path": "reference/OpenSC2K/game/src/tools/shared/building_tile_ids.gd",
+          "line": 77,
+          "anchor": "const RAIL_POWER_CROSSING_1 :="
+        }
+      },
+      {
+        "code": 72,
+        "hex": "0x48",
+        "sourceName": "RAIL_POWER_CROSSING_2",
+        "unused": false,
+        "evidence": {
+          "path": "reference/OpenSC2K/game/src/tools/shared/building_tile_ids.gd",
+          "line": 78,
+          "anchor": "const RAIL_POWER_CROSSING_2 :="
+        }
+      },
+      {
+        "code": 73,
+        "hex": "0x49",
+        "sourceName": "HIGHWAY_STRAIGHT_1",
+        "unused": false,
+        "evidence": {
+          "path": "reference/OpenSC2K/game/src/tools/shared/building_tile_ids.gd",
+          "line": 79,
+          "anchor": "const HIGHWAY_STRAIGHT_1 :="
+        }
+      },
+      {
+        "code": 74,
+        "hex": "0x4a",
+        "sourceName": "HIGHWAY_STRAIGHT_2",
+        "unused": false,
+        "evidence": {
+          "path": "reference/OpenSC2K/game/src/tools/shared/building_tile_ids.gd",
+          "line": 80,
+          "anchor": "const HIGHWAY_STRAIGHT_2 :="
+        }
+      },
+      {
+        "code": 75,
+        "hex": "0x4b",
+        "sourceName": "HIGHWAY_ROAD_CROSSING_1",
+        "unused": false,
+        "evidence": {
+          "path": "reference/OpenSC2K/game/src/tools/shared/building_tile_ids.gd",
+          "line": 81,
+          "anchor": "const HIGHWAY_ROAD_CROSSING_1 :="
+        }
+      },
+      {
+        "code": 76,
+        "hex": "0x4c",
+        "sourceName": "HIGHWAY_ROAD_CROSSING_2",
+        "unused": false,
+        "evidence": {
+          "path": "reference/OpenSC2K/game/src/tools/shared/building_tile_ids.gd",
+          "line": 82,
+          "anchor": "const HIGHWAY_ROAD_CROSSING_2 :="
+        }
+      },
+      {
+        "code": 77,
+        "hex": "0x4d",
+        "sourceName": "HIGHWAY_RAIL_CROSSING_1",
+        "unused": false,
+        "evidence": {
+          "path": "reference/OpenSC2K/game/src/tools/shared/building_tile_ids.gd",
+          "line": 83,
+          "anchor": "const HIGHWAY_RAIL_CROSSING_1 :="
+        }
+      },
+      {
+        "code": 78,
+        "hex": "0x4e",
+        "sourceName": "HIGHWAY_RAIL_CROSSING_2",
+        "unused": false,
+        "evidence": {
+          "path": "reference/OpenSC2K/game/src/tools/shared/building_tile_ids.gd",
+          "line": 84,
+          "anchor": "const HIGHWAY_RAIL_CROSSING_2 :="
+        }
+      },
+      {
+        "code": 79,
+        "hex": "0x4f",
+        "sourceName": "HIGHWAY_POWER_CROSSING_1",
+        "unused": false,
+        "evidence": {
+          "path": "reference/OpenSC2K/game/src/tools/shared/building_tile_ids.gd",
+          "line": 85,
+          "anchor": "const HIGHWAY_POWER_CROSSING_1 :="
+        }
+      },
+      {
+        "code": 80,
+        "hex": "0x50",
+        "sourceName": "HIGHWAY_POWER_CROSSING_2",
+        "unused": false,
+        "evidence": {
+          "path": "reference/OpenSC2K/game/src/tools/shared/building_tile_ids.gd",
+          "line": 86,
+          "anchor": "const HIGHWAY_POWER_CROSSING_2 :="
+        }
+      },
+      {
+        "code": 81,
+        "hex": "0x51",
+        "sourceName": "SUSPENSION_BRIDGE_1",
+        "unused": false,
+        "evidence": {
+          "path": "reference/OpenSC2K/game/src/tools/shared/building_tile_ids.gd",
+          "line": 87,
+          "anchor": "const SUSPENSION_BRIDGE_1 :="
+        }
+      },
+      {
+        "code": 82,
+        "hex": "0x52",
+        "sourceName": "SUSPENSION_BRIDGE_2",
+        "unused": false,
+        "evidence": {
+          "path": "reference/OpenSC2K/game/src/tools/shared/building_tile_ids.gd",
+          "line": 88,
+          "anchor": "const SUSPENSION_BRIDGE_2 :="
+        }
+      },
+      {
+        "code": 83,
+        "hex": "0x53",
+        "sourceName": "SUSPENSION_BRIDGE_3",
+        "unused": false,
+        "evidence": {
+          "path": "reference/OpenSC2K/game/src/tools/shared/building_tile_ids.gd",
+          "line": 89,
+          "anchor": "const SUSPENSION_BRIDGE_3 :="
+        }
+      },
+      {
+        "code": 84,
+        "hex": "0x54",
+        "sourceName": "SUSPENSION_BRIDGE_4",
+        "unused": false,
+        "evidence": {
+          "path": "reference/OpenSC2K/game/src/tools/shared/building_tile_ids.gd",
+          "line": 90,
+          "anchor": "const SUSPENSION_BRIDGE_4 :="
+        }
+      },
+      {
+        "code": 85,
+        "hex": "0x55",
+        "sourceName": "SUSPENSION_BRIDGE_5",
+        "unused": false,
+        "evidence": {
+          "path": "reference/OpenSC2K/game/src/tools/shared/building_tile_ids.gd",
+          "line": 91,
+          "anchor": "const SUSPENSION_BRIDGE_5 :="
+        }
+      },
+      {
+        "code": 86,
+        "hex": "0x56",
+        "sourceName": "RAISING_BRIDGE_TOWER",
+        "unused": false,
+        "evidence": {
+          "path": "reference/OpenSC2K/game/src/tools/shared/building_tile_ids.gd",
+          "line": 92,
+          "anchor": "const RAISING_BRIDGE_TOWER :="
+        }
+      },
+      {
+        "code": 87,
+        "hex": "0x57",
+        "sourceName": "ROAD_BRIDGE",
+        "unused": false,
+        "evidence": {
+          "path": "reference/OpenSC2K/game/src/tools/shared/building_tile_ids.gd",
+          "line": 93,
+          "anchor": "const ROAD_BRIDGE :="
+        }
+      },
+      {
+        "code": 88,
+        "hex": "0x58",
+        "sourceName": "RAISING_BRIDGE_CLOSED",
+        "unused": false,
+        "evidence": {
+          "path": "reference/OpenSC2K/game/src/tools/shared/building_tile_ids.gd",
+          "line": 94,
+          "anchor": "const RAISING_BRIDGE_CLOSED :="
+        }
+      },
+      {
+        "code": 89,
+        "hex": "0x59",
+        "sourceName": "RAISING_BRIDGE_OPEN",
+        "unused": false,
+        "evidence": {
+          "path": "reference/OpenSC2K/game/src/tools/shared/building_tile_ids.gd",
+          "line": 95,
+          "anchor": "const RAISING_BRIDGE_OPEN :="
+        }
+      },
+      {
+        "code": 90,
+        "hex": "0x5a",
+        "sourceName": "RAIL_BRIDGE",
+        "unused": false,
+        "evidence": {
+          "path": "reference/OpenSC2K/game/src/tools/shared/building_tile_ids.gd",
+          "line": 96,
+          "anchor": "const RAIL_BRIDGE :="
+        }
+      },
+      {
+        "code": 91,
+        "hex": "0x5b",
+        "sourceName": "RAIL_BRIDGE_PYLON",
+        "unused": false,
+        "evidence": {
+          "path": "reference/OpenSC2K/game/src/tools/shared/building_tile_ids.gd",
+          "line": 97,
+          "anchor": "const RAIL_BRIDGE_PYLON :="
+        }
+      },
+      {
+        "code": 92,
+        "hex": "0x5c",
+        "sourceName": "POWER_BRIDGE",
+        "unused": false,
+        "evidence": {
+          "path": "reference/OpenSC2K/game/src/tools/shared/building_tile_ids.gd",
+          "line": 98,
+          "anchor": "const POWER_BRIDGE :="
+        }
+      },
+      {
+        "code": 93,
+        "hex": "0x5d",
+        "sourceName": "HIGHWAY_ONRAMP_1",
+        "unused": false,
+        "evidence": {
+          "path": "reference/OpenSC2K/game/src/tools/shared/building_tile_ids.gd",
+          "line": 99,
+          "anchor": "const HIGHWAY_ONRAMP_1 :="
+        }
+      },
+      {
+        "code": 94,
+        "hex": "0x5e",
+        "sourceName": "HIGHWAY_ONRAMP_2",
+        "unused": false,
+        "evidence": {
+          "path": "reference/OpenSC2K/game/src/tools/shared/building_tile_ids.gd",
+          "line": 100,
+          "anchor": "const HIGHWAY_ONRAMP_2 :="
+        }
+      },
+      {
+        "code": 95,
+        "hex": "0x5f",
+        "sourceName": "HIGHWAY_ONRAMP_3",
+        "unused": false,
+        "evidence": {
+          "path": "reference/OpenSC2K/game/src/tools/shared/building_tile_ids.gd",
+          "line": 101,
+          "anchor": "const HIGHWAY_ONRAMP_3 :="
+        }
+      },
+      {
+        "code": 96,
+        "hex": "0x60",
+        "sourceName": "HIGHWAY_ONRAMP_4",
+        "unused": false,
+        "evidence": {
+          "path": "reference/OpenSC2K/game/src/tools/shared/building_tile_ids.gd",
+          "line": 102,
+          "anchor": "const HIGHWAY_ONRAMP_4 :="
+        }
+      },
+      {
+        "code": 97,
+        "hex": "0x61",
+        "sourceName": "HIGHWAY_SLOPE_1",
+        "unused": false,
+        "evidence": {
+          "path": "reference/OpenSC2K/game/src/tools/shared/building_tile_ids.gd",
+          "line": 103,
+          "anchor": "const HIGHWAY_SLOPE_1 :="
+        }
+      },
+      {
+        "code": 98,
+        "hex": "0x62",
+        "sourceName": "HIGHWAY_SLOPE_2",
+        "unused": false,
+        "evidence": {
+          "path": "reference/OpenSC2K/game/src/tools/shared/building_tile_ids.gd",
+          "line": 104,
+          "anchor": "const HIGHWAY_SLOPE_2 :="
+        }
+      },
+      {
+        "code": 99,
+        "hex": "0x63",
+        "sourceName": "HIGHWAY_SLOPE_3",
+        "unused": false,
+        "evidence": {
+          "path": "reference/OpenSC2K/game/src/tools/shared/building_tile_ids.gd",
+          "line": 105,
+          "anchor": "const HIGHWAY_SLOPE_3 :="
+        }
+      },
+      {
+        "code": 100,
+        "hex": "0x64",
+        "sourceName": "HIGHWAY_SLOPE_4",
+        "unused": false,
+        "evidence": {
+          "path": "reference/OpenSC2K/game/src/tools/shared/building_tile_ids.gd",
+          "line": 106,
+          "anchor": "const HIGHWAY_SLOPE_4 :="
+        }
+      },
+      {
+        "code": 101,
+        "hex": "0x65",
+        "sourceName": "HIGHWAY_CURVE_1",
+        "unused": false,
+        "evidence": {
+          "path": "reference/OpenSC2K/game/src/tools/shared/building_tile_ids.gd",
+          "line": 107,
+          "anchor": "const HIGHWAY_CURVE_1 :="
+        }
+      },
+      {
+        "code": 102,
+        "hex": "0x66",
+        "sourceName": "HIGHWAY_CURVE_2",
+        "unused": false,
+        "evidence": {
+          "path": "reference/OpenSC2K/game/src/tools/shared/building_tile_ids.gd",
+          "line": 108,
+          "anchor": "const HIGHWAY_CURVE_2 :="
+        }
+      },
+      {
+        "code": 103,
+        "hex": "0x67",
+        "sourceName": "HIGHWAY_CURVE_3",
+        "unused": false,
+        "evidence": {
+          "path": "reference/OpenSC2K/game/src/tools/shared/building_tile_ids.gd",
+          "line": 109,
+          "anchor": "const HIGHWAY_CURVE_3 :="
+        }
+      },
+      {
+        "code": 104,
+        "hex": "0x68",
+        "sourceName": "HIGHWAY_CURVE_4",
+        "unused": false,
+        "evidence": {
+          "path": "reference/OpenSC2K/game/src/tools/shared/building_tile_ids.gd",
+          "line": 110,
+          "anchor": "const HIGHWAY_CURVE_4 :="
+        }
+      },
+      {
+        "code": 105,
+        "hex": "0x69",
+        "sourceName": "HIGHWAY_INTERSECTION",
+        "unused": false,
+        "evidence": {
+          "path": "reference/OpenSC2K/game/src/tools/shared/building_tile_ids.gd",
+          "line": 111,
+          "anchor": "const HIGHWAY_INTERSECTION :="
+        }
+      },
+      {
+        "code": 106,
+        "hex": "0x6a",
+        "sourceName": "HIGHWAY_BRIDGE",
+        "unused": false,
+        "evidence": {
+          "path": "reference/OpenSC2K/game/src/tools/shared/building_tile_ids.gd",
+          "line": 112,
+          "anchor": "const HIGHWAY_BRIDGE :="
+        }
+      },
+      {
+        "code": 107,
+        "hex": "0x6b",
+        "sourceName": "REINFORCED_HIGHWAY_BRIDGE",
+        "unused": false,
+        "evidence": {
+          "path": "reference/OpenSC2K/game/src/tools/shared/building_tile_ids.gd",
+          "line": 113,
+          "anchor": "const REINFORCED_HIGHWAY_BRIDGE :="
+        }
+      },
+      {
+        "code": 108,
+        "hex": "0x6c",
+        "sourceName": "RAIL_SUBWAY_ENTRANCE_1",
+        "unused": false,
+        "evidence": {
+          "path": "reference/OpenSC2K/game/src/tools/shared/building_tile_ids.gd",
+          "line": 114,
+          "anchor": "const RAIL_SUBWAY_ENTRANCE_1 :="
+        }
+      },
+      {
+        "code": 109,
+        "hex": "0x6d",
+        "sourceName": "RAIL_SUBWAY_ENTRANCE_2",
+        "unused": false,
+        "evidence": {
+          "path": "reference/OpenSC2K/game/src/tools/shared/building_tile_ids.gd",
+          "line": 115,
+          "anchor": "const RAIL_SUBWAY_ENTRANCE_2 :="
+        }
+      },
+      {
+        "code": 110,
+        "hex": "0x6e",
+        "sourceName": "RAIL_SUBWAY_ENTRANCE_3",
+        "unused": false,
+        "evidence": {
+          "path": "reference/OpenSC2K/game/src/tools/shared/building_tile_ids.gd",
+          "line": 116,
+          "anchor": "const RAIL_SUBWAY_ENTRANCE_3 :="
+        }
+      },
+      {
+        "code": 111,
+        "hex": "0x6f",
+        "sourceName": "RAIL_SUBWAY_ENTRANCE_4",
+        "unused": false,
+        "evidence": {
+          "path": "reference/OpenSC2K/game/src/tools/shared/building_tile_ids.gd",
+          "line": 117,
+          "anchor": "const RAIL_SUBWAY_ENTRANCE_4 :="
+        }
+      },
+      {
+        "code": 112,
+        "hex": "0x70",
+        "sourceName": "LOWER_CLASS_HOMES_1X1_1",
+        "unused": false,
+        "evidence": {
+          "path": "reference/OpenSC2K/game/src/tools/shared/building_tile_ids.gd",
+          "line": 118,
+          "anchor": "const LOWER_CLASS_HOMES_1X1_1 :="
+        }
+      },
+      {
+        "code": 113,
+        "hex": "0x71",
+        "sourceName": "LOWER_CLASS_HOMES_1X1_2",
+        "unused": false,
+        "evidence": {
+          "path": "reference/OpenSC2K/game/src/tools/shared/building_tile_ids.gd",
+          "line": 119,
+          "anchor": "const LOWER_CLASS_HOMES_1X1_2 :="
+        }
+      },
+      {
+        "code": 114,
+        "hex": "0x72",
+        "sourceName": "LOWER_CLASS_HOMES_1X1_3",
+        "unused": false,
+        "evidence": {
+          "path": "reference/OpenSC2K/game/src/tools/shared/building_tile_ids.gd",
+          "line": 120,
+          "anchor": "const LOWER_CLASS_HOMES_1X1_3 :="
+        }
+      },
+      {
+        "code": 115,
+        "hex": "0x73",
+        "sourceName": "LOWER_CLASS_HOMES_1X1_4",
+        "unused": false,
+        "evidence": {
+          "path": "reference/OpenSC2K/game/src/tools/shared/building_tile_ids.gd",
+          "line": 121,
+          "anchor": "const LOWER_CLASS_HOMES_1X1_4 :="
+        }
+      },
+      {
+        "code": 116,
+        "hex": "0x74",
+        "sourceName": "MIDDLE_CLASS_HOMES_1X1_1",
+        "unused": false,
+        "evidence": {
+          "path": "reference/OpenSC2K/game/src/tools/shared/building_tile_ids.gd",
+          "line": 122,
+          "anchor": "const MIDDLE_CLASS_HOMES_1X1_1 :="
+        }
+      },
+      {
+        "code": 117,
+        "hex": "0x75",
+        "sourceName": "MIDDLE_CLASS_HOMES_1X1_2",
+        "unused": false,
+        "evidence": {
+          "path": "reference/OpenSC2K/game/src/tools/shared/building_tile_ids.gd",
+          "line": 123,
+          "anchor": "const MIDDLE_CLASS_HOMES_1X1_2 :="
+        }
+      },
+      {
+        "code": 118,
+        "hex": "0x76",
+        "sourceName": "MIDDLE_CLASS_HOMES_1X1_3",
+        "unused": false,
+        "evidence": {
+          "path": "reference/OpenSC2K/game/src/tools/shared/building_tile_ids.gd",
+          "line": 124,
+          "anchor": "const MIDDLE_CLASS_HOMES_1X1_3 :="
+        }
+      },
+      {
+        "code": 119,
+        "hex": "0x77",
+        "sourceName": "MIDDLE_CLASS_HOMES_1X1_4",
+        "unused": false,
+        "evidence": {
+          "path": "reference/OpenSC2K/game/src/tools/shared/building_tile_ids.gd",
+          "line": 125,
+          "anchor": "const MIDDLE_CLASS_HOMES_1X1_4 :="
+        }
+      },
+      {
+        "code": 120,
+        "hex": "0x78",
+        "sourceName": "LUXURY_HOMES_1X1_1",
+        "unused": false,
+        "evidence": {
+          "path": "reference/OpenSC2K/game/src/tools/shared/building_tile_ids.gd",
+          "line": 126,
+          "anchor": "const LUXURY_HOMES_1X1_1 :="
+        }
+      },
+      {
+        "code": 121,
+        "hex": "0x79",
+        "sourceName": "LUXURY_HOMES_1X1_2",
+        "unused": false,
+        "evidence": {
+          "path": "reference/OpenSC2K/game/src/tools/shared/building_tile_ids.gd",
+          "line": 127,
+          "anchor": "const LUXURY_HOMES_1X1_2 :="
+        }
+      },
+      {
+        "code": 122,
+        "hex": "0x7a",
+        "sourceName": "LUXURY_HOMES_1X1_3",
+        "unused": false,
+        "evidence": {
+          "path": "reference/OpenSC2K/game/src/tools/shared/building_tile_ids.gd",
+          "line": 128,
+          "anchor": "const LUXURY_HOMES_1X1_3 :="
+        }
+      },
+      {
+        "code": 123,
+        "hex": "0x7b",
+        "sourceName": "LUXURY_HOMES_1X1_4",
+        "unused": false,
+        "evidence": {
+          "path": "reference/OpenSC2K/game/src/tools/shared/building_tile_ids.gd",
+          "line": 129,
+          "anchor": "const LUXURY_HOMES_1X1_4 :="
+        }
+      },
+      {
+        "code": 124,
+        "hex": "0x7c",
+        "sourceName": "GAS_STATION_1X1_1",
+        "unused": false,
+        "evidence": {
+          "path": "reference/OpenSC2K/game/src/tools/shared/building_tile_ids.gd",
+          "line": 130,
+          "anchor": "const GAS_STATION_1X1_1 :="
+        }
+      },
+      {
+        "code": 125,
+        "hex": "0x7d",
+        "sourceName": "BED_BREAKFAST_INN_1X1",
+        "unused": false,
+        "evidence": {
+          "path": "reference/OpenSC2K/game/src/tools/shared/building_tile_ids.gd",
+          "line": 131,
+          "anchor": "const BED_BREAKFAST_INN_1X1 :="
+        }
+      },
+      {
+        "code": 126,
+        "hex": "0x7e",
+        "sourceName": "CONVENIENCE_STORE_1X1",
+        "unused": false,
+        "evidence": {
+          "path": "reference/OpenSC2K/game/src/tools/shared/building_tile_ids.gd",
+          "line": 132,
+          "anchor": "const CONVENIENCE_STORE_1X1 :="
+        }
+      },
+      {
+        "code": 127,
+        "hex": "0x7f",
+        "sourceName": "GAS_STATION_1X1_2",
+        "unused": false,
+        "evidence": {
+          "path": "reference/OpenSC2K/game/src/tools/shared/building_tile_ids.gd",
+          "line": 133,
+          "anchor": "const GAS_STATION_1X1_2 :="
+        }
+      },
+      {
+        "code": 128,
+        "hex": "0x80",
+        "sourceName": "SMALL_OFFICE_BUILDING_1X1",
+        "unused": false,
+        "evidence": {
+          "path": "reference/OpenSC2K/game/src/tools/shared/building_tile_ids.gd",
+          "line": 134,
+          "anchor": "const SMALL_OFFICE_BUILDING_1X1 :="
+        }
+      },
+      {
+        "code": 129,
+        "hex": "0x81",
+        "sourceName": "OFFICE_BUILDING_1X1",
+        "unused": false,
+        "evidence": {
+          "path": "reference/OpenSC2K/game/src/tools/shared/building_tile_ids.gd",
+          "line": 135,
+          "anchor": "const OFFICE_BUILDING_1X1 :="
+        }
+      },
+      {
+        "code": 130,
+        "hex": "0x82",
+        "sourceName": "WAREHOUSE_1X1_1",
+        "unused": false,
+        "evidence": {
+          "path": "reference/OpenSC2K/game/src/tools/shared/building_tile_ids.gd",
+          "line": 136,
+          "anchor": "const WAREHOUSE_1X1_1 :="
+        }
+      },
+      {
+        "code": 131,
+        "hex": "0x83",
+        "sourceName": "CASSIDYS_TOY_STORE_1X1",
+        "unused": false,
+        "evidence": {
+          "path": "reference/OpenSC2K/game/src/tools/shared/building_tile_ids.gd",
+          "line": 137,
+          "anchor": "const CASSIDYS_TOY_STORE_1X1 :="
+        }
+      },
+      {
+        "code": 132,
+        "hex": "0x84",
+        "sourceName": "WAREHOUSE_1X1_2",
+        "unused": false,
+        "evidence": {
+          "path": "reference/OpenSC2K/game/src/tools/shared/building_tile_ids.gd",
+          "line": 138,
+          "anchor": "const WAREHOUSE_1X1_2 :="
+        }
+      },
+      {
+        "code": 133,
+        "hex": "0x85",
+        "sourceName": "CHEMICAL_STORAGE_1X1",
+        "unused": false,
+        "evidence": {
+          "path": "reference/OpenSC2K/game/src/tools/shared/building_tile_ids.gd",
+          "line": 139,
+          "anchor": "const CHEMICAL_STORAGE_1X1 :="
+        }
+      },
+      {
+        "code": 134,
+        "hex": "0x86",
+        "sourceName": "WAREHOUSE_1X1_3",
+        "unused": false,
+        "evidence": {
+          "path": "reference/OpenSC2K/game/src/tools/shared/building_tile_ids.gd",
+          "line": 140,
+          "anchor": "const WAREHOUSE_1X1_3 :="
+        }
+      },
+      {
+        "code": 135,
+        "hex": "0x87",
+        "sourceName": "INDUSTRIAL_SUBSTATION_1X1",
+        "unused": false,
+        "evidence": {
+          "path": "reference/OpenSC2K/game/src/tools/shared/building_tile_ids.gd",
+          "line": 141,
+          "anchor": "const INDUSTRIAL_SUBSTATION_1X1 :="
+        }
+      },
+      {
+        "code": 136,
+        "hex": "0x88",
+        "sourceName": "CONSTRUCTION_1X1_1",
+        "unused": false,
+        "evidence": {
+          "path": "reference/OpenSC2K/game/src/tools/shared/building_tile_ids.gd",
+          "line": 142,
+          "anchor": "const CONSTRUCTION_1X1_1 :="
+        }
+      },
+      {
+        "code": 137,
+        "hex": "0x89",
+        "sourceName": "CONSTRUCTION_1X1_2",
+        "unused": false,
+        "evidence": {
+          "path": "reference/OpenSC2K/game/src/tools/shared/building_tile_ids.gd",
+          "line": 143,
+          "anchor": "const CONSTRUCTION_1X1_2 :="
+        }
+      },
+      {
+        "code": 138,
+        "hex": "0x8a",
+        "sourceName": "ABANDONED_1X1_1",
+        "unused": false,
+        "evidence": {
+          "path": "reference/OpenSC2K/game/src/tools/shared/building_tile_ids.gd",
+          "line": 144,
+          "anchor": "const ABANDONED_1X1_1 :="
+        }
+      },
+      {
+        "code": 139,
+        "hex": "0x8b",
+        "sourceName": "ABANDONED_1X1_2",
+        "unused": false,
+        "evidence": {
+          "path": "reference/OpenSC2K/game/src/tools/shared/building_tile_ids.gd",
+          "line": 145,
+          "anchor": "const ABANDONED_1X1_2 :="
+        }
+      },
+      {
+        "code": 140,
+        "hex": "0x8c",
+        "sourceName": "CHEAP_APARTMENTS_2X2",
+        "unused": false,
+        "evidence": {
+          "path": "reference/OpenSC2K/game/src/tools/shared/building_tile_ids.gd",
+          "line": 146,
+          "anchor": "const CHEAP_APARTMENTS_2X2 :="
+        }
+      },
+      {
+        "code": 141,
+        "hex": "0x8d",
+        "sourceName": "APARTMENTS_2X2_1",
+        "unused": false,
+        "evidence": {
+          "path": "reference/OpenSC2K/game/src/tools/shared/building_tile_ids.gd",
+          "line": 147,
+          "anchor": "const APARTMENTS_2X2_1 :="
+        }
+      },
+      {
+        "code": 142,
+        "hex": "0x8e",
+        "sourceName": "APARTMENTS_2X2_2",
+        "unused": false,
+        "evidence": {
+          "path": "reference/OpenSC2K/game/src/tools/shared/building_tile_ids.gd",
+          "line": 148,
+          "anchor": "const APARTMENTS_2X2_2 :="
+        }
+      },
+      {
+        "code": 143,
+        "hex": "0x8f",
+        "sourceName": "NICE_APARTMENTS_2X2_1",
+        "unused": false,
+        "evidence": {
+          "path": "reference/OpenSC2K/game/src/tools/shared/building_tile_ids.gd",
+          "line": 149,
+          "anchor": "const NICE_APARTMENTS_2X2_1 :="
+        }
+      },
+      {
+        "code": 144,
+        "hex": "0x90",
+        "sourceName": "NICE_APARTMENTS_2X2_2",
+        "unused": false,
+        "evidence": {
+          "path": "reference/OpenSC2K/game/src/tools/shared/building_tile_ids.gd",
+          "line": 150,
+          "anchor": "const NICE_APARTMENTS_2X2_2 :="
+        }
+      },
+      {
+        "code": 145,
+        "hex": "0x91",
+        "sourceName": "CONDOMINIUM_2X2_1",
+        "unused": false,
+        "evidence": {
+          "path": "reference/OpenSC2K/game/src/tools/shared/building_tile_ids.gd",
+          "line": 151,
+          "anchor": "const CONDOMINIUM_2X2_1 :="
+        }
+      },
+      {
+        "code": 146,
+        "hex": "0x92",
+        "sourceName": "CONDOMINIUM_2X2_2",
+        "unused": false,
+        "evidence": {
+          "path": "reference/OpenSC2K/game/src/tools/shared/building_tile_ids.gd",
+          "line": 152,
+          "anchor": "const CONDOMINIUM_2X2_2 :="
+        }
+      },
+      {
+        "code": 147,
+        "hex": "0x93",
+        "sourceName": "CONDOMINIUM_2X2_3",
+        "unused": false,
+        "evidence": {
+          "path": "reference/OpenSC2K/game/src/tools/shared/building_tile_ids.gd",
+          "line": 153,
+          "anchor": "const CONDOMINIUM_2X2_3 :="
+        }
+      },
+      {
+        "code": 148,
+        "hex": "0x94",
+        "sourceName": "SHOPPING_CENTER_2X2",
+        "unused": false,
+        "evidence": {
+          "path": "reference/OpenSC2K/game/src/tools/shared/building_tile_ids.gd",
+          "line": 154,
+          "anchor": "const SHOPPING_CENTER_2X2 :="
+        }
+      },
+      {
+        "code": 149,
+        "hex": "0x95",
+        "sourceName": "GROCERY_STORE_2X2",
+        "unused": false,
+        "evidence": {
+          "path": "reference/OpenSC2K/game/src/tools/shared/building_tile_ids.gd",
+          "line": 155,
+          "anchor": "const GROCERY_STORE_2X2 :="
+        }
+      },
+      {
+        "code": 150,
+        "hex": "0x96",
+        "sourceName": "OFFICE_BUILDING_2X2_1",
+        "unused": false,
+        "evidence": {
+          "path": "reference/OpenSC2K/game/src/tools/shared/building_tile_ids.gd",
+          "line": 156,
+          "anchor": "const OFFICE_BUILDING_2X2_1 :="
+        }
+      },
+      {
+        "code": 151,
+        "hex": "0x97",
+        "sourceName": "RESORT_HOTEL_2X2",
+        "unused": false,
+        "evidence": {
+          "path": "reference/OpenSC2K/game/src/tools/shared/building_tile_ids.gd",
+          "line": 157,
+          "anchor": "const RESORT_HOTEL_2X2 :="
+        }
+      },
+      {
+        "code": 152,
+        "hex": "0x98",
+        "sourceName": "OFFICE_BUILDING_2X2_2",
+        "unused": false,
+        "evidence": {
+          "path": "reference/OpenSC2K/game/src/tools/shared/building_tile_ids.gd",
+          "line": 158,
+          "anchor": "const OFFICE_BUILDING_2X2_2 :="
+        }
+      },
+      {
+        "code": 153,
+        "hex": "0x99",
+        "sourceName": "OFFICE_RETAIL_2X2",
+        "unused": false,
+        "evidence": {
+          "path": "reference/OpenSC2K/game/src/tools/shared/building_tile_ids.gd",
+          "line": 159,
+          "anchor": "const OFFICE_RETAIL_2X2 :="
+        }
+      },
+      {
+        "code": 154,
+        "hex": "0x9a",
+        "sourceName": "OFFICE_BUILDING_2X2_3",
+        "unused": false,
+        "evidence": {
+          "path": "reference/OpenSC2K/game/src/tools/shared/building_tile_ids.gd",
+          "line": 160,
+          "anchor": "const OFFICE_BUILDING_2X2_3 :="
+        }
+      },
+      {
+        "code": 155,
+        "hex": "0x9b",
+        "sourceName": "OFFICE_BUILDING_2X2_4",
+        "unused": false,
+        "evidence": {
+          "path": "reference/OpenSC2K/game/src/tools/shared/building_tile_ids.gd",
+          "line": 161,
+          "anchor": "const OFFICE_BUILDING_2X2_4 :="
+        }
+      },
+      {
+        "code": 156,
+        "hex": "0x9c",
+        "sourceName": "OFFICE_BUILDING_2X2_5",
+        "unused": false,
+        "evidence": {
+          "path": "reference/OpenSC2K/game/src/tools/shared/building_tile_ids.gd",
+          "line": 162,
+          "anchor": "const OFFICE_BUILDING_2X2_5 :="
+        }
+      },
+      {
+        "code": 157,
+        "hex": "0x9d",
+        "sourceName": "OFFICE_BUILDING_2X2_6",
+        "unused": false,
+        "evidence": {
+          "path": "reference/OpenSC2K/game/src/tools/shared/building_tile_ids.gd",
+          "line": 163,
+          "anchor": "const OFFICE_BUILDING_2X2_6 :="
+        }
+      },
+      {
+        "code": 158,
+        "hex": "0x9e",
+        "sourceName": "WAREHOUSE_2X2",
+        "unused": false,
+        "evidence": {
+          "path": "reference/OpenSC2K/game/src/tools/shared/building_tile_ids.gd",
+          "line": 164,
+          "anchor": "const WAREHOUSE_2X2 :="
+        }
+      },
+      {
+        "code": 159,
+        "hex": "0x9f",
+        "sourceName": "CHEMICAL_PROCESSING_2X2",
+        "unused": false,
+        "evidence": {
+          "path": "reference/OpenSC2K/game/src/tools/shared/building_tile_ids.gd",
+          "line": 165,
+          "anchor": "const CHEMICAL_PROCESSING_2X2 :="
+        }
+      },
+      {
+        "code": 160,
+        "hex": "0xa0",
+        "sourceName": "FACTORY_2X2_1",
+        "unused": false,
+        "evidence": {
+          "path": "reference/OpenSC2K/game/src/tools/shared/building_tile_ids.gd",
+          "line": 166,
+          "anchor": "const FACTORY_2X2_1 :="
+        }
+      },
+      {
+        "code": 161,
+        "hex": "0xa1",
+        "sourceName": "FACTORY_2X2_2",
+        "unused": false,
+        "evidence": {
+          "path": "reference/OpenSC2K/game/src/tools/shared/building_tile_ids.gd",
+          "line": 167,
+          "anchor": "const FACTORY_2X2_2 :="
+        }
+      },
+      {
+        "code": 162,
+        "hex": "0xa2",
+        "sourceName": "FACTORY_2X2_3",
+        "unused": false,
+        "evidence": {
+          "path": "reference/OpenSC2K/game/src/tools/shared/building_tile_ids.gd",
+          "line": 168,
+          "anchor": "const FACTORY_2X2_3 :="
+        }
+      },
+      {
+        "code": 163,
+        "hex": "0xa3",
+        "sourceName": "FACTORY_2X2_4",
+        "unused": false,
+        "evidence": {
+          "path": "reference/OpenSC2K/game/src/tools/shared/building_tile_ids.gd",
+          "line": 169,
+          "anchor": "const FACTORY_2X2_4 :="
+        }
+      },
+      {
+        "code": 164,
+        "hex": "0xa4",
+        "sourceName": "FACTORY_2X2_5",
+        "unused": false,
+        "evidence": {
+          "path": "reference/OpenSC2K/game/src/tools/shared/building_tile_ids.gd",
+          "line": 170,
+          "anchor": "const FACTORY_2X2_5 :="
+        }
+      },
+      {
+        "code": 165,
+        "hex": "0xa5",
+        "sourceName": "FACTORY_2X2_6",
+        "unused": false,
+        "evidence": {
+          "path": "reference/OpenSC2K/game/src/tools/shared/building_tile_ids.gd",
+          "line": 171,
+          "anchor": "const FACTORY_2X2_6 :="
+        }
+      },
+      {
+        "code": 166,
+        "hex": "0xa6",
+        "sourceName": "CONSTRUCTION_2X2_1",
+        "unused": false,
+        "evidence": {
+          "path": "reference/OpenSC2K/game/src/tools/shared/building_tile_ids.gd",
+          "line": 172,
+          "anchor": "const CONSTRUCTION_2X2_1 :="
+        }
+      },
+      {
+        "code": 167,
+        "hex": "0xa7",
+        "sourceName": "CONSTRUCTION_2X2_2",
+        "unused": false,
+        "evidence": {
+          "path": "reference/OpenSC2K/game/src/tools/shared/building_tile_ids.gd",
+          "line": 173,
+          "anchor": "const CONSTRUCTION_2X2_2 :="
+        }
+      },
+      {
+        "code": 168,
+        "hex": "0xa8",
+        "sourceName": "CONSTRUCTION_2X2_3",
+        "unused": false,
+        "evidence": {
+          "path": "reference/OpenSC2K/game/src/tools/shared/building_tile_ids.gd",
+          "line": 174,
+          "anchor": "const CONSTRUCTION_2X2_3 :="
+        }
+      },
+      {
+        "code": 169,
+        "hex": "0xa9",
+        "sourceName": "CONSTRUCTION_2X2_4",
+        "unused": false,
+        "evidence": {
+          "path": "reference/OpenSC2K/game/src/tools/shared/building_tile_ids.gd",
+          "line": 175,
+          "anchor": "const CONSTRUCTION_2X2_4 :="
+        }
+      },
+      {
+        "code": 170,
+        "hex": "0xaa",
+        "sourceName": "ABANDONED_2X2_1",
+        "unused": false,
+        "evidence": {
+          "path": "reference/OpenSC2K/game/src/tools/shared/building_tile_ids.gd",
+          "line": 176,
+          "anchor": "const ABANDONED_2X2_1 :="
+        }
+      },
+      {
+        "code": 171,
+        "hex": "0xab",
+        "sourceName": "ABANDONED_2X2_2",
+        "unused": false,
+        "evidence": {
+          "path": "reference/OpenSC2K/game/src/tools/shared/building_tile_ids.gd",
+          "line": 177,
+          "anchor": "const ABANDONED_2X2_2 :="
+        }
+      },
+      {
+        "code": 172,
+        "hex": "0xac",
+        "sourceName": "ABANDONED_2X2_3",
+        "unused": false,
+        "evidence": {
+          "path": "reference/OpenSC2K/game/src/tools/shared/building_tile_ids.gd",
+          "line": 178,
+          "anchor": "const ABANDONED_2X2_3 :="
+        }
+      },
+      {
+        "code": 173,
+        "hex": "0xad",
+        "sourceName": "ABANDONED_2X2_4",
+        "unused": false,
+        "evidence": {
+          "path": "reference/OpenSC2K/game/src/tools/shared/building_tile_ids.gd",
+          "line": 179,
+          "anchor": "const ABANDONED_2X2_4 :="
+        }
+      },
+      {
+        "code": 174,
+        "hex": "0xae",
+        "sourceName": "LARGE_APARTMENT_BUILDING_3X3_1",
+        "unused": false,
+        "evidence": {
+          "path": "reference/OpenSC2K/game/src/tools/shared/building_tile_ids.gd",
+          "line": 180,
+          "anchor": "const LARGE_APARTMENT_BUILDING_3X3_1 :="
+        }
+      },
+      {
+        "code": 175,
+        "hex": "0xaf",
+        "sourceName": "LARGE_APARTMENT_BUILDING_3X3_2",
+        "unused": false,
+        "evidence": {
+          "path": "reference/OpenSC2K/game/src/tools/shared/building_tile_ids.gd",
+          "line": 181,
+          "anchor": "const LARGE_APARTMENT_BUILDING_3X3_2 :="
+        }
+      },
+      {
+        "code": 176,
+        "hex": "0xb0",
+        "sourceName": "CONDOMINIUM_3X3_1",
+        "unused": false,
+        "evidence": {
+          "path": "reference/OpenSC2K/game/src/tools/shared/building_tile_ids.gd",
+          "line": 182,
+          "anchor": "const CONDOMINIUM_3X3_1 :="
+        }
+      },
+      {
+        "code": 177,
+        "hex": "0xb1",
+        "sourceName": "CONDOMINIUM_3X3_2",
+        "unused": false,
+        "evidence": {
+          "path": "reference/OpenSC2K/game/src/tools/shared/building_tile_ids.gd",
+          "line": 183,
+          "anchor": "const CONDOMINIUM_3X3_2 :="
+        }
+      },
+      {
+        "code": 178,
+        "hex": "0xb2",
+        "sourceName": "OFFICE_PARK_3X3",
+        "unused": false,
+        "evidence": {
+          "path": "reference/OpenSC2K/game/src/tools/shared/building_tile_ids.gd",
+          "line": 184,
+          "anchor": "const OFFICE_PARK_3X3 :="
+        }
+      },
+      {
+        "code": 179,
+        "hex": "0xb3",
+        "sourceName": "OFFICE_TOWER_3X3_1",
+        "unused": false,
+        "evidence": {
+          "path": "reference/OpenSC2K/game/src/tools/shared/building_tile_ids.gd",
+          "line": 185,
+          "anchor": "const OFFICE_TOWER_3X3_1 :="
+        }
+      },
+      {
+        "code": 180,
+        "hex": "0xb4",
+        "sourceName": "MINI_MALL_3X3",
+        "unused": false,
+        "evidence": {
+          "path": "reference/OpenSC2K/game/src/tools/shared/building_tile_ids.gd",
+          "line": 186,
+          "anchor": "const MINI_MALL_3X3 :="
+        }
+      },
+      {
+        "code": 181,
+        "hex": "0xb5",
+        "sourceName": "THEATER_SQUARE_3X3",
+        "unused": false,
+        "evidence": {
+          "path": "reference/OpenSC2K/game/src/tools/shared/building_tile_ids.gd",
+          "line": 187,
+          "anchor": "const THEATER_SQUARE_3X3 :="
+        }
+      },
+      {
+        "code": 182,
+        "hex": "0xb6",
+        "sourceName": "DRIVE_IN_THEATER_3X3",
+        "unused": false,
+        "evidence": {
+          "path": "reference/OpenSC2K/game/src/tools/shared/building_tile_ids.gd",
+          "line": 188,
+          "anchor": "const DRIVE_IN_THEATER_3X3 :="
+        }
+      },
+      {
+        "code": 183,
+        "hex": "0xb7",
+        "sourceName": "OFFICE_TOWER_3X3_2",
+        "unused": false,
+        "evidence": {
+          "path": "reference/OpenSC2K/game/src/tools/shared/building_tile_ids.gd",
+          "line": 189,
+          "anchor": "const OFFICE_TOWER_3X3_2 :="
+        }
+      },
+      {
+        "code": 184,
+        "hex": "0xb8",
+        "sourceName": "OFFICE_TOWER_3X3_3",
+        "unused": false,
+        "evidence": {
+          "path": "reference/OpenSC2K/game/src/tools/shared/building_tile_ids.gd",
+          "line": 190,
+          "anchor": "const OFFICE_TOWER_3X3_3 :="
+        }
+      },
+      {
+        "code": 185,
+        "hex": "0xb9",
+        "sourceName": "PARKING_LOT_3X3",
+        "unused": false,
+        "evidence": {
+          "path": "reference/OpenSC2K/game/src/tools/shared/building_tile_ids.gd",
+          "line": 191,
+          "anchor": "const PARKING_LOT_3X3 :="
+        }
+      },
+      {
+        "code": 186,
+        "hex": "0xba",
+        "sourceName": "HISTORIC_OFFICE_BUILDING_3X3",
+        "unused": false,
+        "evidence": {
+          "path": "reference/OpenSC2K/game/src/tools/shared/building_tile_ids.gd",
+          "line": 192,
+          "anchor": "const HISTORIC_OFFICE_BUILDING_3X3 :="
+        }
+      },
+      {
+        "code": 187,
+        "hex": "0xbb",
+        "sourceName": "CORPORATE_HEADQUARTERS_3X3",
+        "unused": false,
+        "evidence": {
+          "path": "reference/OpenSC2K/game/src/tools/shared/building_tile_ids.gd",
+          "line": 193,
+          "anchor": "const CORPORATE_HEADQUARTERS_3X3 :="
+        }
+      },
+      {
+        "code": 188,
+        "hex": "0xbc",
+        "sourceName": "CHEMICAL_PROCESSING_3X3",
+        "unused": false,
+        "evidence": {
+          "path": "reference/OpenSC2K/game/src/tools/shared/building_tile_ids.gd",
+          "line": 194,
+          "anchor": "const CHEMICAL_PROCESSING_3X3 :="
+        }
+      },
+      {
+        "code": 189,
+        "hex": "0xbd",
+        "sourceName": "LARGE_FACTORY_3X3",
+        "unused": false,
+        "evidence": {
+          "path": "reference/OpenSC2K/game/src/tools/shared/building_tile_ids.gd",
+          "line": 195,
+          "anchor": "const LARGE_FACTORY_3X3 :="
+        }
+      },
+      {
+        "code": 190,
+        "hex": "0xbe",
+        "sourceName": "INDUSTRIAL_THINGAMAJIG_3X3",
+        "unused": false,
+        "evidence": {
+          "path": "reference/OpenSC2K/game/src/tools/shared/building_tile_ids.gd",
+          "line": 196,
+          "anchor": "const INDUSTRIAL_THINGAMAJIG_3X3 :="
+        }
+      },
+      {
+        "code": 191,
+        "hex": "0xbf",
+        "sourceName": "FACTORY_3X3",
+        "unused": false,
+        "evidence": {
+          "path": "reference/OpenSC2K/game/src/tools/shared/building_tile_ids.gd",
+          "line": 197,
+          "anchor": "const FACTORY_3X3 :="
+        }
+      },
+      {
+        "code": 192,
+        "hex": "0xc0",
+        "sourceName": "LARGE_WAREHOUSE_3X3",
+        "unused": false,
+        "evidence": {
+          "path": "reference/OpenSC2K/game/src/tools/shared/building_tile_ids.gd",
+          "line": 198,
+          "anchor": "const LARGE_WAREHOUSE_3X3 :="
+        }
+      },
+      {
+        "code": 193,
+        "hex": "0xc1",
+        "sourceName": "WAREHOUSE_3X3",
+        "unused": false,
+        "evidence": {
+          "path": "reference/OpenSC2K/game/src/tools/shared/building_tile_ids.gd",
+          "line": 199,
+          "anchor": "const WAREHOUSE_3X3 :="
+        }
+      },
+      {
+        "code": 194,
+        "hex": "0xc2",
+        "sourceName": "CONSTRUCTION_3X3_1",
+        "unused": false,
+        "evidence": {
+          "path": "reference/OpenSC2K/game/src/tools/shared/building_tile_ids.gd",
+          "line": 200,
+          "anchor": "const CONSTRUCTION_3X3_1 :="
+        }
+      },
+      {
+        "code": 195,
+        "hex": "0xc3",
+        "sourceName": "CONSTRUCTION_3X3_2",
+        "unused": false,
+        "evidence": {
+          "path": "reference/OpenSC2K/game/src/tools/shared/building_tile_ids.gd",
+          "line": 201,
+          "anchor": "const CONSTRUCTION_3X3_2 :="
+        }
+      },
+      {
+        "code": 196,
+        "hex": "0xc4",
+        "sourceName": "ABANDONED_3X3_1",
+        "unused": false,
+        "evidence": {
+          "path": "reference/OpenSC2K/game/src/tools/shared/building_tile_ids.gd",
+          "line": 202,
+          "anchor": "const ABANDONED_3X3_1 :="
+        }
+      },
+      {
+        "code": 197,
+        "hex": "0xc5",
+        "sourceName": "ABANDONED_3X3_2",
+        "unused": false,
+        "evidence": {
+          "path": "reference/OpenSC2K/game/src/tools/shared/building_tile_ids.gd",
+          "line": 203,
+          "anchor": "const ABANDONED_3X3_2 :="
+        }
+      },
+      {
+        "code": 198,
+        "hex": "0xc6",
+        "sourceName": "HYDRO_POWER_1",
+        "unused": false,
+        "evidence": {
+          "path": "reference/OpenSC2K/game/src/tools/shared/building_tile_ids.gd",
+          "line": 204,
+          "anchor": "const HYDRO_POWER_1 :="
+        }
+      },
+      {
+        "code": 199,
+        "hex": "0xc7",
+        "sourceName": "HYDRO_POWER_2",
+        "unused": false,
+        "evidence": {
+          "path": "reference/OpenSC2K/game/src/tools/shared/building_tile_ids.gd",
+          "line": 205,
+          "anchor": "const HYDRO_POWER_2 :="
+        }
+      },
+      {
+        "code": 200,
+        "hex": "0xc8",
+        "sourceName": "WIND_POWER",
+        "unused": false,
+        "evidence": {
+          "path": "reference/OpenSC2K/game/src/tools/shared/building_tile_ids.gd",
+          "line": 206,
+          "anchor": "const WIND_POWER :="
+        }
+      },
+      {
+        "code": 201,
+        "hex": "0xc9",
+        "sourceName": "GAS_POWER",
+        "unused": false,
+        "evidence": {
+          "path": "reference/OpenSC2K/game/src/tools/shared/building_tile_ids.gd",
+          "line": 207,
+          "anchor": "const GAS_POWER :="
+        }
+      },
+      {
+        "code": 202,
+        "hex": "0xca",
+        "sourceName": "OIL_POWER",
+        "unused": false,
+        "evidence": {
+          "path": "reference/OpenSC2K/game/src/tools/shared/building_tile_ids.gd",
+          "line": 208,
+          "anchor": "const OIL_POWER :="
+        }
+      },
+      {
+        "code": 203,
+        "hex": "0xcb",
+        "sourceName": "NUCLEAR_POWER",
+        "unused": false,
+        "evidence": {
+          "path": "reference/OpenSC2K/game/src/tools/shared/building_tile_ids.gd",
+          "line": 209,
+          "anchor": "const NUCLEAR_POWER :="
+        }
+      },
+      {
+        "code": 204,
+        "hex": "0xcc",
+        "sourceName": "SOLAR_POWER",
+        "unused": false,
+        "evidence": {
+          "path": "reference/OpenSC2K/game/src/tools/shared/building_tile_ids.gd",
+          "line": 210,
+          "anchor": "const SOLAR_POWER :="
+        }
+      },
+      {
+        "code": 205,
+        "hex": "0xcd",
+        "sourceName": "MICROWAVE_POWER",
+        "unused": false,
+        "evidence": {
+          "path": "reference/OpenSC2K/game/src/tools/shared/building_tile_ids.gd",
+          "line": 211,
+          "anchor": "const MICROWAVE_POWER :="
+        }
+      },
+      {
+        "code": 206,
+        "hex": "0xce",
+        "sourceName": "FUSION_POWER",
+        "unused": false,
+        "evidence": {
+          "path": "reference/OpenSC2K/game/src/tools/shared/building_tile_ids.gd",
+          "line": 212,
+          "anchor": "const FUSION_POWER :="
+        }
+      },
+      {
+        "code": 207,
+        "hex": "0xcf",
+        "sourceName": "COAL_POWER",
+        "unused": false,
+        "evidence": {
+          "path": "reference/OpenSC2K/game/src/tools/shared/building_tile_ids.gd",
+          "line": 213,
+          "anchor": "const COAL_POWER :="
+        }
+      },
+      {
+        "code": 208,
+        "hex": "0xd0",
+        "sourceName": "CITY_HALL",
+        "unused": false,
+        "evidence": {
+          "path": "reference/OpenSC2K/game/src/tools/shared/building_tile_ids.gd",
+          "line": 214,
+          "anchor": "const CITY_HALL :="
+        }
+      },
+      {
+        "code": 209,
+        "hex": "0xd1",
+        "sourceName": "HOSPITAL",
+        "unused": false,
+        "evidence": {
+          "path": "reference/OpenSC2K/game/src/tools/shared/building_tile_ids.gd",
+          "line": 215,
+          "anchor": "const HOSPITAL :="
+        }
+      },
+      {
+        "code": 210,
+        "hex": "0xd2",
+        "sourceName": "POLICE_STATION",
+        "unused": false,
+        "evidence": {
+          "path": "reference/OpenSC2K/game/src/tools/shared/building_tile_ids.gd",
+          "line": 216,
+          "anchor": "const POLICE_STATION :="
+        }
+      },
+      {
+        "code": 211,
+        "hex": "0xd3",
+        "sourceName": "FIRE_STATION",
+        "unused": false,
+        "evidence": {
+          "path": "reference/OpenSC2K/game/src/tools/shared/building_tile_ids.gd",
+          "line": 217,
+          "anchor": "const FIRE_STATION :="
+        }
+      },
+      {
+        "code": 212,
+        "hex": "0xd4",
+        "sourceName": "MUSEUM",
+        "unused": false,
+        "evidence": {
+          "path": "reference/OpenSC2K/game/src/tools/shared/building_tile_ids.gd",
+          "line": 218,
+          "anchor": "const MUSEUM :="
+        }
+      },
+      {
+        "code": 213,
+        "hex": "0xd5",
+        "sourceName": "BIG_PARK",
+        "unused": false,
+        "evidence": {
+          "path": "reference/OpenSC2K/game/src/tools/shared/building_tile_ids.gd",
+          "line": 219,
+          "anchor": "const BIG_PARK :="
+        }
+      },
+      {
+        "code": 214,
+        "hex": "0xd6",
+        "sourceName": "SCHOOL",
+        "unused": false,
+        "evidence": {
+          "path": "reference/OpenSC2K/game/src/tools/shared/building_tile_ids.gd",
+          "line": 220,
+          "anchor": "const SCHOOL :="
+        }
+      },
+      {
+        "code": 215,
+        "hex": "0xd7",
+        "sourceName": "STADIUM",
+        "unused": false,
+        "evidence": {
+          "path": "reference/OpenSC2K/game/src/tools/shared/building_tile_ids.gd",
+          "line": 221,
+          "anchor": "const STADIUM :="
+        }
+      },
+      {
+        "code": 216,
+        "hex": "0xd8",
+        "sourceName": "PRISON",
+        "unused": false,
+        "evidence": {
+          "path": "reference/OpenSC2K/game/src/tools/shared/building_tile_ids.gd",
+          "line": 222,
+          "anchor": "const PRISON :="
+        }
+      },
+      {
+        "code": 217,
+        "hex": "0xd9",
+        "sourceName": "COLLEGE",
+        "unused": false,
+        "evidence": {
+          "path": "reference/OpenSC2K/game/src/tools/shared/building_tile_ids.gd",
+          "line": 223,
+          "anchor": "const COLLEGE :="
+        }
+      },
+      {
+        "code": 218,
+        "hex": "0xda",
+        "sourceName": "ZOO",
+        "unused": false,
+        "evidence": {
+          "path": "reference/OpenSC2K/game/src/tools/shared/building_tile_ids.gd",
+          "line": 224,
+          "anchor": "const ZOO :="
+        }
+      },
+      {
+        "code": 219,
+        "hex": "0xdb",
+        "sourceName": "STATUE",
+        "unused": false,
+        "evidence": {
+          "path": "reference/OpenSC2K/game/src/tools/shared/building_tile_ids.gd",
+          "line": 225,
+          "anchor": "const STATUE :="
+        }
+      },
+      {
+        "code": 220,
+        "hex": "0xdc",
+        "sourceName": "WATER_PUMP",
+        "unused": false,
+        "evidence": {
+          "path": "reference/OpenSC2K/game/src/tools/shared/building_tile_ids.gd",
+          "line": 226,
+          "anchor": "const WATER_PUMP :="
+        }
+      },
+      {
+        "code": 221,
+        "hex": "0xdd",
+        "sourceName": "RUNWAY",
+        "unused": false,
+        "evidence": {
+          "path": "reference/OpenSC2K/game/src/tools/shared/building_tile_ids.gd",
+          "line": 227,
+          "anchor": "const RUNWAY :="
+        }
+      },
+      {
+        "code": 222,
+        "hex": "0xde",
+        "sourceName": "RUNWAY_CROSSING",
+        "unused": false,
+        "evidence": {
+          "path": "reference/OpenSC2K/game/src/tools/shared/building_tile_ids.gd",
+          "line": 228,
+          "anchor": "const RUNWAY_CROSSING :="
+        }
+      },
+      {
+        "code": 223,
+        "hex": "0xdf",
+        "sourceName": "PIER",
+        "unused": false,
+        "evidence": {
+          "path": "reference/OpenSC2K/game/src/tools/shared/building_tile_ids.gd",
+          "line": 229,
+          "anchor": "const PIER :="
+        }
+      },
+      {
+        "code": 224,
+        "hex": "0xe0",
+        "sourceName": "CRANE",
+        "unused": false,
+        "evidence": {
+          "path": "reference/OpenSC2K/game/src/tools/shared/building_tile_ids.gd",
+          "line": 230,
+          "anchor": "const CRANE :="
+        }
+      },
+      {
+        "code": 225,
+        "hex": "0xe1",
+        "sourceName": "CONTROL_TOWER_1",
+        "unused": false,
+        "evidence": {
+          "path": "reference/OpenSC2K/game/src/tools/shared/building_tile_ids.gd",
+          "line": 231,
+          "anchor": "const CONTROL_TOWER_1 :="
+        }
+      },
+      {
+        "code": 226,
+        "hex": "0xe2",
+        "sourceName": "CONTROL_TOWER_2",
+        "unused": false,
+        "evidence": {
+          "path": "reference/OpenSC2K/game/src/tools/shared/building_tile_ids.gd",
+          "line": 232,
+          "anchor": "const CONTROL_TOWER_2 :="
+        }
+      },
+      {
+        "code": 227,
+        "hex": "0xe3",
+        "sourceName": "SEAPORT_WAREHOUSE",
+        "unused": false,
+        "evidence": {
+          "path": "reference/OpenSC2K/game/src/tools/shared/building_tile_ids.gd",
+          "line": 233,
+          "anchor": "const SEAPORT_WAREHOUSE :="
+        }
+      },
+      {
+        "code": 228,
+        "hex": "0xe4",
+        "sourceName": "AIRPORT_BUILDING_1",
+        "unused": false,
+        "evidence": {
+          "path": "reference/OpenSC2K/game/src/tools/shared/building_tile_ids.gd",
+          "line": 234,
+          "anchor": "const AIRPORT_BUILDING_1 :="
+        }
+      },
+      {
+        "code": 229,
+        "hex": "0xe5",
+        "sourceName": "AIRPORT_BUILDING_2",
+        "unused": false,
+        "evidence": {
+          "path": "reference/OpenSC2K/game/src/tools/shared/building_tile_ids.gd",
+          "line": 235,
+          "anchor": "const AIRPORT_BUILDING_2 :="
+        }
+      },
+      {
+        "code": 230,
+        "hex": "0xe6",
+        "sourceName": "TARMAC",
+        "unused": false,
+        "evidence": {
+          "path": "reference/OpenSC2K/game/src/tools/shared/building_tile_ids.gd",
+          "line": 236,
+          "anchor": "const TARMAC :="
+        }
+      },
+      {
+        "code": 231,
+        "hex": "0xe7",
+        "sourceName": "FIGHTER_JET",
+        "unused": false,
+        "evidence": {
+          "path": "reference/OpenSC2K/game/src/tools/shared/building_tile_ids.gd",
+          "line": 237,
+          "anchor": "const FIGHTER_JET :="
+        }
+      },
+      {
+        "code": 232,
+        "hex": "0xe8",
+        "sourceName": "HANGAR_1",
+        "unused": false,
+        "evidence": {
+          "path": "reference/OpenSC2K/game/src/tools/shared/building_tile_ids.gd",
+          "line": 238,
+          "anchor": "const HANGAR_1 :="
+        }
+      },
+      {
+        "code": 233,
+        "hex": "0xe9",
+        "sourceName": "SUBWAY_STATION",
+        "unused": false,
+        "evidence": {
+          "path": "reference/OpenSC2K/game/src/tools/shared/building_tile_ids.gd",
+          "line": 239,
+          "anchor": "const SUBWAY_STATION :="
+        }
+      },
+      {
+        "code": 234,
+        "hex": "0xea",
+        "sourceName": "RADAR",
+        "unused": false,
+        "evidence": {
+          "path": "reference/OpenSC2K/game/src/tools/shared/building_tile_ids.gd",
+          "line": 240,
+          "anchor": "const RADAR :="
+        }
+      },
+      {
+        "code": 235,
+        "hex": "0xeb",
+        "sourceName": "WATER_TOWER",
+        "unused": false,
+        "evidence": {
+          "path": "reference/OpenSC2K/game/src/tools/shared/building_tile_ids.gd",
+          "line": 241,
+          "anchor": "const WATER_TOWER :="
+        }
+      },
+      {
+        "code": 236,
+        "hex": "0xec",
+        "sourceName": "BUS_DEPOT",
+        "unused": false,
+        "evidence": {
+          "path": "reference/OpenSC2K/game/src/tools/shared/building_tile_ids.gd",
+          "line": 242,
+          "anchor": "const BUS_DEPOT :="
+        }
+      },
+      {
+        "code": 237,
+        "hex": "0xed",
+        "sourceName": "RAIL_STATION",
+        "unused": false,
+        "evidence": {
+          "path": "reference/OpenSC2K/game/src/tools/shared/building_tile_ids.gd",
+          "line": 243,
+          "anchor": "const RAIL_STATION :="
+        }
+      },
+      {
+        "code": 238,
+        "hex": "0xee",
+        "sourceName": "PARKING_LOT_1",
+        "unused": false,
+        "evidence": {
+          "path": "reference/OpenSC2K/game/src/tools/shared/building_tile_ids.gd",
+          "line": 244,
+          "anchor": "const PARKING_LOT_1 :="
+        }
+      },
+      {
+        "code": 239,
+        "hex": "0xef",
+        "sourceName": "PARKING_LOT_2",
+        "unused": false,
+        "evidence": {
+          "path": "reference/OpenSC2K/game/src/tools/shared/building_tile_ids.gd",
+          "line": 245,
+          "anchor": "const PARKING_LOT_2 :="
+        }
+      },
+      {
+        "code": 240,
+        "hex": "0xf0",
+        "sourceName": "LOADING_BAY",
+        "unused": false,
+        "evidence": {
+          "path": "reference/OpenSC2K/game/src/tools/shared/building_tile_ids.gd",
+          "line": 246,
+          "anchor": "const LOADING_BAY :="
+        }
+      },
+      {
+        "code": 241,
+        "hex": "0xf1",
+        "sourceName": "TOP_SECRET",
+        "unused": false,
+        "evidence": {
+          "path": "reference/OpenSC2K/game/src/tools/shared/building_tile_ids.gd",
+          "line": 247,
+          "anchor": "const TOP_SECRET :="
+        }
+      },
+      {
+        "code": 242,
+        "hex": "0xf2",
+        "sourceName": "CARGO_YARD",
+        "unused": false,
+        "evidence": {
+          "path": "reference/OpenSC2K/game/src/tools/shared/building_tile_ids.gd",
+          "line": 248,
+          "anchor": "const CARGO_YARD :="
+        }
+      },
+      {
+        "code": 243,
+        "hex": "0xf3",
+        "sourceName": "MAYOR_HOUSE",
+        "unused": false,
+        "evidence": {
+          "path": "reference/OpenSC2K/game/src/tools/shared/building_tile_ids.gd",
+          "line": 249,
+          "anchor": "const MAYOR_HOUSE :="
+        }
+      },
+      {
+        "code": 244,
+        "hex": "0xf4",
+        "sourceName": "WATER_TREATMENT",
+        "unused": false,
+        "evidence": {
+          "path": "reference/OpenSC2K/game/src/tools/shared/building_tile_ids.gd",
+          "line": 250,
+          "anchor": "const WATER_TREATMENT :="
+        }
+      },
+      {
+        "code": 245,
+        "hex": "0xf5",
+        "sourceName": "LIBRARY",
+        "unused": false,
+        "evidence": {
+          "path": "reference/OpenSC2K/game/src/tools/shared/building_tile_ids.gd",
+          "line": 251,
+          "anchor": "const LIBRARY :="
+        }
+      },
+      {
+        "code": 246,
+        "hex": "0xf6",
+        "sourceName": "HANGAR_2",
+        "unused": false,
+        "evidence": {
+          "path": "reference/OpenSC2K/game/src/tools/shared/building_tile_ids.gd",
+          "line": 252,
+          "anchor": "const HANGAR_2 :="
+        }
+      },
+      {
+        "code": 247,
+        "hex": "0xf7",
+        "sourceName": "CHURCH",
+        "unused": false,
+        "evidence": {
+          "path": "reference/OpenSC2K/game/src/tools/shared/building_tile_ids.gd",
+          "line": 253,
+          "anchor": "const CHURCH :="
+        }
+      },
+      {
+        "code": 248,
+        "hex": "0xf8",
+        "sourceName": "MARINA",
+        "unused": false,
+        "evidence": {
+          "path": "reference/OpenSC2K/game/src/tools/shared/building_tile_ids.gd",
+          "line": 254,
+          "anchor": "const MARINA :="
+        }
+      },
+      {
+        "code": 249,
+        "hex": "0xf9",
+        "sourceName": "MISSILE_SILO",
+        "unused": false,
+        "evidence": {
+          "path": "reference/OpenSC2K/game/src/tools/shared/building_tile_ids.gd",
+          "line": 255,
+          "anchor": "const MISSILE_SILO :="
+        }
+      },
+      {
+        "code": 250,
+        "hex": "0xfa",
+        "sourceName": "DESALINIZATION",
+        "unused": false,
+        "evidence": {
+          "path": "reference/OpenSC2K/game/src/tools/shared/building_tile_ids.gd",
+          "line": 256,
+          "anchor": "const DESALINIZATION :="
+        }
+      },
+      {
+        "code": 251,
+        "hex": "0xfb",
+        "sourceName": "PLYMOUTH_ARCOLOGY",
+        "unused": false,
+        "evidence": {
+          "path": "reference/OpenSC2K/game/src/tools/shared/building_tile_ids.gd",
+          "line": 257,
+          "anchor": "const PLYMOUTH_ARCOLOGY :="
+        }
+      },
+      {
+        "code": 252,
+        "hex": "0xfc",
+        "sourceName": "FOREST_ARCOLOGY",
+        "unused": false,
+        "evidence": {
+          "path": "reference/OpenSC2K/game/src/tools/shared/building_tile_ids.gd",
+          "line": 258,
+          "anchor": "const FOREST_ARCOLOGY :="
+        }
+      },
+      {
+        "code": 253,
+        "hex": "0xfd",
+        "sourceName": "DARCO_ARCOLOGY",
+        "unused": false,
+        "evidence": {
+          "path": "reference/OpenSC2K/game/src/tools/shared/building_tile_ids.gd",
+          "line": 259,
+          "anchor": "const DARCO_ARCOLOGY :="
+        }
+      },
+      {
+        "code": 254,
+        "hex": "0xfe",
+        "sourceName": "LAUNCH_ARCOLOGY",
+        "unused": false,
+        "evidence": {
+          "path": "reference/OpenSC2K/game/src/tools/shared/building_tile_ids.gd",
+          "line": 260,
+          "anchor": "const LAUNCH_ARCOLOGY :="
+        }
+      },
+      {
+        "code": 255,
+        "hex": "0xff",
+        "sourceName": "LLAMA_DOME",
+        "unused": false,
+        "evidence": {
+          "path": "reference/OpenSC2K/game/src/tools/shared/building_tile_ids.gd",
+          "line": 261,
+          "anchor": "const LLAMA_DOME :="
+        }
+      }
+    ],
+    "terrainXTER": [
+      {
+        "code": 0,
+        "hex": "0x00",
+        "sourceName": "FLAT",
+        "unused": false,
+        "evidence": {
+          "path": "reference/OpenSC2K/game/src/tools/shared/terrain_tile_ids.gd",
+          "line": 9,
+          "anchor": "const FLAT :="
+        }
+      },
+      {
+        "code": 1,
+        "hex": "0x01",
+        "sourceName": "SLOPE_TOP_LEFT",
+        "unused": false,
+        "evidence": {
+          "path": "reference/OpenSC2K/game/src/tools/shared/terrain_tile_ids.gd",
+          "line": 10,
+          "anchor": "const SLOPE_TOP_LEFT :="
+        }
+      },
+      {
+        "code": 2,
+        "hex": "0x02",
+        "sourceName": "SLOPE_TOP_RIGHT",
+        "unused": false,
+        "evidence": {
+          "path": "reference/OpenSC2K/game/src/tools/shared/terrain_tile_ids.gd",
+          "line": 11,
+          "anchor": "const SLOPE_TOP_RIGHT :="
+        }
+      },
+      {
+        "code": 3,
+        "hex": "0x03",
+        "sourceName": "SLOPE_BOTTOM_RIGHT",
+        "unused": false,
+        "evidence": {
+          "path": "reference/OpenSC2K/game/src/tools/shared/terrain_tile_ids.gd",
+          "line": 12,
+          "anchor": "const SLOPE_BOTTOM_RIGHT :="
+        }
+      },
+      {
+        "code": 4,
+        "hex": "0x04",
+        "sourceName": "SLOPE_BOTTOM_LEFT",
+        "unused": false,
+        "evidence": {
+          "path": "reference/OpenSC2K/game/src/tools/shared/terrain_tile_ids.gd",
+          "line": 13,
+          "anchor": "const SLOPE_BOTTOM_LEFT :="
+        }
+      },
+      {
+        "code": 5,
+        "hex": "0x05",
+        "sourceName": "RAISED_EXCEPT_BOTTOM",
+        "unused": false,
+        "evidence": {
+          "path": "reference/OpenSC2K/game/src/tools/shared/terrain_tile_ids.gd",
+          "line": 14,
+          "anchor": "const RAISED_EXCEPT_BOTTOM :="
+        }
+      },
+      {
+        "code": 6,
+        "hex": "0x06",
+        "sourceName": "RAISED_EXCEPT_LEFT",
+        "unused": false,
+        "evidence": {
+          "path": "reference/OpenSC2K/game/src/tools/shared/terrain_tile_ids.gd",
+          "line": 15,
+          "anchor": "const RAISED_EXCEPT_LEFT :="
+        }
+      },
+      {
+        "code": 7,
+        "hex": "0x07",
+        "sourceName": "RAISED_EXCEPT_TOP",
+        "unused": false,
+        "evidence": {
+          "path": "reference/OpenSC2K/game/src/tools/shared/terrain_tile_ids.gd",
+          "line": 16,
+          "anchor": "const RAISED_EXCEPT_TOP :="
+        }
+      },
+      {
+        "code": 8,
+        "hex": "0x08",
+        "sourceName": "RAISED_EXCEPT_RIGHT",
+        "unused": false,
+        "evidence": {
+          "path": "reference/OpenSC2K/game/src/tools/shared/terrain_tile_ids.gd",
+          "line": 17,
+          "anchor": "const RAISED_EXCEPT_RIGHT :="
+        }
+      },
+      {
+        "code": 9,
+        "hex": "0x09",
+        "sourceName": "CORNER_TOP",
+        "unused": false,
+        "evidence": {
+          "path": "reference/OpenSC2K/game/src/tools/shared/terrain_tile_ids.gd",
+          "line": 18,
+          "anchor": "const CORNER_TOP :="
+        }
+      },
+      {
+        "code": 10,
+        "hex": "0x0a",
+        "sourceName": "CORNER_RIGHT",
+        "unused": false,
+        "evidence": {
+          "path": "reference/OpenSC2K/game/src/tools/shared/terrain_tile_ids.gd",
+          "line": 19,
+          "anchor": "const CORNER_RIGHT :="
+        }
+      },
+      {
+        "code": 11,
+        "hex": "0x0b",
+        "sourceName": "CORNER_BOTTOM",
+        "unused": false,
+        "evidence": {
+          "path": "reference/OpenSC2K/game/src/tools/shared/terrain_tile_ids.gd",
+          "line": 20,
+          "anchor": "const CORNER_BOTTOM :="
+        }
+      },
+      {
+        "code": 12,
+        "hex": "0x0c",
+        "sourceName": "CORNER_LEFT",
+        "unused": false,
+        "evidence": {
+          "path": "reference/OpenSC2K/game/src/tools/shared/terrain_tile_ids.gd",
+          "line": 21,
+          "anchor": "const CORNER_LEFT :="
+        }
+      },
+      {
+        "code": 13,
+        "hex": "0x0d",
+        "sourceName": "RAISED",
+        "unused": false,
+        "evidence": {
+          "path": "reference/OpenSC2K/game/src/tools/shared/terrain_tile_ids.gd",
+          "line": 22,
+          "anchor": "const RAISED :="
+        }
+      },
+      {
+        "code": 14,
+        "hex": "0x0e",
+        "sourceName": "UNUSED_0E",
+        "unused": true,
+        "evidence": {
+          "path": "reference/OpenSC2K/game/src/tools/shared/terrain_tile_ids.gd",
+          "line": 23,
+          "anchor": "const UNUSED_0E :="
+        }
+      },
+      {
+        "code": 15,
+        "hex": "0x0f",
+        "sourceName": "UNUSED_0F",
+        "unused": true,
+        "evidence": {
+          "path": "reference/OpenSC2K/game/src/tools/shared/terrain_tile_ids.gd",
+          "line": 24,
+          "anchor": "const UNUSED_0F :="
+        }
+      },
+      {
+        "code": 16,
+        "hex": "0x10",
+        "sourceName": "DEEP_WATER_FLAT",
+        "unused": false,
+        "evidence": {
+          "path": "reference/OpenSC2K/game/src/tools/shared/terrain_tile_ids.gd",
+          "line": 25,
+          "anchor": "const DEEP_WATER_FLAT :="
+        }
+      },
+      {
+        "code": 17,
+        "hex": "0x11",
+        "sourceName": "DEEP_WATER_SLOPE_TOP_LEFT",
+        "unused": false,
+        "evidence": {
+          "path": "reference/OpenSC2K/game/src/tools/shared/terrain_tile_ids.gd",
+          "line": 26,
+          "anchor": "const DEEP_WATER_SLOPE_TOP_LEFT :="
+        }
+      },
+      {
+        "code": 18,
+        "hex": "0x12",
+        "sourceName": "DEEP_WATER_SLOPE_TOP_RIGHT",
+        "unused": false,
+        "evidence": {
+          "path": "reference/OpenSC2K/game/src/tools/shared/terrain_tile_ids.gd",
+          "line": 27,
+          "anchor": "const DEEP_WATER_SLOPE_TOP_RIGHT :="
+        }
+      },
+      {
+        "code": 19,
+        "hex": "0x13",
+        "sourceName": "DEEP_WATER_SLOPE_BOTTOM_RIGHT",
+        "unused": false,
+        "evidence": {
+          "path": "reference/OpenSC2K/game/src/tools/shared/terrain_tile_ids.gd",
+          "line": 28,
+          "anchor": "const DEEP_WATER_SLOPE_BOTTOM_RIGHT :="
+        }
+      },
+      {
+        "code": 20,
+        "hex": "0x14",
+        "sourceName": "DEEP_WATER_SLOPE_BOTTOM_LEFT",
+        "unused": false,
+        "evidence": {
+          "path": "reference/OpenSC2K/game/src/tools/shared/terrain_tile_ids.gd",
+          "line": 29,
+          "anchor": "const DEEP_WATER_SLOPE_BOTTOM_LEFT :="
+        }
+      },
+      {
+        "code": 21,
+        "hex": "0x15",
+        "sourceName": "DEEP_WATER_RAISED_EXCEPT_BOTTOM",
+        "unused": false,
+        "evidence": {
+          "path": "reference/OpenSC2K/game/src/tools/shared/terrain_tile_ids.gd",
+          "line": 30,
+          "anchor": "const DEEP_WATER_RAISED_EXCEPT_BOTTOM :="
+        }
+      },
+      {
+        "code": 22,
+        "hex": "0x16",
+        "sourceName": "DEEP_WATER_RAISED_EXCEPT_LEFT",
+        "unused": false,
+        "evidence": {
+          "path": "reference/OpenSC2K/game/src/tools/shared/terrain_tile_ids.gd",
+          "line": 31,
+          "anchor": "const DEEP_WATER_RAISED_EXCEPT_LEFT :="
+        }
+      },
+      {
+        "code": 23,
+        "hex": "0x17",
+        "sourceName": "DEEP_WATER_RAISED_EXCEPT_TOP",
+        "unused": false,
+        "evidence": {
+          "path": "reference/OpenSC2K/game/src/tools/shared/terrain_tile_ids.gd",
+          "line": 32,
+          "anchor": "const DEEP_WATER_RAISED_EXCEPT_TOP :="
+        }
+      },
+      {
+        "code": 24,
+        "hex": "0x18",
+        "sourceName": "DEEP_WATER_RAISED_EXCEPT_RIGHT",
+        "unused": false,
+        "evidence": {
+          "path": "reference/OpenSC2K/game/src/tools/shared/terrain_tile_ids.gd",
+          "line": 33,
+          "anchor": "const DEEP_WATER_RAISED_EXCEPT_RIGHT :="
+        }
+      },
+      {
+        "code": 25,
+        "hex": "0x19",
+        "sourceName": "DEEP_WATER_CORNER_TOP",
+        "unused": false,
+        "evidence": {
+          "path": "reference/OpenSC2K/game/src/tools/shared/terrain_tile_ids.gd",
+          "line": 34,
+          "anchor": "const DEEP_WATER_CORNER_TOP :="
+        }
+      },
+      {
+        "code": 26,
+        "hex": "0x1a",
+        "sourceName": "DEEP_WATER_CORNER_RIGHT",
+        "unused": false,
+        "evidence": {
+          "path": "reference/OpenSC2K/game/src/tools/shared/terrain_tile_ids.gd",
+          "line": 35,
+          "anchor": "const DEEP_WATER_CORNER_RIGHT :="
+        }
+      },
+      {
+        "code": 27,
+        "hex": "0x1b",
+        "sourceName": "DEEP_WATER_CORNER_BOTTOM",
+        "unused": false,
+        "evidence": {
+          "path": "reference/OpenSC2K/game/src/tools/shared/terrain_tile_ids.gd",
+          "line": 36,
+          "anchor": "const DEEP_WATER_CORNER_BOTTOM :="
+        }
+      },
+      {
+        "code": 28,
+        "hex": "0x1c",
+        "sourceName": "DEEP_WATER_CORNER_LEFT",
+        "unused": false,
+        "evidence": {
+          "path": "reference/OpenSC2K/game/src/tools/shared/terrain_tile_ids.gd",
+          "line": 37,
+          "anchor": "const DEEP_WATER_CORNER_LEFT :="
+        }
+      },
+      {
+        "code": 29,
+        "hex": "0x1d",
+        "sourceName": "DEEP_WATER_RAISED",
+        "unused": false,
+        "evidence": {
+          "path": "reference/OpenSC2K/game/src/tools/shared/terrain_tile_ids.gd",
+          "line": 38,
+          "anchor": "const DEEP_WATER_RAISED :="
+        }
+      },
+      {
+        "code": 32,
+        "hex": "0x20",
+        "sourceName": "SHORE_FLAT",
+        "unused": false,
+        "evidence": {
+          "path": "reference/OpenSC2K/game/src/tools/shared/terrain_tile_ids.gd",
+          "line": 39,
+          "anchor": "const SHORE_FLAT :="
+        }
+      },
+      {
+        "code": 33,
+        "hex": "0x21",
+        "sourceName": "SHORE_SLOPE_TOP_LEFT",
+        "unused": false,
+        "evidence": {
+          "path": "reference/OpenSC2K/game/src/tools/shared/terrain_tile_ids.gd",
+          "line": 40,
+          "anchor": "const SHORE_SLOPE_TOP_LEFT :="
+        }
+      },
+      {
+        "code": 34,
+        "hex": "0x22",
+        "sourceName": "SHORE_SLOPE_TOP_RIGHT",
+        "unused": false,
+        "evidence": {
+          "path": "reference/OpenSC2K/game/src/tools/shared/terrain_tile_ids.gd",
+          "line": 41,
+          "anchor": "const SHORE_SLOPE_TOP_RIGHT :="
+        }
+      },
+      {
+        "code": 35,
+        "hex": "0x23",
+        "sourceName": "SHORE_SLOPE_BOTTOM_RIGHT",
+        "unused": false,
+        "evidence": {
+          "path": "reference/OpenSC2K/game/src/tools/shared/terrain_tile_ids.gd",
+          "line": 42,
+          "anchor": "const SHORE_SLOPE_BOTTOM_RIGHT :="
+        }
+      },
+      {
+        "code": 36,
+        "hex": "0x24",
+        "sourceName": "SHORE_SLOPE_BOTTOM_LEFT",
+        "unused": false,
+        "evidence": {
+          "path": "reference/OpenSC2K/game/src/tools/shared/terrain_tile_ids.gd",
+          "line": 43,
+          "anchor": "const SHORE_SLOPE_BOTTOM_LEFT :="
+        }
+      },
+      {
+        "code": 37,
+        "hex": "0x25",
+        "sourceName": "SHORE_RAISED_EXCEPT_BOTTOM",
+        "unused": false,
+        "evidence": {
+          "path": "reference/OpenSC2K/game/src/tools/shared/terrain_tile_ids.gd",
+          "line": 44,
+          "anchor": "const SHORE_RAISED_EXCEPT_BOTTOM :="
+        }
+      },
+      {
+        "code": 38,
+        "hex": "0x26",
+        "sourceName": "SHORE_RAISED_EXCEPT_LEFT",
+        "unused": false,
+        "evidence": {
+          "path": "reference/OpenSC2K/game/src/tools/shared/terrain_tile_ids.gd",
+          "line": 45,
+          "anchor": "const SHORE_RAISED_EXCEPT_LEFT :="
+        }
+      },
+      {
+        "code": 39,
+        "hex": "0x27",
+        "sourceName": "SHORE_RAISED_EXCEPT_TOP",
+        "unused": false,
+        "evidence": {
+          "path": "reference/OpenSC2K/game/src/tools/shared/terrain_tile_ids.gd",
+          "line": 46,
+          "anchor": "const SHORE_RAISED_EXCEPT_TOP :="
+        }
+      },
+      {
+        "code": 40,
+        "hex": "0x28",
+        "sourceName": "SHORE_RAISED_EXCEPT_RIGHT",
+        "unused": false,
+        "evidence": {
+          "path": "reference/OpenSC2K/game/src/tools/shared/terrain_tile_ids.gd",
+          "line": 47,
+          "anchor": "const SHORE_RAISED_EXCEPT_RIGHT :="
+        }
+      },
+      {
+        "code": 41,
+        "hex": "0x29",
+        "sourceName": "SHORE_CORNER_TOP",
+        "unused": false,
+        "evidence": {
+          "path": "reference/OpenSC2K/game/src/tools/shared/terrain_tile_ids.gd",
+          "line": 48,
+          "anchor": "const SHORE_CORNER_TOP :="
+        }
+      },
+      {
+        "code": 42,
+        "hex": "0x2a",
+        "sourceName": "SHORE_CORNER_RIGHT",
+        "unused": false,
+        "evidence": {
+          "path": "reference/OpenSC2K/game/src/tools/shared/terrain_tile_ids.gd",
+          "line": 49,
+          "anchor": "const SHORE_CORNER_RIGHT :="
+        }
+      },
+      {
+        "code": 43,
+        "hex": "0x2b",
+        "sourceName": "SHORE_CORNER_BOTTOM",
+        "unused": false,
+        "evidence": {
+          "path": "reference/OpenSC2K/game/src/tools/shared/terrain_tile_ids.gd",
+          "line": 50,
+          "anchor": "const SHORE_CORNER_BOTTOM :="
+        }
+      },
+      {
+        "code": 44,
+        "hex": "0x2c",
+        "sourceName": "SHORE_CORNER_LEFT",
+        "unused": false,
+        "evidence": {
+          "path": "reference/OpenSC2K/game/src/tools/shared/terrain_tile_ids.gd",
+          "line": 51,
+          "anchor": "const SHORE_CORNER_LEFT :="
+        }
+      },
+      {
+        "code": 45,
+        "hex": "0x2d",
+        "sourceName": "SHORE_RAISED",
+        "unused": false,
+        "evidence": {
+          "path": "reference/OpenSC2K/game/src/tools/shared/terrain_tile_ids.gd",
+          "line": 52,
+          "anchor": "const SHORE_RAISED :="
+        }
+      },
+      {
+        "code": 30,
+        "hex": "0x1e",
+        "sourceName": "UNUSED_1E",
+        "unused": true,
+        "evidence": {
+          "path": "reference/OpenSC2K/game/src/tools/shared/terrain_tile_ids.gd",
+          "line": 53,
+          "anchor": "const UNUSED_1E :="
+        }
+      },
+      {
+        "code": 31,
+        "hex": "0x1f",
+        "sourceName": "UNUSED_1F",
+        "unused": true,
+        "evidence": {
+          "path": "reference/OpenSC2K/game/src/tools/shared/terrain_tile_ids.gd",
+          "line": 54,
+          "anchor": "const UNUSED_1F :="
+        }
+      },
+      {
+        "code": 46,
+        "hex": "0x2e",
+        "sourceName": "FORBIDDEN_COAST",
+        "unused": false,
+        "evidence": {
+          "path": "reference/OpenSC2K/game/src/tools/shared/terrain_tile_ids.gd",
+          "line": 55,
+          "anchor": "const FORBIDDEN_COAST :="
+        }
+      },
+      {
+        "code": 47,
+        "hex": "0x2f",
+        "sourceName": "UNUSED_2F",
+        "unused": true,
+        "evidence": {
+          "path": "reference/OpenSC2K/game/src/tools/shared/terrain_tile_ids.gd",
+          "line": 56,
+          "anchor": "const UNUSED_2F :="
+        }
+      },
+      {
+        "code": 48,
+        "hex": "0x30",
+        "sourceName": "SURFACE_WATER_OPEN",
+        "unused": false,
+        "evidence": {
+          "path": "reference/OpenSC2K/game/src/tools/shared/terrain_tile_ids.gd",
+          "line": 57,
+          "anchor": "const SURFACE_WATER_OPEN :="
+        }
+      },
+      {
+        "code": 49,
+        "hex": "0x31",
+        "sourceName": "SURFACE_WATER_NES",
+        "unused": false,
+        "evidence": {
+          "path": "reference/OpenSC2K/game/src/tools/shared/terrain_tile_ids.gd",
+          "line": 58,
+          "anchor": "const SURFACE_WATER_NES :="
+        }
+      },
+      {
+        "code": 50,
+        "hex": "0x32",
+        "sourceName": "SURFACE_WATER_ESW",
+        "unused": false,
+        "evidence": {
+          "path": "reference/OpenSC2K/game/src/tools/shared/terrain_tile_ids.gd",
+          "line": 59,
+          "anchor": "const SURFACE_WATER_ESW :="
+        }
+      },
+      {
+        "code": 51,
+        "hex": "0x33",
+        "sourceName": "SURFACE_WATER_NSW",
+        "unused": false,
+        "evidence": {
+          "path": "reference/OpenSC2K/game/src/tools/shared/terrain_tile_ids.gd",
+          "line": 60,
+          "anchor": "const SURFACE_WATER_NSW :="
+        }
+      },
+      {
+        "code": 52,
+        "hex": "0x34",
+        "sourceName": "SURFACE_WATER_NEW",
+        "unused": false,
+        "evidence": {
+          "path": "reference/OpenSC2K/game/src/tools/shared/terrain_tile_ids.gd",
+          "line": 61,
+          "anchor": "const SURFACE_WATER_NEW :="
+        }
+      },
+      {
+        "code": 53,
+        "hex": "0x35",
+        "sourceName": "SURFACE_WATER_ES",
+        "unused": false,
+        "evidence": {
+          "path": "reference/OpenSC2K/game/src/tools/shared/terrain_tile_ids.gd",
+          "line": 62,
+          "anchor": "const SURFACE_WATER_ES :="
+        }
+      },
+      {
+        "code": 54,
+        "hex": "0x36",
+        "sourceName": "SURFACE_WATER_SW",
+        "unused": false,
+        "evidence": {
+          "path": "reference/OpenSC2K/game/src/tools/shared/terrain_tile_ids.gd",
+          "line": 63,
+          "anchor": "const SURFACE_WATER_SW :="
+        }
+      },
+      {
+        "code": 55,
+        "hex": "0x37",
+        "sourceName": "SURFACE_WATER_NW",
+        "unused": false,
+        "evidence": {
+          "path": "reference/OpenSC2K/game/src/tools/shared/terrain_tile_ids.gd",
+          "line": 64,
+          "anchor": "const SURFACE_WATER_NW :="
+        }
+      },
+      {
+        "code": 56,
+        "hex": "0x38",
+        "sourceName": "SURFACE_WATER_NE",
+        "unused": false,
+        "evidence": {
+          "path": "reference/OpenSC2K/game/src/tools/shared/terrain_tile_ids.gd",
+          "line": 65,
+          "anchor": "const SURFACE_WATER_NE :="
+        }
+      },
+      {
+        "code": 57,
+        "hex": "0x39",
+        "sourceName": "SURFACE_WATER_BANK_NW",
+        "unused": false,
+        "evidence": {
+          "path": "reference/OpenSC2K/game/src/tools/shared/terrain_tile_ids.gd",
+          "line": 66,
+          "anchor": "const SURFACE_WATER_BANK_NW :="
+        }
+      },
+      {
+        "code": 58,
+        "hex": "0x3a",
+        "sourceName": "SURFACE_WATER_BANK_NE",
+        "unused": false,
+        "evidence": {
+          "path": "reference/OpenSC2K/game/src/tools/shared/terrain_tile_ids.gd",
+          "line": 67,
+          "anchor": "const SURFACE_WATER_BANK_NE :="
+        }
+      },
+      {
+        "code": 59,
+        "hex": "0x3b",
+        "sourceName": "SURFACE_WATER_BANK_SE",
+        "unused": false,
+        "evidence": {
+          "path": "reference/OpenSC2K/game/src/tools/shared/terrain_tile_ids.gd",
+          "line": 68,
+          "anchor": "const SURFACE_WATER_BANK_SE :="
+        }
+      },
+      {
+        "code": 60,
+        "hex": "0x3c",
+        "sourceName": "SURFACE_WATER_BANK_SW",
+        "unused": false,
+        "evidence": {
+          "path": "reference/OpenSC2K/game/src/tools/shared/terrain_tile_ids.gd",
+          "line": 69,
+          "anchor": "const SURFACE_WATER_BANK_SW :="
+        }
+      },
+      {
+        "code": 61,
+        "hex": "0x3d",
+        "sourceName": "SURFACE_WATER_POND",
+        "unused": false,
+        "evidence": {
+          "path": "reference/OpenSC2K/game/src/tools/shared/terrain_tile_ids.gd",
+          "line": 70,
+          "anchor": "const SURFACE_WATER_POND :="
+        }
+      },
+      {
+        "code": 62,
+        "hex": "0x3e",
+        "sourceName": "WATERFALL",
+        "unused": false,
+        "evidence": {
+          "path": "reference/OpenSC2K/game/src/tools/shared/terrain_tile_ids.gd",
+          "line": 71,
+          "anchor": "const WATERFALL :="
+        }
+      },
+      {
+        "code": 63,
+        "hex": "0x3f",
+        "sourceName": "UNUSED_3F",
+        "unused": true,
+        "evidence": {
+          "path": "reference/OpenSC2K/game/src/tools/shared/terrain_tile_ids.gd",
+          "line": 72,
+          "anchor": "const UNUSED_3F :="
+        }
+      },
+      {
+        "code": 64,
+        "hex": "0x40",
+        "sourceName": "CHANNEL_NS",
+        "unused": false,
+        "evidence": {
+          "path": "reference/OpenSC2K/game/src/tools/shared/terrain_tile_ids.gd",
+          "line": 73,
+          "anchor": "const CHANNEL_NS :="
+        }
+      },
+      {
+        "code": 65,
+        "hex": "0x41",
+        "sourceName": "CHANNEL_EW",
+        "unused": false,
+        "evidence": {
+          "path": "reference/OpenSC2K/game/src/tools/shared/terrain_tile_ids.gd",
+          "line": 74,
+          "anchor": "const CHANNEL_EW :="
+        }
+      },
+      {
+        "code": 66,
+        "hex": "0x42",
+        "sourceName": "CHANNEL_E",
+        "unused": false,
+        "evidence": {
+          "path": "reference/OpenSC2K/game/src/tools/shared/terrain_tile_ids.gd",
+          "line": 75,
+          "anchor": "const CHANNEL_E :="
+        }
+      },
+      {
+        "code": 67,
+        "hex": "0x43",
+        "sourceName": "CHANNEL_S",
+        "unused": false,
+        "evidence": {
+          "path": "reference/OpenSC2K/game/src/tools/shared/terrain_tile_ids.gd",
+          "line": 76,
+          "anchor": "const CHANNEL_S :="
+        }
+      },
+      {
+        "code": 68,
+        "hex": "0x44",
+        "sourceName": "CHANNEL_W",
+        "unused": false,
+        "evidence": {
+          "path": "reference/OpenSC2K/game/src/tools/shared/terrain_tile_ids.gd",
+          "line": 77,
+          "anchor": "const CHANNEL_W :="
+        }
+      },
+      {
+        "code": 69,
+        "hex": "0x45",
+        "sourceName": "CHANNEL_N",
+        "unused": false,
+        "evidence": {
+          "path": "reference/OpenSC2K/game/src/tools/shared/terrain_tile_ids.gd",
+          "line": 78,
+          "anchor": "const CHANNEL_N :="
+        }
+      },
+      {
+        "code": 70,
+        "hex": "0x46",
+        "sourceName": "UNUSED_46",
+        "unused": true,
+        "evidence": {
+          "path": "reference/OpenSC2K/game/src/tools/shared/terrain_tile_ids.gd",
+          "line": 79,
+          "anchor": "const UNUSED_46 :="
+        }
+      },
+      {
+        "code": 71,
+        "hex": "0x47",
+        "sourceName": "UNUSED_47",
+        "unused": true,
+        "evidence": {
+          "path": "reference/OpenSC2K/game/src/tools/shared/terrain_tile_ids.gd",
+          "line": 80,
+          "anchor": "const UNUSED_47 :="
+        }
+      },
+      {
+        "code": 79,
+        "hex": "0x4f",
+        "sourceName": "WATER_RANGE_LAST",
+        "unused": false,
+        "evidence": {
+          "path": "reference/OpenSC2K/game/src/tools/shared/terrain_tile_ids.gd",
+          "line": 94,
+          "anchor": "const WATER_RANGE_LAST :="
+        }
+      },
+      {
+        "code": 15,
+        "hex": "0x0f",
+        "sourceName": "SHAPE_MASK",
+        "unused": false,
+        "evidence": {
+          "path": "reference/OpenSC2K/game/src/tools/shared/terrain_tile_ids.gd",
+          "line": 96,
+          "anchor": "const SHAPE_MASK :="
+        }
+      },
+      {
+        "code": 240,
+        "hex": "0xf0",
+        "sourceName": "GROUP_MASK",
+        "unused": false,
+        "evidence": {
+          "path": "reference/OpenSC2K/game/src/tools/shared/terrain_tile_ids.gd",
+          "line": 97,
+          "anchor": "const GROUP_MASK :="
+        }
+      }
+    ],
+    "undergroundXUND": [
+      {
+        "code": 0,
+        "hex": "0x00",
+        "sourceName": "EMPTY",
+        "unused": false,
+        "evidence": {
+          "path": "reference/OpenSC2K/game/src/tools/shared/underground_tile_ids.gd",
+          "line": 6,
+          "anchor": "const EMPTY :="
+        }
+      },
+      {
+        "code": 1,
+        "hex": "0x01",
+        "sourceName": "SUBWAY_LR",
+        "unused": false,
+        "evidence": {
+          "path": "reference/OpenSC2K/game/src/tools/shared/underground_tile_ids.gd",
+          "line": 7,
+          "anchor": "const SUBWAY_LR :="
+        }
+      },
+      {
+        "code": 2,
+        "hex": "0x02",
+        "sourceName": "SUBWAY_TB",
+        "unused": false,
+        "evidence": {
+          "path": "reference/OpenSC2K/game/src/tools/shared/underground_tile_ids.gd",
+          "line": 8,
+          "anchor": "const SUBWAY_TB :="
+        }
+      },
+      {
+        "code": 3,
+        "hex": "0x03",
+        "sourceName": "SUBWAY_HTB",
+        "unused": false,
+        "evidence": {
+          "path": "reference/OpenSC2K/game/src/tools/shared/underground_tile_ids.gd",
+          "line": 9,
+          "anchor": "const SUBWAY_HTB :="
+        }
+      },
+      {
+        "code": 4,
+        "hex": "0x04",
+        "sourceName": "SUBWAY_LHR",
+        "unused": false,
+        "evidence": {
+          "path": "reference/OpenSC2K/game/src/tools/shared/underground_tile_ids.gd",
+          "line": 10,
+          "anchor": "const SUBWAY_LHR :="
+        }
+      },
+      {
+        "code": 5,
+        "hex": "0x05",
+        "sourceName": "SUBWAY_THB",
+        "unused": false,
+        "evidence": {
+          "path": "reference/OpenSC2K/game/src/tools/shared/underground_tile_ids.gd",
+          "line": 11,
+          "anchor": "const SUBWAY_THB :="
+        }
+      },
+      {
+        "code": 6,
+        "hex": "0x06",
+        "sourceName": "SUBWAY_HLR",
+        "unused": false,
+        "evidence": {
+          "path": "reference/OpenSC2K/game/src/tools/shared/underground_tile_ids.gd",
+          "line": 12,
+          "anchor": "const SUBWAY_HLR :="
+        }
+      },
+      {
+        "code": 7,
+        "hex": "0x07",
+        "sourceName": "SUBWAY_BR",
+        "unused": false,
+        "evidence": {
+          "path": "reference/OpenSC2K/game/src/tools/shared/underground_tile_ids.gd",
+          "line": 13,
+          "anchor": "const SUBWAY_BR :="
+        }
+      },
+      {
+        "code": 8,
+        "hex": "0x08",
+        "sourceName": "SUBWAY_BL",
+        "unused": false,
+        "evidence": {
+          "path": "reference/OpenSC2K/game/src/tools/shared/underground_tile_ids.gd",
+          "line": 14,
+          "anchor": "const SUBWAY_BL :="
+        }
+      },
+      {
+        "code": 9,
+        "hex": "0x09",
+        "sourceName": "SUBWAY_TL",
+        "unused": false,
+        "evidence": {
+          "path": "reference/OpenSC2K/game/src/tools/shared/underground_tile_ids.gd",
+          "line": 15,
+          "anchor": "const SUBWAY_TL :="
+        }
+      },
+      {
+        "code": 10,
+        "hex": "0x0a",
+        "sourceName": "SUBWAY_TR",
+        "unused": false,
+        "evidence": {
+          "path": "reference/OpenSC2K/game/src/tools/shared/underground_tile_ids.gd",
+          "line": 16,
+          "anchor": "const SUBWAY_TR :="
+        }
+      },
+      {
+        "code": 11,
+        "hex": "0x0b",
+        "sourceName": "SUBWAY_RTB",
+        "unused": false,
+        "evidence": {
+          "path": "reference/OpenSC2K/game/src/tools/shared/underground_tile_ids.gd",
+          "line": 17,
+          "anchor": "const SUBWAY_RTB :="
+        }
+      },
+      {
+        "code": 12,
+        "hex": "0x0c",
+        "sourceName": "SUBWAY_LBR",
+        "unused": false,
+        "evidence": {
+          "path": "reference/OpenSC2K/game/src/tools/shared/underground_tile_ids.gd",
+          "line": 18,
+          "anchor": "const SUBWAY_LBR :="
+        }
+      },
+      {
+        "code": 13,
+        "hex": "0x0d",
+        "sourceName": "SUBWAY_TLB",
+        "unused": false,
+        "evidence": {
+          "path": "reference/OpenSC2K/game/src/tools/shared/underground_tile_ids.gd",
+          "line": 19,
+          "anchor": "const SUBWAY_TLB :="
+        }
+      },
+      {
+        "code": 14,
+        "hex": "0x0e",
+        "sourceName": "SUBWAY_LTR",
+        "unused": false,
+        "evidence": {
+          "path": "reference/OpenSC2K/game/src/tools/shared/underground_tile_ids.gd",
+          "line": 20,
+          "anchor": "const SUBWAY_LTR :="
+        }
+      },
+      {
+        "code": 15,
+        "hex": "0x0f",
+        "sourceName": "SUBWAY_LTBR",
+        "unused": false,
+        "evidence": {
+          "path": "reference/OpenSC2K/game/src/tools/shared/underground_tile_ids.gd",
+          "line": 21,
+          "anchor": "const SUBWAY_LTBR :="
+        }
+      },
+      {
+        "code": 16,
+        "hex": "0x10",
+        "sourceName": "PIPE_LR",
+        "unused": false,
+        "evidence": {
+          "path": "reference/OpenSC2K/game/src/tools/shared/underground_tile_ids.gd",
+          "line": 22,
+          "anchor": "const PIPE_LR :="
+        }
+      },
+      {
+        "code": 17,
+        "hex": "0x11",
+        "sourceName": "PIPE_TB",
+        "unused": false,
+        "evidence": {
+          "path": "reference/OpenSC2K/game/src/tools/shared/underground_tile_ids.gd",
+          "line": 23,
+          "anchor": "const PIPE_TB :="
+        }
+      },
+      {
+        "code": 18,
+        "hex": "0x12",
+        "sourceName": "PIPE_HTB",
+        "unused": false,
+        "evidence": {
+          "path": "reference/OpenSC2K/game/src/tools/shared/underground_tile_ids.gd",
+          "line": 24,
+          "anchor": "const PIPE_HTB :="
+        }
+      },
+      {
+        "code": 19,
+        "hex": "0x13",
+        "sourceName": "PIPE_LHR",
+        "unused": false,
+        "evidence": {
+          "path": "reference/OpenSC2K/game/src/tools/shared/underground_tile_ids.gd",
+          "line": 25,
+          "anchor": "const PIPE_LHR :="
+        }
+      },
+      {
+        "code": 20,
+        "hex": "0x14",
+        "sourceName": "PIPE_THB",
+        "unused": false,
+        "evidence": {
+          "path": "reference/OpenSC2K/game/src/tools/shared/underground_tile_ids.gd",
+          "line": 26,
+          "anchor": "const PIPE_THB :="
+        }
+      },
+      {
+        "code": 21,
+        "hex": "0x15",
+        "sourceName": "PIPE_HLR",
+        "unused": false,
+        "evidence": {
+          "path": "reference/OpenSC2K/game/src/tools/shared/underground_tile_ids.gd",
+          "line": 27,
+          "anchor": "const PIPE_HLR :="
+        }
+      },
+      {
+        "code": 22,
+        "hex": "0x16",
+        "sourceName": "PIPE_BR",
+        "unused": false,
+        "evidence": {
+          "path": "reference/OpenSC2K/game/src/tools/shared/underground_tile_ids.gd",
+          "line": 28,
+          "anchor": "const PIPE_BR :="
+        }
+      },
+      {
+        "code": 23,
+        "hex": "0x17",
+        "sourceName": "PIPE_BL",
+        "unused": false,
+        "evidence": {
+          "path": "reference/OpenSC2K/game/src/tools/shared/underground_tile_ids.gd",
+          "line": 29,
+          "anchor": "const PIPE_BL :="
+        }
+      },
+      {
+        "code": 24,
+        "hex": "0x18",
+        "sourceName": "PIPE_TL",
+        "unused": false,
+        "evidence": {
+          "path": "reference/OpenSC2K/game/src/tools/shared/underground_tile_ids.gd",
+          "line": 30,
+          "anchor": "const PIPE_TL :="
+        }
+      },
+      {
+        "code": 25,
+        "hex": "0x19",
+        "sourceName": "PIPE_TR",
+        "unused": false,
+        "evidence": {
+          "path": "reference/OpenSC2K/game/src/tools/shared/underground_tile_ids.gd",
+          "line": 31,
+          "anchor": "const PIPE_TR :="
+        }
+      },
+      {
+        "code": 26,
+        "hex": "0x1a",
+        "sourceName": "PIPE_RTB",
+        "unused": false,
+        "evidence": {
+          "path": "reference/OpenSC2K/game/src/tools/shared/underground_tile_ids.gd",
+          "line": 32,
+          "anchor": "const PIPE_RTB :="
+        }
+      },
+      {
+        "code": 27,
+        "hex": "0x1b",
+        "sourceName": "PIPE_LBR",
+        "unused": false,
+        "evidence": {
+          "path": "reference/OpenSC2K/game/src/tools/shared/underground_tile_ids.gd",
+          "line": 33,
+          "anchor": "const PIPE_LBR :="
+        }
+      },
+      {
+        "code": 28,
+        "hex": "0x1c",
+        "sourceName": "PIPE_TLB",
+        "unused": false,
+        "evidence": {
+          "path": "reference/OpenSC2K/game/src/tools/shared/underground_tile_ids.gd",
+          "line": 34,
+          "anchor": "const PIPE_TLB :="
+        }
+      },
+      {
+        "code": 29,
+        "hex": "0x1d",
+        "sourceName": "PIPE_LTR",
+        "unused": false,
+        "evidence": {
+          "path": "reference/OpenSC2K/game/src/tools/shared/underground_tile_ids.gd",
+          "line": 35,
+          "anchor": "const PIPE_LTR :="
+        }
+      },
+      {
+        "code": 30,
+        "hex": "0x1e",
+        "sourceName": "PIPE_LTBR",
+        "unused": false,
+        "evidence": {
+          "path": "reference/OpenSC2K/game/src/tools/shared/underground_tile_ids.gd",
+          "line": 36,
+          "anchor": "const PIPE_LTBR :="
+        }
+      },
+      {
+        "code": 31,
+        "hex": "0x1f",
+        "sourceName": "PIPE_TB_SUBWAY_LR",
+        "unused": false,
+        "evidence": {
+          "path": "reference/OpenSC2K/game/src/tools/shared/underground_tile_ids.gd",
+          "line": 37,
+          "anchor": "const PIPE_TB_SUBWAY_LR :="
+        }
+      },
+      {
+        "code": 32,
+        "hex": "0x20",
+        "sourceName": "PIPE_LR_SUBWAY_TB",
+        "unused": false,
+        "evidence": {
+          "path": "reference/OpenSC2K/game/src/tools/shared/underground_tile_ids.gd",
+          "line": 38,
+          "anchor": "const PIPE_LR_SUBWAY_TB :="
+        }
+      },
+      {
+        "code": 33,
+        "hex": "0x21",
+        "sourceName": "UNKNOWN",
+        "unused": false,
+        "evidence": {
+          "path": "reference/OpenSC2K/game/src/tools/shared/underground_tile_ids.gd",
+          "line": 39,
+          "anchor": "const UNKNOWN :="
+        }
+      },
+      {
+        "code": 34,
+        "hex": "0x22",
+        "sourceName": "MISSILE_SILO",
+        "unused": false,
+        "evidence": {
+          "path": "reference/OpenSC2K/game/src/tools/shared/underground_tile_ids.gd",
+          "line": 40,
+          "anchor": "const MISSILE_SILO :="
+        }
+      },
+      {
+        "code": 35,
+        "hex": "0x23",
+        "sourceName": "SUBWAY_ENTRANCE",
+        "unused": false,
+        "evidence": {
+          "path": "reference/OpenSC2K/game/src/tools/shared/underground_tile_ids.gd",
+          "line": 41,
+          "anchor": "const SUBWAY_ENTRANCE :="
+        }
+      },
+      {
+        "code": 36,
+        "hex": "0x24",
+        "sourceName": "UNUSED_24",
+        "unused": true,
+        "evidence": {
+          "path": "reference/OpenSC2K/game/src/tools/shared/underground_tile_ids.gd",
+          "line": 43,
+          "anchor": "const UNUSED_24 :="
+        }
+      },
+      {
+        "code": 37,
+        "hex": "0x25",
+        "sourceName": "UNUSED_25",
+        "unused": true,
+        "evidence": {
+          "path": "reference/OpenSC2K/game/src/tools/shared/underground_tile_ids.gd",
+          "line": 44,
+          "anchor": "const UNUSED_25 :="
+        }
+      },
+      {
+        "code": 38,
+        "hex": "0x26",
+        "sourceName": "UNUSED_26",
+        "unused": true,
+        "evidence": {
+          "path": "reference/OpenSC2K/game/src/tools/shared/underground_tile_ids.gd",
+          "line": 45,
+          "anchor": "const UNUSED_26 :="
+        }
+      },
+      {
+        "code": 39,
+        "hex": "0x27",
+        "sourceName": "UNUSED_27",
+        "unused": true,
+        "evidence": {
+          "path": "reference/OpenSC2K/game/src/tools/shared/underground_tile_ids.gd",
+          "line": 46,
+          "anchor": "const UNUSED_27 :="
+        }
+      }
+    ]
+  },
+  "worldCodeNote": "编码是逻辑和资源映射依据，不表示对应图片已制作。unused代码保持格式兼容记录，不自动增加正式美术生产项。"
+}

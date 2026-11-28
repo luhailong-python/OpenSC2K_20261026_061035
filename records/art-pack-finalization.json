@@ -1,0 +1,98 @@
+{
+  "finalizedAt": "2026-11-28T12:50:38.909354+00:00",
+  "clientDate": "2026-11-28",
+  "clientTimezone": "America/New_York",
+  "artProductionComplete": true,
+  "remainingArtProductionFindings": [],
+  "scope": "All required original replacement art, source appearances, view scales, overlays and animation data packaged and reviewed for the declared fixed-camera representations. This is an art-resource deliverable, not a running game.",
+  "previousFinalization": {
+    "file": "records/history/art-pack-finalization-20261112.json",
+    "sha256": "e56cee02d657e1c7fafc72b51ec14d44ea16d05fe41b47bf39692698b9b6c1c3",
+    "baselinePublishedCommit": "ddd7d04c5a36338a14d9753e0ca5f4542ea7891a"
+  },
+  "incrementalRepair": "284 uniform medium/small water-support exports, current catalogue status, portable reference evidence and offline review entries",
+  "evidence": [
+    {
+      "file": "assets/art-pack-manifest.json",
+      "sha256": "e09d808a32d723b35b15e52da9988640cda2de2ed456849e45ff6e679b85c70e"
+    },
+    {
+      "file": "records/all-art-current-status.json",
+      "sha256": "b67693b52237a362daf61ee298c86113c8492370ba5cb3431bfe8f28f18438f9"
+    },
+    {
+      "file": "records/art-pack-reaudit-20261128.json",
+      "sha256": "93e199c0b71f988779ff450ef0e7505842b7868b4a89a570f61e866a6af17d1b"
+    },
+    {
+      "file": "records/all-art-final-independent-audit.json",
+      "sha256": "39c142711f387254b4df9d3b1ff8cda1f21c7de36a603a24d0d21e2545989db8"
+    },
+    {
+      "file": "records/validation-report.json",
+      "sha256": "a28c084cede5fb51f14cbdda3e9d58ce944990984ddaba9a2f33b431afad571a"
+    },
+    {
+      "file": "records/world-validation-report.json",
+      "sha256": "6a59a28720eabefdd955bdad37e252c897d07fd5315c3558e3817dfb4947e56d"
+    },
+    {
+      "file": "records/delivery-credential-check.json",
+      "sha256": "1950ec4faee003b85627e1c4d9098541de7ea4123b832dba0181dd7698bfb3ca"
+    },
+    {
+      "file": "records/re-audit-entry-browser-20261128.json",
+      "sha256": "8d8cb01741f8c80b26169188539ca5be7c68dc4034747ec9e7fbea43e0cf333a"
+    },
+    {
+      "file": "records/scope-source-20261128.json",
+      "sha256": "754b30584263c72de4b678398eb74a4e7fe8ed2dcb0b24b5ea8582d4d6953a63"
+    },
+    {
+      "file": "records/water-states-three-scales-20261128.json",
+      "sha256": "6e5a7b5a526d7acb3c4f12554f3b69d696c6c0d6221687ba532c7bc1e28ca83b"
+    },
+    {
+      "file": "records/representative-visual-20261128.json",
+      "sha256": "8316498528610f9f08c3588489d8e9d7ec0dc542926a4e2c737e08ce5a4eb393"
+    },
+    {
+      "file": "records/native-reference-index-20261128.json",
+      "sha256": "fcab4e343e36d685b5bdf50f36bf681afc705a13f900138c3fb43c3268b89cf1"
+    },
+    {
+      "file": "docs/art-pack-delivery.md",
+      "sha256": "889cdeabb0b866d5c338d147cb0658cdb44352ce5df3f91a8943896f9e155e49"
+    },
+    {
+      "file": "docs/acceptance.md",
+      "sha256": "33e0b14e989aeeb8ab6a3fce3206da1b219e6cd82bfb8024ab261c95bbd890c5"
+    },
+    {
+      "file": "README.md",
+      "sha256": "fe32685c1f1735733609e0ffd86e5f4d8700153f337e790de911b44fbbb56d9b"
+    },
+    {
+      "file": "previews/art-pack.html",
+      "sha256": "8a6ab69cf3973d3079ca5a31cab9da9543d21e98820312f7c914edc3529b5893"
+    },
+    {
+      "file": "previews/re-audit-20261128.html",
+      "sha256": "ad65565f81dd7220064b8bc4f5c46b8da1a95aa0e01a0d557372a6c1d7843de7"
+    },
+    {
+      "file": "previews/native-reference-review-20261128.html",
+      "sha256": "4893ac55a905ea4e1a972a318f8f194f2f4f7a794702768dd44525ac82be6551"
+    }
+  ],
+  "boundParentAndIncrementalHashReferencesChecked": 40,
+  "gitDelivery": {
+    "remote": "https://github.com/luhailong-python/OpenSC2K_20261026_061035.git",
+    "branch": "main",
+    "authorization": "User requested all art completed then commit/Push",
+    "scope": "E project only; preserve main history, fast-forward push, F mother library read-only"
+  },
+  "runtimeUnityVerified": false,
+  "userFinalVisualAcceptance": "pending",
+  "wholeGameRelease": "deferred until final acceptance"
+}

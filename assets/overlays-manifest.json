@@ -1,0 +1,186 @@
+{
+  "assets": [
+    {
+      "id": "footprint_valid",
+      "file": "assets\\overlays\\footprint_valid.png",
+      "width": 256,
+      "height": 128,
+      "mode": "RGBA",
+      "sha256": "f711f46c4a0ca351d73a44ed68a284d81269f06893d066c75f5a4a4754954709",
+      "alpha": [
+        0,
+        235
+      ],
+      "operation": "native semantic UI vector guide rasterized with Pillow; no AI generation or painted-world detail claim",
+      "sourceCode": "tools/build_overlays.py",
+      "purpose": "等距地块施工/悬停覆盖，不是地形Sprite",
+      "borderLeftBottomRightTop": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "pivot": [
+        0.5,
+        0.5
+      ],
+      "unity": "Sprite Single, FullRect, Bilinear, Clamp, sRGB, alphaIsTransparency, no mipmaps, no compression; suggested, unverified in Unity"
+    },
+    {
+      "id": "footprint_invalid",
+      "file": "assets\\overlays\\footprint_invalid.png",
+      "width": 256,
+      "height": 128,
+      "mode": "RGBA",
+      "sha256": "b69143fbe6eaadc10ddc3254255139b01725d6ed0eae0166fa1f911e491919a4",
+      "alpha": [
+        0,
+        255
+      ],
+      "operation": "native semantic UI vector guide rasterized with Pillow; no AI generation or painted-world detail claim",
+      "sourceCode": "tools/build_overlays.py",
+      "purpose": "等距地块施工/悬停覆盖，不是地形Sprite",
+      "borderLeftBottomRightTop": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "pivot": [
+        0.5,
+        0.5
+      ],
+      "unity": "Sprite Single, FullRect, Bilinear, Clamp, sRGB, alphaIsTransparency, no mipmaps, no compression; suggested, unverified in Unity"
+    },
+    {
+      "id": "footprint_hover",
+      "file": "assets\\overlays\\footprint_hover.png",
+      "width": 256,
+      "height": 128,
+      "mode": "RGBA",
+      "sha256": "f68cf2bf0ee118922c6405b93fdbc69b37c683b1ba8714a5f3b4b9b340ca93e1",
+      "alpha": [
+        0,
+        235
+      ],
+      "operation": "native semantic UI vector guide rasterized with Pillow; no AI generation or painted-world detail claim",
+      "sourceCode": "tools/build_overlays.py",
+      "purpose": "等距地块施工/悬停覆盖，不是地形Sprite",
+      "borderLeftBottomRightTop": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "pivot": [
+        0.5,
+        0.5
+      ],
+      "unity": "Sprite Single, FullRect, Bilinear, Clamp, sRGB, alphaIsTransparency, no mipmaps, no compression; suggested, unverified in Unity"
+    },
+    {
+      "id": "range_ring",
+      "file": "assets\\overlays\\range_ring.png",
+      "width": 256,
+      "height": 128,
+      "mode": "RGBA",
+      "sha256": "ca30b4b06eb700ebd30adec9308e6383d522b37e3f89e18a1ad1a06312c8355a",
+      "alpha": [
+        0,
+        235
+      ],
+      "operation": "native semantic UI vector guide rasterized with Pillow; no AI generation or painted-world detail claim",
+      "sourceCode": "tools/build_overlays.py",
+      "purpose": "范围与目标提示",
+      "borderLeftBottomRightTop": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "pivot": [
+        0.5,
+        0.5
+      ],
+      "unity": "Sprite Single, FullRect, Bilinear, Clamp, sRGB, alphaIsTransparency, no mipmaps, no compression; suggested, unverified in Unity"
+    },
+    {
+      "id": "route_guide",
+      "file": "assets\\overlays\\route_guide.png",
+      "width": 256,
+      "height": 128,
+      "mode": "RGBA",
+      "sha256": "7b659cdb8798e81294b1047481e08b356b02096564018bd01d2cef113f1ac0e2",
+      "alpha": [
+        0,
+        230
+      ],
+      "operation": "native semantic UI vector guide rasterized with Pillow; no AI generation or painted-world detail claim",
+      "sourceCode": "tools/build_overlays.py",
+      "purpose": "出行/管线预览辅助",
+      "borderLeftBottomRightTop": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "pivot": [
+        0.5,
+        0.5
+      ],
+      "unity": "Sprite Single, FullRect, Bilinear, Clamp, sRGB, alphaIsTransparency, no mipmaps, no compression; suggested, unverified in Unity"
+    },
+    {
+      "id": "modal_dim",
+      "file": "assets\\overlays\\modal_dim.png",
+      "width": 4,
+      "height": 4,
+      "mode": "RGBA",
+      "sha256": "2f7db22968725265eb5952228e4879a152b00c0709d26b0f29643252b7268834",
+      "alpha": [
+        158,
+        158
+      ],
+      "operation": "native semantic UI vector guide rasterized with Pillow; no AI generation or painted-world detail claim",
+      "sourceCode": "tools/build_overlays.py",
+      "purpose": "全屏模态遮罩，四边均匀色可拉伸",
+      "borderLeftBottomRightTop": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "pivot": [
+        0.5,
+        0.5
+      ],
+      "unity": "Sprite Single, FullRect, Bilinear, Clamp, sRGB, alphaIsTransparency, no mipmaps, no compression; suggested, unverified in Unity"
+    },
+    {
+      "id": "disabled_tint",
+      "file": "assets\\overlays\\disabled_tint.png",
+      "width": 4,
+      "height": 4,
+      "mode": "RGBA",
+      "sha256": "0ca4ab1b6e49945db9050e7be3a8bcc57896633357987966e1e5472232572386",
+      "alpha": [
+        96,
+        96
+      ],
+      "operation": "native semantic UI vector guide rasterized with Pillow; no AI generation or painted-world detail claim",
+      "sourceCode": "tools/build_overlays.py",
+      "purpose": "禁用叠色，仅作UI状态效果",
+      "borderLeftBottomRightTop": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "pivot": [
+        0.5,
+        0.5
+      ],
+      "unity": "Sprite Single, FullRect, Bilinear, Clamp, sRGB, alphaIsTransparency, no mipmaps, no compression; suggested, unverified in Unity"
+    }
+  ]
+}

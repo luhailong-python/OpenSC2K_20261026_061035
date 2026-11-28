@@ -1,0 +1,3776 @@
+{
+  "purpose": "静态美术流程与状态索引；不实现业务、点击、网络或Unity逻辑。",
+  "coreLayoutCount": 70,
+  "coreStateCardCount": 260,
+  "catalogScreenCount": 213,
+  "renderedScreenCount": 213,
+  "renderedStateCardCount": 408,
+  "fullStateScreenCount": 408,
+  "fullStateManifest": "records/full-state-manifest.json",
+  "sourceSpecifications": [
+    "docs/screens.json",
+    "docs/screens.supplement.json",
+    "docs/screens.catalogs.json",
+    "docs/screens.debug.json"
+  ],
+  "compositionManifest": "records/composition-manifest.json",
+  "transitions": [
+    {
+      "source": "01-main-menu",
+      "target": "03-new-city",
+      "action": "新建城市",
+      "condition": ""
+    },
+    {
+      "source": "03-new-city",
+      "target": "04-terrain-preview",
+      "action": "地形预览",
+      "condition": ""
+    },
+    {
+      "source": "04-terrain-preview",
+      "target": "11-loading",
+      "action": "建立城市",
+      "condition": "地形有效"
+    },
+    {
+      "source": "01-main-menu",
+      "target": "05-open-city",
+      "action": "打开城市",
+      "condition": ""
+    },
+    {
+      "source": "05-open-city",
+      "target": "11-loading",
+      "action": "打开所选",
+      "condition": "有效文件"
+    },
+    {
+      "source": "05-open-city",
+      "target": "06-autosaves",
+      "action": "最近自动存档",
+      "condition": ""
+    },
+    {
+      "source": "06-autosaves",
+      "target": "11-loading",
+      "action": "恢复所选",
+      "condition": ""
+    },
+    {
+      "source": "01-main-menu",
+      "target": "07-scenario-select",
+      "action": "挑战剧本",
+      "condition": ""
+    },
+    {
+      "source": "07-scenario-select",
+      "target": "08-scenario-intro",
+      "action": "阅读简报",
+      "condition": ""
+    },
+    {
+      "source": "08-scenario-intro",
+      "target": "11-loading",
+      "action": "开始剧本",
+      "condition": ""
+    },
+    {
+      "source": "11-loading",
+      "target": "12-city-hud",
+      "action": "加载完成",
+      "condition": ""
+    },
+    {
+      "source": "01-main-menu",
+      "target": "02-assets-required",
+      "action": "资源检查",
+      "condition": "资源未就绪"
+    },
+    {
+      "source": "02-assets-required",
+      "target": "51-import-assets",
+      "action": "导入资源",
+      "condition": ""
+    },
+    {
+      "source": "51-import-assets",
+      "target": "01-main-menu",
+      "action": "导入完成",
+      "condition": "激活结果可用"
+    },
+    {
+      "source": "12-city-hud",
+      "target": "13-construction-zones",
+      "action": "施工目录",
+      "condition": ""
+    },
+    {
+      "source": "13-construction-zones",
+      "target": "19-bridge-choice",
+      "action": "选择桥梁",
+      "condition": "路线跨越水域"
+    },
+    {
+      "source": "14-construction-transport",
+      "target": "20-route-confirm",
+      "action": "施工确认",
+      "condition": "邻城连接或隧道"
+    },
+    {
+      "source": "20-route-confirm",
+      "target": "12-city-hud",
+      "action": "施工完成",
+      "condition": ""
+    },
+    {
+      "source": "12-city-hud",
+      "target": "22-city-map",
+      "action": "城市地图",
+      "condition": ""
+    },
+    {
+      "source": "12-city-hud",
+      "target": "27-query",
+      "action": "查询对象",
+      "condition": ""
+    },
+    {
+      "source": "27-query",
+      "target": "54-library",
+      "action": "建筑专属操作",
+      "condition": "图书馆且资料可用"
+    },
+    {
+      "source": "12-city-hud",
+      "target": "31-budget",
+      "action": "预算与报告",
+      "condition": ""
+    },
+    {
+      "source": "31-budget",
+      "target": "33-bonds",
+      "action": "债券管理",
+      "condition": ""
+    },
+    {
+      "source": "31-budget",
+      "target": "35-ordinances",
+      "action": "条例",
+      "condition": ""
+    },
+    {
+      "source": "12-city-hud",
+      "target": "43-newspaper",
+      "action": "城市报纸",
+      "condition": ""
+    },
+    {
+      "source": "12-city-hud",
+      "target": "09-scenario-goals",
+      "action": "剧本目标",
+      "condition": "剧本城市"
+    },
+    {
+      "source": "09-scenario-goals",
+      "target": "10-scenario-result",
+      "action": "目标结算",
+      "condition": ""
+    },
+    {
+      "source": "12-city-hud",
+      "target": "44-settings-general",
+      "action": "设置",
+      "condition": ""
+    },
+    {
+      "source": "44-settings-general",
+      "target": "51-import-assets",
+      "action": "导入数据",
+      "condition": ""
+    },
+    {
+      "source": "44-settings-general",
+      "target": "52-updates",
+      "action": "检查更新",
+      "condition": ""
+    },
+    {
+      "source": "44-settings-general",
+      "target": "50-settings-mods",
+      "action": "模组",
+      "condition": ""
+    },
+    {
+      "source": "01-main-menu",
+      "target": "59-scurk-editor",
+      "action": "SCURK",
+      "condition": ""
+    },
+    {
+      "source": "59-scurk-editor",
+      "target": "60-scurk-browser",
+      "action": "浏览图块",
+      "condition": ""
+    },
+    {
+      "source": "59-scurk-editor",
+      "target": "61-scurk-metadata",
+      "action": "图层与元数据",
+      "condition": ""
+    },
+    {
+      "source": "59-scurk-editor",
+      "target": "62-scurk-pick-copy",
+      "action": "拾取复制",
+      "condition": ""
+    },
+    {
+      "source": "12-city-hud",
+      "target": "63-scurk-place-print",
+      "action": "放置与打印",
+      "condition": ""
+    },
+    {
+      "source": "63-scurk-place-print",
+      "target": "64-scurk-print",
+      "action": "打印预览",
+      "condition": ""
+    },
+    {
+      "source": "59-scurk-editor",
+      "target": "65-scurk-recovery",
+      "action": "工程恢复",
+      "condition": "发现恢复文件"
+    },
+    {
+      "source": "12-city-hud",
+      "target": "68-file-operations",
+      "action": "保存 / 导出",
+      "condition": ""
+    },
+    {
+      "source": "12-city-hud",
+      "target": "69-confirmation",
+      "action": "返回主菜单",
+      "condition": "存在未保存更改"
+    },
+    {
+      "source": "69-confirmation",
+      "target": "01-main-menu",
+      "action": "保存成功或放弃更改",
+      "condition": ""
+    },
+    {
+      "source": "69-confirmation",
+      "target": "12-city-hud",
+      "action": "取消",
+      "condition": ""
+    },
+    {
+      "source": "11-loading",
+      "target": "70-errors",
+      "action": "读取失败",
+      "condition": ""
+    },
+    {
+      "source": "68-file-operations",
+      "target": "70-errors",
+      "action": "保存失败",
+      "condition": ""
+    },
+    {
+      "source": "70-errors",
+      "target": "12-city-hud",
+      "action": "返回城市",
+      "condition": "非终局且城市仍有效"
+    },
+    {
+      "source": "10-scenario-result",
+      "target": "12-city-hud",
+      "action": "继续城市",
+      "condition": "剧本胜利"
+    },
+    {
+      "source": "10-scenario-result",
+      "target": "01-main-menu",
+      "action": "确认结束",
+      "condition": "期限失败或城市破产"
+    },
+    {
+      "source": "12-city-hud",
+      "target": "66-debug",
+      "action": "开发者窗口",
+      "condition": ""
+    },
+    {
+      "source": "66-debug",
+      "target": "29-trip-query",
+      "action": "出行查询",
+      "condition": "调试模式启用"
+    },
+    {
+      "source": "66-debug",
+      "target": "30-tile-inspector",
+      "action": "地块检查",
+      "condition": "调试模式启用"
+    },
+    {
+      "source": "01-main-menu",
+      "target": "67-console",
+      "action": "控制台快捷键",
+      "condition": ""
+    }
+  ],
+  "stateCatalog": [
+    {
+      "screenId": "01-main-menu",
+      "title": "云间城记",
+      "scope": "implemented",
+      "states": [
+        {
+          "name": "无最近城市",
+          "message": "尚未打开城市，隐藏继续入口。",
+          "action": "新建城市"
+        },
+        {
+          "name": "素材未就绪",
+          "message": "先导入自有游戏数据，城市入口暂不可用。",
+          "action": "导入资源"
+        },
+        {
+          "name": "继续",
+          "message": "恢复最近城市，转入加载状态。",
+          "action": "继续城市"
+        }
+      ]
+    },
+    {
+      "screenId": "02-assets-required",
+      "title": "首次启动 · 资源未就绪",
+      "scope": "implemented",
+      "states": [
+        {
+          "name": "未导入",
+          "message": "开始、打开、剧本和 SCURK 暂不可用。",
+          "action": "导入资源"
+        },
+        {
+          "name": "部分资源",
+          "message": "查看导入报告，补充缺失类别。",
+          "action": "查看报告"
+        },
+        {
+          "name": "资源可用",
+          "message": "解除入口禁用，进入主菜单。",
+          "action": "返回主菜单"
+        }
+      ]
+    },
+    {
+      "screenId": "03-new-city",
+      "title": "新建城市 · 城市资料",
+      "scope": "implemented",
+      "states": [
+        {
+          "name": "未填写",
+          "message": "填写城市与市长资料后继续。",
+          "action": "填写资料"
+        },
+        {
+          "name": "兼容约束",
+          "message": "原作兼容模式限制地图与扩展选项。",
+          "action": "查看兼容说明"
+        },
+        {
+          "name": "下一步",
+          "message": "保存本次设置并生成地形预览。",
+          "action": "地形预览"
+        },
+        {
+          "name": "取消",
+          "message": "取消后返回上一个入口。",
+          "action": "返回"
+        }
+      ]
+    },
+    {
+      "screenId": "04-terrain-preview",
+      "title": "新建城市 · 地形预览",
+      "scope": "implemented",
+      "states": [
+        {
+          "name": "参数变化",
+          "message": "设置已变化，请重新生成地形。",
+          "action": "重新生成"
+        },
+        {
+          "name": "生成中",
+          "message": "正在创建地形，暂时锁定提交。",
+          "action": "等待"
+        },
+        {
+          "name": "互斥特征",
+          "message": "岛屿、群岛与半岛等选项不可同时选中。",
+          "action": "调整特征"
+        },
+        {
+          "name": "生成失败",
+          "message": "保留参数并显示失败原因。",
+          "action": "重试"
+        }
+      ]
+    },
+    {
+      "screenId": "05-open-city",
+      "title": "打开城市",
+      "scope": "implemented",
+      "states": [
+        {
+          "name": "空目录",
+          "message": "所选目录中没有支持的城市文件。",
+          "action": "更换目录"
+        },
+        {
+          "name": "损坏文件",
+          "message": "文件未通过读取检查，显示具体原因。",
+          "action": "重新选择"
+        },
+        {
+          "name": "旧扩展存档",
+          "message": "旧版扩展城市另存为新副本。",
+          "action": "继续打开"
+        },
+        {
+          "name": "已选择",
+          "message": "确认文件后进入加载状态。",
+          "action": "打开"
+        }
+      ]
+    },
+    {
+      "screenId": "06-autosaves",
+      "title": "最近自动存档",
+      "scope": "assumption",
+      "states": [
+        {
+          "name": "没有备份",
+          "message": "尚无最近自动存档。",
+          "action": "返回城市"
+        },
+        {
+          "name": "恢复确认",
+          "message": "打开所选副本前处理当前更改。",
+          "action": "继续"
+        },
+        {
+          "name": "读取失败",
+          "message": "保留原文件并显示读取原因。",
+          "action": "另选备份"
+        }
+      ]
+    },
+    {
+      "screenId": "07-scenario-select",
+      "title": "挑战剧本 · 选择",
+      "scope": "implemented",
+      "states": [
+        {
+          "name": "无剧本",
+          "message": "尚未找到可读取的剧本文件。",
+          "action": "浏览文件"
+        },
+        {
+          "name": "资源缺失",
+          "message": "简报图片或正文不可用时显示来源说明。",
+          "action": "查看说明"
+        },
+        {
+          "name": "已选择",
+          "message": "先阅读简报与目标，再开始模拟。",
+          "action": "阅读简报"
+        }
+      ]
+    },
+    {
+      "screenId": "08-scenario-intro",
+      "title": "剧本简报",
+      "scope": "implemented",
+      "states": [
+        {
+          "name": "开始前",
+          "message": "确认阅读目标后开启剧本。",
+          "action": "开始剧本"
+        },
+        {
+          "name": "正文缺失",
+          "message": "简报文本未取得，列出缺失资料。",
+          "action": "返回"
+        },
+        {
+          "name": "取消",
+          "message": "返回列表，尚未启动该剧本。",
+          "action": "返回选择"
+        }
+      ]
+    },
+    {
+      "screenId": "09-scenario-goals",
+      "title": "剧本目标 · 进度",
+      "scope": "implemented",
+      "states": [
+        {
+          "name": "无剧本",
+          "message": "当前城市没有启用剧本目标。",
+          "action": "返回城市"
+        },
+        {
+          "name": "进行中",
+          "message": "持续显示当前值、门槛和截止时间。",
+          "action": "继续模拟"
+        },
+        {
+          "name": "已达成",
+          "message": "满足所有条件后显示胜利结果。",
+          "action": "查看结果"
+        },
+        {
+          "name": "期限结束",
+          "message": "显示未达标项与失败结果。",
+          "action": "查看结果"
+        }
+      ]
+    },
+    {
+      "screenId": "10-scenario-result",
+      "title": "剧本结算与城市结局",
+      "scope": "implemented",
+      "states": [
+        {
+          "name": "剧本胜利",
+          "message": "目标已完成，可以继续此城市。",
+          "action": "继续城市"
+        },
+        {
+          "name": "期限失败",
+          "message": "期限已到，按终局结果结束本次游戏。",
+          "action": "确认结束"
+        },
+        {
+          "name": "城市破产",
+          "message": "城市破产，市长被罢免；确认后结束游戏。",
+          "action": "返回主菜单"
+        }
+      ]
+    },
+    {
+      "screenId": "11-loading",
+      "title": "正在进入城市",
+      "scope": "assumption",
+      "states": [
+        {
+          "name": "进行中",
+          "message": "锁定重复打开入口，保留当前步骤。",
+          "action": "等待"
+        },
+        {
+          "name": "已完成",
+          "message": "完成后进入城市主界面。",
+          "action": "进入城市"
+        },
+        {
+          "name": "失败",
+          "message": "显示错误并提供返回或重试。",
+          "action": "重试"
+        }
+      ]
+    },
+    {
+      "screenId": "12-city-hud",
+      "title": "云岫城 · 城市主界面",
+      "scope": "implemented",
+      "states": [
+        {
+          "name": "暂停",
+          "message": "模拟停止，显示暂停标记。",
+          "action": "继续"
+        },
+        {
+          "name": "施工中",
+          "message": "显示工具、预估费用与有效区域。",
+          "action": "取消工具"
+        },
+        {
+          "name": "通知",
+          "message": "状态条显示城市需求与操作回执。",
+          "action": "查看"
+        },
+        {
+          "name": "资金不足",
+          "message": "施工不可确认并显示所需资金。",
+          "action": "预算"
+        }
+      ]
+    },
+    {
+      "screenId": "13-construction-zones",
+      "title": "施工目录 · 分区",
+      "scope": "implemented",
+      "states": [
+        {
+          "name": "已选中",
+          "message": "显示分区密度、范围和预估费用。",
+          "action": "开始划区"
+        },
+        {
+          "name": "不适用地块",
+          "message": "目标地块不可分区。",
+          "action": "调整范围"
+        },
+        {
+          "name": "资金不足",
+          "message": "费用超过当前资金，禁止提交。",
+          "action": "查看预算"
+        },
+        {
+          "name": "完成",
+          "message": "分区已更新，保留当前工具。",
+          "action": "继续划区"
+        }
+      ]
+    },
+    {
+      "screenId": "14-construction-transport",
+      "title": "施工目录 · 交通",
+      "scope": "implemented",
+      "states": [
+        {
+          "name": "预览",
+          "message": "高亮路径及可建造段。",
+          "action": "确认"
+        },
+        {
+          "name": "跨水域",
+          "message": "选择桥型后继续施工。",
+          "action": "选择桥梁"
+        },
+        {
+          "name": "连接邻城",
+          "message": "显示连接确认与费用。",
+          "action": "确认连接"
+        },
+        {
+          "name": "受阻",
+          "message": "路线不满足地形或连接条件。",
+          "action": "调整路线"
+        }
+      ]
+    },
+    {
+      "screenId": "15-construction-utilities",
+      "title": "施工目录 · 电力与供水",
+      "scope": "implemented",
+      "states": [
+        {
+          "name": "未解锁",
+          "message": "年份或发明条件不足。",
+          "action": "查看条件"
+        },
+        {
+          "name": "类型可用",
+          "message": "显示类型、费用与设施说明。",
+          "action": "选择"
+        },
+        {
+          "name": "无可用类型",
+          "message": "没有满足条件的建筑类型。",
+          "action": "返回"
+        },
+        {
+          "name": "施工成功",
+          "message": "保留网络连接反馈。",
+          "action": "继续施工"
+        }
+      ]
+    },
+    {
+      "screenId": "16-construction-services",
+      "title": "施工目录 · 公共服务",
+      "scope": "implemented",
+      "states": [
+        {
+          "name": "选中",
+          "message": "显示建筑占地及费用。",
+          "action": "放置"
+        },
+        {
+          "name": "占地受阻",
+          "message": "目标范围不满足放置要求。",
+          "action": "重新选址"
+        },
+        {
+          "name": "未解锁",
+          "message": "显示解锁年份或条件。",
+          "action": "查看条件"
+        },
+        {
+          "name": "体育场队名",
+          "message": "新建体育场后选择或编辑队名。",
+          "action": "命名球队"
+        }
+      ]
+    },
+    {
+      "screenId": "17-landscape-tools",
+      "title": "地形与拆除",
+      "scope": "implemented",
+      "states": [
+        {
+          "name": "预览",
+          "message": "高亮影响范围与预计费用。",
+          "action": "确认"
+        },
+        {
+          "name": "受保护对象",
+          "message": "显示不可操作原因。",
+          "action": "调整范围"
+        },
+        {
+          "name": "不足",
+          "message": "资金或地形条件不满足。",
+          "action": "返回"
+        },
+        {
+          "name": "取消",
+          "message": "放弃当前拖拽，不提交更改。",
+          "action": "取消工具"
+        }
+      ]
+    },
+    {
+      "screenId": "18-rewards-arcologies",
+      "title": "奖励与生态城",
+      "scope": "implemented",
+      "states": [
+        {
+          "name": "未解锁",
+          "message": "显示人口、年份等实际条件。",
+          "action": "查看条件"
+        },
+        {
+          "name": "可建造",
+          "message": "显示占地与价格后选择位置。",
+          "action": "选择建筑"
+        },
+        {
+          "name": "资金不足",
+          "message": "显示所需和现有资金。",
+          "action": "预算"
+        },
+        {
+          "name": "奖励通知",
+          "message": "新的奖励可用时显示通知。",
+          "action": "查看奖励"
+        }
+      ]
+    },
+    {
+      "screenId": "19-bridge-choice",
+      "title": "选择桥梁",
+      "scope": "implemented",
+      "states": [
+        {
+          "name": "可用桥型",
+          "message": "只列出当前跨度可用的选项。",
+          "action": "选择"
+        },
+        {
+          "name": "资金不足",
+          "message": "所选桥梁不可建造。",
+          "action": "另选桥型"
+        },
+        {
+          "name": "无可用桥型",
+          "message": "当前起止点或跨度不满足条件。",
+          "action": "调整路线"
+        },
+        {
+          "name": "取消",
+          "message": "不修改城市，返回路径工具。",
+          "action": "返回"
+        }
+      ]
+    },
+    {
+      "screenId": "20-route-confirm",
+      "title": "路线施工确认",
+      "scope": "implemented",
+      "states": [
+        {
+          "name": "待确认",
+          "message": "范围与费用确认后方可施工。",
+          "action": "确认"
+        },
+        {
+          "name": "条件不足",
+          "message": "地形、连接或资金条件不足。",
+          "action": "返回调整"
+        },
+        {
+          "name": "失败",
+          "message": "保持城市原状态并显示原因。",
+          "action": "重试"
+        },
+        {
+          "name": "完成",
+          "message": "显示已连接或已建成反馈。",
+          "action": "返回城市"
+        }
+      ]
+    },
+    {
+      "screenId": "21-underground",
+      "title": "地下视图",
+      "scope": "implemented",
+      "states": [
+        {
+          "name": "无地下设施",
+          "message": "保留地形轮廓与空态说明。",
+          "action": "铺设设施"
+        },
+        {
+          "name": "分层开关",
+          "message": "每类设施可独立隐藏。",
+          "action": "切换"
+        },
+        {
+          "name": "暗色模式",
+          "message": "地下底色与图例保持可读。",
+          "action": "画面设置"
+        },
+        {
+          "name": "返回地表",
+          "message": "恢复城市视图与原镜头。",
+          "action": "城市视图"
+        }
+      ]
+    },
+    {
+      "screenId": "22-city-map",
+      "title": "城市地图",
+      "scope": "implemented",
+      "states": [
+        {
+          "name": "点击定位",
+          "message": "选择地图位置后移动主镜头。",
+          "action": "定位"
+        },
+        {
+          "name": "图层切换",
+          "message": "按所选主题更新地图与图例。",
+          "action": "切换"
+        },
+        {
+          "name": "无数据",
+          "message": "未取得城市数据时显示空态。",
+          "action": "返回"
+        },
+        {
+          "name": "关闭",
+          "message": "返回主界面保留原视图。",
+          "action": "返回城市"
+        }
+      ]
+    },
+    {
+      "screenId": "23-power-data",
+      "title": "数据视图 · 电力供应",
+      "scope": "implemented",
+      "states": [
+        {
+          "name": "无供电",
+          "message": "清楚区分未接入与已供电区域。",
+          "action": "铺设电线"
+        },
+        {
+          "name": "查询地块",
+          "message": "悬停/查询显示地块供应状态。",
+          "action": "查询"
+        },
+        {
+          "name": "数据刷新",
+          "message": "随模拟结果更新覆盖层。",
+          "action": "继续模拟"
+        },
+        {
+          "name": "返回",
+          "message": "恢复普通城市画面。",
+          "action": "城市视图"
+        }
+      ]
+    },
+    {
+      "screenId": "24-water-data",
+      "title": "数据视图 · 水源供应",
+      "scope": "implemented",
+      "states": [
+        {
+          "name": "缺水",
+          "message": "缺水区域与已供水区域清楚区分。",
+          "action": "检查水管"
+        },
+        {
+          "name": "设施不可用",
+          "message": "显示设施与连接状态。",
+          "action": "查询"
+        },
+        {
+          "name": "供给恢复",
+          "message": "更新图例与当前覆盖。",
+          "action": "继续模拟"
+        }
+      ]
+    },
+    {
+      "screenId": "25-environment-data",
+      "title": "数据视图 · 环境与交通",
+      "scope": "implemented",
+      "states": [
+        {
+          "name": "数值图层",
+          "message": "污染、交通和地价使用各自图例。",
+          "action": "切换"
+        },
+        {
+          "name": "高程",
+          "message": "显示地面高度与高低端点。",
+          "action": "查看高程"
+        },
+        {
+          "name": "无值",
+          "message": "未知地块不绘制虚构数值。",
+          "action": "返回"
+        },
+        {
+          "name": "返回",
+          "message": "保留镜头并恢复普通视图。",
+          "action": "城市视图"
+        }
+      ]
+    },
+    {
+      "screenId": "26-city-data",
+      "title": "数据视图 · 城市指标",
+      "scope": "implemented",
+      "states": [
+        {
+          "name": "增长",
+          "message": "衰退、稳定、增长使用独立语义。",
+          "action": "查询"
+        },
+        {
+          "name": "服务覆盖",
+          "message": "警务与消防图层分别显示。",
+          "action": "切换图层"
+        },
+        {
+          "name": "分区",
+          "message": "按住宅、商业、工业密度显示分区。",
+          "action": "切换图层"
+        },
+        {
+          "name": "返回",
+          "message": "恢复建筑与原可见性选项。",
+          "action": "城市视图"
+        }
+      ]
+    },
+    {
+      "screenId": "27-query",
+      "title": "建筑与地块查询",
+      "scope": "implemented",
+      "states": [
+        {
+          "name": "普通地块",
+          "message": "只显示适用的地形与地块字段。",
+          "action": "关闭"
+        },
+        {
+          "name": "可命名设施",
+          "message": "允许输入并提交设施名称。",
+          "action": "保存名称"
+        },
+        {
+          "name": "专属操作",
+          "message": "按对象显示图书馆、分析等操作。",
+          "action": "执行"
+        },
+        {
+          "name": "提交失败",
+          "message": "保持输入并显示原因。",
+          "action": "重试"
+        }
+      ]
+    },
+    {
+      "screenId": "28-naming",
+      "title": "标牌与体育场命名",
+      "scope": "implemented",
+      "states": [
+        {
+          "name": "新标牌",
+          "message": "在目标位置输入标签。",
+          "action": "保存"
+        },
+        {
+          "name": "清空标牌",
+          "message": "按实际规则移除标牌。",
+          "action": "删除"
+        },
+        {
+          "name": "球队空态",
+          "message": "没有可选球队时提供说明。",
+          "action": "取消"
+        },
+        {
+          "name": "取消队名",
+          "message": "体育场可保留为未命名状态。",
+          "action": "返回"
+        }
+      ]
+    },
+    {
+      "screenId": "29-trip-query",
+      "title": "出行查询 · Trip Query",
+      "scope": "developer",
+      "states": [
+        {
+          "name": "未选起点",
+          "message": "点击有效地块开始出行查询。",
+          "action": "选择"
+        },
+        {
+          "name": "可达",
+          "message": "高亮可达目的地与当前路径。",
+          "action": "查询目的地"
+        },
+        {
+          "name": "不可达",
+          "message": "显示无可用连接的地块。",
+          "action": "另选目标"
+        },
+        {
+          "name": "未启用",
+          "message": "开发者入口关闭时隐藏。",
+          "action": "返回"
+        }
+      ]
+    },
+    {
+      "screenId": "30-tile-inspector",
+      "title": "地块检查 · Tile Inspector",
+      "scope": "developer",
+      "states": [
+        {
+          "name": "跟随",
+          "message": "指针移动时更新地块数据。",
+          "action": "锁定"
+        },
+        {
+          "name": "锁定",
+          "message": "固定目标地块，便于查看。",
+          "action": "解除锁定"
+        },
+        {
+          "name": "无城市",
+          "message": "没有可检查的地块。",
+          "action": "打开城市"
+        },
+        {
+          "name": "未启用",
+          "message": "开发者入口关闭时隐藏。",
+          "action": "返回"
+        }
+      ]
+    },
+    {
+      "screenId": "31-budget",
+      "title": "预算总览",
+      "scope": "implemented",
+      "states": [
+        {
+          "name": "年度预算",
+          "message": "年终暂停时复核年度收支。",
+          "action": "确认预算"
+        },
+        {
+          "name": "混合税率",
+          "message": "类别税率不同时显示混合值。",
+          "action": "展开明细"
+        },
+        {
+          "name": "资金告警",
+          "message": "预测赤字时突出赤字与建议。",
+          "action": "查看顾问"
+        },
+        {
+          "name": "已确认",
+          "message": "按输入更新税率与服务经费。",
+          "action": "返回城市"
+        }
+      ]
+    },
+    {
+      "screenId": "32-budget-history",
+      "title": "财政历史与明细",
+      "scope": "implemented",
+      "states": [
+        {
+          "name": "无历史",
+          "message": "新城尚无完整年度资料。",
+          "action": "返回预算"
+        },
+        {
+          "name": "明细展开",
+          "message": "展示所选预算类别。",
+          "action": "切换分类"
+        },
+        {
+          "name": "历史只读",
+          "message": "历史值与当前可编辑税率分开。",
+          "action": "返回预算"
+        }
+      ]
+    },
+    {
+      "screenId": "33-bonds",
+      "title": "债券管理",
+      "scope": "implemented",
+      "states": [
+        {
+          "name": "无债券",
+          "message": "当前没有未偿债券。",
+          "action": "发行债券"
+        },
+        {
+          "name": "发行确认",
+          "message": "确认金额和利率后发行。",
+          "action": "确认发行"
+        },
+        {
+          "name": "偿还确认",
+          "message": "确认偿还所选债券。",
+          "action": "确认偿还"
+        },
+        {
+          "name": "资金不足",
+          "message": "当前资金不足以偿还。",
+          "action": "返回预算"
+        }
+      ]
+    },
+    {
+      "screenId": "34-budget-advisor",
+      "title": "财政顾问",
+      "scope": "implemented",
+      "states": [
+        {
+          "name": "正常建议",
+          "message": "显示当前分类的建议内容。",
+          "action": "返回预算"
+        },
+        {
+          "name": "数据不足",
+          "message": "缺少必要城市资料时说明原因。",
+          "action": "返回"
+        },
+        {
+          "name": "调整后",
+          "message": "预算更改后重新取得建议。",
+          "action": "重新查看"
+        }
+      ]
+    },
+    {
+      "screenId": "35-ordinances",
+      "title": "城市条例",
+      "scope": "implemented",
+      "states": [
+        {
+          "name": "开启",
+          "message": "勾选后更新条例与预计费用。",
+          "action": "确认"
+        },
+        {
+          "name": "关闭",
+          "message": "取消后更新年度预算影响。",
+          "action": "确认"
+        },
+        {
+          "name": "失败",
+          "message": "未能写入城市条例，保留旧状态。",
+          "action": "重试"
+        },
+        {
+          "name": "说明",
+          "message": "查看条例作用与支出语义。",
+          "action": "查看说明"
+        }
+      ]
+    },
+    {
+      "screenId": "36-population",
+      "title": "人口统计",
+      "scope": "implemented",
+      "states": [
+        {
+          "name": "空城",
+          "message": "人口为零时显示空态。",
+          "action": "返回城市"
+        },
+        {
+          "name": "查看分布",
+          "message": "按实际年龄组绘制分布。",
+          "action": "查看"
+        },
+        {
+          "name": "更新",
+          "message": "随城市模拟结果刷新。",
+          "action": "继续模拟"
+        }
+      ]
+    },
+    {
+      "screenId": "37-health",
+      "title": "居民卫生",
+      "scope": "implemented",
+      "states": [
+        {
+          "name": "无人口",
+          "message": "暂未产生居民卫生资料。",
+          "action": "返回"
+        },
+        {
+          "name": "低指标",
+          "message": "保留明确指标和语义提示。",
+          "action": "查看医院"
+        },
+        {
+          "name": "刷新",
+          "message": "使用当前模拟快照更新图表。",
+          "action": "继续模拟"
+        }
+      ]
+    },
+    {
+      "screenId": "38-education",
+      "title": "居民教育",
+      "scope": "implemented",
+      "states": [
+        {
+          "name": "无人口",
+          "message": "暂未产生居民教育资料。",
+          "action": "返回"
+        },
+        {
+          "name": "低指标",
+          "message": "保留明确指标和语义提示。",
+          "action": "查看学校"
+        },
+        {
+          "name": "刷新",
+          "message": "使用当前模拟快照更新图表。",
+          "action": "继续模拟"
+        }
+      ]
+    },
+    {
+      "screenId": "39-industry-ratios",
+      "title": "产业结构",
+      "scope": "implemented",
+      "states": [
+        {
+          "name": "无产业",
+          "message": "当前城市没有产业统计。",
+          "action": "返回"
+        },
+        {
+          "name": "滚动查看",
+          "message": "列出全部十一类行业。",
+          "action": "查看后续"
+        },
+        {
+          "name": "切换",
+          "message": "比例、税率和需求分别呈现。",
+          "action": "切换页签"
+        }
+      ]
+    },
+    {
+      "screenId": "40-industry-tax-demand",
+      "title": "产业税率与需求",
+      "scope": "implemented",
+      "states": [
+        {
+          "name": "编辑税率",
+          "message": "拖动所选行业后更新税率。",
+          "action": "应用"
+        },
+        {
+          "name": "全部行业",
+          "message": "Alt 调整适用于所有行业。",
+          "action": "应用全部"
+        },
+        {
+          "name": "无数据",
+          "message": "显示空图与原因，保留页签。",
+          "action": "返回"
+        },
+        {
+          "name": "需求",
+          "message": "切换为当前行业需求。",
+          "action": "查看需求"
+        }
+      ]
+    },
+    {
+      "screenId": "41-graphs",
+      "title": "城市趋势图",
+      "scope": "implemented",
+      "states": [
+        {
+          "name": "无历史",
+          "message": "历史点不足时显示空态。",
+          "action": "继续模拟"
+        },
+        {
+          "name": "无选中指标",
+          "message": "至少选择一项显示曲线。",
+          "action": "选择指标"
+        },
+        {
+          "name": "时间切换",
+          "message": "一年、十年、百年使用对应历史序列。",
+          "action": "切换"
+        },
+        {
+          "name": "多指标",
+          "message": "图例颜色与末端数值保持一致。",
+          "action": "查看"
+        }
+      ]
+    },
+    {
+      "screenId": "42-neighbors",
+      "title": "邻城与全国",
+      "scope": "implemented",
+      "states": [
+        {
+          "name": "邻城资料",
+          "message": "以中心与四邻城关系展示人口。",
+          "action": "查看"
+        },
+        {
+          "name": "无城市",
+          "message": "没有邻城数据可显示。",
+          "action": "打开城市"
+        },
+        {
+          "name": "连接提示",
+          "message": "道路/高速连接通过施工确认完成。",
+          "action": "返回施工"
+        }
+      ]
+    },
+    {
+      "screenId": "43-newspaper",
+      "title": "城市报纸",
+      "scope": "implemented",
+      "states": [
+        {
+          "name": "没有报纸",
+          "message": "当前新闻队列为空。",
+          "action": "返回城市"
+        },
+        {
+          "name": "正文不可用",
+          "message": "未取得报纸文字或图片资源。",
+          "action": "导入数据"
+        },
+        {
+          "name": "订阅",
+          "message": "菜单分别控制订阅与号外。",
+          "action": "切换订阅"
+        },
+        {
+          "name": "新一期",
+          "message": "显示本期报纸标题与日期。",
+          "action": "阅读"
+        }
+      ]
+    },
+    {
+      "screenId": "44-settings-general",
+      "title": "设置 · 通用",
+      "scope": "implemented",
+      "states": [
+        {
+          "name": "已更改",
+          "message": "选项立即应用；文字离开输入框时保存。",
+          "action": "关闭"
+        },
+        {
+          "name": "检查中",
+          "message": "正在取得版本信息。",
+          "action": "等待"
+        },
+        {
+          "name": "检查失败",
+          "message": "未取得更新信息，可重试。",
+          "action": "重新检查"
+        }
+      ]
+    },
+    {
+      "screenId": "45-settings-ui",
+      "title": "设置 · 界面",
+      "scope": "implemented",
+      "states": [
+        {
+          "name": "即时预览",
+          "message": "主题与缩放即时应用。",
+          "action": "关闭"
+        },
+        {
+          "name": "窄窗口",
+          "message": "内容允许滚动，主操作保持可见。",
+          "action": "继续"
+        },
+        {
+          "name": "返回",
+          "message": "关闭后保留所选界面设置。",
+          "action": "关闭"
+        }
+      ]
+    },
+    {
+      "screenId": "46-settings-audio",
+      "title": "设置 · 音频",
+      "scope": "implemented",
+      "states": [
+        {
+          "name": "音色未选",
+          "message": "使用可用的系统默认音色。",
+          "action": "关闭"
+        },
+        {
+          "name": "自定义失败",
+          "message": "音色路径或格式不可用时说明原因。",
+          "action": "重新选择"
+        },
+        {
+          "name": "静音",
+          "message": "音量为零时保持明确静音反馈。",
+          "action": "调整音量"
+        }
+      ]
+    },
+    {
+      "screenId": "47-settings-graphics",
+      "title": "设置 · 画面",
+      "scope": "implemented",
+      "states": [
+        {
+          "name": "GPU不可用",
+          "message": "初始化失败时使用 CPU 渲染回退。",
+          "action": "切换CPU"
+        },
+        {
+          "name": "高清包缺失",
+          "message": "未加载高清包时禁用高清开关。",
+          "action": "导入数据"
+        },
+        {
+          "name": "互斥选项",
+          "message": "高清图形与原图修正不能同时开启。",
+          "action": "调整"
+        },
+        {
+          "name": "缩放约束",
+          "message": "高缩放级别不能采用更小图形尺寸。",
+          "action": "调整"
+        }
+      ]
+    },
+    {
+      "screenId": "48-settings-controls",
+      "title": "设置 · 操作",
+      "scope": "implemented",
+      "states": [
+        {
+          "name": "等待绑定",
+          "message": "按下新按键或鼠标键完成绑定。",
+          "action": "按键"
+        },
+        {
+          "name": "取消捕获",
+          "message": "按实际取消键结束捕获。",
+          "action": "取消"
+        },
+        {
+          "name": "恢复默认",
+          "message": "确认后重置全部键盘和鼠标绑定。",
+          "action": "确认重置"
+        },
+        {
+          "name": "已保存",
+          "message": "绑定修改后立即保存。",
+          "action": "关闭"
+        }
+      ]
+    },
+    {
+      "screenId": "49-settings-data",
+      "title": "设置 · 导入数据",
+      "scope": "implemented",
+      "states": [
+        {
+          "name": "未加载",
+          "message": "显示缺失类别与可用入口。",
+          "action": "导入"
+        },
+        {
+          "name": "包无效",
+          "message": "显示格式、路径或资源检查错误。",
+          "action": "重新选择"
+        },
+        {
+          "name": "部分成功",
+          "message": "分别显示成功和失败的类别。",
+          "action": "查看报告"
+        },
+        {
+          "name": "已加载",
+          "message": "显示实际包名与生效状态。",
+          "action": "关闭"
+        }
+      ]
+    },
+    {
+      "screenId": "50-settings-mods",
+      "title": "设置 · 模组",
+      "scope": "implemented",
+      "states": [
+        {
+          "name": "无模组",
+          "message": "mods 目录尚无可用模组。",
+          "action": "刷新"
+        },
+        {
+          "name": "已启用",
+          "message": "启用状态立即应用。",
+          "action": "关闭"
+        },
+        {
+          "name": "启动失败",
+          "message": "显示所属模组与错误原因。",
+          "action": "查看错误"
+        },
+        {
+          "name": "已停用",
+          "message": "关闭该模组并更新状态。",
+          "action": "关闭"
+        }
+      ]
+    },
+    {
+      "screenId": "51-import-assets",
+      "title": "资源导入 · 进度与结果",
+      "scope": "implemented",
+      "states": [
+        {
+          "name": "无有效输入",
+          "message": "选择来源与至少一种资源类别。",
+          "action": "浏览"
+        },
+        {
+          "name": "导入中",
+          "message": "读取游戏文件并生成资源包，锁定重复提交。",
+          "action": "等待"
+        },
+        {
+          "name": "部分完成",
+          "message": "逐类别列出缺失与失败。",
+          "action": "查看报告"
+        },
+        {
+          "name": "导入失败",
+          "message": "保留来源选择并显示原因。",
+          "action": "重试"
+        },
+        {
+          "name": "成功",
+          "message": "列出已生成资源包与激活结果。",
+          "action": "返回主菜单"
+        }
+      ]
+    },
+    {
+      "screenId": "52-updates",
+      "title": "检查更新",
+      "scope": "implemented",
+      "states": [
+        {
+          "name": "检查中",
+          "message": "等待版本检查结果。",
+          "action": "等待"
+        },
+        {
+          "name": "发现更新",
+          "message": "显示当前与可用版本。",
+          "action": "下载页面"
+        },
+        {
+          "name": "已是最新",
+          "message": "显示已完成检查的结果。",
+          "action": "关闭"
+        },
+        {
+          "name": "失败",
+          "message": "显示检查失败原因。",
+          "action": "重试"
+        }
+      ]
+    },
+    {
+      "screenId": "53-help-about",
+      "title": "帮助与关于",
+      "scope": "implemented",
+      "states": [
+        {
+          "name": "控件帮助",
+          "message": "显示当前按钮与工具的用途。",
+          "action": "查看"
+        },
+        {
+          "name": "缺失文字",
+          "message": "说明帮助资料未导入。",
+          "action": "导入数据"
+        },
+        {
+          "name": "返回",
+          "message": "关闭后回到此前界面。",
+          "action": "关闭"
+        }
+      ]
+    },
+    {
+      "screenId": "54-library",
+      "title": "图书馆 · 阅读与思考",
+      "scope": "implemented",
+      "states": [
+        {
+          "name": "资源可用",
+          "message": "展示实际取得的阅读内容。",
+          "action": "阅读"
+        },
+        {
+          "name": "文字缺失",
+          "message": "图书馆文字缺失或无效。",
+          "action": "返回查询"
+        },
+        {
+          "name": "多个窗口",
+          "message": "阅读与思考按实际窗口关系显示。",
+          "action": "切换"
+        },
+        {
+          "name": "关闭",
+          "message": "返回建筑查询或城市。",
+          "action": "关闭"
+        }
+      ]
+    },
+    {
+      "screenId": "55-disasters",
+      "title": "灾害与应急调度",
+      "scope": "implemented",
+      "states": [
+        {
+          "name": "事件开始",
+          "message": "显示事件类型和受影响位置。",
+          "action": "前往"
+        },
+        {
+          "name": "应急调度",
+          "message": "选择消防、警务等适用单位。",
+          "action": "部署"
+        },
+        {
+          "name": "禁止灾害",
+          "message": "勾选后显示当前城市选项。",
+          "action": "返回"
+        },
+        {
+          "name": "附加灾害",
+          "message": "普通灾害菜单可选择熔毁、微波、火山等附加事件。",
+          "action": "选择灾害"
+        }
+      ]
+    },
+    {
+      "screenId": "56-citizen-objection",
+      "title": "市民异议与森林保护抗议",
+      "scope": "implemented",
+      "states": [
+        {
+          "name": "建筑异议",
+          "message": "显示扰民提示与本次操作结果。",
+          "action": "知道了"
+        },
+        {
+          "name": "森林抗议",
+          "message": "显示砍伐森林引发的抗议说明。",
+          "action": "知道了"
+        },
+        {
+          "name": "资源缺失",
+          "message": "事件配图缺失时保留文字说明。",
+          "action": "关闭"
+        }
+      ]
+    },
+    {
+      "screenId": "57-military-proposal",
+      "title": "军事基地提案",
+      "scope": "implemented",
+      "states": [
+        {
+          "name": "待决定",
+          "message": "提案尚未处理，等待市长选择。",
+          "action": "选择"
+        },
+        {
+          "name": "已接受",
+          "message": "显示实际基地类型或无可用地点的结果。",
+          "action": "返回城市"
+        },
+        {
+          "name": "已拒绝",
+          "message": "记录拒绝并恢复模拟。",
+          "action": "返回城市"
+        },
+        {
+          "name": "处理失败",
+          "message": "保留待定提案并显示原因。",
+          "action": "重试"
+        }
+      ]
+    },
+    {
+      "screenId": "58-milestone",
+      "title": "城市里程碑与奖励通知",
+      "scope": "implemented",
+      "states": [
+        {
+          "name": "新奖励",
+          "message": "显示解锁说明与建造入口。",
+          "action": "查看"
+        },
+        {
+          "name": "已通知",
+          "message": "同一事件不重复展示待领取文案。",
+          "action": "关闭"
+        },
+        {
+          "name": "条件不足",
+          "message": "奖励目录中显示真实未解锁条件。",
+          "action": "查看条件"
+        }
+      ]
+    },
+    {
+      "screenId": "59-scurk-editor",
+      "title": "SCURK · 图块编辑",
+      "scope": "implemented",
+      "states": [
+        {
+          "name": "空项目",
+          "message": "打开图块集或新建编辑项目。",
+          "action": "打开"
+        },
+        {
+          "name": "已修改",
+          "message": "标题显示未保存标记。",
+          "action": "保存"
+        },
+        {
+          "name": "撤销重做",
+          "message": "按编辑历史更新画布。",
+          "action": "撤销"
+        },
+        {
+          "name": "退出确认",
+          "message": "未保存更改需要确认。",
+          "action": "保存并返回"
+        }
+      ]
+    },
+    {
+      "screenId": "60-scurk-browser",
+      "title": "SCURK · 图块浏览",
+      "scope": "implemented",
+      "states": [
+        {
+          "name": "无匹配",
+          "message": "搜索没有匹配对象。",
+          "action": "清除搜索"
+        },
+        {
+          "name": "已选择",
+          "message": "显示对象名、编号与预览。",
+          "action": "编辑"
+        },
+        {
+          "name": "缺少图像",
+          "message": "对象图块资源不可用。",
+          "action": "查看说明"
+        }
+      ]
+    },
+    {
+      "screenId": "61-scurk-metadata",
+      "title": "SCURK · 图层与元数据",
+      "scope": "implemented",
+      "states": [
+        {
+          "name": "项目保存",
+          "message": "保留图层、历史与元数据。",
+          "action": "保存"
+        },
+        {
+          "name": "平面导出",
+          "message": "导出图像不等于保留完整编辑工程。",
+          "action": "导出"
+        },
+        {
+          "name": "名称变更",
+          "message": "对象名称提交后更新列表。",
+          "action": "保存名称"
+        },
+        {
+          "name": "格式错误",
+          "message": "显示不支持或不可读取的项目数据。",
+          "action": "返回"
+        }
+      ]
+    },
+    {
+      "screenId": "62-scurk-pick-copy",
+      "title": "SCURK · 拾取与复制",
+      "scope": "implemented",
+      "states": [
+        {
+          "name": "无来源",
+          "message": "先打开一个源图块集。",
+          "action": "选择来源"
+        },
+        {
+          "name": "存在差异",
+          "message": "比较源与目标后选择复制。",
+          "action": "查看差异"
+        },
+        {
+          "name": "复制完成",
+          "message": "更新目标对象与编辑历史。",
+          "action": "返回编辑"
+        },
+        {
+          "name": "取消",
+          "message": "保留原对象不变。",
+          "action": "取消"
+        }
+      ]
+    },
+    {
+      "screenId": "63-scurk-place-print",
+      "title": "SCURK · 放置与打印",
+      "scope": "implemented",
+      "states": [
+        {
+          "name": "选中对象",
+          "message": "在城市中定位并放置所选对象。",
+          "action": "放置"
+        },
+        {
+          "name": "不可放置",
+          "message": "目标不满足对象放置规则。",
+          "action": "重新定位"
+        },
+        {
+          "name": "已放置",
+          "message": "更新城市图块并加入历史。",
+          "action": "继续放置"
+        },
+        {
+          "name": "无城市",
+          "message": "先打开或建立城市工作区。",
+          "action": "返回"
+        }
+      ]
+    },
+    {
+      "screenId": "64-scurk-print",
+      "title": "SCURK · 打印与 PDF",
+      "scope": "implemented",
+      "states": [
+        {
+          "name": "无页面",
+          "message": "尚未选择输出页面。",
+          "action": "选择页面"
+        },
+        {
+          "name": "预览更新",
+          "message": "设置变化后更新页数与预览。",
+          "action": "查看"
+        },
+        {
+          "name": "保存成功",
+          "message": "显示实际输出位置。",
+          "action": "关闭"
+        },
+        {
+          "name": "保存失败",
+          "message": "保留选项并显示错误原因。",
+          "action": "重试"
+        }
+      ]
+    },
+    {
+      "screenId": "65-scurk-recovery",
+      "title": "SCURK · 工程恢复与导入导出",
+      "scope": "implemented",
+      "states": [
+        {
+          "name": "可恢复",
+          "message": "恢复文件存在时提供恢复或忽略。",
+          "action": "恢复"
+        },
+        {
+          "name": "忽略恢复",
+          "message": "忽略会重命名恢复文件，保留后续手动恢复入口。",
+          "action": "忽略"
+        },
+        {
+          "name": "导入失败",
+          "message": "格式或调色板不满足时显示原因。",
+          "action": "重选"
+        },
+        {
+          "name": "导出完成",
+          "message": "显示所选视图与真实文件位置。",
+          "action": "返回编辑"
+        }
+      ]
+    },
+    {
+      "screenId": "66-debug",
+      "title": "调试窗口",
+      "scope": "developer",
+      "states": [
+        {
+          "name": "未启用",
+          "message": "普通模式隐藏开发者入口。",
+          "action": "返回"
+        },
+        {
+          "name": "暂停单步",
+          "message": "手动推进并刷新指标。",
+          "action": "单步"
+        },
+        {
+          "name": "无城市",
+          "message": "城市相关页签显示不可用。",
+          "action": "打开城市"
+        },
+        {
+          "name": "错误",
+          "message": "显示具体调试操作回执。",
+          "action": "查看"
+        }
+      ]
+    },
+    {
+      "screenId": "67-console",
+      "title": "脚本控制台",
+      "scope": "developer",
+      "states": [
+        {
+          "name": "空输出",
+          "message": "暂无控制台日志。",
+          "action": "输入指令"
+        },
+        {
+          "name": "执行成功",
+          "message": "显示返回值与执行来源。",
+          "action": "继续"
+        },
+        {
+          "name": "执行错误",
+          "message": "突出错误信息和所属上下文。",
+          "action": "查看错误"
+        },
+        {
+          "name": "上下文不可用",
+          "message": "脚本运行时或模组未加载。",
+          "action": "返回"
+        }
+      ]
+    },
+    {
+      "screenId": "68-file-operations",
+      "title": "保存、重命名与导出",
+      "scope": "implemented",
+      "states": [
+        {
+          "name": "首次保存",
+          "message": "选择目标路径与格式。",
+          "action": "保存"
+        },
+        {
+          "name": "覆盖确认",
+          "message": "目标文件存在时确认覆盖。",
+          "action": "确认覆盖"
+        },
+        {
+          "name": "升级确认",
+          "message": "明确升级为 SC2X 及兼容性变化。",
+          "action": "确认升级"
+        },
+        {
+          "name": "保存失败",
+          "message": "保留城市与输入，显示路径错误。",
+          "action": "重试"
+        },
+        {
+          "name": "保存成功",
+          "message": "显示实际保存路径和格式。",
+          "action": "返回城市"
+        }
+      ]
+    },
+    {
+      "screenId": "69-confirmation",
+      "title": "通用确认 · 未保存更改",
+      "scope": "implemented",
+      "states": [
+        {
+          "name": "保存",
+          "message": "保存成功后执行原操作。",
+          "action": "保存"
+        },
+        {
+          "name": "放弃",
+          "message": "丢弃未保存更改后继续。",
+          "action": "不保存"
+        },
+        {
+          "name": "取消",
+          "message": "留在当前城市或编辑器。",
+          "action": "取消"
+        },
+        {
+          "name": "保存失败",
+          "message": "保持确认流程，不继续离开。",
+          "action": "重试"
+        }
+      ]
+    },
+    {
+      "screenId": "70-errors",
+      "title": "异常、空态与条件不足",
+      "scope": "assumption",
+      "states": [
+        {
+          "name": "空状态",
+          "message": "当前没有可展示的内容。",
+          "action": "返回"
+        },
+        {
+          "name": "未解锁",
+          "message": "明确显示年份或其他条件。",
+          "action": "查看条件"
+        },
+        {
+          "name": "资金不足",
+          "message": "列出所需与当前资金。",
+          "action": "查看预算"
+        },
+        {
+          "name": "不可恢复错误",
+          "message": "保留错误原因并提供安全返回。",
+          "action": "返回主菜单"
+        }
+      ]
+    },
+    {
+      "screenId": "X01-land-use-first",
+      "title": "土地利用分析 · 1 / 2",
+      "scope": "implemented",
+      "states": [
+        {
+          "name": "无效城市",
+          "message": "尚未打开城市，打开后可查看用地统计。",
+          "action": "返回查询"
+        },
+        {
+          "name": "正常",
+          "message": "按土地用途查看面积与占比。",
+          "action": "返回查询"
+        }
+      ]
+    },
+    {
+      "screenId": "X02-land-use-second",
+      "title": "土地利用分析 · 2 / 2",
+      "scope": "implemented",
+      "states": [
+        {
+          "name": "无效城市",
+          "message": "尚未打开城市，打开后可查看用地统计。",
+          "action": "返回查询"
+        },
+        {
+          "name": "正常",
+          "message": "按土地用途查看面积与占比。",
+          "action": "返回查询"
+        }
+      ]
+    },
+    {
+      "screenId": "X03-annual-budget",
+      "title": "年度预算 · 结算复核",
+      "scope": "implemented",
+      "states": [
+        {
+          "name": "复核中",
+          "message": "审阅上年累计，并显示结算后资金。",
+          "action": "确认预算继续"
+        },
+        {
+          "name": "资金告警",
+          "message": "负金额使用告警色，保留预算明细入口。",
+          "action": "查看预算"
+        }
+      ]
+    },
+    {
+      "screenId": "X04-monthly-budget-first",
+      "title": "财政逐月历史 · 上半年",
+      "scope": "implemented",
+      "states": [
+        {
+          "name": "已记录",
+          "message": "已发生月份标记为已记录。",
+          "action": "查看"
+        },
+        {
+          "name": "预测",
+          "message": "其后月份标记为预测，累计按月延续。",
+          "action": "查看"
+        }
+      ]
+    },
+    {
+      "screenId": "X05-monthly-budget-second",
+      "title": "财政逐月历史 · 下半年",
+      "scope": "implemented",
+      "states": [
+        {
+          "name": "已记录",
+          "message": "已发生月份标记为已记录。",
+          "action": "查看"
+        },
+        {
+          "name": "预测",
+          "message": "其后月份标记为预测，累计按月延续。",
+          "action": "查看"
+        }
+      ]
+    },
+    {
+      "screenId": "X06-bonds-complete",
+      "title": "债券 · 本金与年利息",
+      "scope": "implemented",
+      "states": [
+        {
+          "name": "没有债务",
+          "message": "清空列表，禁用偿还入口。",
+          "action": "发行债券"
+        },
+        {
+          "name": "资金不足",
+          "message": "不足$10,000时禁用偿还。",
+          "action": "返回预算"
+        },
+        {
+          "name": "债券上限",
+          "message": "50笔时禁用发行入口。",
+          "action": "返回预算"
+        }
+      ]
+    },
+    {
+      "screenId": "X07-bond-issue",
+      "title": "确认发行债券",
+      "scope": "implemented",
+      "states": [
+        {
+          "name": "待确认",
+          "message": "保留当前请求的金额与利率。",
+          "action": "确认发行"
+        },
+        {
+          "name": "取消",
+          "message": "不执行本次债券操作。",
+          "action": "返回债券"
+        }
+      ]
+    },
+    {
+      "screenId": "X08-bond-repay",
+      "title": "确认偿还债券",
+      "scope": "implemented",
+      "states": [
+        {
+          "name": "待确认",
+          "message": "保留当前请求的金额与利率。",
+          "action": "确认偿还"
+        },
+        {
+          "name": "取消",
+          "message": "不执行本次债券操作。",
+          "action": "返回债券"
+        }
+      ]
+    },
+    {
+      "screenId": "X09-tile-set-load",
+      "title": "载入图块集 · Tile Set",
+      "scope": "implemented",
+      "states": [
+        {
+          "name": "没有选择",
+          "message": "载入入口不可用。",
+          "action": "浏览目录"
+        },
+        {
+          "name": "读取失败",
+          "message": "显示原因并继续保留当前有效图集。",
+          "action": "重新选择"
+        },
+        {
+          "name": "成功",
+          "message": "更新当前城市外观与图集标识。",
+          "action": "返回城市"
+        }
+      ]
+    },
+    {
+      "screenId": "X10-tile-set-restore",
+      "title": "恢复原作图块集",
+      "scope": "assumption",
+      "states": [
+        {
+          "name": "原作包不可用",
+          "message": "资源未就绪时说明缺失类别。",
+          "action": "导入数据"
+        },
+        {
+          "name": "恢复成功",
+          "message": "使用原作图块集刷新城市视图。",
+          "action": "返回城市"
+        }
+      ]
+    },
+    {
+      "screenId": "X11-power-coal",
+      "title": "燃煤电厂 · 设施详情",
+      "scope": "implemented",
+      "states": [
+        {
+          "name": "可建造",
+          "message": "资金与地形满足后，选择建筑位置。",
+          "action": "选择建造"
+        },
+        {
+          "name": "资金不足",
+          "message": "当前资金不足以建造本设施。",
+          "action": "查看预算"
+        },
+        {
+          "name": "位置无效",
+          "message": "此处不满足占地或地形条件。",
+          "action": "调整位置"
+        }
+      ]
+    },
+    {
+      "screenId": "X12-power-hydro",
+      "title": "水力电厂 · 设施详情",
+      "scope": "implemented",
+      "states": [
+        {
+          "name": "可建造",
+          "message": "资金与地形满足后，选择建筑位置。",
+          "action": "选择建造"
+        },
+        {
+          "name": "资金不足",
+          "message": "当前资金不足以建造本设施。",
+          "action": "查看预算"
+        },
+        {
+          "name": "位置无效",
+          "message": "此处不满足占地或地形条件。",
+          "action": "调整位置"
+        }
+      ]
+    },
+    {
+      "screenId": "X13-power-oil",
+      "title": "燃油电厂 · 设施详情",
+      "scope": "implemented",
+      "states": [
+        {
+          "name": "可建造",
+          "message": "资金与地形满足后，选择建筑位置。",
+          "action": "选择建造"
+        },
+        {
+          "name": "资金不足",
+          "message": "当前资金不足以建造本设施。",
+          "action": "查看预算"
+        },
+        {
+          "name": "位置无效",
+          "message": "此处不满足占地或地形条件。",
+          "action": "调整位置"
+        }
+      ]
+    },
+    {
+      "screenId": "X14-power-gas",
+      "title": "燃气电厂 · 设施详情",
+      "scope": "implemented",
+      "states": [
+        {
+          "name": "条件可用",
+          "message": "检查资金、占地和地形后选位置。",
+          "action": "选择建造"
+        },
+        {
+          "name": "未解锁",
+          "message": "解锁对应科技后才能建造。",
+          "action": "返回"
+        },
+        {
+          "name": "落点无效",
+          "message": "按实际建造命令显示原因。",
+          "action": "调整位置"
+        }
+      ]
+    },
+    {
+      "screenId": "X15-power-nuclear",
+      "title": "核电厂 · 设施详情",
+      "scope": "implemented",
+      "states": [
+        {
+          "name": "条件可用",
+          "message": "检查资金、占地和地形后选位置。",
+          "action": "选择建造"
+        },
+        {
+          "name": "未解锁",
+          "message": "解锁对应科技后才能建造。无核区条例开启时无法新建核电厂。",
+          "action": "返回"
+        },
+        {
+          "name": "落点无效",
+          "message": "按实际建造命令显示原因。",
+          "action": "调整位置"
+        }
+      ]
+    },
+    {
+      "screenId": "X16-power-wind",
+      "title": "风力电厂 · 设施详情",
+      "scope": "implemented",
+      "states": [
+        {
+          "name": "条件可用",
+          "message": "检查资金、占地和地形后选位置。",
+          "action": "选择建造"
+        },
+        {
+          "name": "未解锁",
+          "message": "解锁对应科技后才能建造。",
+          "action": "返回"
+        },
+        {
+          "name": "落点无效",
+          "message": "按实际建造命令显示原因。",
+          "action": "调整位置"
+        }
+      ]
+    },
+    {
+      "screenId": "X17-power-solar",
+      "title": "太阳能电厂 · 设施详情",
+      "scope": "implemented",
+      "states": [
+        {
+          "name": "条件可用",
+          "message": "检查资金、占地和地形后选位置。",
+          "action": "选择建造"
+        },
+        {
+          "name": "未解锁",
+          "message": "解锁对应科技后才能建造。",
+          "action": "返回"
+        },
+        {
+          "name": "落点无效",
+          "message": "按实际建造命令显示原因。",
+          "action": "调整位置"
+        }
+      ]
+    },
+    {
+      "screenId": "X18-power-microwave",
+      "title": "微波电厂 · 设施详情",
+      "scope": "implemented",
+      "states": [
+        {
+          "name": "条件可用",
+          "message": "检查资金、占地和地形后选位置。",
+          "action": "选择建造"
+        },
+        {
+          "name": "未解锁",
+          "message": "解锁对应科技后才能建造。",
+          "action": "返回"
+        },
+        {
+          "name": "落点无效",
+          "message": "按实际建造命令显示原因。",
+          "action": "调整位置"
+        }
+      ]
+    },
+    {
+      "screenId": "X19-power-fusion",
+      "title": "聚变电厂 · 设施详情",
+      "scope": "implemented",
+      "states": [
+        {
+          "name": "条件可用",
+          "message": "检查资金、占地和地形后选位置。",
+          "action": "选择建造"
+        },
+        {
+          "name": "未解锁",
+          "message": "解锁对应科技后才能建造。",
+          "action": "返回"
+        },
+        {
+          "name": "落点无效",
+          "message": "按实际建造命令显示原因。",
+          "action": "调整位置"
+        }
+      ]
+    },
+    {
+      "screenId": "X20-arcology-plymouth",
+      "title": "普利茅斯生态城 · 建造详情",
+      "scope": "implemented",
+      "states": [
+        {
+          "name": "未解锁",
+          "message": "城市发展与科技条件满足后可选择建造。",
+          "action": "返回"
+        },
+        {
+          "name": "资金不足",
+          "message": "列出所需建造费与当前资金。",
+          "action": "预算"
+        },
+        {
+          "name": "可建造",
+          "message": "检查占地后进入位置选择。",
+          "action": "选择位置"
+        }
+      ]
+    },
+    {
+      "screenId": "X21-arcology-forest",
+      "title": "森林生态城 · 建造详情",
+      "scope": "implemented",
+      "states": [
+        {
+          "name": "未解锁",
+          "message": "城市发展与科技条件满足后可选择建造。",
+          "action": "返回"
+        },
+        {
+          "name": "资金不足",
+          "message": "列出所需建造费与当前资金。",
+          "action": "预算"
+        },
+        {
+          "name": "可建造",
+          "message": "检查占地后进入位置选择。",
+          "action": "选择位置"
+        }
+      ]
+    },
+    {
+      "screenId": "X22-arcology-darco",
+      "title": "达尔科生态城 · 建造详情",
+      "scope": "implemented",
+      "states": [
+        {
+          "name": "未解锁",
+          "message": "城市发展与科技条件满足后可选择建造。",
+          "action": "返回"
+        },
+        {
+          "name": "资金不足",
+          "message": "列出所需建造费与当前资金。",
+          "action": "预算"
+        },
+        {
+          "name": "可建造",
+          "message": "检查占地后进入位置选择。",
+          "action": "选择位置"
+        }
+      ]
+    },
+    {
+      "screenId": "X23-arcology-launch",
+      "title": "发射生态城 · 建造详情",
+      "scope": "implemented",
+      "states": [
+        {
+          "name": "未解锁",
+          "message": "城市发展与科技条件满足后可选择建造。",
+          "action": "返回"
+        },
+        {
+          "name": "资金不足",
+          "message": "列出所需建造费与当前资金。",
+          "action": "预算"
+        },
+        {
+          "name": "可建造",
+          "message": "检查占地后进入位置选择。",
+          "action": "选择位置"
+        }
+      ]
+    },
+    {
+      "screenId": "X24-scurk-palette",
+      "title": "SCURK · 索引色与纹理",
+      "scope": "implemented",
+      "states": [
+        {
+          "name": "全部颜色",
+          "message": "显示256色索引矩阵。",
+          "action": "选择颜色"
+        },
+        {
+          "name": "空色阶",
+          "message": "尚未选色阶时提示Shift选择顺序。",
+          "action": "选择颜色"
+        },
+        {
+          "name": "循环停止",
+          "message": "停止自动循环后允许单步。",
+          "action": "单步"
+        }
+      ]
+    },
+    {
+      "screenId": "X25-scurk-layers",
+      "title": "SCURK · 图层管理",
+      "scope": "implemented",
+      "states": [
+        {
+          "name": "已锁定",
+          "message": "保留显示，阻止该层像素编辑。",
+          "action": "解锁"
+        },
+        {
+          "name": "删除确认",
+          "message": "确认后删除所选图层。",
+          "action": "确认删除"
+        },
+        {
+          "name": "名称更改",
+          "message": "离开输入框后完成名称编辑。",
+          "action": "保存"
+        }
+      ]
+    },
+    {
+      "screenId": "X26-scurk-stamps",
+      "title": "SCURK · 印章库",
+      "scope": "implemented",
+      "states": [
+        {
+          "name": "没有选区",
+          "message": "保存选区不可用，说明先建立选区。",
+          "action": "返回画布"
+        },
+        {
+          "name": "已选印章",
+          "message": "以当前间距绘制。",
+          "action": "使用印章"
+        },
+        {
+          "name": "库为空",
+          "message": "不显示虚构旧印章。",
+          "action": "返回画布"
+        }
+      ]
+    },
+    {
+      "screenId": "X27-scurk-history",
+      "title": "SCURK · 编辑历史",
+      "scope": "implemented",
+      "states": [
+        {
+          "name": "无可撤销",
+          "message": "位于最初历史时禁用撤销。",
+          "action": "返回"
+        },
+        {
+          "name": "无可重做",
+          "message": "没有后续历史时禁用重做。",
+          "action": "返回"
+        },
+        {
+          "name": "选择历史",
+          "message": "按历史游标更新画布。",
+          "action": "返回画布"
+        }
+      ]
+    },
+    {
+      "screenId": "X28-scurk-context",
+      "title": "SCURK · 环境上下文预览",
+      "scope": "implemented",
+      "states": [
+        {
+          "name": "仅对象",
+          "message": "关闭网络与邻接对象，保留地形基准。",
+          "action": "显示网络"
+        },
+        {
+          "name": "环境预览",
+          "message": "显示网络、邻接与地形，检查落脚。",
+          "action": "返回编辑"
+        }
+      ]
+    },
+    {
+      "screenId": "X29-scurk-import-offset",
+      "title": "SCURK · 图像导入预览",
+      "scope": "implemented",
+      "states": [
+        {
+          "name": "落在画布内",
+          "message": "显示导入图与目标画布边界。",
+          "action": "确认导入"
+        },
+        {
+          "name": "发生裁切",
+          "message": "突出超出画布范围与裁切摘要。",
+          "action": "调整偏移"
+        },
+        {
+          "name": "格式错误",
+          "message": "保留原画布，显示读取原因。",
+          "action": "重新选择"
+        }
+      ]
+    },
+    {
+      "screenId": "X30-scurk-export-options",
+      "title": "SCURK · 导出格式与视图",
+      "scope": "implemented",
+      "states": [
+        {
+          "name": "格式已选",
+          "message": "格式与扩展名保持一致。",
+          "action": "导出"
+        },
+        {
+          "name": "动画GIF",
+          "message": "将调色板循环导出为动画。",
+          "action": "导出动画"
+        },
+        {
+          "name": "失败",
+          "message": "显示写入或格式原因。",
+          "action": "重新选择"
+        }
+      ]
+    },
+    {
+      "screenId": "X31-scurk-generate-views",
+      "title": "SCURK · 生成中小视图",
+      "scope": "implemented",
+      "states": [
+        {
+          "name": "未选择输出",
+          "message": "中图和小图都未勾选时禁用确认。",
+          "action": "返回"
+        },
+        {
+          "name": "仅中图",
+          "message": "仅更新中图视图。",
+          "action": "生成中图"
+        },
+        {
+          "name": "仅小图",
+          "message": "仅更新小图视图。",
+          "action": "生成小图"
+        },
+        {
+          "name": "两者",
+          "message": "更新两个目标视图。",
+          "action": "生成视图"
+        }
+      ]
+    },
+    {
+      "screenId": "X32-scurk-recover-confirm",
+      "title": "SCURK · 恢复自动保存工程",
+      "scope": "implemented",
+      "states": [
+        {
+          "name": "恢复",
+          "message": "读取恢复文件并标记已恢复。",
+          "action": "恢复工程"
+        },
+        {
+          "name": "稍后保留",
+          "message": "本次不恢复，保留供稍后处理。",
+          "action": "继续编辑"
+        },
+        {
+          "name": "忽略",
+          "message": "不加载；保留手动Recover Autosave入口。",
+          "action": "继续编辑"
+        }
+      ]
+    },
+    {
+      "screenId": "X33-scurk-drawing-options",
+      "title": "SCURK · 绘画与等距选项",
+      "scope": "implemented",
+      "states": [
+        {
+          "name": "锁定透明",
+          "message": "透明轮廓在绘画/擦除/选区编辑时保留。",
+          "action": "返回画布"
+        },
+        {
+          "name": "辅助线开启",
+          "message": "显示2:1等距参考。",
+          "action": "返回画布"
+        }
+      ]
+    },
+    {
+      "screenId": "X34-scurk-project-metadata",
+      "title": "SCURK · 工程元数据",
+      "scope": "implemented",
+      "states": [
+        {
+          "name": "待应用",
+          "message": "输入完成后提交元数据。",
+          "action": "应用"
+        },
+        {
+          "name": "已应用",
+          "message": "工程资料已更新。请保存工程以保留本次更改。",
+          "action": "返回编辑"
+        }
+      ]
+    },
+    {
+      "screenId": "X35-scurk-copy-confirm",
+      "title": "SCURK · 复制全部确认",
+      "scope": "implemented",
+      "states": [
+        {
+          "name": "存在差异",
+          "message": "差异图以粉色标出变化像素。",
+          "action": "确认复制全部"
+        },
+        {
+          "name": "无兼容目标",
+          "message": "不能以任意占地对象替换不兼容对象。",
+          "action": "返回选择"
+        }
+      ]
+    },
+    {
+      "screenId": "X36-city-speed",
+      "title": "模拟速度 · 五档选择",
+      "scope": "implemented",
+      "states": [
+        {
+          "name": "暂停",
+          "message": "HUD明确显示暂停，恢复时保留选择。",
+          "action": "继续"
+        },
+        {
+          "name": "模态阻止",
+          "message": "预算或确认窗口打开期间，城市暂时停止推进。",
+          "action": "关闭窗口"
+        }
+      ]
+    },
+    {
+      "screenId": "X37-view-camera-layers",
+      "title": "视角、图层与缩放",
+      "scope": "implemented",
+      "states": [
+        {
+          "name": "缩放上限",
+          "message": "达到上限禁用放大。",
+          "action": "缩小"
+        },
+        {
+          "name": "缩放下限",
+          "message": "达到下限禁用缩小。",
+          "action": "放大"
+        },
+        {
+          "name": "地下视图",
+          "message": "地下层开关与地上层分开。",
+          "action": "城市视图"
+        }
+      ]
+    },
+    {
+      "screenId": "X38-query-technical",
+      "title": "建筑查询 · 技术字段",
+      "scope": "implemented",
+      "states": [
+        {
+          "name": "无字段",
+          "message": "没有适用技术数据时显示空表。",
+          "action": "返回概览"
+        },
+        {
+          "name": "字段过长",
+          "message": "长文字支持完整tooltip。",
+          "action": "查看"
+        }
+      ]
+    },
+    {
+      "screenId": "X39-query-object",
+      "title": "建筑查询 · 移动对象",
+      "scope": "implemented",
+      "states": [
+        {
+          "name": "无移动对象",
+          "message": "当前格子没有移动对象记录。",
+          "action": "返回概览"
+        },
+        {
+          "name": "有对象",
+          "message": "字段和解释根据实际类型变化。",
+          "action": "查看"
+        }
+      ]
+    },
+    {
+      "screenId": "X40-city-rename",
+      "title": "重命名城市",
+      "scope": "implemented",
+      "states": [
+        {
+          "name": "名称有效",
+          "message": "确认后更新城市显示名。",
+          "action": "确认重命名"
+        },
+        {
+          "name": "名称不可用",
+          "message": "保留输入并显示实际校验原因。",
+          "action": "修改名称"
+        }
+      ]
+    },
+    {
+      "screenId": "X41-city-export-png",
+      "title": "导出城市 PNG",
+      "scope": "implemented",
+      "states": [
+        {
+          "name": "没有HD包",
+          "message": "隐藏HD细节选项。",
+          "action": "导出原图"
+        },
+        {
+          "name": "地下视图",
+          "message": "禁用标牌和移动物。",
+          "action": "导出地下"
+        },
+        {
+          "name": "尺寸过大",
+          "message": "不允许超出输出限制的尺寸。",
+          "action": "降低尺寸"
+        },
+        {
+          "name": "正在导出",
+          "message": "显示真实任务进度。",
+          "action": "等待"
+        }
+      ]
+    },
+    {
+      "screenId": "X42-city-upgrade-sc2x",
+      "title": "确认升级为 SC2X",
+      "scope": "implemented",
+      "states": [
+        {
+          "name": "已是SC2X",
+          "message": "已扩展城市不显示重复升级入口。",
+          "action": "返回城市"
+        },
+        {
+          "name": "转换成功",
+          "message": "进入另存副本流程。",
+          "action": "保存SC2X副本"
+        },
+        {
+          "name": "转换失败",
+          "message": "显示实际原因，保留当前城市。",
+          "action": "返回城市"
+        }
+      ]
+    },
+    {
+      "screenId": "X43-ordinances-1",
+      "title": "城市条例 · 1 / 3",
+      "scope": "implemented",
+      "states": [
+        {
+          "name": "条款说明",
+          "message": "选择条款后查看作用及当前年度费用。",
+          "action": "查看说明"
+        },
+        {
+          "name": "写入失败",
+          "message": "保留原条例状态并显示原因。",
+          "action": "重试"
+        }
+      ]
+    },
+    {
+      "screenId": "X44-ordinances-2",
+      "title": "城市条例 · 2 / 3",
+      "scope": "implemented",
+      "states": [
+        {
+          "name": "条款说明",
+          "message": "选择条款后查看作用及当前年度费用。",
+          "action": "查看说明"
+        },
+        {
+          "name": "写入失败",
+          "message": "保留原条例状态并显示原因。",
+          "action": "重试"
+        }
+      ]
+    },
+    {
+      "screenId": "X45-ordinances-3",
+      "title": "城市条例 · 3 / 3",
+      "scope": "implemented",
+      "states": [
+        {
+          "name": "条款说明",
+          "message": "选择条款后查看作用及当前年度费用。",
+          "action": "查看说明"
+        },
+        {
+          "name": "写入失败",
+          "message": "保留原条例状态并显示原因。",
+          "action": "重试"
+        }
+      ]
+    },
+    {
+      "screenId": "T-bulldozer-1",
+      "title": "工具目录 · 拆除与整地 1/2",
+      "scope": "implemented",
+      "states": []
+    },
+    {
+      "screenId": "T-bulldozer-2",
+      "title": "工具目录 · 拆除与整地 2/2",
+      "scope": "implemented",
+      "states": []
+    },
+    {
+      "screenId": "T-nature-1",
+      "title": "工具目录 · 自然景观",
+      "scope": "implemented",
+      "states": []
+    },
+    {
+      "screenId": "T-dispatch-1",
+      "title": "工具目录 · 救灾派遣",
+      "scope": "implemented",
+      "states": []
+    },
+    {
+      "screenId": "T-power-1",
+      "title": "工具目录 · 电力 1/2",
+      "scope": "implemented",
+      "states": []
+    },
+    {
+      "screenId": "T-power-2",
+      "title": "工具目录 · 电力 2/2",
+      "scope": "implemented",
+      "states": []
+    },
+    {
+      "screenId": "T-water-1",
+      "title": "工具目录 · 供水",
+      "scope": "implemented",
+      "states": []
+    },
+    {
+      "screenId": "T-rewards-1",
+      "title": "工具目录 · 奖励建筑 1/2",
+      "scope": "implemented",
+      "states": []
+    },
+    {
+      "screenId": "T-rewards-2",
+      "title": "工具目录 · 奖励建筑 2/2",
+      "scope": "implemented",
+      "states": []
+    },
+    {
+      "screenId": "T-roads-1",
+      "title": "工具目录 · 道路",
+      "scope": "implemented",
+      "states": []
+    },
+    {
+      "screenId": "T-rail-1",
+      "title": "工具目录 · 轨道交通",
+      "scope": "implemented",
+      "states": []
+    },
+    {
+      "screenId": "T-ports-1",
+      "title": "工具目录 · 港口与机场",
+      "scope": "implemented",
+      "states": []
+    },
+    {
+      "screenId": "T-residential-1",
+      "title": "工具目录 · 住宅分区",
+      "scope": "implemented",
+      "states": []
+    },
+    {
+      "screenId": "T-commercial-1",
+      "title": "工具目录 · 商业分区",
+      "scope": "implemented",
+      "states": []
+    },
+    {
+      "screenId": "T-industrial-1",
+      "title": "工具目录 · 工业分区",
+      "scope": "implemented",
+      "states": []
+    },
+    {
+      "screenId": "T-education-1",
+      "title": "工具目录 · 教育",
+      "scope": "implemented",
+      "states": []
+    },
+    {
+      "screenId": "T-services-1",
+      "title": "工具目录 · 市政服务",
+      "scope": "implemented",
+      "states": []
+    },
+    {
+      "screenId": "T-parks-1",
+      "title": "工具目录 · 游憩设施",
+      "scope": "implemented",
+      "states": []
+    },
+    {
+      "screenId": "T-signs-1",
+      "title": "工具目录 · 标牌",
+      "scope": "implemented",
+      "states": []
+    },
+    {
+      "screenId": "T-query-1",
+      "title": "工具目录 · 查询",
+      "scope": "implemented",
+      "states": []
+    },
+    {
+      "screenId": "T-centering-1",
+      "title": "工具目录 · 视角",
+      "scope": "implemented",
+      "states": []
+    },
+    {
+      "screenId": "M-structures",
+      "title": "城市地图 · 建筑结构",
+      "scope": "implemented",
+      "states": []
+    },
+    {
+      "screenId": "M-zones",
+      "title": "城市地图 · 分区",
+      "scope": "implemented",
+      "states": []
+    },
+    {
+      "screenId": "M-roads",
+      "title": "城市地图 · 道路",
+      "scope": "implemented",
+      "states": []
+    },
+    {
+      "screenId": "M-rail",
+      "title": "城市地图 · 铁路",
+      "scope": "implemented",
+      "states": []
+    },
+    {
+      "screenId": "M-traffic",
+      "title": "城市地图 · 交通量",
+      "scope": "implemented",
+      "states": []
+    },
+    {
+      "screenId": "M-power",
+      "title": "城市地图 · 供电",
+      "scope": "implemented",
+      "states": []
+    },
+    {
+      "screenId": "M-water",
+      "title": "城市地图 · 供水",
+      "scope": "implemented",
+      "states": []
+    },
+    {
+      "screenId": "M-density",
+      "title": "城市地图 · 人口密度",
+      "scope": "implemented",
+      "states": []
+    },
+    {
+      "screenId": "M-growth",
+      "title": "城市地图 · 增长速度",
+      "scope": "implemented",
+      "states": []
+    },
+    {
+      "screenId": "M-crime",
+      "title": "城市地图 · 犯罪率",
+      "scope": "implemented",
+      "states": []
+    },
+    {
+      "screenId": "M-police_power",
+      "title": "城市地图 · 警力覆盖",
+      "scope": "implemented",
+      "states": []
+    },
+    {
+      "screenId": "M-police_stations",
+      "title": "城市地图 · 警察局",
+      "scope": "implemented",
+      "states": []
+    },
+    {
+      "screenId": "M-pollution",
+      "title": "城市地图 · 污染",
+      "scope": "implemented",
+      "states": []
+    },
+    {
+      "screenId": "M-land_value",
+      "title": "城市地图 · 地价",
+      "scope": "implemented",
+      "states": []
+    },
+    {
+      "screenId": "M-fire_power",
+      "title": "城市地图 · 消防覆盖",
+      "scope": "implemented",
+      "states": []
+    },
+    {
+      "screenId": "M-fire_stations",
+      "title": "城市地图 · 消防站",
+      "scope": "implemented",
+      "states": []
+    },
+    {
+      "screenId": "M-schools",
+      "title": "城市地图 · 学校",
+      "scope": "implemented",
+      "states": []
+    },
+    {
+      "screenId": "M-colleges",
+      "title": "城市地图 · 学院",
+      "scope": "implemented",
+      "states": []
+    },
+    {
+      "screenId": "V-city",
+      "title": "等距视图 · 城市",
+      "scope": "implemented",
+      "states": []
+    },
+    {
+      "screenId": "V-underground",
+      "title": "等距视图 · 地下",
+      "scope": "implemented",
+      "states": []
+    },
+    {
+      "screenId": "V-density",
+      "title": "等距视图 · 人口密度",
+      "scope": "implemented",
+      "states": []
+    },
+    {
+      "screenId": "V-growth",
+      "title": "等距视图 · 增长速度",
+      "scope": "implemented",
+      "states": []
+    },
+    {
+      "screenId": "V-traffic",
+      "title": "等距视图 · 交通",
+      "scope": "implemented",
+      "states": []
+    },
+    {
+      "screenId": "V-pollution",
+      "title": "等距视图 · 污染",
+      "scope": "implemented",
+      "states": []
+    },
+    {
+      "screenId": "V-crime",
+      "title": "等距视图 · 犯罪",
+      "scope": "implemented",
+      "states": []
+    },
+    {
+      "screenId": "V-police_power",
+      "title": "等距视图 · 警力覆盖",
+      "scope": "implemented",
+      "states": []
+    },
+    {
+      "screenId": "V-fire_power",
+      "title": "等距视图 · 消防覆盖",
+      "scope": "implemented",
+      "states": []
+    },
+    {
+      "screenId": "V-land_value",
+      "title": "等距视图 · 地价",
+      "scope": "implemented",
+      "states": []
+    },
+    {
+      "screenId": "V-water",
+      "title": "等距视图 · 供水",
+      "scope": "implemented",
+      "states": []
+    },
+    {
+      "screenId": "V-power",
+      "title": "等距视图 · 供电",
+      "scope": "implemented",
+      "states": []
+    },
+    {
+      "screenId": "V-height",
+      "title": "等距视图 · 高度图",
+      "scope": "implemented",
+      "states": []
+    },
+    {
+      "screenId": "G-00",
+      "title": "城市趋势 · 城市规模",
+      "scope": "implemented",
+      "states": []
+    },
+    {
+      "screenId": "G-01",
+      "title": "城市趋势 · 居民",
+      "scope": "implemented",
+      "states": []
+    },
+    {
+      "screenId": "G-02",
+      "title": "城市趋势 · 商业",
+      "scope": "implemented",
+      "states": []
+    },
+    {
+      "screenId": "G-03",
+      "title": "城市趋势 · 工业",
+      "scope": "implemented",
+      "states": []
+    },
+    {
+      "screenId": "G-04",
+      "title": "城市趋势 · 交通",
+      "scope": "implemented",
+      "states": []
+    },
+    {
+      "screenId": "G-05",
+      "title": "城市趋势 · 污染",
+      "scope": "implemented",
+      "states": []
+    },
+    {
+      "screenId": "G-06",
+      "title": "城市趋势 · 城市价值",
+      "scope": "implemented",
+      "states": []
+    },
+    {
+      "screenId": "G-07",
+      "title": "城市趋势 · 犯罪",
+      "scope": "implemented",
+      "states": []
+    },
+    {
+      "screenId": "G-08",
+      "title": "城市趋势 · 供电百分比",
+      "scope": "implemented",
+      "states": []
+    },
+    {
+      "screenId": "G-09",
+      "title": "城市趋势 · 供水百分比",
+      "scope": "implemented",
+      "states": []
+    },
+    {
+      "screenId": "G-10",
+      "title": "城市趋势 · 健康",
+      "scope": "implemented",
+      "states": []
+    },
+    {
+      "screenId": "G-11",
+      "title": "城市趋势 · 教育",
+      "scope": "implemented",
+      "states": []
+    },
+    {
+      "screenId": "G-12",
+      "title": "城市趋势 · 失业",
+      "scope": "implemented",
+      "states": []
+    },
+    {
+      "screenId": "G-13",
+      "title": "城市趋势 · 国民生产总值",
+      "scope": "implemented",
+      "states": []
+    },
+    {
+      "screenId": "G-14",
+      "title": "城市趋势 · 全国人口",
+      "scope": "implemented",
+      "states": []
+    },
+    {
+      "screenId": "G-15",
+      "title": "城市趋势 · 联邦利率",
+      "scope": "implemented",
+      "states": []
+    },
+    {
+      "screenId": "O-0",
+      "title": "城市条例 · 财政",
+      "scope": "implemented",
+      "states": []
+    },
+    {
+      "screenId": "O-1",
+      "title": "城市条例 · 安全与健康",
+      "scope": "implemented",
+      "states": []
+    },
+    {
+      "screenId": "O-2",
+      "title": "城市条例 · 教育",
+      "scope": "implemented",
+      "states": []
+    },
+    {
+      "screenId": "O-3",
+      "title": "城市条例 · 推广",
+      "scope": "implemented",
+      "states": []
+    },
+    {
+      "screenId": "O-4",
+      "title": "城市条例 · 其他",
+      "scope": "implemented",
+      "states": []
+    },
+    {
+      "screenId": "G-selector-1",
+      "title": "图表指标选择 · 1 / 3",
+      "scope": "implemented",
+      "states": []
+    },
+    {
+      "screenId": "G-selector-2",
+      "title": "图表指标选择 · 2 / 3",
+      "scope": "implemented",
+      "states": []
+    },
+    {
+      "screenId": "G-selector-3",
+      "title": "图表指标选择 · 3 / 3",
+      "scope": "implemented",
+      "states": []
+    },
+    {
+      "screenId": "G-time-10",
+      "title": "城市趋势 · 10年",
+      "scope": "implemented",
+      "states": []
+    },
+    {
+      "screenId": "G-time-100",
+      "title": "城市趋势 · 100年",
+      "scope": "implemented",
+      "states": []
+    },
+    {
+      "screenId": "I-ratios-1",
+      "title": "产业比例 · 1 / 2",
+      "scope": "implemented",
+      "states": []
+    },
+    {
+      "screenId": "I-ratios-2",
+      "title": "产业比例 · 2 / 2",
+      "scope": "implemented",
+      "states": []
+    },
+    {
+      "screenId": "I-tax-1",
+      "title": "附加税率 · 1 / 2",
+      "scope": "implemented",
+      "states": []
+    },
+    {
+      "screenId": "I-tax-2",
+      "title": "附加税率 · 2 / 2",
+      "scope": "implemented",
+      "states": []
+    },
+    {
+      "screenId": "I-demand-1",
+      "title": "产业需求 · 1 / 2",
+      "scope": "implemented",
+      "states": []
+    },
+    {
+      "screenId": "I-demand-2",
+      "title": "产业需求 · 2 / 2",
+      "scope": "implemented",
+      "states": []
+    },
+    {
+      "screenId": "E-disasters-1",
+      "title": "灾害事件目录 · 1 / 3",
+      "scope": "implemented",
+      "states": []
+    },
+    {
+      "screenId": "E-disasters-2",
+      "title": "灾害事件目录 · 2 / 3",
+      "scope": "implemented",
+      "states": []
+    },
+    {
+      "screenId": "E-disasters-3",
+      "title": "灾害事件目录 · 3 / 3",
+      "scope": "implemented",
+      "states": []
+    },
+    {
+      "screenId": "D-simulation",
+      "title": "调试 · 模拟耗时",
+      "scope": "developer",
+      "states": [
+        {
+          "name": "尚无样本",
+          "message": "运行模拟后记录各日任务的耗时。",
+          "action": "关闭"
+        },
+        {
+          "name": "详细计时",
+          "message": "逐格计时会增加成长扫描的开销。",
+          "action": "关闭详细计时"
+        }
+      ]
+    },
+    {
+      "screenId": "D-metrics",
+      "title": "调试 · 指标与内存",
+      "scope": "developer",
+      "states": [
+        {
+          "name": "无运行数据",
+          "message": "尚未连接城市模拟，数值显示为—。",
+          "action": "关闭"
+        }
+      ]
+    },
+    {
+      "screenId": "D-microsims",
+      "title": "调试 · MicroSims",
+      "scope": "developer",
+      "states": [
+        {
+          "name": "记录展开",
+          "message": "按设施类型显示各统计字段。",
+          "action": "收起"
+        },
+        {
+          "name": "编辑值",
+          "message": "双击可编辑字段后提交，范围错误保留原值。",
+          "action": "撤销编辑"
+        },
+        {
+          "name": "没有匹配",
+          "message": "筛选结果为空。",
+          "action": "清除筛选"
+        }
+      ]
+    },
+    {
+      "screenId": "D-moving-things",
+      "title": "调试 · 移动物记录",
+      "scope": "developer",
+      "states": [
+        {
+          "name": "对象选中",
+          "message": "定位到移动物所在的地图格。",
+          "action": "定位对象"
+        },
+        {
+          "name": "字段编辑",
+          "message": "类型、方向与状态按对象类型解释。",
+          "action": "提交"
+        },
+        {
+          "name": "空记录",
+          "message": "包含空记录时显示未使用槽位。",
+          "action": "隐藏空记录"
+        }
+      ]
+    },
+    {
+      "screenId": "D-tile-counts",
+      "title": "调试 · 图块数量",
+      "scope": "developer",
+      "states": [
+        {
+          "name": "计数一致",
+          "message": "地图格数与保存计数一致。",
+          "action": "查看"
+        },
+        {
+          "name": "计数差异",
+          "message": "突出差异行，保留两份数值。",
+          "action": "查看说明"
+        },
+        {
+          "name": "隐藏空项",
+          "message": "未使用图块不显示。",
+          "action": "包含空项"
+        }
+      ]
+    },
+    {
+      "screenId": "D-state",
+      "title": "调试 · 模拟内部状态",
+      "scope": "developer",
+      "states": [
+        {
+          "name": "尚未首次扫描",
+          "message": "初始扫描前，部分使用率为−1。",
+          "action": "继续模拟"
+        },
+        {
+          "name": "阻塞提示",
+          "message": "pending_interaction非空时等待玩家处理。",
+          "action": "查看提示"
+        },
+        {
+          "name": "终局",
+          "message": "terminal_state为真时不再推进。",
+          "action": "关闭"
+        }
+      ]
+    },
+    {
+      "screenId": "D-actions",
+      "title": "调试 · 模拟与测试操作",
+      "scope": "developer",
+      "states": [
+        {
+          "name": "指定日期",
+          "message": "到达目标日期后暂停；提前暂停则取消运行。",
+          "action": "运行到日期"
+        },
+        {
+          "name": "调试改动",
+          "message": "更改会进入当前城市保存。",
+          "action": "关闭"
+        },
+        {
+          "name": "无城市",
+          "message": "依赖城市的操作不可用。",
+          "action": "打开城市"
+        }
+      ]
+    },
+    {
+      "screenId": "D-steps",
+      "title": "调试 · 单步日志",
+      "scope": "developer",
+      "states": [
+        {
+          "name": "未暂停",
+          "message": "先暂停模拟再执行单步。",
+          "action": "暂停"
+        },
+        {
+          "name": "阶段完成",
+          "message": "记录耗时、变化格与资料块。",
+          "action": "下一阶段"
+        },
+        {
+          "name": "没有日志",
+          "message": "尚未执行单步。",
+          "action": "推进一个阶段"
+        }
+      ]
+    },
+    {
+      "screenId": "D-chunks",
+      "title": "调试 · 资料块与字节差异",
+      "scope": "developer",
+      "states": [
+        {
+          "name": "没有标记",
+          "message": "建立标记后才比较变化字节。",
+          "action": "标记当前字节"
+        },
+        {
+          "name": "发现变化",
+          "message": "高亮变化字节，可跳到前后变化。",
+          "action": "下一个变化"
+        },
+        {
+          "name": "导出完成",
+          "message": "文件写入调试资料块目录。",
+          "action": "关闭"
+        }
+      ]
+    },
+    {
+      "screenId": "D-misc",
+      "title": "调试 · MISC字值编辑",
+      "scope": "developer",
+      "states": [
+        {
+          "name": "只改字值",
+          "message": "修改不移动水面、地形或建筑格。",
+          "action": "确认编辑"
+        },
+        {
+          "name": "输入超范围",
+          "message": "保留旧值并显示错误。",
+          "action": "重新输入"
+        },
+        {
+          "name": "撤销",
+          "message": "恢复上次字节编辑。",
+          "action": "撤销编辑"
+        }
+      ]
+    },
+    {
+      "screenId": "D-scenario",
+      "title": "调试 · 剧本目标与灾害预览",
+      "scope": "developer",
+      "states": [
+        {
+          "name": "没有剧本",
+          "message": "当前城市没有启用剧本。",
+          "action": "返回城市"
+        },
+        {
+          "name": "目标未达成",
+          "message": "逐行突出尚未满足的要求。",
+          "action": "查看"
+        },
+        {
+          "name": "预览完成",
+          "message": "预览在模拟副本中执行，当前城市不改变。",
+          "action": "查看预览"
+        }
+      ]
+    }
+  ],
+  "notes": [
+    "状态卡是标题、说明与建议动作的美术预览，不等于每条分支已有独立整屏。",
+    "图表数值及文案为排版示例，必须在接入阶段绑定真实数据。",
+    "Trip Query与Tile Inspector要求调试模式；Console可从主菜单打开。"
+  ]
+}
