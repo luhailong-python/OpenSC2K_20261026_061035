@@ -1,0 +1,5154 @@
+{
+  "schemaVersion": 1,
+  "task": "OpenSC2K 道家城市经营 UI 美术",
+  "verifiedAt": "2026-10-26T06:18:01.977429-04:00",
+  "count": 51,
+  "referenceCanvas": [
+    1920,
+    1080
+  ],
+  "borderConvention": "Left, Bottom, Right, Top, in native source pixels",
+  "importDefaults": {
+    "textureType": "Sprite (2D and UI)",
+    "spriteMode": "Single",
+    "meshType": "FullRect",
+    "pixelsPerUnit": 100,
+    "pivot": [
+      0.5,
+      0.5
+    ],
+    "sRGB": true,
+    "alphaIsTransparency": true,
+    "filterMode": "Bilinear",
+    "wrapMode": "Clamp",
+    "mipmaps": false,
+    "compression": "None for acceptance; platform settings subject to Unity validation",
+    "maxTextureSize": "power of two >= longest source edge; avoid import downscaling"
+  },
+  "validation": "Decoded every PNG; copied hash verified; actual alpha statistics recorded. No Unity import or live runtime validation performed.",
+  "assets": [
+    {
+      "id": "panel_main",
+      "file": "assets/common/panel_main.png",
+      "source": "F:\\work\\image\\designs\\attribute-panels\\v2-painted\\unity-slices\\png\\window_frame.png",
+      "sourceRelativePath": "designs/attribute-panels/v2-painted/unity-slices/png/window_frame.png",
+      "sourceRepository": "F:\\work\\image",
+      "associationType": "直接复用",
+      "operation": "byte-for-byte copy; rename only",
+      "sha256": "7aba0f0d6834a5f70eeb29c4308d57f171594e3e9894921569fdd6a602720663",
+      "sourceSha256": "7aba0f0d6834a5f70eeb29c4308d57f171594e3e9894921569fdd6a602720663",
+      "width": 1546,
+      "height": 743,
+      "mode": "RGBA",
+      "alpha": {
+        "hasChannel": true,
+        "extrema": [
+          0,
+          255
+        ],
+        "transparentPixelCount": 18657,
+        "partialPixelCount": 13706
+      },
+      "borderLeftBottomRightTop": [
+        97,
+        74,
+        97,
+        99
+      ],
+      "pivot": [
+        0.5,
+        0.5
+      ],
+      "pixelsPerUnit": 100,
+      "spriteType": "Single",
+      "meshType": "FullRect",
+      "resizeAxes": "both",
+      "preserveAspect": false,
+      "purpose": "主窗口与通用弹窗",
+      "dynamicTextBaked": false,
+      "sourceRecord": "F:\\work\\image\\designs\\attribute-panels\\v2-painted\\unity-slices\\manifest.json",
+      "sourceEntry": {
+        "name": "window_frame",
+        "source": "qdao_ui_style_recut_v10/source/02-main-window.png",
+        "width": 1546,
+        "height": 743,
+        "sourceRectTopLeft": [
+          47,
+          68,
+          1578,
+          793
+        ],
+        "sourceRectNativeTopLeft": [
+          47,
+          68,
+          1578,
+          793
+        ],
+        "borderLeftBottomRightTop": [
+          97,
+          74,
+          97,
+          99
+        ],
+        "processing": "Nine-part mechanical assembly from new text-free painted art, preserving original Unity destination borders; no legacy skin pixels.",
+        "resourcePath": "UI/Ugui/AttributesPaintedV2/window_frame",
+        "containsDynamicText": false,
+        "containsStaticTitle": false,
+        "legacySourceContract": {
+          "source": "character",
+          "sourceRectTopLeft": [
+            128,
+            31,
+            1152,
+            554
+          ],
+          "sourceRectNativeTopLeft": [
+            172,
+            42,
+            1545,
+            743
+          ],
+          "processing": "Nine-part assembly from original gold corners/edges and blank paper; excludes all controls and data."
+        },
+        "artKey": "frame",
+        "cleanArtSize": [
+          1578,
+          793
+        ],
+        "cleanArtPixelSha256": "ec4d7009c2e294664bcc4c63c520742f4c60a7443c0e41a5f93f076d7c348191",
+        "sourceSha256": "5f94cdb6f8867323f20e5834349a9297d4df569b99f1da686b8bb9a6a365933b",
+        "sourceArtworkEntry": {
+          "file": "frame.png",
+          "size": [
+            1578,
+            793
+          ],
+          "source": "source/02-main-window.png",
+          "source_sha256": "5f94cdb6f8867323f20e5834349a9297d4df569b99f1da686b8bb9a6a365933b",
+          "source_box_xyxy": [
+            47,
+            68,
+            1625,
+            861
+          ],
+          "alpha_cleanup": "Strong magenta field plus a 3px fringe only; chroma-key coverage and magenta edge unmatting, opaque painted interiors, every disconnected foreground component retained",
+          "nine_slice": {
+            "left": 290,
+            "top": 200,
+            "right": 285,
+            "bottom": 205
+          }
+        },
+        "cropProvenance": "qdao_ui_style_recut_v10/artwork/index.json",
+        "destinationBordersLeftTopRightBottom": [
+          97,
+          99,
+          97,
+          74
+        ],
+        "preservedArtwork": false,
+        "transparentGuardPixels": 1,
+        "recutVersion": "v10",
+        "sha256": "7aba0f0d6834a5f70eeb29c4308d57f171594e3e9894921569fdd6a602720663"
+      },
+      "unityImportStatus": "suggested; not imported or validated in Unity for this project",
+      "originalModel": "unconfirmed: historical host-managed image_gen, parameters not exposed",
+      "originalQuality": "unconfirmed: historical host-managed image_gen, parameters not exposed",
+      "nativeDetailNote": "Reused exported slice. Pixel canvas is not a claim of original model-native detail; historical source crop/resample information retained in sourceEntry."
+    },
+    {
+      "id": "paper_tile",
+      "file": "assets/common/paper_tile.png",
+      "source": "F:\\work\\image\\designs\\attribute-panels\\v2-painted\\unity-slices\\png\\paper_tile.png",
+      "sourceRelativePath": "designs/attribute-panels/v2-painted/unity-slices/png/paper_tile.png",
+      "sourceRepository": "F:\\work\\image",
+      "associationType": "直接复用",
+      "operation": "byte-for-byte copy; rename only",
+      "sha256": "1e49b07c8c1fd508ab4798d3b68c28dd827b2421afa6438a15f6c81175d26992",
+      "sourceSha256": "1e49b07c8c1fd508ab4798d3b68c28dd827b2421afa6438a15f6c81175d26992",
+      "width": 375,
+      "height": 57,
+      "mode": "RGBA",
+      "alpha": {
+        "hasChannel": true,
+        "extrema": [
+          255,
+          255
+        ],
+        "transparentPixelCount": 0,
+        "partialPixelCount": 0
+      },
+      "borderLeftBottomRightTop": [
+        11,
+        11,
+        11,
+        11
+      ],
+      "pivot": [
+        0.5,
+        0.5
+      ],
+      "pixelsPerUnit": 100,
+      "spriteType": "Single",
+      "meshType": "FullRect",
+      "resizeAxes": "both",
+      "preserveAspect": false,
+      "purpose": "正文纸绢纹理",
+      "dynamicTextBaked": false,
+      "sourceRecord": "F:\\work\\image\\designs\\attribute-panels\\v2-painted\\unity-slices\\manifest.json",
+      "sourceEntry": {
+        "name": "paper_tile",
+        "source": "qdao_ui_style_recut_v10/source/03-content-window.png",
+        "width": 375,
+        "height": 57,
+        "sourceRectTopLeft": [
+          43,
+          68,
+          1586,
+          802
+        ],
+        "sourceRectNativeTopLeft": [
+          43,
+          68,
+          1586,
+          802
+        ],
+        "borderLeftBottomRightTop": [
+          11,
+          11,
+          11,
+          11
+        ],
+        "processing": "Text-free paper texture cropped from the clean center of the new painted panel, resampled to the contracted tile size.",
+        "resourcePath": "UI/Ugui/AttributesPaintedV2/paper_tile",
+        "containsDynamicText": false,
+        "containsStaticTitle": false,
+        "legacySourceContract": {
+          "source": "character",
+          "sourceRectTopLeft": [
+            862,
+            95,
+            280,
+            42
+          ],
+          "sourceRectNativeTopLeft": [
+            1157,
+            127,
+            375,
+            57
+          ],
+          "processing": "Exact native-pixel crop."
+        },
+        "artKey": "panel",
+        "cleanArtSize": [
+          1586,
+          802
+        ],
+        "cleanArtPixelSha256": "fc2821d9b8ce4aaa58e83301002e4ba91a5ea20eef7832e78d1c95636b6bc2d1",
+        "sourceSha256": "13dec555aecee13b7da0b32301b2339843aef3e813ee6373aede8db16f78dd22",
+        "sourceArtworkEntry": {
+          "file": "panel.png",
+          "size": [
+            1586,
+            802
+          ],
+          "source": "source/03-content-window.png",
+          "source_sha256": "13dec555aecee13b7da0b32301b2339843aef3e813ee6373aede8db16f78dd22",
+          "source_box_xyxy": [
+            43,
+            68,
+            1629,
+            870
+          ],
+          "alpha_cleanup": "Strong magenta field plus a 3px fringe only; chroma-key coverage and magenta edge unmatting, opaque painted interiors, every disconnected foreground component retained",
+          "nine_slice": {
+            "left": 180,
+            "top": 130,
+            "right": 180,
+            "bottom": 130
+          }
+        },
+        "cropProvenance": "qdao_ui_style_recut_v10/artwork/index.json",
+        "cleanArtCropXYXY": [
+          571,
+          305,
+          1015,
+          497
+        ],
+        "preservedArtwork": false,
+        "transparentGuardPixels": 0,
+        "recutVersion": "v10",
+        "sha256": "1e49b07c8c1fd508ab4798d3b68c28dd827b2421afa6438a15f6c81175d26992"
+      },
+      "unityImportStatus": "suggested; not imported or validated in Unity for this project",
+      "originalModel": "unconfirmed: historical host-managed image_gen, parameters not exposed",
+      "originalQuality": "unconfirmed: historical host-managed image_gen, parameters not exposed",
+      "nativeDetailNote": "Reused exported slice. Pixel canvas is not a claim of original model-native detail; historical source crop/resample information retained in sourceEntry."
+    },
+    {
+      "id": "title_plate",
+      "file": "assets/common/title_plate.png",
+      "source": "F:\\work\\image\\designs\\attribute-panels\\v2-painted\\unity-slices\\png\\title_plate.png",
+      "sourceRelativePath": "designs/attribute-panels/v2-painted/unity-slices/png/title_plate.png",
+      "sourceRepository": "F:\\work\\image",
+      "associationType": "直接复用",
+      "operation": "byte-for-byte copy; rename only",
+      "sha256": "b9a01536ef28813328ea538341925106c0b7fe84fe910af49e9b93abef8c96a8",
+      "sourceSha256": "b9a01536ef28813328ea538341925106c0b7fe84fe910af49e9b93abef8c96a8",
+      "width": 655,
+      "height": 110,
+      "mode": "RGBA",
+      "alpha": {
+        "hasChannel": true,
+        "extrema": [
+          0,
+          255
+        ],
+        "transparentPixelCount": 18755,
+        "partialPixelCount": 5178
+      },
+      "borderLeftBottomRightTop": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "pivot": [
+        0.5,
+        0.5
+      ],
+      "pixelsPerUnit": 100,
+      "spriteType": "Single",
+      "meshType": "FullRect",
+      "resizeAxes": "uniform",
+      "preserveAspect": true,
+      "purpose": "无字玉绿标题；仅等比",
+      "dynamicTextBaked": false,
+      "sourceRecord": "F:\\work\\image\\designs\\attribute-panels\\v2-painted\\unity-slices\\manifest.json",
+      "sourceEntry": {
+        "name": "title_plate",
+        "source": "qdao_ui_style_recut_v10/source/01-plates.png",
+        "width": 655,
+        "height": 110,
+        "sourceRectTopLeft": [
+          16,
+          905,
+          598,
+          199
+        ],
+        "sourceRectNativeTopLeft": [
+          16,
+          905,
+          598,
+          199
+        ],
+        "borderLeftBottomRightTop": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "processing": "Nine-part assembly of the new title artwork with continuous painted ends, integrated tassels, separate fixed center stamps and a text-free jade middle. Original whole-title sprite remains non-sliced at runtime.",
+        "resourcePath": "UI/Ugui/AttributesPaintedV2/title_plate",
+        "containsDynamicText": false,
+        "containsStaticTitle": false,
+        "legacySourceContract": {
+          "source": "character",
+          "sourceRectTopLeft": [
+            477,
+            0,
+            488,
+            82
+          ],
+          "sourceRectNativeTopLeft": [
+            640,
+            0,
+            655,
+            110
+          ],
+          "processing": "Original title ornament and taiji; lettering replaced from clean jade pixels."
+        },
+        "artKey": "title",
+        "cleanArtSize": [
+          598,
+          199
+        ],
+        "cleanArtPixelSha256": "5156dec42e2b7448260e78dfa1944a67797530d26bf1f2b30e6d9bccfe3cabcd",
+        "sourceSha256": "02e2156e95676c54b3e94fd2f71f31c176000b0cbdac1f0aa82201a980ee0af3",
+        "sourceArtworkEntry": {
+          "resize_mode": "nine_slice",
+          "file": "title.png",
+          "size": [
+            598,
+            199
+          ],
+          "source": "source/01-plates.png",
+          "source_sha256": "02e2156e95676c54b3e94fd2f71f31c176000b0cbdac1f0aa82201a980ee0af3",
+          "source_box_xyxy": [
+            16,
+            905,
+            614,
+            1104
+          ],
+          "nine_slice": {
+            "left": 146,
+            "top": 65,
+            "right": 145,
+            "bottom": 99
+          },
+          "alpha_cleanup": "Strong magenta field plus a 3px fringe only; chroma-key coverage and magenta edge unmatting, opaque painted interiors, every disconnected foreground component retained",
+          "edge_samples": {
+            "top": [
+              195,
+              0,
+              220,
+              65
+            ],
+            "bottom": [
+              195,
+              100,
+              220,
+              199
+            ]
+          },
+          "horizontal_center_sample": [
+            195,
+            0,
+            220,
+            199
+          ],
+          "fixed_stamps": [
+            {
+              "file": "title.stamp-0.png",
+              "source_box_xyxy": [
+                277,
+                13,
+                322,
+                45
+              ],
+              "anchor": "center-top"
+            },
+            {
+              "file": "title.stamp-1.png",
+              "source_box_xyxy": [
+                277,
+                137,
+                322,
+                161
+              ],
+              "anchor": "center-bottom"
+            }
+          ],
+          "extracted_hanging_parts": [
+            {
+              "file": "title.tassel-0.png",
+              "source_box_xyxy": [
+                23,
+                112,
+                62,
+                199
+              ],
+              "anchor": "bottom-left"
+            },
+            {
+              "file": "title.tassel-1.png",
+              "source_box_xyxy": [
+                541,
+                112,
+                581,
+                199
+              ],
+              "anchor": "bottom-right"
+            }
+          ]
+        },
+        "cropProvenance": "qdao_ui_style_recut_v10/artwork/index.json",
+        "assemblyBordersLeftTopRightBottom": [
+          92,
+          36,
+          92,
+          38
+        ],
+        "preservedArtwork": false,
+        "transparentGuardPixels": 1,
+        "recutVersion": "v10",
+        "sha256": "b9a01536ef28813328ea538341925106c0b7fe84fe910af49e9b93abef8c96a8"
+      },
+      "unityImportStatus": "suggested; not imported or validated in Unity for this project",
+      "originalModel": "unconfirmed: historical host-managed image_gen, parameters not exposed",
+      "originalQuality": "unconfirmed: historical host-managed image_gen, parameters not exposed",
+      "nativeDetailNote": "Reused exported slice. Pixel canvas is not a claim of original model-native detail; historical source crop/resample information retained in sourceEntry."
+    },
+    {
+      "id": "button_primary",
+      "file": "assets/common/button_primary.png",
+      "source": "F:\\work\\image\\designs\\attribute-panels\\v2-painted\\unity-slices\\png\\button_primary.png",
+      "sourceRelativePath": "designs/attribute-panels/v2-painted/unity-slices/png/button_primary.png",
+      "sourceRepository": "F:\\work\\image",
+      "associationType": "直接复用",
+      "operation": "byte-for-byte copy; rename only",
+      "sha256": "e9e5ada2210d1f57741a3955b7166002c0a41142a92a40f089125678c1c5a24e",
+      "sourceSha256": "e9e5ada2210d1f57741a3955b7166002c0a41142a92a40f089125678c1c5a24e",
+      "width": 376,
+      "height": 97,
+      "mode": "RGBA",
+      "alpha": {
+        "hasChannel": true,
+        "extrema": [
+          0,
+          255
+        ],
+        "transparentPixelCount": 8527,
+        "partialPixelCount": 2893
+      },
+      "borderLeftBottomRightTop": [
+        66,
+        30,
+        66,
+        30
+      ],
+      "pivot": [
+        0.5,
+        0.5
+      ],
+      "pixelsPerUnit": 100,
+      "spriteType": "Single",
+      "meshType": "FullRect",
+      "resizeAxes": "both",
+      "preserveAspect": false,
+      "purpose": "主要确认操作",
+      "dynamicTextBaked": false,
+      "sourceRecord": "F:\\work\\image\\designs\\attribute-panels\\v2-painted\\unity-slices\\manifest.json",
+      "sourceEntry": {
+        "name": "button_primary",
+        "source": "qdao_ui_style_recut_v10/source/01-plates.png",
+        "width": 376,
+        "height": 97,
+        "sourceRectTopLeft": [
+          16,
+          153,
+          597,
+          215
+        ],
+        "sourceRectNativeTopLeft": [
+          16,
+          153,
+          597,
+          215
+        ],
+        "borderLeftBottomRightTop": [
+          66,
+          30,
+          66,
+          30
+        ],
+        "processing": "Nine-part mechanical assembly from new text-free painted art, preserving original Unity destination borders; no legacy skin pixels.",
+        "resourcePath": "UI/Ugui/AttributesPaintedV2/button_primary",
+        "containsDynamicText": false,
+        "containsStaticTitle": false,
+        "legacySourceContract": {
+          "source": "character",
+          "sourceRectTopLeft": [
+            815,
+            483,
+            280,
+            72
+          ],
+          "sourceRectNativeTopLeft": [
+            1093,
+            648,
+            376,
+            97
+          ],
+          "processing": "Original gold scroll ends and jade plate; text removed from clean neighboring rows."
+        },
+        "artKey": "jade",
+        "cleanArtSize": [
+          597,
+          215
+        ],
+        "cleanArtPixelSha256": "dbc3665a315fe43f472697c7f96d10e94fea1f937cf2531c3fa5ce6b3346dffd",
+        "sourceSha256": "02e2156e95676c54b3e94fd2f71f31c176000b0cbdac1f0aa82201a980ee0af3",
+        "sourceArtworkEntry": {
+          "resize_mode": "nine_slice",
+          "file": "jade.png",
+          "size": [
+            597,
+            215
+          ],
+          "source": "source/01-plates.png",
+          "source_sha256": "02e2156e95676c54b3e94fd2f71f31c176000b0cbdac1f0aa82201a980ee0af3",
+          "source_box_xyxy": [
+            16,
+            153,
+            613,
+            368
+          ],
+          "nine_slice": {
+            "left": 144,
+            "top": 69,
+            "right": 144,
+            "bottom": 107
+          },
+          "alpha_cleanup": "Strong magenta field plus a 3px fringe only; chroma-key coverage and magenta edge unmatting, opaque painted interiors, every disconnected foreground component retained",
+          "extracted_hanging_parts": [
+            {
+              "file": "jade.tassel-0.png",
+              "source_box_xyxy": [
+                20,
+                116,
+                60,
+                214
+              ],
+              "anchor": "bottom-left"
+            },
+            {
+              "file": "jade.tassel-1.png",
+              "source_box_xyxy": [
+                539,
+                116,
+                578,
+                214
+              ],
+              "anchor": "bottom-right"
+            }
+          ]
+        },
+        "cropProvenance": "qdao_ui_style_recut_v10/artwork/index.json",
+        "destinationBordersLeftTopRightBottom": [
+          66,
+          30,
+          66,
+          30
+        ],
+        "preservedArtwork": false,
+        "transparentGuardPixels": 1,
+        "recutVersion": "v10",
+        "sha256": "e9e5ada2210d1f57741a3955b7166002c0a41142a92a40f089125678c1c5a24e"
+      },
+      "unityImportStatus": "suggested; not imported or validated in Unity for this project",
+      "originalModel": "unconfirmed: historical host-managed image_gen, parameters not exposed",
+      "originalQuality": "unconfirmed: historical host-managed image_gen, parameters not exposed",
+      "nativeDetailNote": "Reused exported slice. Pixel canvas is not a claim of original model-native detail; historical source crop/resample information retained in sourceEntry."
+    },
+    {
+      "id": "button_secondary",
+      "file": "assets/common/button_secondary.png",
+      "source": "F:\\work\\image\\designs\\attribute-panels\\v2-painted\\unity-slices\\png\\button_secondary.png",
+      "sourceRelativePath": "designs/attribute-panels/v2-painted/unity-slices/png/button_secondary.png",
+      "sourceRepository": "F:\\work\\image",
+      "associationType": "直接复用",
+      "operation": "byte-for-byte copy; rename only",
+      "sha256": "96fe5fe53fb30def6e5ee8931179911cfd6a21be1d092359f69d5941cb2999f5",
+      "sourceSha256": "96fe5fe53fb30def6e5ee8931179911cfd6a21be1d092359f69d5941cb2999f5",
+      "width": 271,
+      "height": 82,
+      "mode": "RGBA",
+      "alpha": {
+        "hasChannel": true,
+        "extrema": [
+          0,
+          255
+        ],
+        "transparentPixelCount": 3838,
+        "partialPixelCount": 2176
+      },
+      "borderLeftBottomRightTop": [
+        30,
+        27,
+        30,
+        27
+      ],
+      "pivot": [
+        0.5,
+        0.5
+      ],
+      "pixelsPerUnit": 100,
+      "spriteType": "Single",
+      "meshType": "FullRect",
+      "resizeAxes": "both",
+      "preserveAspect": false,
+      "purpose": "返回、取消、次要操作",
+      "dynamicTextBaked": false,
+      "sourceRecord": "F:\\work\\image\\designs\\attribute-panels\\v2-painted\\unity-slices\\manifest.json",
+      "sourceEntry": {
+        "name": "button_secondary",
+        "source": "qdao_ui_style_recut_v10/source/01-plates.png",
+        "width": 271,
+        "height": 82,
+        "sourceRectTopLeft": [
+          641,
+          153,
+          597,
+          180
+        ],
+        "sourceRectNativeTopLeft": [
+          641,
+          153,
+          597,
+          180
+        ],
+        "borderLeftBottomRightTop": [
+          30,
+          27,
+          30,
+          27
+        ],
+        "processing": "Nine-part mechanical assembly from new text-free painted art, preserving original Unity destination borders; no legacy skin pixels.",
+        "resourcePath": "UI/Ugui/AttributesPaintedV2/button_secondary",
+        "containsDynamicText": false,
+        "containsStaticTitle": false,
+        "legacySourceContract": {
+          "source": "character",
+          "sourceRectTopLeft": [
+            575,
+            488,
+            202,
+            61
+          ],
+          "sourceRectNativeTopLeft": [
+            771,
+            655,
+            271,
+            82
+          ],
+          "processing": "Original ivory button frame; text removed."
+        },
+        "artKey": "ivory",
+        "cleanArtSize": [
+          597,
+          180
+        ],
+        "cleanArtPixelSha256": "d7a2cb11e60f19a9013605f1bf11aac9eb423b2b550c1eb89af35dddc99aac12",
+        "sourceSha256": "02e2156e95676c54b3e94fd2f71f31c176000b0cbdac1f0aa82201a980ee0af3",
+        "sourceArtworkEntry": {
+          "resize_mode": "nine_slice",
+          "file": "ivory.png",
+          "size": [
+            597,
+            180
+          ],
+          "source": "source/01-plates.png",
+          "source_sha256": "02e2156e95676c54b3e94fd2f71f31c176000b0cbdac1f0aa82201a980ee0af3",
+          "source_box_xyxy": [
+            641,
+            153,
+            1238,
+            333
+          ],
+          "nine_slice": {
+            "left": 142,
+            "top": 68,
+            "right": 142,
+            "bottom": 66
+          },
+          "alpha_cleanup": "Strong magenta field plus a 3px fringe only; chroma-key coverage and magenta edge unmatting, opaque painted interiors, every disconnected foreground component retained"
+        },
+        "cropProvenance": "qdao_ui_style_recut_v10/artwork/index.json",
+        "destinationBordersLeftTopRightBottom": [
+          30,
+          27,
+          30,
+          27
+        ],
+        "preservedArtwork": false,
+        "transparentGuardPixels": 1,
+        "recutVersion": "v10",
+        "sha256": "96fe5fe53fb30def6e5ee8931179911cfd6a21be1d092359f69d5941cb2999f5"
+      },
+      "unityImportStatus": "suggested; not imported or validated in Unity for this project",
+      "originalModel": "unconfirmed: historical host-managed image_gen, parameters not exposed",
+      "originalQuality": "unconfirmed: historical host-managed image_gen, parameters not exposed",
+      "nativeDetailNote": "Reused exported slice. Pixel canvas is not a claim of original model-native detail; historical source crop/resample information retained in sourceEntry."
+    },
+    {
+      "id": "button_wide",
+      "file": "assets/common/button_wide.png",
+      "source": "F:\\work\\image\\designs\\attribute-panels\\v2-painted\\unity-slices\\png\\button_scheme.png",
+      "sourceRelativePath": "designs/attribute-panels/v2-painted/unity-slices/png/button_scheme.png",
+      "sourceRepository": "F:\\work\\image",
+      "associationType": "直接复用",
+      "operation": "byte-for-byte copy; rename only",
+      "sha256": "451990db93a0bba54cf0dc7856196c215ba8cc348672b00bf107a464505f5a32",
+      "sourceSha256": "451990db93a0bba54cf0dc7856196c215ba8cc348672b00bf107a464505f5a32",
+      "width": 389,
+      "height": 79,
+      "mode": "RGBA",
+      "alpha": {
+        "hasChannel": true,
+        "extrema": [
+          0,
+          255
+        ],
+        "transparentPixelCount": 4884,
+        "partialPixelCount": 2561
+      },
+      "borderLeftBottomRightTop": [
+        30,
+        24,
+        30,
+        24
+      ],
+      "pivot": [
+        0.5,
+        0.5
+      ],
+      "pixelsPerUnit": 100,
+      "spriteType": "Single",
+      "meshType": "FullRect",
+      "resizeAxes": "both",
+      "preserveAspect": false,
+      "purpose": "宽次要操作",
+      "dynamicTextBaked": false,
+      "sourceRecord": "F:\\work\\image\\designs\\attribute-panels\\v2-painted\\unity-slices\\manifest.json",
+      "sourceEntry": {
+        "name": "button_scheme",
+        "source": "qdao_ui_style_recut_v10/source/01-plates.png",
+        "width": 389,
+        "height": 79,
+        "sourceRectTopLeft": [
+          641,
+          153,
+          597,
+          180
+        ],
+        "sourceRectNativeTopLeft": [
+          641,
+          153,
+          597,
+          180
+        ],
+        "borderLeftBottomRightTop": [
+          30,
+          24,
+          30,
+          24
+        ],
+        "processing": "Nine-part mechanical assembly from new text-free painted art, preserving original Unity destination borders; no legacy skin pixels.",
+        "resourcePath": "UI/Ugui/AttributesPaintedV2/button_scheme",
+        "containsDynamicText": false,
+        "containsStaticTitle": false,
+        "legacySourceContract": {
+          "source": "character",
+          "sourceRectTopLeft": [
+            189,
+            76,
+            290,
+            59
+          ],
+          "sourceRectNativeTopLeft": [
+            254,
+            102,
+            389,
+            79
+          ],
+          "processing": "Empty scheme dropdown plate; arrow supplied separately."
+        },
+        "artKey": "ivory",
+        "cleanArtSize": [
+          597,
+          180
+        ],
+        "cleanArtPixelSha256": "d7a2cb11e60f19a9013605f1bf11aac9eb423b2b550c1eb89af35dddc99aac12",
+        "sourceSha256": "02e2156e95676c54b3e94fd2f71f31c176000b0cbdac1f0aa82201a980ee0af3",
+        "sourceArtworkEntry": {
+          "resize_mode": "nine_slice",
+          "file": "ivory.png",
+          "size": [
+            597,
+            180
+          ],
+          "source": "source/01-plates.png",
+          "source_sha256": "02e2156e95676c54b3e94fd2f71f31c176000b0cbdac1f0aa82201a980ee0af3",
+          "source_box_xyxy": [
+            641,
+            153,
+            1238,
+            333
+          ],
+          "nine_slice": {
+            "left": 142,
+            "top": 68,
+            "right": 142,
+            "bottom": 66
+          },
+          "alpha_cleanup": "Strong magenta field plus a 3px fringe only; chroma-key coverage and magenta edge unmatting, opaque painted interiors, every disconnected foreground component retained"
+        },
+        "cropProvenance": "qdao_ui_style_recut_v10/artwork/index.json",
+        "destinationBordersLeftTopRightBottom": [
+          30,
+          24,
+          30,
+          24
+        ],
+        "preservedArtwork": false,
+        "transparentGuardPixels": 1,
+        "recutVersion": "v10",
+        "sha256": "451990db93a0bba54cf0dc7856196c215ba8cc348672b00bf107a464505f5a32"
+      },
+      "unityImportStatus": "suggested; not imported or validated in Unity for this project",
+      "originalModel": "unconfirmed: historical host-managed image_gen, parameters not exposed",
+      "originalQuality": "unconfirmed: historical host-managed image_gen, parameters not exposed",
+      "nativeDetailNote": "Reused exported slice. Pixel canvas is not a claim of original model-native detail; historical source crop/resample information retained in sourceEntry."
+    },
+    {
+      "id": "dropdown_arrow",
+      "file": "assets/common/dropdown_arrow.png",
+      "source": "F:\\work\\image\\designs\\attribute-panels\\v2-painted\\unity-slices\\png\\dropdown_arrow.png",
+      "sourceRelativePath": "designs/attribute-panels/v2-painted/unity-slices/png/dropdown_arrow.png",
+      "sourceRepository": "F:\\work\\image",
+      "associationType": "直接复用",
+      "operation": "byte-for-byte copy; rename only",
+      "sha256": "3e7782d11939e08db08a68ac58e750394ba59f5dc97b74779b8cfc82b239172e",
+      "sourceSha256": "3e7782d11939e08db08a68ac58e750394ba59f5dc97b74779b8cfc82b239172e",
+      "width": 36,
+      "height": 27,
+      "mode": "RGBA",
+      "alpha": {
+        "hasChannel": true,
+        "extrema": [
+          0,
+          255
+        ],
+        "transparentPixelCount": 420,
+        "partialPixelCount": 227
+      },
+      "borderLeftBottomRightTop": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "pivot": [
+        0.5,
+        0.5
+      ],
+      "pixelsPerUnit": 100,
+      "spriteType": "Single",
+      "meshType": "FullRect",
+      "resizeAxes": "uniform",
+      "preserveAspect": true,
+      "purpose": "下拉指示",
+      "dynamicTextBaked": false,
+      "sourceRecord": "F:\\work\\image\\designs\\attribute-panels\\v2-painted\\unity-slices\\manifest.json",
+      "sourceEntry": {
+        "name": "dropdown_arrow",
+        "source": "qdao_ui_style_recut_v10/source/06-attribute-fields.png",
+        "width": 36,
+        "height": 27,
+        "sourceRectTopLeft": [
+          967,
+          1011,
+          156,
+          108
+        ],
+        "sourceRectNativeTopLeft": [
+          967,
+          1011,
+          156,
+          108
+        ],
+        "borderLeftBottomRightTop": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "processing": "Proportional fit of complete newly painted element onto original transparent canvas; fixed ornament geometry preserved.",
+        "resourcePath": "UI/Ugui/AttributesPaintedV2/dropdown_arrow",
+        "containsDynamicText": false,
+        "containsStaticTitle": false,
+        "legacySourceContract": {
+          "source": "character",
+          "sourceRectTopLeft": [
+            431,
+            96,
+            27,
+            20
+          ],
+          "sourceRectNativeTopLeft": [
+            578,
+            129,
+            36,
+            27
+          ],
+          "processing": "Original fixed dropdown symbol."
+        },
+        "artKey": "dropdown_arrow",
+        "cleanArtSize": [
+          156,
+          108
+        ],
+        "cleanArtPixelSha256": "41f8956c49722ad093a1e7759272aabe5430a7ed9079f3f0d6eeb57b1ad7dcf1",
+        "sourceSha256": "68f1ba166730c224886a115cf221c86bc3e8981b386a626195c7f270dda4220d",
+        "sourceArtworkEntry": {
+          "file": "dropdown_arrow.png",
+          "size": [
+            156,
+            108
+          ],
+          "source": "source/06-attribute-fields.png",
+          "source_sha256": "68f1ba166730c224886a115cf221c86bc3e8981b386a626195c7f270dda4220d",
+          "source_box_xyxy": [
+            967,
+            1011,
+            1123,
+            1119
+          ],
+          "alpha_cleanup": "Strong magenta field plus a 3px fringe only; chroma-key coverage and magenta edge unmatting, opaque painted interiors, every disconnected foreground component retained"
+        },
+        "cropProvenance": "qdao_ui_style_recut_v10/artwork/index.json",
+        "preservedArtwork": false,
+        "transparentGuardPixels": 1,
+        "recutVersion": "v10",
+        "sha256": "3e7782d11939e08db08a68ac58e750394ba59f5dc97b74779b8cfc82b239172e"
+      },
+      "unityImportStatus": "suggested; not imported or validated in Unity for this project",
+      "originalModel": "unconfirmed: historical host-managed image_gen, parameters not exposed",
+      "originalQuality": "unconfirmed: historical host-managed image_gen, parameters not exposed",
+      "nativeDetailNote": "Reused exported slice. Pixel canvas is not a claim of original model-native detail; historical source crop/resample information retained in sourceEntry."
+    },
+    {
+      "id": "section_header",
+      "file": "assets/common/section_header.png",
+      "source": "F:\\work\\image\\designs\\attribute-panels\\v2-painted\\unity-slices\\png\\section_header.png",
+      "sourceRelativePath": "designs/attribute-panels/v2-painted/unity-slices/png/section_header.png",
+      "sourceRepository": "F:\\work\\image",
+      "associationType": "直接复用",
+      "operation": "byte-for-byte copy; rename only",
+      "sha256": "98dc6c9898d54286999b7be1010e94019582b7232a24df8cfc714ecebbc0fbda",
+      "sourceSha256": "98dc6c9898d54286999b7be1010e94019582b7232a24df8cfc714ecebbc0fbda",
+      "width": 422,
+      "height": 57,
+      "mode": "RGBA",
+      "alpha": {
+        "hasChannel": true,
+        "extrema": [
+          0,
+          255
+        ],
+        "transparentPixelCount": 2530,
+        "partialPixelCount": 2645
+      },
+      "borderLeftBottomRightTop": [
+        42,
+        20,
+        42,
+        20
+      ],
+      "pivot": [
+        0.5,
+        0.5
+      ],
+      "pixelsPerUnit": 100,
+      "spriteType": "Single",
+      "meshType": "FullRect",
+      "resizeAxes": "both",
+      "preserveAspect": false,
+      "purpose": "分节标题牌",
+      "dynamicTextBaked": false,
+      "sourceRecord": "F:\\work\\image\\designs\\attribute-panels\\v2-painted\\unity-slices\\manifest.json",
+      "sourceEntry": {
+        "name": "section_header",
+        "source": "qdao_ui_style_recut_v10/source/06-attribute-fields.png",
+        "width": 422,
+        "height": 57,
+        "sourceRectTopLeft": [
+          849,
+          699,
+          390,
+          97
+        ],
+        "sourceRectNativeTopLeft": [
+          849,
+          699,
+          390,
+          97
+        ],
+        "borderLeftBottomRightTop": [
+          42,
+          20,
+          42,
+          20
+        ],
+        "processing": "Nine-part mechanical assembly from new text-free painted art, preserving original Unity destination borders; no legacy skin pixels.",
+        "resourcePath": "UI/Ugui/AttributesPaintedV2/section_header",
+        "containsDynamicText": false,
+        "containsStaticTitle": false,
+        "legacySourceContract": {
+          "source": "pet",
+          "sourceRectTopLeft": [
+            714,
+            237,
+            314,
+            43
+          ],
+          "sourceRectNativeTopLeft": [
+            957,
+            318,
+            422,
+            57
+          ],
+          "processing": "Ivory section heading with two gold studs; text-free."
+        },
+        "artKey": "section_header",
+        "cleanArtSize": [
+          390,
+          97
+        ],
+        "cleanArtPixelSha256": "d8dc1c091546334628bb0d5585e848cefafa6394118be6eb1438c00cb56b4867",
+        "sourceSha256": "68f1ba166730c224886a115cf221c86bc3e8981b386a626195c7f270dda4220d",
+        "sourceArtworkEntry": {
+          "file": "section_header.png",
+          "size": [
+            390,
+            97
+          ],
+          "source": "source/06-attribute-fields.png",
+          "source_sha256": "68f1ba166730c224886a115cf221c86bc3e8981b386a626195c7f270dda4220d",
+          "source_box_xyxy": [
+            849,
+            699,
+            1239,
+            796
+          ],
+          "alpha_cleanup": "Strong magenta field plus a 3px fringe only; chroma-key coverage and magenta edge unmatting, opaque painted interiors, every disconnected foreground component retained",
+          "nine_slice": {
+            "left": 70,
+            "top": 32,
+            "right": 100,
+            "bottom": 35
+          }
+        },
+        "cropProvenance": "qdao_ui_style_recut_v10/artwork/index.json",
+        "destinationBordersLeftTopRightBottom": [
+          42,
+          20,
+          42,
+          20
+        ],
+        "preservedArtwork": false,
+        "transparentGuardPixels": 1,
+        "recutVersion": "v10",
+        "sha256": "98dc6c9898d54286999b7be1010e94019582b7232a24df8cfc714ecebbc0fbda"
+      },
+      "unityImportStatus": "suggested; not imported or validated in Unity for this project",
+      "originalModel": "unconfirmed: historical host-managed image_gen, parameters not exposed",
+      "originalQuality": "unconfirmed: historical host-managed image_gen, parameters not exposed",
+      "nativeDetailNote": "Reused exported slice. Pixel canvas is not a claim of original model-native detail; historical source crop/resample information retained in sourceEntry."
+    },
+    {
+      "id": "close_button",
+      "file": "assets/common/close_button.png",
+      "source": "F:\\work\\image\\designs\\attribute-panels\\v2-painted\\unity-slices\\png\\close_button.png",
+      "sourceRelativePath": "designs/attribute-panels/v2-painted/unity-slices/png/close_button.png",
+      "sourceRepository": "F:\\work\\image",
+      "associationType": "直接复用",
+      "operation": "byte-for-byte copy; rename only",
+      "sha256": "7194b5d71bf37d999e16f28b5ed7da55ecd9d674b438254ea134a9283b498339",
+      "sourceSha256": "7194b5d71bf37d999e16f28b5ed7da55ecd9d674b438254ea134a9283b498339",
+      "width": 81,
+      "height": 80,
+      "mode": "RGBA",
+      "alpha": {
+        "hasChannel": true,
+        "extrema": [
+          0,
+          255
+        ],
+        "transparentPixelCount": 1855,
+        "partialPixelCount": 717
+      },
+      "borderLeftBottomRightTop": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "pivot": [
+        0.5,
+        0.5
+      ],
+      "pixelsPerUnit": 100,
+      "spriteType": "Single",
+      "meshType": "FullRect",
+      "resizeAxes": "uniform",
+      "preserveAspect": true,
+      "purpose": "关闭符号",
+      "dynamicTextBaked": false,
+      "sourceRecord": "F:\\work\\image\\designs\\attribute-panels\\v2-painted\\unity-slices\\manifest.json",
+      "sourceEntry": {
+        "name": "close_button",
+        "source": "qdao_ui_style_recut_v10/source/06-attribute-fields.png",
+        "width": 81,
+        "height": 80,
+        "sourceRectTopLeft": [
+          535,
+          974,
+          183,
+          176
+        ],
+        "sourceRectNativeTopLeft": [
+          535,
+          974,
+          183,
+          176
+        ],
+        "borderLeftBottomRightTop": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "processing": "New painted blank circular close-button skin with an antialiased native fixed close cross glyph.",
+        "resourcePath": "UI/Ugui/AttributesPaintedV2/close_button",
+        "containsDynamicText": false,
+        "containsStaticTitle": false,
+        "legacySourceContract": {
+          "source": "character",
+          "sourceRectTopLeft": [
+            1259,
+            23,
+            60,
+            60
+          ],
+          "sourceRectNativeTopLeft": [
+            1689,
+            31,
+            81,
+            80
+          ],
+          "processing": "Original fixed circular icon; geometric alpha excludes neighboring UI."
+        },
+        "artKey": "close_button",
+        "cleanArtSize": [
+          183,
+          176
+        ],
+        "cleanArtPixelSha256": "1c950a4ae35cdedfe12ace8c4f560506f4305529a8a07b0852d1434c39a90891",
+        "sourceSha256": "68f1ba166730c224886a115cf221c86bc3e8981b386a626195c7f270dda4220d",
+        "sourceArtworkEntry": {
+          "file": "close_button.png",
+          "size": [
+            183,
+            176
+          ],
+          "source": "source/06-attribute-fields.png",
+          "source_sha256": "68f1ba166730c224886a115cf221c86bc3e8981b386a626195c7f270dda4220d",
+          "source_box_xyxy": [
+            535,
+            974,
+            718,
+            1150
+          ],
+          "alpha_cleanup": "Strong magenta field plus a 3px fringe only; chroma-key coverage and magenta edge unmatting, opaque painted interiors, every disconnected foreground component retained"
+        },
+        "cropProvenance": "qdao_ui_style_recut_v10/artwork/index.json",
+        "preservedArtwork": false,
+        "transparentGuardPixels": 1,
+        "recutVersion": "v10",
+        "sha256": "7194b5d71bf37d999e16f28b5ed7da55ecd9d674b438254ea134a9283b498339"
+      },
+      "unityImportStatus": "suggested; not imported or validated in Unity for this project",
+      "originalModel": "unconfirmed: historical host-managed image_gen, parameters not exposed",
+      "originalQuality": "unconfirmed: historical host-managed image_gen, parameters not exposed",
+      "nativeDetailNote": "Reused exported slice. Pixel canvas is not a claim of original model-native detail; historical source crop/resample information retained in sourceEntry."
+    },
+    {
+      "id": "close_tassel",
+      "file": "assets/common/close_tassel.png",
+      "source": "F:\\work\\image\\designs\\attribute-panels\\v2-painted\\unity-slices\\png\\close_tassel.png",
+      "sourceRelativePath": "designs/attribute-panels/v2-painted/unity-slices/png/close_tassel.png",
+      "sourceRepository": "F:\\work\\image",
+      "associationType": "直接复用",
+      "operation": "byte-for-byte copy; rename only",
+      "sha256": "20abbf34762758034e2c87749111a3c06dedf74d013cadc7aa997502517776a5",
+      "sourceSha256": "20abbf34762758034e2c87749111a3c06dedf74d013cadc7aa997502517776a5",
+      "width": 30,
+      "height": 81,
+      "mode": "RGBA",
+      "alpha": {
+        "hasChannel": true,
+        "extrema": [
+          0,
+          255
+        ],
+        "transparentPixelCount": 1688,
+        "partialPixelCount": 535
+      },
+      "borderLeftBottomRightTop": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "pivot": [
+        0.5,
+        0.5
+      ],
+      "pixelsPerUnit": 100,
+      "spriteType": "Single",
+      "meshType": "FullRect",
+      "resizeAxes": "uniform",
+      "preserveAspect": true,
+      "purpose": "窗口短流苏装饰",
+      "dynamicTextBaked": false,
+      "sourceRecord": "F:\\work\\image\\designs\\attribute-panels\\v2-painted\\unity-slices\\manifest.json",
+      "sourceEntry": {
+        "name": "close_tassel",
+        "source": "qdao_ui_style_recut_v10/source/05-ornaments.png",
+        "width": 30,
+        "height": 81,
+        "sourceRectTopLeft": [
+          124,
+          440,
+          190,
+          384
+        ],
+        "sourceRectNativeTopLeft": [
+          124,
+          440,
+          190,
+          384
+        ],
+        "borderLeftBottomRightTop": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "processing": "Proportional fit of complete newly painted element onto original transparent canvas; fixed ornament geometry preserved.",
+        "resourcePath": "UI/Ugui/AttributesPaintedV2/close_tassel",
+        "containsDynamicText": false,
+        "containsStaticTitle": false,
+        "legacySourceContract": {
+          "source": "character",
+          "sourceRectTopLeft": [
+            1310,
+            50,
+            23,
+            60
+          ],
+          "sourceRectNativeTopLeft": [
+            1758,
+            67,
+            30,
+            81
+          ],
+          "processing": "Separate jade beads and red tassel."
+        },
+        "artKey": "tassel",
+        "cleanArtSize": [
+          190,
+          384
+        ],
+        "cleanArtPixelSha256": "36d4b143d7889b918f0e70a840ee6d80ba32aae99797086cdb6185facbe32c92",
+        "sourceSha256": "b1ba6592bc76aa39dd0153b106f5cb2b1a5653a131e7b1aef7cb40028a904d87",
+        "sourceArtworkEntry": {
+          "file": "tassel.png",
+          "size": [
+            190,
+            384
+          ],
+          "source": "source/05-ornaments.png",
+          "source_sha256": "b1ba6592bc76aa39dd0153b106f5cb2b1a5653a131e7b1aef7cb40028a904d87",
+          "source_box_xyxy": [
+            124,
+            440,
+            314,
+            824
+          ],
+          "alpha_cleanup": "Strong magenta field plus a 3px fringe only; chroma-key coverage and magenta edge unmatting, opaque painted interiors, every disconnected foreground component retained"
+        },
+        "cropProvenance": "qdao_ui_style_recut_v10/artwork/index.json",
+        "preservedArtwork": false,
+        "transparentGuardPixels": 1,
+        "recutVersion": "v10",
+        "sha256": "20abbf34762758034e2c87749111a3c06dedf74d013cadc7aa997502517776a5"
+      },
+      "unityImportStatus": "suggested; not imported or validated in Unity for this project",
+      "originalModel": "unconfirmed: historical host-managed image_gen, parameters not exposed",
+      "originalQuality": "unconfirmed: historical host-managed image_gen, parameters not exposed",
+      "nativeDetailNote": "Reused exported slice. Pixel canvas is not a claim of original model-native detail; historical source crop/resample information retained in sourceEntry."
+    },
+    {
+      "id": "step_minus",
+      "file": "assets/common/step_minus.png",
+      "source": "F:\\work\\image\\designs\\attribute-panels\\v2-painted\\unity-slices\\png\\step_minus.png",
+      "sourceRelativePath": "designs/attribute-panels/v2-painted/unity-slices/png/step_minus.png",
+      "sourceRepository": "F:\\work\\image",
+      "associationType": "直接复用",
+      "operation": "byte-for-byte copy; rename only",
+      "sha256": "e788695456c8d65c590bf0b35fbfc027b7baaccb4e42ae39983fb72e529feaa6",
+      "sourceSha256": "e788695456c8d65c590bf0b35fbfc027b7baaccb4e42ae39983fb72e529feaa6",
+      "width": 66,
+      "height": 65,
+      "mode": "RGBA",
+      "alpha": {
+        "hasChannel": true,
+        "extrema": [
+          0,
+          255
+        ],
+        "transparentPixelCount": 530,
+        "partialPixelCount": 660
+      },
+      "borderLeftBottomRightTop": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "pivot": [
+        0.5,
+        0.5
+      ],
+      "pixelsPerUnit": 100,
+      "spriteType": "Single",
+      "meshType": "FullRect",
+      "resizeAxes": "uniform",
+      "preserveAspect": true,
+      "purpose": "数量、税率和设置减少",
+      "dynamicTextBaked": false,
+      "sourceRecord": "F:\\work\\image\\designs\\attribute-panels\\v2-painted\\unity-slices\\manifest.json",
+      "sourceEntry": {
+        "name": "step_minus",
+        "source": "qdao_ui_style_recut_v10/source/06-attribute-fields.png",
+        "width": 66,
+        "height": 65,
+        "sourceRectTopLeft": [
+          528,
+          348,
+          198,
+          188
+        ],
+        "sourceRectNativeTopLeft": [
+          528,
+          348,
+          198,
+          188
+        ],
+        "borderLeftBottomRightTop": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "processing": "New painted blank step button with an antialiased native fixed minus glyph; dynamic data remains separate.",
+        "resourcePath": "UI/Ugui/AttributesPaintedV2/step_minus",
+        "containsDynamicText": false,
+        "containsStaticTitle": false,
+        "legacySourceContract": {
+          "source": "character",
+          "sourceRectTopLeft": [
+            685,
+            221,
+            49,
+            49
+          ],
+          "sourceRectNativeTopLeft": [
+            919,
+            297,
+            66,
+            65
+          ],
+          "processing": "Fixed minus symbol."
+        },
+        "artKey": "step_normal",
+        "cleanArtSize": [
+          198,
+          188
+        ],
+        "cleanArtPixelSha256": "6b667e1366cc3e9db4d4bb074526def00d2049dccf7d41b5fb0ea2d773f78234",
+        "sourceSha256": "68f1ba166730c224886a115cf221c86bc3e8981b386a626195c7f270dda4220d",
+        "sourceArtworkEntry": {
+          "file": "step_normal.png",
+          "size": [
+            198,
+            188
+          ],
+          "source": "source/06-attribute-fields.png",
+          "source_sha256": "68f1ba166730c224886a115cf221c86bc3e8981b386a626195c7f270dda4220d",
+          "source_box_xyxy": [
+            528,
+            348,
+            726,
+            536
+          ],
+          "alpha_cleanup": "Strong magenta field plus a 3px fringe only; chroma-key coverage and magenta edge unmatting, opaque painted interiors, every disconnected foreground component retained",
+          "nine_slice": {
+            "left": 72,
+            "top": 66,
+            "right": 76,
+            "bottom": 76
+          }
+        },
+        "cropProvenance": "qdao_ui_style_recut_v10/artwork/index.json",
+        "preservedArtwork": false,
+        "transparentGuardPixels": 1,
+        "recutVersion": "v10",
+        "sha256": "e788695456c8d65c590bf0b35fbfc027b7baaccb4e42ae39983fb72e529feaa6"
+      },
+      "unityImportStatus": "suggested; not imported or validated in Unity for this project",
+      "originalModel": "unconfirmed: historical host-managed image_gen, parameters not exposed",
+      "originalQuality": "unconfirmed: historical host-managed image_gen, parameters not exposed",
+      "nativeDetailNote": "Reused exported slice. Pixel canvas is not a claim of original model-native detail; historical source crop/resample information retained in sourceEntry."
+    },
+    {
+      "id": "step_plus",
+      "file": "assets/common/step_plus.png",
+      "source": "F:\\work\\image\\designs\\attribute-panels\\v2-painted\\unity-slices\\png\\step_plus.png",
+      "sourceRelativePath": "designs/attribute-panels/v2-painted/unity-slices/png/step_plus.png",
+      "sourceRepository": "F:\\work\\image",
+      "associationType": "直接复用",
+      "operation": "byte-for-byte copy; rename only",
+      "sha256": "cc5a01c6224ab1d2c5b29e448ccd8a18d4fd30d431dd068c279d598f2237e71f",
+      "sourceSha256": "cc5a01c6224ab1d2c5b29e448ccd8a18d4fd30d431dd068c279d598f2237e71f",
+      "width": 66,
+      "height": 65,
+      "mode": "RGBA",
+      "alpha": {
+        "hasChannel": true,
+        "extrema": [
+          0,
+          255
+        ],
+        "transparentPixelCount": 530,
+        "partialPixelCount": 660
+      },
+      "borderLeftBottomRightTop": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "pivot": [
+        0.5,
+        0.5
+      ],
+      "pixelsPerUnit": 100,
+      "spriteType": "Single",
+      "meshType": "FullRect",
+      "resizeAxes": "uniform",
+      "preserveAspect": true,
+      "purpose": "数量、税率和设置增加",
+      "dynamicTextBaked": false,
+      "sourceRecord": "F:\\work\\image\\designs\\attribute-panels\\v2-painted\\unity-slices\\manifest.json",
+      "sourceEntry": {
+        "name": "step_plus",
+        "source": "qdao_ui_style_recut_v10/source/06-attribute-fields.png",
+        "width": 66,
+        "height": 65,
+        "sourceRectTopLeft": [
+          528,
+          348,
+          198,
+          188
+        ],
+        "sourceRectNativeTopLeft": [
+          528,
+          348,
+          198,
+          188
+        ],
+        "borderLeftBottomRightTop": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "processing": "New painted blank step button with an antialiased native fixed plus glyph; dynamic data remains separate.",
+        "resourcePath": "UI/Ugui/AttributesPaintedV2/step_plus",
+        "containsDynamicText": false,
+        "containsStaticTitle": false,
+        "legacySourceContract": {
+          "source": "character",
+          "sourceRectTopLeft": [
+            1135,
+            221,
+            49,
+            49
+          ],
+          "sourceRectNativeTopLeft": [
+            1523,
+            297,
+            66,
+            65
+          ],
+          "processing": "Fixed plus symbol."
+        },
+        "artKey": "step_normal",
+        "cleanArtSize": [
+          198,
+          188
+        ],
+        "cleanArtPixelSha256": "6b667e1366cc3e9db4d4bb074526def00d2049dccf7d41b5fb0ea2d773f78234",
+        "sourceSha256": "68f1ba166730c224886a115cf221c86bc3e8981b386a626195c7f270dda4220d",
+        "sourceArtworkEntry": {
+          "file": "step_normal.png",
+          "size": [
+            198,
+            188
+          ],
+          "source": "source/06-attribute-fields.png",
+          "source_sha256": "68f1ba166730c224886a115cf221c86bc3e8981b386a626195c7f270dda4220d",
+          "source_box_xyxy": [
+            528,
+            348,
+            726,
+            536
+          ],
+          "alpha_cleanup": "Strong magenta field plus a 3px fringe only; chroma-key coverage and magenta edge unmatting, opaque painted interiors, every disconnected foreground component retained",
+          "nine_slice": {
+            "left": 72,
+            "top": 66,
+            "right": 76,
+            "bottom": 76
+          }
+        },
+        "cropProvenance": "qdao_ui_style_recut_v10/artwork/index.json",
+        "preservedArtwork": false,
+        "transparentGuardPixels": 1,
+        "recutVersion": "v10",
+        "sha256": "cc5a01c6224ab1d2c5b29e448ccd8a18d4fd30d431dd068c279d598f2237e71f"
+      },
+      "unityImportStatus": "suggested; not imported or validated in Unity for this project",
+      "originalModel": "unconfirmed: historical host-managed image_gen, parameters not exposed",
+      "originalQuality": "unconfirmed: historical host-managed image_gen, parameters not exposed",
+      "nativeDetailNote": "Reused exported slice. Pixel canvas is not a claim of original model-native detail; historical source crop/resample information retained in sourceEntry."
+    },
+    {
+      "id": "step_plate",
+      "file": "assets/common/step_plate.png",
+      "source": "F:\\work\\image\\designs\\attribute-panels\\v2-painted\\unity-slices\\png\\step_plate.png",
+      "sourceRelativePath": "designs/attribute-panels/v2-painted/unity-slices/png/step_plate.png",
+      "sourceRepository": "F:\\work\\image",
+      "associationType": "直接复用",
+      "operation": "byte-for-byte copy; rename only",
+      "sha256": "e90a79a03cfc48f8716c57c39bfeb922e3d3f4c052642c8d1c1b90c5b5358033",
+      "sourceSha256": "e90a79a03cfc48f8716c57c39bfeb922e3d3f4c052642c8d1c1b90c5b5358033",
+      "width": 66,
+      "height": 65,
+      "mode": "RGBA",
+      "alpha": {
+        "hasChannel": true,
+        "extrema": [
+          0,
+          255
+        ],
+        "transparentPixelCount": 287,
+        "partialPixelCount": 507
+      },
+      "borderLeftBottomRightTop": [
+        15,
+        15,
+        15,
+        15
+      ],
+      "pivot": [
+        0.5,
+        0.5
+      ],
+      "pixelsPerUnit": 100,
+      "spriteType": "Single",
+      "meshType": "FullRect",
+      "resizeAxes": "both",
+      "preserveAspect": false,
+      "purpose": "数值步进底板",
+      "dynamicTextBaked": false,
+      "sourceRecord": "F:\\work\\image\\designs\\attribute-panels\\v2-painted\\unity-slices\\manifest.json",
+      "sourceEntry": {
+        "name": "step_plate",
+        "source": "qdao_ui_style_recut_v10/source/06-attribute-fields.png",
+        "width": 66,
+        "height": 65,
+        "sourceRectTopLeft": [
+          528,
+          348,
+          198,
+          188
+        ],
+        "sourceRectNativeTopLeft": [
+          528,
+          348,
+          198,
+          188
+        ],
+        "borderLeftBottomRightTop": [
+          15,
+          15,
+          15,
+          15
+        ],
+        "processing": "Nine-part mechanical assembly from new text-free painted art, preserving original Unity destination borders; no legacy skin pixels.",
+        "resourcePath": "UI/Ugui/AttributesPaintedV2/step_plate",
+        "containsDynamicText": false,
+        "containsStaticTitle": false,
+        "legacySourceContract": {
+          "source": "character",
+          "sourceRectTopLeft": [
+            685,
+            221,
+            49,
+            49
+          ],
+          "sourceRectNativeTopLeft": [
+            919,
+            297,
+            66,
+            65
+          ],
+          "processing": "Empty square step button; use a native plus/minus label when desired."
+        },
+        "artKey": "step_normal",
+        "cleanArtSize": [
+          198,
+          188
+        ],
+        "cleanArtPixelSha256": "6b667e1366cc3e9db4d4bb074526def00d2049dccf7d41b5fb0ea2d773f78234",
+        "sourceSha256": "68f1ba166730c224886a115cf221c86bc3e8981b386a626195c7f270dda4220d",
+        "sourceArtworkEntry": {
+          "file": "step_normal.png",
+          "size": [
+            198,
+            188
+          ],
+          "source": "source/06-attribute-fields.png",
+          "source_sha256": "68f1ba166730c224886a115cf221c86bc3e8981b386a626195c7f270dda4220d",
+          "source_box_xyxy": [
+            528,
+            348,
+            726,
+            536
+          ],
+          "alpha_cleanup": "Strong magenta field plus a 3px fringe only; chroma-key coverage and magenta edge unmatting, opaque painted interiors, every disconnected foreground component retained",
+          "nine_slice": {
+            "left": 72,
+            "top": 66,
+            "right": 76,
+            "bottom": 76
+          }
+        },
+        "cropProvenance": "qdao_ui_style_recut_v10/artwork/index.json",
+        "destinationBordersLeftTopRightBottom": [
+          15,
+          15,
+          15,
+          15
+        ],
+        "preservedArtwork": false,
+        "transparentGuardPixels": 1,
+        "recutVersion": "v10",
+        "sha256": "e90a79a03cfc48f8716c57c39bfeb922e3d3f4c052642c8d1c1b90c5b5358033"
+      },
+      "unityImportStatus": "suggested; not imported or validated in Unity for this project",
+      "originalModel": "unconfirmed: historical host-managed image_gen, parameters not exposed",
+      "originalQuality": "unconfirmed: historical host-managed image_gen, parameters not exposed",
+      "nativeDetailNote": "Reused exported slice. Pixel canvas is not a claim of original model-native detail; historical source crop/resample information retained in sourceEntry."
+    },
+    {
+      "id": "slider_track",
+      "file": "assets/common/slider_track.png",
+      "source": "F:\\work\\image\\designs\\attribute-panels\\v2-painted\\unity-slices\\png\\slider_track.png",
+      "sourceRelativePath": "designs/attribute-panels/v2-painted/unity-slices/png/slider_track.png",
+      "sourceRepository": "F:\\work\\image",
+      "associationType": "直接复用",
+      "operation": "byte-for-byte copy; rename only",
+      "sha256": "f35d337bd76d4481db6636aba64172c0d86621fbddc043f3af1c6f7e1ae9697f",
+      "sourceSha256": "f35d337bd76d4481db6636aba64172c0d86621fbddc043f3af1c6f7e1ae9697f",
+      "width": 324,
+      "height": 23,
+      "mode": "RGBA",
+      "alpha": {
+        "hasChannel": true,
+        "extrema": [
+          0,
+          255
+        ],
+        "transparentPixelCount": 4884,
+        "partialPixelCount": 1295
+      },
+      "borderLeftBottomRightTop": [
+        7,
+        7,
+        7,
+        7
+      ],
+      "pivot": [
+        0.5,
+        0.5
+      ],
+      "pixelsPerUnit": 100,
+      "spriteType": "Single",
+      "meshType": "FullRect",
+      "resizeAxes": "both",
+      "preserveAspect": false,
+      "purpose": "预算、声音、地形滑杆轨道",
+      "dynamicTextBaked": false,
+      "sourceRecord": "F:\\work\\image\\designs\\attribute-panels\\v2-painted\\unity-slices\\manifest.json",
+      "sourceEntry": {
+        "name": "slider_track",
+        "source": "qdao_ui_style_recut_v10/source/06-attribute-fields.png",
+        "width": 324,
+        "height": 23,
+        "sourceRectTopLeft": [
+          445,
+          113,
+          364,
+          64
+        ],
+        "sourceRectNativeTopLeft": [
+          445,
+          113,
+          364,
+          64
+        ],
+        "borderLeftBottomRightTop": [
+          7,
+          7,
+          7,
+          7
+        ],
+        "processing": "Nine-part mechanical assembly from new text-free painted art, preserving original Unity destination borders; no legacy skin pixels.",
+        "resourcePath": "UI/Ugui/AttributesPaintedV2/slider_track",
+        "containsDynamicText": false,
+        "containsStaticTitle": false,
+        "legacySourceContract": {
+          "source": "character",
+          "sourceRectTopLeft": [
+            876,
+            235,
+            241,
+            17
+          ],
+          "sourceRectNativeTopLeft": [
+            1175,
+            315,
+            324,
+            23
+          ],
+          "processing": "Exact native-pixel crop."
+        },
+        "artKey": "slider_track",
+        "cleanArtSize": [
+          364,
+          64
+        ],
+        "cleanArtPixelSha256": "cdc872a4a218d79749b87a1c50ac9337ff23f4913a7b17af1108cd9b9a37ffa1",
+        "sourceSha256": "68f1ba166730c224886a115cf221c86bc3e8981b386a626195c7f270dda4220d",
+        "sourceArtworkEntry": {
+          "file": "slider_track.png",
+          "size": [
+            364,
+            64
+          ],
+          "source": "source/06-attribute-fields.png",
+          "source_sha256": "68f1ba166730c224886a115cf221c86bc3e8981b386a626195c7f270dda4220d",
+          "source_box_xyxy": [
+            445,
+            113,
+            809,
+            177
+          ],
+          "alpha_cleanup": "Strong magenta field plus a 3px fringe only; chroma-key coverage and magenta edge unmatting, opaque painted interiors, every disconnected foreground component retained",
+          "nine_slice": {
+            "left": 48,
+            "top": 21,
+            "right": 48,
+            "bottom": 21
+          },
+          "resize_mode": "horizontal_caps"
+        },
+        "cropProvenance": "qdao_ui_style_recut_v10/artwork/index.json",
+        "destinationBordersLeftTopRightBottom": [
+          7,
+          7,
+          7,
+          7
+        ],
+        "preservedArtwork": false,
+        "transparentGuardPixels": 1,
+        "recutVersion": "v10",
+        "sha256": "f35d337bd76d4481db6636aba64172c0d86621fbddc043f3af1c6f7e1ae9697f"
+      },
+      "unityImportStatus": "suggested; not imported or validated in Unity for this project",
+      "originalModel": "unconfirmed: historical host-managed image_gen, parameters not exposed",
+      "originalQuality": "unconfirmed: historical host-managed image_gen, parameters not exposed",
+      "nativeDetailNote": "Reused exported slice. Pixel canvas is not a claim of original model-native detail; historical source crop/resample information retained in sourceEntry."
+    },
+    {
+      "id": "slider_fill",
+      "file": "assets/common/slider_fill.png",
+      "source": "F:\\work\\image\\designs\\attribute-panels\\v2-painted\\unity-slices\\png\\slider_fill.png",
+      "sourceRelativePath": "designs/attribute-panels/v2-painted/unity-slices/png/slider_fill.png",
+      "sourceRepository": "F:\\work\\image",
+      "associationType": "直接复用",
+      "operation": "byte-for-byte copy; rename only",
+      "sha256": "6613b6f5a4ac1d03e1e92082efc92fd61c339b98d04523ac2a289bdac75acf0f",
+      "sourceSha256": "6613b6f5a4ac1d03e1e92082efc92fd61c339b98d04523ac2a289bdac75acf0f",
+      "width": 60,
+      "height": 23,
+      "mode": "RGBA",
+      "alpha": {
+        "hasChannel": true,
+        "extrema": [
+          0,
+          255
+        ],
+        "transparentPixelCount": 924,
+        "partialPixelCount": 238
+      },
+      "borderLeftBottomRightTop": [
+        7,
+        7,
+        7,
+        7
+      ],
+      "pivot": [
+        0.5,
+        0.5
+      ],
+      "pixelsPerUnit": 100,
+      "spriteType": "Single",
+      "meshType": "FullRect",
+      "resizeAxes": "both",
+      "preserveAspect": false,
+      "purpose": "滑杆填充",
+      "dynamicTextBaked": false,
+      "sourceRecord": "F:\\work\\image\\designs\\attribute-panels\\v2-painted\\unity-slices\\manifest.json",
+      "sourceEntry": {
+        "name": "slider_fill",
+        "source": "qdao_ui_style_recut_v10/source/06-attribute-fields.png",
+        "width": 60,
+        "height": 23,
+        "sourceRectTopLeft": [
+          864,
+          113,
+          363,
+          64
+        ],
+        "sourceRectNativeTopLeft": [
+          864,
+          113,
+          363,
+          64
+        ],
+        "borderLeftBottomRightTop": [
+          7,
+          7,
+          7,
+          7
+        ],
+        "processing": "Nine-part mechanical assembly from new text-free painted art, preserving original Unity destination borders; no legacy skin pixels.",
+        "resourcePath": "UI/Ugui/AttributesPaintedV2/slider_fill",
+        "containsDynamicText": false,
+        "containsStaticTitle": false,
+        "legacySourceContract": {
+          "source": "character",
+          "sourceRectTopLeft": [
+            749,
+            235,
+            45,
+            17
+          ],
+          "sourceRectNativeTopLeft": [
+            1005,
+            315,
+            60,
+            23
+          ],
+          "processing": "Exact native-pixel crop."
+        },
+        "artKey": "slider_fill",
+        "cleanArtSize": [
+          363,
+          64
+        ],
+        "cleanArtPixelSha256": "93a2056bcea86beeada55f781de5ff2947169e6bf757883be72f1fd38ce856be",
+        "sourceSha256": "68f1ba166730c224886a115cf221c86bc3e8981b386a626195c7f270dda4220d",
+        "sourceArtworkEntry": {
+          "file": "slider_fill.png",
+          "size": [
+            363,
+            64
+          ],
+          "source": "source/06-attribute-fields.png",
+          "source_sha256": "68f1ba166730c224886a115cf221c86bc3e8981b386a626195c7f270dda4220d",
+          "source_box_xyxy": [
+            864,
+            113,
+            1227,
+            177
+          ],
+          "alpha_cleanup": "Strong magenta field plus a 3px fringe only; chroma-key coverage and magenta edge unmatting, opaque painted interiors, every disconnected foreground component retained",
+          "nine_slice": {
+            "left": 46,
+            "top": 21,
+            "right": 46,
+            "bottom": 21
+          },
+          "resize_mode": "horizontal_caps"
+        },
+        "cropProvenance": "qdao_ui_style_recut_v10/artwork/index.json",
+        "destinationBordersLeftTopRightBottom": [
+          7,
+          7,
+          7,
+          7
+        ],
+        "preservedArtwork": false,
+        "transparentGuardPixels": 1,
+        "recutVersion": "v10",
+        "sha256": "6613b6f5a4ac1d03e1e92082efc92fd61c339b98d04523ac2a289bdac75acf0f"
+      },
+      "unityImportStatus": "suggested; not imported or validated in Unity for this project",
+      "originalModel": "unconfirmed: historical host-managed image_gen, parameters not exposed",
+      "originalQuality": "unconfirmed: historical host-managed image_gen, parameters not exposed",
+      "nativeDetailNote": "Reused exported slice. Pixel canvas is not a claim of original model-native detail; historical source crop/resample information retained in sourceEntry."
+    },
+    {
+      "id": "slider_thumb",
+      "file": "assets/common/slider_thumb.png",
+      "source": "F:\\work\\image\\designs\\attribute-panels\\v2-painted\\unity-slices\\png\\slider_thumb.png",
+      "sourceRelativePath": "designs/attribute-panels/v2-painted/unity-slices/png/slider_thumb.png",
+      "sourceRepository": "F:\\work\\image",
+      "associationType": "直接复用",
+      "operation": "byte-for-byte copy; rename only",
+      "sha256": "9cab35f55f601663f5f0020600e5815b81de09e303262ddda4be2571207d2aef",
+      "sourceSha256": "9cab35f55f601663f5f0020600e5815b81de09e303262ddda4be2571207d2aef",
+      "width": 51,
+      "height": 51,
+      "mode": "RGBA",
+      "alpha": {
+        "hasChannel": true,
+        "extrema": [
+          0,
+          255
+        ],
+        "transparentPixelCount": 1096,
+        "partialPixelCount": 374
+      },
+      "borderLeftBottomRightTop": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "pivot": [
+        0.5,
+        0.5
+      ],
+      "pixelsPerUnit": 100,
+      "spriteType": "Single",
+      "meshType": "FullRect",
+      "resizeAxes": "uniform",
+      "preserveAspect": true,
+      "purpose": "滑杆滑块",
+      "dynamicTextBaked": false,
+      "sourceRecord": "F:\\work\\image\\designs\\attribute-panels\\v2-painted\\unity-slices\\manifest.json",
+      "sourceEntry": {
+        "name": "slider_thumb",
+        "source": "qdao_ui_style_recut_v10/source/06-attribute-fields.png",
+        "width": 51,
+        "height": 51,
+        "sourceRectTopLeft": [
+          115,
+          362,
+          187,
+          157
+        ],
+        "sourceRectNativeTopLeft": [
+          115,
+          362,
+          187,
+          157
+        ],
+        "borderLeftBottomRightTop": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "processing": "Proportional fit of complete newly painted element onto original transparent canvas; fixed ornament geometry preserved.",
+        "resourcePath": "UI/Ugui/AttributesPaintedV2/slider_thumb",
+        "containsDynamicText": false,
+        "containsStaticTitle": false,
+        "legacySourceContract": {
+          "source": "character",
+          "sourceRectTopLeft": [
+            800,
+            225,
+            38,
+            38
+          ],
+          "sourceRectNativeTopLeft": [
+            1073,
+            302,
+            51,
+            51
+          ],
+          "processing": "Original fixed circular icon; geometric alpha excludes neighboring UI."
+        },
+        "artKey": "slider_thumb",
+        "cleanArtSize": [
+          187,
+          157
+        ],
+        "cleanArtPixelSha256": "d7871fcc6bc226f439ba5efaab0a908d846f2e14eb4c25c2828e622aad015232",
+        "sourceSha256": "68f1ba166730c224886a115cf221c86bc3e8981b386a626195c7f270dda4220d",
+        "sourceArtworkEntry": {
+          "file": "slider_thumb.png",
+          "size": [
+            187,
+            157
+          ],
+          "source": "source/06-attribute-fields.png",
+          "source_sha256": "68f1ba166730c224886a115cf221c86bc3e8981b386a626195c7f270dda4220d",
+          "source_box_xyxy": [
+            115,
+            362,
+            302,
+            519
+          ],
+          "alpha_cleanup": "Strong magenta field plus a 3px fringe only; chroma-key coverage and magenta edge unmatting, opaque painted interiors, every disconnected foreground component retained"
+        },
+        "cropProvenance": "qdao_ui_style_recut_v10/artwork/index.json",
+        "preservedArtwork": false,
+        "transparentGuardPixels": 1,
+        "recutVersion": "v10",
+        "sha256": "9cab35f55f601663f5f0020600e5815b81de09e303262ddda4be2571207d2aef"
+      },
+      "unityImportStatus": "suggested; not imported or validated in Unity for this project",
+      "originalModel": "unconfirmed: historical host-managed image_gen, parameters not exposed",
+      "originalQuality": "unconfirmed: historical host-managed image_gen, parameters not exposed",
+      "nativeDetailNote": "Reused exported slice. Pixel canvas is not a claim of original model-native detail; historical source crop/resample information retained in sourceEntry."
+    },
+    {
+      "id": "notice_icon",
+      "file": "assets/common/notice_icon.png",
+      "source": "F:\\work\\image\\designs\\attribute-panels\\v2-painted\\unity-slices\\png\\notice_icon.png",
+      "sourceRelativePath": "designs/attribute-panels/v2-painted/unity-slices/png/notice_icon.png",
+      "sourceRepository": "F:\\work\\image",
+      "associationType": "直接复用",
+      "operation": "byte-for-byte copy; rename only",
+      "sha256": "cbf6754ffe44bbbbf2c6fc31e27153e22b07debcd9072ac55188ed388aff510b",
+      "sourceSha256": "cbf6754ffe44bbbbf2c6fc31e27153e22b07debcd9072ac55188ed388aff510b",
+      "width": 47,
+      "height": 47,
+      "mode": "RGBA",
+      "alpha": {
+        "hasChannel": true,
+        "extrema": [
+          0,
+          255
+        ],
+        "transparentPixelCount": 799,
+        "partialPixelCount": 362
+      },
+      "borderLeftBottomRightTop": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "pivot": [
+        0.5,
+        0.5
+      ],
+      "pixelsPerUnit": 100,
+      "spriteType": "Single",
+      "meshType": "FullRect",
+      "resizeAxes": "uniform",
+      "preserveAspect": true,
+      "purpose": "警告与说明图标",
+      "dynamicTextBaked": false,
+      "sourceRecord": "F:\\work\\image\\designs\\attribute-panels\\v2-painted\\unity-slices\\manifest.json",
+      "sourceEntry": {
+        "name": "notice_icon",
+        "source": "qdao_ui_style_recut_v10/source/05-ornaments.png",
+        "width": 47,
+        "height": 47,
+        "sourceRectTopLeft": [
+          485,
+          900,
+          273,
+          242
+        ],
+        "sourceRectNativeTopLeft": [
+          485,
+          900,
+          273,
+          242
+        ],
+        "borderLeftBottomRightTop": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "processing": "New painted blank circular knob skin with a native fixed notice exclamation glyph.",
+        "resourcePath": "UI/Ugui/AttributesPaintedV2/notice_icon",
+        "containsDynamicText": false,
+        "containsStaticTitle": false,
+        "legacySourceContract": {
+          "source": "character",
+          "sourceRectTopLeft": [
+            531,
+            164,
+            35,
+            35
+          ],
+          "sourceRectNativeTopLeft": [
+            712,
+            220,
+            47,
+            47
+          ],
+          "processing": "Original fixed circular icon; geometric alpha excludes neighboring UI."
+        },
+        "artKey": "knob",
+        "cleanArtSize": [
+          273,
+          242
+        ],
+        "cleanArtPixelSha256": "2f956709d103c4e1f81a4aa6c9ada991c52281cf4e9b1d6bb02c96e46f7112d9",
+        "sourceSha256": "b1ba6592bc76aa39dd0153b106f5cb2b1a5653a131e7b1aef7cb40028a904d87",
+        "sourceArtworkEntry": {
+          "file": "knob.png",
+          "size": [
+            273,
+            242
+          ],
+          "source": "source/05-ornaments.png",
+          "source_sha256": "b1ba6592bc76aa39dd0153b106f5cb2b1a5653a131e7b1aef7cb40028a904d87",
+          "source_box_xyxy": [
+            485,
+            900,
+            758,
+            1142
+          ],
+          "alpha_cleanup": "Strong magenta field plus a 3px fringe only; chroma-key coverage and magenta edge unmatting, opaque painted interiors, every disconnected foreground component retained"
+        },
+        "cropProvenance": "qdao_ui_style_recut_v10/artwork/index.json",
+        "preservedArtwork": false,
+        "transparentGuardPixels": 1,
+        "recutVersion": "v10",
+        "sha256": "cbf6754ffe44bbbbf2c6fc31e27153e22b07debcd9072ac55188ed388aff510b"
+      },
+      "unityImportStatus": "suggested; not imported or validated in Unity for this project",
+      "originalModel": "unconfirmed: historical host-managed image_gen, parameters not exposed",
+      "originalQuality": "unconfirmed: historical host-managed image_gen, parameters not exposed",
+      "nativeDetailNote": "Reused exported slice. Pixel canvas is not a claim of original model-native detail; historical source crop/resample information retained in sourceEntry."
+    },
+    {
+      "id": "field_value",
+      "file": "assets/common/field_value.png",
+      "source": "F:\\work\\image\\designs\\attribute-panels\\v2-painted\\unity-slices\\png\\stat_field.png",
+      "sourceRelativePath": "designs/attribute-panels/v2-painted/unity-slices/png/stat_field.png",
+      "sourceRepository": "F:\\work\\image",
+      "associationType": "直接复用",
+      "operation": "byte-for-byte copy; rename only",
+      "sha256": "c175e6e627776393cb7371df797ebe88bdfa0916769829269089ee22ac9b8c46",
+      "sourceSha256": "c175e6e627776393cb7371df797ebe88bdfa0916769829269089ee22ac9b8c46",
+      "width": 273,
+      "height": 62,
+      "mode": "RGBA",
+      "alpha": {
+        "hasChannel": true,
+        "extrema": [
+          0,
+          255
+        ],
+        "transparentPixelCount": 779,
+        "partialPixelCount": 1835
+      },
+      "borderLeftBottomRightTop": [
+        12,
+        12,
+        12,
+        12
+      ],
+      "pivot": [
+        0.5,
+        0.5
+      ],
+      "pixelsPerUnit": 100,
+      "spriteType": "Single",
+      "meshType": "FullRect",
+      "resizeAxes": "both",
+      "preserveAspect": false,
+      "purpose": "无字数值框和输入框",
+      "dynamicTextBaked": false,
+      "sourceRecord": "F:\\work\\image\\designs\\attribute-panels\\v2-painted\\unity-slices\\manifest.json",
+      "sourceEntry": {
+        "name": "stat_field",
+        "source": "qdao_ui_style_recut_v10/source/06-attribute-fields.png",
+        "width": 273,
+        "height": 62,
+        "sourceRectTopLeft": [
+          25,
+          100,
+          368,
+          93
+        ],
+        "sourceRectNativeTopLeft": [
+          25,
+          100,
+          368,
+          93
+        ],
+        "borderLeftBottomRightTop": [
+          12,
+          12,
+          12,
+          12
+        ],
+        "processing": "Nine-part mechanical assembly from new text-free painted art, preserving original Unity destination borders; no legacy skin pixels.",
+        "resourcePath": "UI/Ugui/AttributesPaintedV2/stat_field",
+        "containsDynamicText": false,
+        "containsStaticTitle": false,
+        "legacySourceContract": {
+          "source": "character",
+          "sourceRectTopLeft": [
+            277,
+            147,
+            204,
+            46
+          ],
+          "sourceRectNativeTopLeft": [
+            372,
+            197,
+            273,
+            62
+          ],
+          "processing": "Empty value field, no reference numeric value."
+        },
+        "artKey": "stat_field",
+        "cleanArtSize": [
+          368,
+          93
+        ],
+        "cleanArtPixelSha256": "8961df30fd439a20ae326d4e92255da444ce436db41ef8bb5e3327e576085fd1",
+        "sourceSha256": "68f1ba166730c224886a115cf221c86bc3e8981b386a626195c7f270dda4220d",
+        "sourceArtworkEntry": {
+          "file": "stat_field.png",
+          "size": [
+            368,
+            93
+          ],
+          "source": "source/06-attribute-fields.png",
+          "source_sha256": "68f1ba166730c224886a115cf221c86bc3e8981b386a626195c7f270dda4220d",
+          "source_box_xyxy": [
+            25,
+            100,
+            393,
+            193
+          ],
+          "alpha_cleanup": "Strong magenta field plus a 3px fringe only; chroma-key coverage and magenta edge unmatting, opaque painted interiors, every disconnected foreground component retained",
+          "nine_slice": {
+            "left": 65,
+            "top": 32,
+            "right": 80,
+            "bottom": 32
+          }
+        },
+        "cropProvenance": "qdao_ui_style_recut_v10/artwork/index.json",
+        "destinationBordersLeftTopRightBottom": [
+          12,
+          12,
+          12,
+          12
+        ],
+        "preservedArtwork": false,
+        "transparentGuardPixels": 1,
+        "recutVersion": "v10",
+        "sha256": "c175e6e627776393cb7371df797ebe88bdfa0916769829269089ee22ac9b8c46"
+      },
+      "unityImportStatus": "suggested; not imported or validated in Unity for this project",
+      "originalModel": "unconfirmed: historical host-managed image_gen, parameters not exposed",
+      "originalQuality": "unconfirmed: historical host-managed image_gen, parameters not exposed",
+      "nativeDetailNote": "Reused exported slice. Pixel canvas is not a claim of original model-native detail; historical source crop/resample information retained in sourceEntry."
+    },
+    {
+      "id": "divider_vertical",
+      "file": "assets/common/divider_vertical.png",
+      "source": "F:\\work\\image\\designs\\attribute-panels\\v2-painted\\unity-slices\\png\\divider.png",
+      "sourceRelativePath": "designs/attribute-panels/v2-painted/unity-slices/png/divider.png",
+      "sourceRepository": "F:\\work\\image",
+      "associationType": "直接复用",
+      "operation": "byte-for-byte copy; rename only",
+      "sha256": "628ddbfc48a51b5c7e0375ad4fd25d734e559c051c5b69b41963fc9c3a40bbe3",
+      "sourceSha256": "628ddbfc48a51b5c7e0375ad4fd25d734e559c051c5b69b41963fc9c3a40bbe3",
+      "width": 34,
+      "height": 661,
+      "mode": "RGBA",
+      "alpha": {
+        "hasChannel": true,
+        "extrema": [
+          0,
+          255
+        ],
+        "transparentPixelCount": 14530,
+        "partialPixelCount": 4149
+      },
+      "borderLeftBottomRightTop": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "pivot": [
+        0.5,
+        0.5
+      ],
+      "pixelsPerUnit": 100,
+      "spriteType": "Single",
+      "meshType": "FullRect",
+      "resizeAxes": "uniform",
+      "preserveAspect": true,
+      "purpose": "细金竖向分隔",
+      "dynamicTextBaked": false,
+      "sourceRecord": "F:\\work\\image\\designs\\attribute-panels\\v2-painted\\unity-slices\\manifest.json",
+      "sourceEntry": {
+        "name": "divider",
+        "source": "qdao_ui_style_recut_v10/source/05-ornaments.png",
+        "width": 34,
+        "height": 661,
+        "sourceRectTopLeft": [
+          828,
+          180,
+          398,
+          82
+        ],
+        "sourceRectNativeTopLeft": [
+          828,
+          180,
+          398,
+          82
+        ],
+        "borderLeftBottomRightTop": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "processing": "Rotate new horizontal painted divider 90 degrees; preserve both fixed end ornaments and the round crescent center, stretching only the unornamented rails to the original vertical canvas.",
+        "resourcePath": "UI/Ugui/AttributesPaintedV2/divider",
+        "containsDynamicText": false,
+        "containsStaticTitle": false,
+        "legacySourceContract": {
+          "source": "character",
+          "sourceRectTopLeft": [
+            496,
+            67,
+            25,
+            493
+          ],
+          "sourceRectNativeTopLeft": [
+            665,
+            90,
+            34,
+            661
+          ],
+          "processing": "Original gold divider and ornaments; paper background removed."
+        },
+        "artKey": "divider",
+        "cleanArtSize": [
+          398,
+          82
+        ],
+        "cleanArtPixelSha256": "c10de246bf28c8067a53b18296d3deeb96d8af5747730fc978fc47730243b4cb",
+        "sourceSha256": "b1ba6592bc76aa39dd0153b106f5cb2b1a5653a131e7b1aef7cb40028a904d87",
+        "sourceArtworkEntry": {
+          "file": "divider.png",
+          "size": [
+            398,
+            82
+          ],
+          "source": "source/05-ornaments.png",
+          "source_sha256": "b1ba6592bc76aa39dd0153b106f5cb2b1a5653a131e7b1aef7cb40028a904d87",
+          "source_box_xyxy": [
+            828,
+            180,
+            1226,
+            262
+          ],
+          "alpha_cleanup": "Strong magenta field plus a 3px fringe only; chroma-key coverage and magenta edge unmatting, opaque painted interiors, every disconnected foreground component retained",
+          "fixed_horizontal_segments": {
+            "left_end": [
+              0,
+              0,
+              126,
+              82
+            ],
+            "left_rail": [
+              127,
+              0,
+              155,
+              82
+            ],
+            "center": [
+              155,
+              0,
+              243,
+              82
+            ],
+            "right_rail": [
+              244,
+              0,
+              272,
+              82
+            ],
+            "right_end": [
+              272,
+              0,
+              398,
+              82
+            ]
+          }
+        },
+        "cropProvenance": "qdao_ui_style_recut_v10/artwork/index.json",
+        "rotationDegrees": 90,
+        "centerOrnamentPreserved": true,
+        "preservedArtwork": false,
+        "transparentGuardPixels": 1,
+        "recutVersion": "v10",
+        "sha256": "628ddbfc48a51b5c7e0375ad4fd25d734e559c051c5b69b41963fc9c3a40bbe3"
+      },
+      "unityImportStatus": "suggested; not imported or validated in Unity for this project",
+      "originalModel": "unconfirmed: historical host-managed image_gen, parameters not exposed",
+      "originalQuality": "unconfirmed: historical host-managed image_gen, parameters not exposed",
+      "nativeDetailNote": "Reused exported slice. Pixel canvas is not a claim of original model-native detail; historical source crop/resample information retained in sourceEntry."
+    },
+    {
+      "id": "list_card_normal",
+      "file": "assets/common/list_card_normal.png",
+      "source": "F:\\work\\image\\designs\\attribute-panels\\v2-painted\\unity-slices\\png\\pet_card_normal.png",
+      "sourceRelativePath": "designs/attribute-panels/v2-painted/unity-slices/png/pet_card_normal.png",
+      "sourceRepository": "F:\\work\\image",
+      "associationType": "直接复用",
+      "operation": "byte-for-byte copy; rename only",
+      "sha256": "ad58f542cacdea60ef0e9bbae2d40819c7fa39a8a4ebedc1fc46d8d675ee27fa",
+      "sourceSha256": "ad58f542cacdea60ef0e9bbae2d40819c7fa39a8a4ebedc1fc46d8d675ee27fa",
+      "width": 419,
+      "height": 135,
+      "mode": "RGBA",
+      "alpha": {
+        "hasChannel": true,
+        "extrema": [
+          0,
+          255
+        ],
+        "transparentPixelCount": 2725,
+        "partialPixelCount": 2625
+      },
+      "borderLeftBottomRightTop": [
+        21,
+        21,
+        21,
+        21
+      ],
+      "pivot": [
+        0.5,
+        0.5
+      ],
+      "pixelsPerUnit": 100,
+      "spriteType": "Single",
+      "meshType": "FullRect",
+      "resizeAxes": "both",
+      "preserveAspect": false,
+      "purpose": "城镇、存档、模组等列表卡片普通态",
+      "dynamicTextBaked": false,
+      "sourceRecord": "F:\\work\\image\\designs\\attribute-panels\\v2-painted\\unity-slices\\manifest.json",
+      "sourceEntry": {
+        "name": "pet_card_normal",
+        "source": "qdao_ui_style_recut_v10/source/01-plates.png",
+        "width": 419,
+        "height": 135,
+        "sourceRectTopLeft": [
+          13,
+          514,
+          601,
+          200
+        ],
+        "sourceRectNativeTopLeft": [
+          13,
+          514,
+          601,
+          200
+        ],
+        "borderLeftBottomRightTop": [
+          21,
+          21,
+          21,
+          21
+        ],
+        "processing": "Nine-part mechanical assembly from new text-free painted art, preserving original Unity destination borders; no legacy skin pixels.",
+        "resourcePath": "UI/Ugui/AttributesPaintedV2/pet_card_normal",
+        "containsDynamicText": false,
+        "containsStaticTitle": false,
+        "legacySourceContract": {
+          "source": "pet",
+          "sourceRectTopLeft": [
+            175,
+            208,
+            313,
+            101
+          ],
+          "sourceRectNativeTopLeft": [
+            235,
+            279,
+            419,
+            135
+          ],
+          "processing": "Original outer card border; cleared portrait, name, level and state; clean source-color interior."
+        },
+        "artKey": "card_normal",
+        "cleanArtSize": [
+          601,
+          200
+        ],
+        "cleanArtPixelSha256": "25abeef0b399e46ff8a37fa01d157c84be583d0dbd1068f68c1086878ed2e29a",
+        "sourceSha256": "02e2156e95676c54b3e94fd2f71f31c176000b0cbdac1f0aa82201a980ee0af3",
+        "sourceArtworkEntry": {
+          "resize_mode": "nine_slice",
+          "file": "card_normal.png",
+          "size": [
+            601,
+            200
+          ],
+          "source": "source/01-plates.png",
+          "source_sha256": "02e2156e95676c54b3e94fd2f71f31c176000b0cbdac1f0aa82201a980ee0af3",
+          "source_box_xyxy": [
+            13,
+            514,
+            614,
+            714
+          ],
+          "nine_slice": {
+            "left": 89,
+            "top": 51,
+            "right": 89,
+            "bottom": 54
+          },
+          "alpha_cleanup": "Strong magenta field plus a 3px fringe only; chroma-key coverage and magenta edge unmatting, opaque painted interiors, every disconnected foreground component retained",
+          "fixed_side_edge_ornaments": true,
+          "fit_borders_within_contract": true,
+          "side_rail_x": {
+            "left": 31,
+            "right": 64
+          }
+        },
+        "cropProvenance": "qdao_ui_style_recut_v10/artwork/index.json",
+        "destinationBordersLeftTopRightBottom": [
+          21,
+          21,
+          21,
+          21
+        ],
+        "preservedArtwork": false,
+        "transparentGuardPixels": 1,
+        "recutVersion": "v10",
+        "sha256": "ad58f542cacdea60ef0e9bbae2d40819c7fa39a8a4ebedc1fc46d8d675ee27fa"
+      },
+      "unityImportStatus": "suggested; not imported or validated in Unity for this project",
+      "originalModel": "unconfirmed: historical host-managed image_gen, parameters not exposed",
+      "originalQuality": "unconfirmed: historical host-managed image_gen, parameters not exposed",
+      "nativeDetailNote": "Reused exported slice. Pixel canvas is not a claim of original model-native detail; historical source crop/resample information retained in sourceEntry."
+    },
+    {
+      "id": "list_card_selected",
+      "file": "assets/common/list_card_selected.png",
+      "source": "F:\\work\\image\\designs\\attribute-panels\\v2-painted\\unity-slices\\png\\pet_card_selected.png",
+      "sourceRelativePath": "designs/attribute-panels/v2-painted/unity-slices/png/pet_card_selected.png",
+      "sourceRepository": "F:\\work\\image",
+      "associationType": "直接复用",
+      "operation": "byte-for-byte copy; rename only",
+      "sha256": "f8ad6f7d944af4f7c5b5c8daeb2d62ec45f977e579656fee7759d99f7b793260",
+      "sourceSha256": "f8ad6f7d944af4f7c5b5c8daeb2d62ec45f977e579656fee7759d99f7b793260",
+      "width": 419,
+      "height": 135,
+      "mode": "RGBA",
+      "alpha": {
+        "hasChannel": true,
+        "extrema": [
+          0,
+          255
+        ],
+        "transparentPixelCount": 2717,
+        "partialPixelCount": 3006
+      },
+      "borderLeftBottomRightTop": [
+        21,
+        21,
+        21,
+        21
+      ],
+      "pivot": [
+        0.5,
+        0.5
+      ],
+      "pixelsPerUnit": 100,
+      "spriteType": "Single",
+      "meshType": "FullRect",
+      "resizeAxes": "both",
+      "preserveAspect": false,
+      "purpose": "列表卡片选中态",
+      "dynamicTextBaked": false,
+      "sourceRecord": "F:\\work\\image\\designs\\attribute-panels\\v2-painted\\unity-slices\\manifest.json",
+      "sourceEntry": {
+        "name": "pet_card_selected",
+        "source": "qdao_ui_style_recut_v10/source/01-plates.png",
+        "width": 419,
+        "height": 135,
+        "sourceRectTopLeft": [
+          640,
+          514,
+          600,
+          200
+        ],
+        "sourceRectNativeTopLeft": [
+          640,
+          514,
+          600,
+          200
+        ],
+        "borderLeftBottomRightTop": [
+          21,
+          21,
+          21,
+          21
+        ],
+        "processing": "Nine-part mechanical assembly from new text-free painted art, preserving original Unity destination borders; no legacy skin pixels.",
+        "resourcePath": "UI/Ugui/AttributesPaintedV2/pet_card_selected",
+        "containsDynamicText": false,
+        "containsStaticTitle": false,
+        "legacySourceContract": {
+          "source": "pet",
+          "sourceRectTopLeft": [
+            175,
+            105,
+            313,
+            101
+          ],
+          "sourceRectNativeTopLeft": [
+            235,
+            141,
+            419,
+            135
+          ],
+          "processing": "Original outer card border; cleared portrait, name, level and state; clean source-color interior."
+        },
+        "artKey": "card_selected",
+        "cleanArtSize": [
+          600,
+          200
+        ],
+        "cleanArtPixelSha256": "23c7f345eddd46185bfb0c61ad7391df7cd515a375adbfddbb3e82a0ef4022c4",
+        "sourceSha256": "02e2156e95676c54b3e94fd2f71f31c176000b0cbdac1f0aa82201a980ee0af3",
+        "sourceArtworkEntry": {
+          "resize_mode": "nine_slice",
+          "file": "card_selected.png",
+          "size": [
+            600,
+            200
+          ],
+          "source": "source/01-plates.png",
+          "source_sha256": "02e2156e95676c54b3e94fd2f71f31c176000b0cbdac1f0aa82201a980ee0af3",
+          "source_box_xyxy": [
+            640,
+            514,
+            1240,
+            714
+          ],
+          "nine_slice": {
+            "left": 87,
+            "top": 51,
+            "right": 87,
+            "bottom": 54
+          },
+          "alpha_cleanup": "Strong magenta field plus a 3px fringe only; chroma-key coverage and magenta edge unmatting, opaque painted interiors, every disconnected foreground component retained",
+          "fixed_side_edge_ornaments": true,
+          "fit_borders_within_contract": true,
+          "side_rail_x": {
+            "left": 31,
+            "right": 61
+          }
+        },
+        "cropProvenance": "qdao_ui_style_recut_v10/artwork/index.json",
+        "destinationBordersLeftTopRightBottom": [
+          21,
+          21,
+          21,
+          21
+        ],
+        "preservedArtwork": false,
+        "transparentGuardPixels": 1,
+        "recutVersion": "v10",
+        "sha256": "f8ad6f7d944af4f7c5b5c8daeb2d62ec45f977e579656fee7759d99f7b793260"
+      },
+      "unityImportStatus": "suggested; not imported or validated in Unity for this project",
+      "originalModel": "unconfirmed: historical host-managed image_gen, parameters not exposed",
+      "originalQuality": "unconfirmed: historical host-managed image_gen, parameters not exposed",
+      "nativeDetailNote": "Reused exported slice. Pixel canvas is not a claim of original model-native detail; historical source crop/resample information retained in sourceEntry."
+    },
+    {
+      "id": "portrait_frame",
+      "file": "assets/common/portrait_frame.png",
+      "source": "F:\\work\\image\\designs\\attribute-panels\\v2-painted\\unity-slices\\png\\portrait_frame.png",
+      "sourceRelativePath": "designs/attribute-panels/v2-painted/unity-slices/png/portrait_frame.png",
+      "sourceRepository": "F:\\work\\image",
+      "associationType": "直接复用",
+      "operation": "byte-for-byte copy; rename only",
+      "sha256": "fab13d1b2dd5bef7260209fc22fcbd15c9e5a835b83d359ed0d3b5b9d5a0e4a0",
+      "sourceSha256": "fab13d1b2dd5bef7260209fc22fcbd15c9e5a835b83d359ed0d3b5b9d5a0e4a0",
+      "width": 134,
+      "height": 115,
+      "mode": "RGBA",
+      "alpha": {
+        "hasChannel": true,
+        "extrema": [
+          0,
+          255
+        ],
+        "transparentPixelCount": 12463,
+        "partialPixelCount": 1929
+      },
+      "borderLeftBottomRightTop": [
+        11,
+        11,
+        11,
+        11
+      ],
+      "pivot": [
+        0.5,
+        0.5
+      ],
+      "pixelsPerUnit": 100,
+      "spriteType": "Single",
+      "meshType": "FullRect",
+      "resizeAxes": "both",
+      "preserveAspect": false,
+      "purpose": "顾问小像或建筑缩略图边框",
+      "dynamicTextBaked": false,
+      "sourceRecord": "F:\\work\\image\\designs\\attribute-panels\\v2-painted\\unity-slices\\manifest.json",
+      "sourceEntry": {
+        "name": "portrait_frame",
+        "source": "qdao_ui_style_recut_v10/source/06-attribute-fields.png",
+        "width": 134,
+        "height": 115,
+        "sourceRectTopLeft": [
+          57,
+          912,
+          303,
+          296
+        ],
+        "sourceRectNativeTopLeft": [
+          57,
+          912,
+          303,
+          296
+        ],
+        "borderLeftBottomRightTop": [
+          11,
+          11,
+          11,
+          11
+        ],
+        "processing": "Nine-part mechanical assembly from new text-free painted art, preserving original Unity destination borders; no legacy skin pixels.",
+        "resourcePath": "UI/Ugui/AttributesPaintedV2/portrait_frame",
+        "containsDynamicText": false,
+        "containsStaticTitle": false,
+        "legacySourceContract": {
+          "source": "pet",
+          "sourceRectTopLeft": [
+            184,
+            114,
+            100,
+            86
+          ],
+          "sourceRectNativeTopLeft": [
+            247,
+            153,
+            134,
+            115
+          ],
+          "processing": "Frame only. Portrait and level are separate runtime elements."
+        },
+        "artKey": "portrait_frame",
+        "cleanArtSize": [
+          303,
+          296
+        ],
+        "cleanArtPixelSha256": "6607cd24bfe87851821ffe59221a79d2a11355e7c9beca3d6f6e81afef7bdd40",
+        "sourceSha256": "68f1ba166730c224886a115cf221c86bc3e8981b386a626195c7f270dda4220d",
+        "sourceArtworkEntry": {
+          "file": "portrait_frame.png",
+          "size": [
+            303,
+            296
+          ],
+          "source": "source/06-attribute-fields.png",
+          "source_sha256": "68f1ba166730c224886a115cf221c86bc3e8981b386a626195c7f270dda4220d",
+          "source_box_xyxy": [
+            57,
+            912,
+            360,
+            1208
+          ],
+          "alpha_cleanup": "Strong magenta field plus a 3px fringe only; chroma-key coverage and magenta edge unmatting, opaque painted interiors, every disconnected foreground component retained",
+          "nine_slice": {
+            "left": 78,
+            "top": 75,
+            "right": 88,
+            "bottom": 84
+          }
+        },
+        "cropProvenance": "qdao_ui_style_recut_v10/artwork/index.json",
+        "destinationBordersLeftTopRightBottom": [
+          11,
+          11,
+          11,
+          11
+        ],
+        "preservedArtwork": false,
+        "transparentGuardPixels": 1,
+        "recutVersion": "v10",
+        "sha256": "fab13d1b2dd5bef7260209fc22fcbd15c9e5a835b83d359ed0d3b5b9d5a0e4a0"
+      },
+      "unityImportStatus": "suggested; not imported or validated in Unity for this project",
+      "originalModel": "unconfirmed: historical host-managed image_gen, parameters not exposed",
+      "originalQuality": "unconfirmed: historical host-managed image_gen, parameters not exposed",
+      "nativeDetailNote": "Reused exported slice. Pixel canvas is not a claim of original model-native detail; historical source crop/resample information retained in sourceEntry."
+    },
+    {
+      "id": "button_large_normal",
+      "file": "assets/common/button_large_normal.png",
+      "source": "F:\\work\\image\\qdao_ui_redesign_v5\\components\\png\\primary_button_normal.png",
+      "sourceRelativePath": "qdao_ui_redesign_v5/components/png/primary_button_normal.png",
+      "sourceRepository": "F:\\work\\image",
+      "associationType": "直接复用",
+      "operation": "byte-for-byte copy; rename only",
+      "sha256": "6f352d7c3b21ae2d1b5d2d0cce08ab5f0d31b951362ce6f7d8f93547b5080777",
+      "sourceSha256": "6f352d7c3b21ae2d1b5d2d0cce08ab5f0d31b951362ce6f7d8f93547b5080777",
+      "width": 460,
+      "height": 112,
+      "mode": "RGBA",
+      "alpha": {
+        "hasChannel": true,
+        "extrema": [
+          0,
+          255
+        ],
+        "transparentPixelCount": 12704,
+        "partialPixelCount": 3427
+      },
+      "borderLeftBottomRightTop": [
+        82,
+        34,
+        82,
+        30
+      ],
+      "pivot": [
+        0.5,
+        0.5
+      ],
+      "pixelsPerUnit": 100,
+      "spriteType": "Single",
+      "meshType": "FullRect",
+      "resizeAxes": "horizontal",
+      "preserveAspect": false,
+      "purpose": "大型主要按钮三态",
+      "dynamicTextBaked": false,
+      "sourceRecord": "F:\\work\\image\\qdao_ui_redesign_v5\\components\\manifest.json",
+      "sourceEntry": {
+        "id": "primary_button_normal",
+        "width": 460,
+        "height": 112,
+        "title": "primary_button_normal",
+        "svg": "svg/primary_button_normal.svg",
+        "png": "png/primary_button_normal.png",
+        "state": "normal",
+        "dynamic_text_baked": false,
+        "category": "primary_button",
+        "resize_axes": "horizontal",
+        "fixed_height": 112,
+        "nine_slice": {
+          "left": 82,
+          "top": 30,
+          "right": 82,
+          "bottom": 34,
+          "center": {
+            "x": 82,
+            "y": 30,
+            "width": 296,
+            "height": 48
+          }
+        },
+        "minimum_size": [
+          204,
+          112
+        ],
+        "content_insets": {
+          "left": 76,
+          "top": 22,
+          "right": 64,
+          "bottom": 27
+        },
+        "text_color": "#FFF7DE",
+        "selection_marker": null,
+        "disabled_marker": null,
+        "authoring": "New built-in image_gen v10 painted artwork matching the user reference; explicit source-border nine-slice resampling, alpha-preserving layout; portable embedded PNG in SVG. Dynamic text remains separate.",
+        "v10_sources": [
+          "jade"
+        ],
+        "v10_source_map": "../../qdao_ui_style_recut_v10/source-map.common.json",
+        "png_sha256": "6f352d7c3b21ae2d1b5d2d0cce08ab5f0d31b951362ce6f7d8f93547b5080777",
+        "svg_sha256": "308a16bf554c8737bc368279f711f19ca0b8e8c6f93f7e2be14ee4b494be274f"
+      },
+      "unityImportStatus": "suggested; not imported or validated in Unity for this project",
+      "originalModel": "unconfirmed: historical host-managed image_gen, parameters not exposed",
+      "originalQuality": "unconfirmed: historical host-managed image_gen, parameters not exposed",
+      "nativeDetailNote": "Reused exported slice. Pixel canvas is not a claim of original model-native detail; historical source crop/resample information retained in sourceEntry."
+    },
+    {
+      "id": "button_large_selected",
+      "file": "assets/common/button_large_selected.png",
+      "source": "F:\\work\\image\\qdao_ui_redesign_v5\\components\\png\\primary_button_selected.png",
+      "sourceRelativePath": "qdao_ui_redesign_v5/components/png/primary_button_selected.png",
+      "sourceRepository": "F:\\work\\image",
+      "associationType": "直接复用",
+      "operation": "byte-for-byte copy; rename only",
+      "sha256": "48c2336c9c4ca74f389a0c58752e111a1161cfe67e9539ace39ce51694f39d26",
+      "sourceSha256": "48c2336c9c4ca74f389a0c58752e111a1161cfe67e9539ace39ce51694f39d26",
+      "width": 460,
+      "height": 112,
+      "mode": "RGBA",
+      "alpha": {
+        "hasChannel": true,
+        "extrema": [
+          0,
+          255
+        ],
+        "transparentPixelCount": 12642,
+        "partialPixelCount": 3403
+      },
+      "borderLeftBottomRightTop": [
+        82,
+        34,
+        82,
+        30
+      ],
+      "pivot": [
+        0.5,
+        0.5
+      ],
+      "pixelsPerUnit": 100,
+      "spriteType": "Single",
+      "meshType": "FullRect",
+      "resizeAxes": "horizontal",
+      "preserveAspect": false,
+      "purpose": "大型主要按钮三态",
+      "dynamicTextBaked": false,
+      "sourceRecord": "F:\\work\\image\\qdao_ui_redesign_v5\\components\\manifest.json",
+      "sourceEntry": {
+        "id": "primary_button_selected",
+        "width": 460,
+        "height": 112,
+        "title": "primary_button_selected",
+        "svg": "svg/primary_button_selected.svg",
+        "png": "png/primary_button_selected.png",
+        "state": "selected",
+        "dynamic_text_baked": false,
+        "category": "primary_button",
+        "resize_axes": "horizontal",
+        "fixed_height": 112,
+        "nine_slice": {
+          "left": 82,
+          "top": 30,
+          "right": 82,
+          "bottom": 34,
+          "center": {
+            "x": 82,
+            "y": 30,
+            "width": 296,
+            "height": 48
+          }
+        },
+        "minimum_size": [
+          204,
+          112
+        ],
+        "content_insets": {
+          "left": 76,
+          "top": 22,
+          "right": 64,
+          "bottom": 27
+        },
+        "text_color": "#FFF7DE",
+        "selection_marker": "check + left rail + bottom notch",
+        "disabled_marker": null,
+        "authoring": "New built-in image_gen v10 painted artwork matching the user reference; explicit source-border nine-slice resampling, alpha-preserving layout; portable embedded PNG in SVG. Dynamic text remains separate.",
+        "v10_sources": [
+          "jade",
+          "check"
+        ],
+        "v10_source_map": "../../qdao_ui_style_recut_v10/source-map.common.json",
+        "png_sha256": "48c2336c9c4ca74f389a0c58752e111a1161cfe67e9539ace39ce51694f39d26",
+        "svg_sha256": "fea85145337cdbc14d0824017708e408f4be57bf0a91abb2df65ce25a24d1501"
+      },
+      "unityImportStatus": "suggested; not imported or validated in Unity for this project",
+      "originalModel": "unconfirmed: historical host-managed image_gen, parameters not exposed",
+      "originalQuality": "unconfirmed: historical host-managed image_gen, parameters not exposed",
+      "nativeDetailNote": "Reused exported slice. Pixel canvas is not a claim of original model-native detail; historical source crop/resample information retained in sourceEntry."
+    },
+    {
+      "id": "button_large_disabled",
+      "file": "assets/common/button_large_disabled.png",
+      "source": "F:\\work\\image\\qdao_ui_redesign_v5\\components\\png\\primary_button_disabled.png",
+      "sourceRelativePath": "qdao_ui_redesign_v5/components/png/primary_button_disabled.png",
+      "sourceRepository": "F:\\work\\image",
+      "associationType": "直接复用",
+      "operation": "byte-for-byte copy; rename only",
+      "sha256": "25a53724f4a5c20efa3bb9b7e885478c92cc475775ac42f430fcc0c685351f8e",
+      "sourceSha256": "25a53724f4a5c20efa3bb9b7e885478c92cc475775ac42f430fcc0c685351f8e",
+      "width": 460,
+      "height": 112,
+      "mode": "RGBA",
+      "alpha": {
+        "hasChannel": true,
+        "extrema": [
+          0,
+          255
+        ],
+        "transparentPixelCount": 14419,
+        "partialPixelCount": 3846
+      },
+      "borderLeftBottomRightTop": [
+        82,
+        34,
+        82,
+        30
+      ],
+      "pivot": [
+        0.5,
+        0.5
+      ],
+      "pixelsPerUnit": 100,
+      "spriteType": "Single",
+      "meshType": "FullRect",
+      "resizeAxes": "horizontal",
+      "preserveAspect": false,
+      "purpose": "大型主要按钮三态",
+      "dynamicTextBaked": false,
+      "sourceRecord": "F:\\work\\image\\qdao_ui_redesign_v5\\components\\manifest.json",
+      "sourceEntry": {
+        "id": "primary_button_disabled",
+        "width": 460,
+        "height": 112,
+        "title": "primary_button_disabled",
+        "svg": "svg/primary_button_disabled.svg",
+        "png": "png/primary_button_disabled.png",
+        "state": "disabled",
+        "dynamic_text_baked": false,
+        "category": "primary_button",
+        "resize_axes": "horizontal",
+        "fixed_height": 112,
+        "nine_slice": {
+          "left": 82,
+          "top": 30,
+          "right": 82,
+          "bottom": 34,
+          "center": {
+            "x": 82,
+            "y": 30,
+            "width": 296,
+            "height": 48
+          }
+        },
+        "minimum_size": [
+          204,
+          112
+        ],
+        "content_insets": {
+          "left": 76,
+          "top": 22,
+          "right": 64,
+          "bottom": 27
+        },
+        "text_color": "#536254",
+        "selection_marker": null,
+        "disabled_marker": "lock; client must also supply a readable reason",
+        "authoring": "New built-in image_gen v10 painted artwork matching the user reference; explicit source-border nine-slice resampling, alpha-preserving layout; portable embedded PNG in SVG. Dynamic text remains separate.",
+        "v10_sources": [
+          "muted",
+          "lock"
+        ],
+        "v10_source_map": "../../qdao_ui_style_recut_v10/source-map.common.json",
+        "png_sha256": "25a53724f4a5c20efa3bb9b7e885478c92cc475775ac42f430fcc0c685351f8e",
+        "svg_sha256": "f62bcd212c6bf90c914872a8042fc77e8b3bdf369607bb5b9023b17353bca986"
+      },
+      "unityImportStatus": "suggested; not imported or validated in Unity for this project",
+      "originalModel": "unconfirmed: historical host-managed image_gen, parameters not exposed",
+      "originalQuality": "unconfirmed: historical host-managed image_gen, parameters not exposed",
+      "nativeDetailNote": "Reused exported slice. Pixel canvas is not a claim of original model-native detail; historical source crop/resample information retained in sourceEntry."
+    },
+    {
+      "id": "tab_normal",
+      "file": "assets/common/tab_normal.png",
+      "source": "F:\\work\\image\\qdao_ui_redesign_v5\\components\\png\\tab_normal.png",
+      "sourceRelativePath": "qdao_ui_redesign_v5/components/png/tab_normal.png",
+      "sourceRepository": "F:\\work\\image",
+      "associationType": "直接复用",
+      "operation": "byte-for-byte copy; rename only",
+      "sha256": "739afbf15673e6818831744e3d17223597a5340db81f758f769dbca5ad834c50",
+      "sourceSha256": "739afbf15673e6818831744e3d17223597a5340db81f758f769dbca5ad834c50",
+      "width": 360,
+      "height": 114,
+      "mode": "RGBA",
+      "alpha": {
+        "hasChannel": true,
+        "extrema": [
+          0,
+          255
+        ],
+        "transparentPixelCount": 8539,
+        "partialPixelCount": 3003
+      },
+      "borderLeftBottomRightTop": [
+        82,
+        34,
+        82,
+        30
+      ],
+      "pivot": [
+        0.5,
+        0.5
+      ],
+      "pixelsPerUnit": 100,
+      "spriteType": "Single",
+      "meshType": "FullRect",
+      "resizeAxes": "horizontal",
+      "preserveAspect": false,
+      "purpose": "横向页签三态",
+      "dynamicTextBaked": false,
+      "sourceRecord": "F:\\work\\image\\qdao_ui_redesign_v5\\components\\manifest.json",
+      "sourceEntry": {
+        "id": "tab_normal",
+        "width": 360,
+        "height": 114,
+        "title": "tab_normal",
+        "svg": "svg/tab_normal.svg",
+        "png": "png/tab_normal.png",
+        "state": "normal",
+        "dynamic_text_baked": false,
+        "category": "tab",
+        "resize_axes": "horizontal",
+        "fixed_height": 114,
+        "nine_slice": {
+          "left": 82,
+          "top": 30,
+          "right": 82,
+          "bottom": 34,
+          "center": {
+            "x": 82,
+            "y": 30,
+            "width": 196,
+            "height": 50
+          }
+        },
+        "minimum_size": [
+          204,
+          114
+        ],
+        "content_insets": {
+          "left": 76,
+          "top": 22,
+          "right": 64,
+          "bottom": 27
+        },
+        "text_color": "#344D43",
+        "selection_marker": null,
+        "disabled_marker": null,
+        "authoring": "New built-in image_gen v10 painted artwork matching the user reference; explicit source-border nine-slice resampling, alpha-preserving layout; portable embedded PNG in SVG. Dynamic text remains separate.",
+        "v10_sources": [
+          "ivory"
+        ],
+        "v10_source_map": "../../qdao_ui_style_recut_v10/source-map.common.json",
+        "png_sha256": "739afbf15673e6818831744e3d17223597a5340db81f758f769dbca5ad834c50",
+        "svg_sha256": "f8ae5819df611c6651e0b6e63f4df95be3b1c95d7eed56b6b43042c45584578b"
+      },
+      "unityImportStatus": "suggested; not imported or validated in Unity for this project",
+      "originalModel": "unconfirmed: historical host-managed image_gen, parameters not exposed",
+      "originalQuality": "unconfirmed: historical host-managed image_gen, parameters not exposed",
+      "nativeDetailNote": "Reused exported slice. Pixel canvas is not a claim of original model-native detail; historical source crop/resample information retained in sourceEntry."
+    },
+    {
+      "id": "tab_selected",
+      "file": "assets/common/tab_selected.png",
+      "source": "F:\\work\\image\\qdao_ui_redesign_v5\\components\\png\\tab_selected.png",
+      "sourceRelativePath": "qdao_ui_redesign_v5/components/png/tab_selected.png",
+      "sourceRepository": "F:\\work\\image",
+      "associationType": "直接复用",
+      "operation": "byte-for-byte copy; rename only",
+      "sha256": "e6a73b3841ba899b9599ce7790b52edbfb5993a0e63897afc8b61742b1f49e5a",
+      "sourceSha256": "e6a73b3841ba899b9599ce7790b52edbfb5993a0e63897afc8b61742b1f49e5a",
+      "width": 360,
+      "height": 114,
+      "mode": "RGBA",
+      "alpha": {
+        "hasChannel": true,
+        "extrema": [
+          0,
+          255
+        ],
+        "transparentPixelCount": 10303,
+        "partialPixelCount": 2887
+      },
+      "borderLeftBottomRightTop": [
+        82,
+        34,
+        82,
+        30
+      ],
+      "pivot": [
+        0.5,
+        0.5
+      ],
+      "pixelsPerUnit": 100,
+      "spriteType": "Single",
+      "meshType": "FullRect",
+      "resizeAxes": "horizontal",
+      "preserveAspect": false,
+      "purpose": "横向页签三态",
+      "dynamicTextBaked": false,
+      "sourceRecord": "F:\\work\\image\\qdao_ui_redesign_v5\\components\\manifest.json",
+      "sourceEntry": {
+        "id": "tab_selected",
+        "width": 360,
+        "height": 114,
+        "title": "tab_selected",
+        "svg": "svg/tab_selected.svg",
+        "png": "png/tab_selected.png",
+        "state": "selected",
+        "dynamic_text_baked": false,
+        "category": "tab",
+        "resize_axes": "horizontal",
+        "fixed_height": 114,
+        "nine_slice": {
+          "left": 82,
+          "top": 30,
+          "right": 82,
+          "bottom": 34,
+          "center": {
+            "x": 82,
+            "y": 30,
+            "width": 196,
+            "height": 50
+          }
+        },
+        "minimum_size": [
+          204,
+          114
+        ],
+        "content_insets": {
+          "left": 76,
+          "top": 22,
+          "right": 64,
+          "bottom": 27
+        },
+        "text_color": "#FFF7DE",
+        "selection_marker": "check + left rail + bottom notch",
+        "disabled_marker": null,
+        "authoring": "New built-in image_gen v10 painted artwork matching the user reference; explicit source-border nine-slice resampling, alpha-preserving layout; portable embedded PNG in SVG. Dynamic text remains separate.",
+        "v10_sources": [
+          "title",
+          "check"
+        ],
+        "v10_source_map": "../../qdao_ui_style_recut_v10/source-map.common.json",
+        "png_sha256": "e6a73b3841ba899b9599ce7790b52edbfb5993a0e63897afc8b61742b1f49e5a",
+        "svg_sha256": "895a60e99af8f853ed6f42eca53567b784ee078da0c8a5997c71714cf45f293f"
+      },
+      "unityImportStatus": "suggested; not imported or validated in Unity for this project",
+      "originalModel": "unconfirmed: historical host-managed image_gen, parameters not exposed",
+      "originalQuality": "unconfirmed: historical host-managed image_gen, parameters not exposed",
+      "nativeDetailNote": "Reused exported slice. Pixel canvas is not a claim of original model-native detail; historical source crop/resample information retained in sourceEntry."
+    },
+    {
+      "id": "tab_disabled",
+      "file": "assets/common/tab_disabled.png",
+      "source": "F:\\work\\image\\qdao_ui_redesign_v5\\components\\png\\tab_disabled.png",
+      "sourceRelativePath": "qdao_ui_redesign_v5/components/png/tab_disabled.png",
+      "sourceRepository": "F:\\work\\image",
+      "associationType": "直接复用",
+      "operation": "byte-for-byte copy; rename only",
+      "sha256": "46ee8527d434fe48c31c93cb7ea835e226ec61188b762de1bfb5a38a94ce694c",
+      "sourceSha256": "46ee8527d434fe48c31c93cb7ea835e226ec61188b762de1bfb5a38a94ce694c",
+      "width": 360,
+      "height": 114,
+      "mode": "RGBA",
+      "alpha": {
+        "hasChannel": true,
+        "extrema": [
+          0,
+          255
+        ],
+        "transparentPixelCount": 11859,
+        "partialPixelCount": 3061
+      },
+      "borderLeftBottomRightTop": [
+        82,
+        34,
+        82,
+        30
+      ],
+      "pivot": [
+        0.5,
+        0.5
+      ],
+      "pixelsPerUnit": 100,
+      "spriteType": "Single",
+      "meshType": "FullRect",
+      "resizeAxes": "horizontal",
+      "preserveAspect": false,
+      "purpose": "横向页签三态",
+      "dynamicTextBaked": false,
+      "sourceRecord": "F:\\work\\image\\qdao_ui_redesign_v5\\components\\manifest.json",
+      "sourceEntry": {
+        "id": "tab_disabled",
+        "width": 360,
+        "height": 114,
+        "title": "tab_disabled",
+        "svg": "svg/tab_disabled.svg",
+        "png": "png/tab_disabled.png",
+        "state": "disabled",
+        "dynamic_text_baked": false,
+        "category": "tab",
+        "resize_axes": "horizontal",
+        "fixed_height": 114,
+        "nine_slice": {
+          "left": 82,
+          "top": 30,
+          "right": 82,
+          "bottom": 34,
+          "center": {
+            "x": 82,
+            "y": 30,
+            "width": 196,
+            "height": 50
+          }
+        },
+        "minimum_size": [
+          204,
+          114
+        ],
+        "content_insets": {
+          "left": 76,
+          "top": 22,
+          "right": 64,
+          "bottom": 27
+        },
+        "text_color": "#536254",
+        "selection_marker": null,
+        "disabled_marker": "lock; client must also supply a readable reason",
+        "authoring": "New built-in image_gen v10 painted artwork matching the user reference; explicit source-border nine-slice resampling, alpha-preserving layout; portable embedded PNG in SVG. Dynamic text remains separate.",
+        "v10_sources": [
+          "muted",
+          "lock"
+        ],
+        "v10_source_map": "../../qdao_ui_style_recut_v10/source-map.common.json",
+        "png_sha256": "46ee8527d434fe48c31c93cb7ea835e226ec61188b762de1bfb5a38a94ce694c",
+        "svg_sha256": "82a1267b88a86636556af1d82615c71965761f429bd62f110d508ee8967ee219"
+      },
+      "unityImportStatus": "suggested; not imported or validated in Unity for this project",
+      "originalModel": "unconfirmed: historical host-managed image_gen, parameters not exposed",
+      "originalQuality": "unconfirmed: historical host-managed image_gen, parameters not exposed",
+      "nativeDetailNote": "Reused exported slice. Pixel canvas is not a claim of original model-native detail; historical source crop/resample information retained in sourceEntry."
+    },
+    {
+      "id": "list_row_normal",
+      "file": "assets/common/list_row_normal.png",
+      "source": "F:\\work\\image\\qdao_ui_redesign_v5\\components\\png\\list_row_normal.png",
+      "sourceRelativePath": "qdao_ui_redesign_v5/components/png/list_row_normal.png",
+      "sourceRepository": "F:\\work\\image",
+      "associationType": "直接复用",
+      "operation": "byte-for-byte copy; rename only",
+      "sha256": "cd8415446563f7b0b2f7583fc77f6467c0e04b3b4cd68856adb8d0d1f6500892",
+      "sourceSha256": "cd8415446563f7b0b2f7583fc77f6467c0e04b3b4cd68856adb8d0d1f6500892",
+      "width": 360,
+      "height": 96,
+      "mode": "RGBA",
+      "alpha": {
+        "hasChannel": true,
+        "extrema": [
+          0,
+          255
+        ],
+        "transparentPixelCount": 4850,
+        "partialPixelCount": 2916
+      },
+      "borderLeftBottomRightTop": [
+        82,
+        31,
+        82,
+        27
+      ],
+      "pivot": [
+        0.5,
+        0.5
+      ],
+      "pixelsPerUnit": 100,
+      "spriteType": "Single",
+      "meshType": "FullRect",
+      "resizeAxes": "horizontal",
+      "preserveAspect": false,
+      "purpose": "列表行三态",
+      "dynamicTextBaked": false,
+      "sourceRecord": "F:\\work\\image\\qdao_ui_redesign_v5\\components\\manifest.json",
+      "sourceEntry": {
+        "id": "list_row_normal",
+        "width": 360,
+        "height": 96,
+        "title": "list_row_normal",
+        "svg": "svg/list_row_normal.svg",
+        "png": "png/list_row_normal.png",
+        "state": "normal",
+        "dynamic_text_baked": false,
+        "category": "list_row",
+        "resize_axes": "horizontal",
+        "fixed_height": 96,
+        "nine_slice": {
+          "left": 82,
+          "top": 27,
+          "right": 82,
+          "bottom": 31,
+          "center": {
+            "x": 82,
+            "y": 27,
+            "width": 196,
+            "height": 38
+          }
+        },
+        "minimum_size": [
+          204,
+          96
+        ],
+        "content_insets": {
+          "left": 76,
+          "top": 22,
+          "right": 64,
+          "bottom": 27
+        },
+        "text_color": "#344D43",
+        "selection_marker": null,
+        "disabled_marker": null,
+        "authoring": "New built-in image_gen v10 painted artwork matching the user reference; explicit source-border nine-slice resampling, alpha-preserving layout; portable embedded PNG in SVG. Dynamic text remains separate.",
+        "v10_sources": [
+          "card_normal"
+        ],
+        "v10_source_map": "../../qdao_ui_style_recut_v10/source-map.common.json",
+        "png_sha256": "cd8415446563f7b0b2f7583fc77f6467c0e04b3b4cd68856adb8d0d1f6500892",
+        "svg_sha256": "a81f23204a72d57743d0369bd218e818c7457de08ba91e48b0ab1436ebf5fc89"
+      },
+      "unityImportStatus": "suggested; not imported or validated in Unity for this project",
+      "originalModel": "unconfirmed: historical host-managed image_gen, parameters not exposed",
+      "originalQuality": "unconfirmed: historical host-managed image_gen, parameters not exposed",
+      "nativeDetailNote": "Reused exported slice. Pixel canvas is not a claim of original model-native detail; historical source crop/resample information retained in sourceEntry."
+    },
+    {
+      "id": "list_row_selected",
+      "file": "assets/common/list_row_selected.png",
+      "source": "F:\\work\\image\\qdao_ui_redesign_v5\\components\\png\\list_row_selected.png",
+      "sourceRelativePath": "qdao_ui_redesign_v5/components/png/list_row_selected.png",
+      "sourceRepository": "F:\\work\\image",
+      "associationType": "直接复用",
+      "operation": "byte-for-byte copy; rename only",
+      "sha256": "841a8bba5c31946986af399ddfe5abf1d2c9879467e8a2cfe98e6cd7babee925",
+      "sourceSha256": "841a8bba5c31946986af399ddfe5abf1d2c9879467e8a2cfe98e6cd7babee925",
+      "width": 360,
+      "height": 96,
+      "mode": "RGBA",
+      "alpha": {
+        "hasChannel": true,
+        "extrema": [
+          0,
+          255
+        ],
+        "transparentPixelCount": 5121,
+        "partialPixelCount": 2469
+      },
+      "borderLeftBottomRightTop": [
+        82,
+        31,
+        82,
+        27
+      ],
+      "pivot": [
+        0.5,
+        0.5
+      ],
+      "pixelsPerUnit": 100,
+      "spriteType": "Single",
+      "meshType": "FullRect",
+      "resizeAxes": "horizontal",
+      "preserveAspect": false,
+      "purpose": "列表行三态",
+      "dynamicTextBaked": false,
+      "sourceRecord": "F:\\work\\image\\qdao_ui_redesign_v5\\components\\manifest.json",
+      "sourceEntry": {
+        "id": "list_row_selected",
+        "width": 360,
+        "height": 96,
+        "title": "list_row_selected",
+        "svg": "svg/list_row_selected.svg",
+        "png": "png/list_row_selected.png",
+        "state": "selected",
+        "dynamic_text_baked": false,
+        "category": "list_row",
+        "resize_axes": "horizontal",
+        "fixed_height": 96,
+        "nine_slice": {
+          "left": 82,
+          "top": 27,
+          "right": 82,
+          "bottom": 31,
+          "center": {
+            "x": 82,
+            "y": 27,
+            "width": 196,
+            "height": 38
+          }
+        },
+        "minimum_size": [
+          204,
+          96
+        ],
+        "content_insets": {
+          "left": 76,
+          "top": 22,
+          "right": 64,
+          "bottom": 27
+        },
+        "text_color": "#FFF7DE",
+        "selection_marker": "check + left rail + bottom notch",
+        "disabled_marker": null,
+        "authoring": "New built-in image_gen v10 painted artwork matching the user reference; explicit source-border nine-slice resampling, alpha-preserving layout; portable embedded PNG in SVG. Dynamic text remains separate.",
+        "v10_sources": [
+          "card_selected",
+          "check"
+        ],
+        "v10_source_map": "../../qdao_ui_style_recut_v10/source-map.common.json",
+        "png_sha256": "841a8bba5c31946986af399ddfe5abf1d2c9879467e8a2cfe98e6cd7babee925",
+        "svg_sha256": "b1e143e17e64c499174a4f2b84ccdfb4f968a1312165f61365845aeb6c60a6d7"
+      },
+      "unityImportStatus": "suggested; not imported or validated in Unity for this project",
+      "originalModel": "unconfirmed: historical host-managed image_gen, parameters not exposed",
+      "originalQuality": "unconfirmed: historical host-managed image_gen, parameters not exposed",
+      "nativeDetailNote": "Reused exported slice. Pixel canvas is not a claim of original model-native detail; historical source crop/resample information retained in sourceEntry."
+    },
+    {
+      "id": "list_row_disabled",
+      "file": "assets/common/list_row_disabled.png",
+      "source": "F:\\work\\image\\qdao_ui_redesign_v5\\components\\png\\list_row_disabled.png",
+      "sourceRelativePath": "qdao_ui_redesign_v5/components/png/list_row_disabled.png",
+      "sourceRepository": "F:\\work\\image",
+      "associationType": "直接复用",
+      "operation": "byte-for-byte copy; rename only",
+      "sha256": "e392bb4bc9180cd9c3eb99d8b67aeb961cbc739dc02500c19474d4d3317b6ed1",
+      "sourceSha256": "e392bb4bc9180cd9c3eb99d8b67aeb961cbc739dc02500c19474d4d3317b6ed1",
+      "width": 360,
+      "height": 96,
+      "mode": "RGBA",
+      "alpha": {
+        "hasChannel": true,
+        "extrema": [
+          0,
+          255
+        ],
+        "transparentPixelCount": 10717,
+        "partialPixelCount": 2696
+      },
+      "borderLeftBottomRightTop": [
+        82,
+        31,
+        82,
+        27
+      ],
+      "pivot": [
+        0.5,
+        0.5
+      ],
+      "pixelsPerUnit": 100,
+      "spriteType": "Single",
+      "meshType": "FullRect",
+      "resizeAxes": "horizontal",
+      "preserveAspect": false,
+      "purpose": "列表行三态",
+      "dynamicTextBaked": false,
+      "sourceRecord": "F:\\work\\image\\qdao_ui_redesign_v5\\components\\manifest.json",
+      "sourceEntry": {
+        "id": "list_row_disabled",
+        "width": 360,
+        "height": 96,
+        "title": "list_row_disabled",
+        "svg": "svg/list_row_disabled.svg",
+        "png": "png/list_row_disabled.png",
+        "state": "disabled",
+        "dynamic_text_baked": false,
+        "category": "list_row",
+        "resize_axes": "horizontal",
+        "fixed_height": 96,
+        "nine_slice": {
+          "left": 82,
+          "top": 27,
+          "right": 82,
+          "bottom": 31,
+          "center": {
+            "x": 82,
+            "y": 27,
+            "width": 196,
+            "height": 38
+          }
+        },
+        "minimum_size": [
+          204,
+          96
+        ],
+        "content_insets": {
+          "left": 76,
+          "top": 22,
+          "right": 64,
+          "bottom": 27
+        },
+        "text_color": "#536254",
+        "selection_marker": null,
+        "disabled_marker": "lock; client must also supply a readable reason",
+        "authoring": "New built-in image_gen v10 painted artwork matching the user reference; explicit source-border nine-slice resampling, alpha-preserving layout; portable embedded PNG in SVG. Dynamic text remains separate.",
+        "v10_sources": [
+          "muted",
+          "lock"
+        ],
+        "v10_source_map": "../../qdao_ui_style_recut_v10/source-map.common.json",
+        "png_sha256": "e392bb4bc9180cd9c3eb99d8b67aeb961cbc739dc02500c19474d4d3317b6ed1",
+        "svg_sha256": "89db597f4e0e01eb62d83dbf68cc11b617e8208cd8c4fb78225e69f4b4870484"
+      },
+      "unityImportStatus": "suggested; not imported or validated in Unity for this project",
+      "originalModel": "unconfirmed: historical host-managed image_gen, parameters not exposed",
+      "originalQuality": "unconfirmed: historical host-managed image_gen, parameters not exposed",
+      "nativeDetailNote": "Reused exported slice. Pixel canvas is not a claim of original model-native detail; historical source crop/resample information retained in sourceEntry."
+    },
+    {
+      "id": "search_normal",
+      "file": "assets/common/search_normal.png",
+      "source": "F:\\work\\image\\qdao_ui_redesign_v5\\components\\png\\search_normal.png",
+      "sourceRelativePath": "qdao_ui_redesign_v5/components/png/search_normal.png",
+      "sourceRepository": "F:\\work\\image",
+      "associationType": "直接复用",
+      "operation": "byte-for-byte copy; rename only",
+      "sha256": "9913612ecc685bc843e046a0555a709cb754ccd6819166bc99d53efe413dd0be",
+      "sourceSha256": "9913612ecc685bc843e046a0555a709cb754ccd6819166bc99d53efe413dd0be",
+      "width": 420,
+      "height": 84,
+      "mode": "RGBA",
+      "alpha": {
+        "hasChannel": true,
+        "extrema": [
+          0,
+          255
+        ],
+        "transparentPixelCount": 5037,
+        "partialPixelCount": 2712
+      },
+      "borderLeftBottomRightTop": [
+        70,
+        29,
+        64,
+        26
+      ],
+      "pivot": [
+        0.5,
+        0.5
+      ],
+      "pixelsPerUnit": 100,
+      "spriteType": "Single",
+      "meshType": "FullRect",
+      "resizeAxes": "horizontal",
+      "preserveAspect": false,
+      "purpose": "搜索框三态",
+      "dynamicTextBaked": false,
+      "sourceRecord": "F:\\work\\image\\qdao_ui_redesign_v5\\components\\manifest.json",
+      "sourceEntry": {
+        "id": "search_normal",
+        "width": 420,
+        "height": 84,
+        "title": "search_normal",
+        "svg": "svg/search_normal.svg",
+        "png": "png/search_normal.png",
+        "state": "normal",
+        "dynamic_text_baked": false,
+        "category": "search",
+        "resize_axes": "horizontal",
+        "fixed_height": 84,
+        "nine_slice": {
+          "left": 70,
+          "top": 26,
+          "right": 64,
+          "bottom": 29,
+          "center": {
+            "x": 70,
+            "y": 26,
+            "width": 286,
+            "height": 29
+          }
+        },
+        "minimum_size": [
+          174,
+          84
+        ],
+        "content_insets": {
+          "left": 70,
+          "top": 22,
+          "right": 62,
+          "bottom": 27
+        },
+        "text_color": "#344D43",
+        "selection_marker": null,
+        "disabled_marker": null,
+        "authoring": "New built-in image_gen v10 painted artwork matching the user reference; explicit source-border nine-slice resampling, alpha-preserving layout; portable embedded PNG in SVG. Dynamic text remains separate.",
+        "v10_sources": [
+          "card_normal"
+        ],
+        "v10_source_map": "../../qdao_ui_style_recut_v10/source-map.common.json",
+        "png_sha256": "9913612ecc685bc843e046a0555a709cb754ccd6819166bc99d53efe413dd0be",
+        "svg_sha256": "087e8a9d49f1595464f0da606a8c26347bdd95d9cf82fd39370e9924c4d00f84"
+      },
+      "unityImportStatus": "suggested; not imported or validated in Unity for this project",
+      "originalModel": "unconfirmed: historical host-managed image_gen, parameters not exposed",
+      "originalQuality": "unconfirmed: historical host-managed image_gen, parameters not exposed",
+      "nativeDetailNote": "Reused exported slice. Pixel canvas is not a claim of original model-native detail; historical source crop/resample information retained in sourceEntry."
+    },
+    {
+      "id": "search_selected",
+      "file": "assets/common/search_selected.png",
+      "source": "F:\\work\\image\\qdao_ui_redesign_v5\\components\\png\\search_selected.png",
+      "sourceRelativePath": "qdao_ui_redesign_v5/components/png/search_selected.png",
+      "sourceRepository": "F:\\work\\image",
+      "associationType": "直接复用",
+      "operation": "byte-for-byte copy; rename only",
+      "sha256": "16c75fb657587ca87c663aec200dbc406912faf684c0694632e99874f919ee91",
+      "sourceSha256": "16c75fb657587ca87c663aec200dbc406912faf684c0694632e99874f919ee91",
+      "width": 420,
+      "height": 84,
+      "mode": "RGBA",
+      "alpha": {
+        "hasChannel": true,
+        "extrema": [
+          0,
+          255
+        ],
+        "transparentPixelCount": 5252,
+        "partialPixelCount": 2824
+      },
+      "borderLeftBottomRightTop": [
+        70,
+        29,
+        64,
+        26
+      ],
+      "pivot": [
+        0.5,
+        0.5
+      ],
+      "pixelsPerUnit": 100,
+      "spriteType": "Single",
+      "meshType": "FullRect",
+      "resizeAxes": "horizontal",
+      "preserveAspect": false,
+      "purpose": "搜索框三态",
+      "dynamicTextBaked": false,
+      "sourceRecord": "F:\\work\\image\\qdao_ui_redesign_v5\\components\\manifest.json",
+      "sourceEntry": {
+        "id": "search_selected",
+        "width": 420,
+        "height": 84,
+        "title": "search_selected",
+        "svg": "svg/search_selected.svg",
+        "png": "png/search_selected.png",
+        "state": "selected",
+        "dynamic_text_baked": false,
+        "category": "search",
+        "resize_axes": "horizontal",
+        "fixed_height": 84,
+        "nine_slice": {
+          "left": 70,
+          "top": 26,
+          "right": 64,
+          "bottom": 29,
+          "center": {
+            "x": 70,
+            "y": 26,
+            "width": 286,
+            "height": 29
+          }
+        },
+        "minimum_size": [
+          174,
+          84
+        ],
+        "content_insets": {
+          "left": 70,
+          "top": 22,
+          "right": 62,
+          "bottom": 27
+        },
+        "text_color": "#FFF7DE",
+        "selection_marker": "check + left rail + bottom notch",
+        "disabled_marker": null,
+        "authoring": "New built-in image_gen v10 painted artwork matching the user reference; explicit source-border nine-slice resampling, alpha-preserving layout; portable embedded PNG in SVG. Dynamic text remains separate.",
+        "v10_sources": [
+          "card_selected",
+          "check"
+        ],
+        "v10_source_map": "../../qdao_ui_style_recut_v10/source-map.common.json",
+        "png_sha256": "16c75fb657587ca87c663aec200dbc406912faf684c0694632e99874f919ee91",
+        "svg_sha256": "815744ca88cc4895bdebc17afb47d33df60e7d303b4c56bd5acaa4fea830bf93"
+      },
+      "unityImportStatus": "suggested; not imported or validated in Unity for this project",
+      "originalModel": "unconfirmed: historical host-managed image_gen, parameters not exposed",
+      "originalQuality": "unconfirmed: historical host-managed image_gen, parameters not exposed",
+      "nativeDetailNote": "Reused exported slice. Pixel canvas is not a claim of original model-native detail; historical source crop/resample information retained in sourceEntry."
+    },
+    {
+      "id": "search_disabled",
+      "file": "assets/common/search_disabled.png",
+      "source": "F:\\work\\image\\qdao_ui_redesign_v5\\components\\png\\search_disabled.png",
+      "sourceRelativePath": "qdao_ui_redesign_v5/components/png/search_disabled.png",
+      "sourceRepository": "F:\\work\\image",
+      "associationType": "直接复用",
+      "operation": "byte-for-byte copy; rename only",
+      "sha256": "16f4c0a0ff504fa3cfeae0581eb3aa80c3593fc84efb10d834bf449c499e04a1",
+      "sourceSha256": "16f4c0a0ff504fa3cfeae0581eb3aa80c3593fc84efb10d834bf449c499e04a1",
+      "width": 420,
+      "height": 84,
+      "mode": "RGBA",
+      "alpha": {
+        "hasChannel": true,
+        "extrema": [
+          0,
+          255
+        ],
+        "transparentPixelCount": 10834,
+        "partialPixelCount": 3399
+      },
+      "borderLeftBottomRightTop": [
+        70,
+        29,
+        64,
+        26
+      ],
+      "pivot": [
+        0.5,
+        0.5
+      ],
+      "pixelsPerUnit": 100,
+      "spriteType": "Single",
+      "meshType": "FullRect",
+      "resizeAxes": "horizontal",
+      "preserveAspect": false,
+      "purpose": "搜索框三态",
+      "dynamicTextBaked": false,
+      "sourceRecord": "F:\\work\\image\\qdao_ui_redesign_v5\\components\\manifest.json",
+      "sourceEntry": {
+        "id": "search_disabled",
+        "width": 420,
+        "height": 84,
+        "title": "search_disabled",
+        "svg": "svg/search_disabled.svg",
+        "png": "png/search_disabled.png",
+        "state": "disabled",
+        "dynamic_text_baked": false,
+        "category": "search",
+        "resize_axes": "horizontal",
+        "fixed_height": 84,
+        "nine_slice": {
+          "left": 70,
+          "top": 26,
+          "right": 64,
+          "bottom": 29,
+          "center": {
+            "x": 70,
+            "y": 26,
+            "width": 286,
+            "height": 29
+          }
+        },
+        "minimum_size": [
+          174,
+          84
+        ],
+        "content_insets": {
+          "left": 70,
+          "top": 22,
+          "right": 62,
+          "bottom": 27
+        },
+        "text_color": "#536254",
+        "selection_marker": null,
+        "disabled_marker": "lock; client must also supply a readable reason",
+        "authoring": "New built-in image_gen v10 painted artwork matching the user reference; explicit source-border nine-slice resampling, alpha-preserving layout; portable embedded PNG in SVG. Dynamic text remains separate.",
+        "v10_sources": [
+          "muted",
+          "lock"
+        ],
+        "v10_source_map": "../../qdao_ui_style_recut_v10/source-map.common.json",
+        "png_sha256": "16f4c0a0ff504fa3cfeae0581eb3aa80c3593fc84efb10d834bf449c499e04a1",
+        "svg_sha256": "229beb4417ba98f4eefa1830a41870c0d10a7753a8c167ddf081a3222b39d2dd"
+      },
+      "unityImportStatus": "suggested; not imported or validated in Unity for this project",
+      "originalModel": "unconfirmed: historical host-managed image_gen, parameters not exposed",
+      "originalQuality": "unconfirmed: historical host-managed image_gen, parameters not exposed",
+      "nativeDetailNote": "Reused exported slice. Pixel canvas is not a claim of original model-native detail; historical source crop/resample information retained in sourceEntry."
+    },
+    {
+      "id": "status_good",
+      "file": "assets/common/status_good.png",
+      "source": "F:\\work\\image\\qdao_ui_redesign_v5\\components\\png\\status_dot_green.png",
+      "sourceRelativePath": "qdao_ui_redesign_v5/components/png/status_dot_green.png",
+      "sourceRepository": "F:\\work\\image",
+      "associationType": "直接复用",
+      "operation": "byte-for-byte copy; rename only",
+      "sha256": "9d79644f7e796f9160486822d1302810e49a75a02fb7aac8a7eab6cbbe24b654",
+      "sourceSha256": "9d79644f7e796f9160486822d1302810e49a75a02fb7aac8a7eab6cbbe24b654",
+      "width": 32,
+      "height": 32,
+      "mode": "RGBA",
+      "alpha": {
+        "hasChannel": true,
+        "extrema": [
+          0,
+          255
+        ],
+        "transparentPixelCount": 348,
+        "partialPixelCount": 217
+      },
+      "borderLeftBottomRightTop": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "pivot": [
+        0.5,
+        0.5
+      ],
+      "pixelsPerUnit": 100,
+      "spriteType": "Single",
+      "meshType": "FullRect",
+      "resizeAxes": "uniform",
+      "preserveAspect": true,
+      "purpose": "状态指示点",
+      "dynamicTextBaked": false,
+      "sourceRecord": "F:\\work\\image\\qdao_ui_redesign_v5\\components\\manifest.json",
+      "sourceEntry": {
+        "id": "status_dot_green",
+        "width": 32,
+        "height": 32,
+        "title": "status_dot_green",
+        "svg": "svg/status_dot_green.svg",
+        "png": "png/status_dot_green.png",
+        "state": "green",
+        "dynamic_text_baked": false,
+        "category": "status_dot",
+        "nine_slice": null,
+        "meaning": "available",
+        "semantics": "Design semantics only; bind to real server states in the client.",
+        "authoring": "New built-in image_gen v10 painted artwork matching the user reference; explicit source-border nine-slice resampling, alpha-preserving layout; portable embedded PNG in SVG. Dynamic text remains separate.",
+        "v10_sources": [
+          "status_green"
+        ],
+        "v10_source_map": "../../qdao_ui_style_recut_v10/source-map.common.json",
+        "png_sha256": "9d79644f7e796f9160486822d1302810e49a75a02fb7aac8a7eab6cbbe24b654",
+        "svg_sha256": "61bb8991d164af760882b35b2e316d24824b68ba8169ec4f2e3df7cfb2ed3e68"
+      },
+      "unityImportStatus": "suggested; not imported or validated in Unity for this project",
+      "originalModel": "unconfirmed: historical host-managed image_gen, parameters not exposed",
+      "originalQuality": "unconfirmed: historical host-managed image_gen, parameters not exposed",
+      "nativeDetailNote": "Reused exported slice. Pixel canvas is not a claim of original model-native detail; historical source crop/resample information retained in sourceEntry."
+    },
+    {
+      "id": "status_warning",
+      "file": "assets/common/status_warning.png",
+      "source": "F:\\work\\image\\qdao_ui_redesign_v5\\components\\png\\status_dot_orange.png",
+      "sourceRelativePath": "qdao_ui_redesign_v5/components/png/status_dot_orange.png",
+      "sourceRepository": "F:\\work\\image",
+      "associationType": "直接复用",
+      "operation": "byte-for-byte copy; rename only",
+      "sha256": "ea463183f5f0c30466f81d02d97f1356af754cbe538cb5e14fbeb71926a5ac15",
+      "sourceSha256": "ea463183f5f0c30466f81d02d97f1356af754cbe538cb5e14fbeb71926a5ac15",
+      "width": 32,
+      "height": 32,
+      "mode": "RGBA",
+      "alpha": {
+        "hasChannel": true,
+        "extrema": [
+          0,
+          255
+        ],
+        "transparentPixelCount": 345,
+        "partialPixelCount": 217
+      },
+      "borderLeftBottomRightTop": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "pivot": [
+        0.5,
+        0.5
+      ],
+      "pixelsPerUnit": 100,
+      "spriteType": "Single",
+      "meshType": "FullRect",
+      "resizeAxes": "uniform",
+      "preserveAspect": true,
+      "purpose": "状态指示点",
+      "dynamicTextBaked": false,
+      "sourceRecord": "F:\\work\\image\\qdao_ui_redesign_v5\\components\\manifest.json",
+      "sourceEntry": {
+        "id": "status_dot_orange",
+        "width": 32,
+        "height": 32,
+        "title": "status_dot_orange",
+        "svg": "svg/status_dot_orange.svg",
+        "png": "png/status_dot_orange.png",
+        "state": "orange",
+        "dynamic_text_baked": false,
+        "category": "status_dot",
+        "nine_slice": null,
+        "meaning": "busy",
+        "semantics": "Design semantics only; bind to real server states in the client.",
+        "authoring": "New built-in image_gen v10 painted artwork matching the user reference; explicit source-border nine-slice resampling, alpha-preserving layout; portable embedded PNG in SVG. Dynamic text remains separate.",
+        "v10_sources": [
+          "status_orange"
+        ],
+        "v10_source_map": "../../qdao_ui_style_recut_v10/source-map.common.json",
+        "png_sha256": "ea463183f5f0c30466f81d02d97f1356af754cbe538cb5e14fbeb71926a5ac15",
+        "svg_sha256": "2707c783762eec84342e1ac169b8a71dbe1abcdc00239fbd844e2059431a989a"
+      },
+      "unityImportStatus": "suggested; not imported or validated in Unity for this project",
+      "originalModel": "unconfirmed: historical host-managed image_gen, parameters not exposed",
+      "originalQuality": "unconfirmed: historical host-managed image_gen, parameters not exposed",
+      "nativeDetailNote": "Reused exported slice. Pixel canvas is not a claim of original model-native detail; historical source crop/resample information retained in sourceEntry."
+    },
+    {
+      "id": "status_inactive",
+      "file": "assets/common/status_inactive.png",
+      "source": "F:\\work\\image\\qdao_ui_redesign_v5\\components\\png\\status_dot_gray.png",
+      "sourceRelativePath": "qdao_ui_redesign_v5/components/png/status_dot_gray.png",
+      "sourceRepository": "F:\\work\\image",
+      "associationType": "直接复用",
+      "operation": "byte-for-byte copy; rename only",
+      "sha256": "681d22181097954f64a11634cbd335165d57c90eb8f9c471cf709e0ec2d2eb19",
+      "sourceSha256": "681d22181097954f64a11634cbd335165d57c90eb8f9c471cf709e0ec2d2eb19",
+      "width": 32,
+      "height": 32,
+      "mode": "RGBA",
+      "alpha": {
+        "hasChannel": true,
+        "extrema": [
+          0,
+          255
+        ],
+        "transparentPixelCount": 347,
+        "partialPixelCount": 218
+      },
+      "borderLeftBottomRightTop": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "pivot": [
+        0.5,
+        0.5
+      ],
+      "pixelsPerUnit": 100,
+      "spriteType": "Single",
+      "meshType": "FullRect",
+      "resizeAxes": "uniform",
+      "preserveAspect": true,
+      "purpose": "状态指示点",
+      "dynamicTextBaked": false,
+      "sourceRecord": "F:\\work\\image\\qdao_ui_redesign_v5\\components\\manifest.json",
+      "sourceEntry": {
+        "id": "status_dot_gray",
+        "width": 32,
+        "height": 32,
+        "title": "status_dot_gray",
+        "svg": "svg/status_dot_gray.svg",
+        "png": "png/status_dot_gray.png",
+        "state": "gray",
+        "dynamic_text_baked": false,
+        "category": "status_dot",
+        "nine_slice": null,
+        "meaning": "unavailable",
+        "semantics": "Design semantics only; bind to real server states in the client.",
+        "authoring": "New built-in image_gen v10 painted artwork matching the user reference; explicit source-border nine-slice resampling, alpha-preserving layout; portable embedded PNG in SVG. Dynamic text remains separate.",
+        "v10_sources": [
+          "status_gray"
+        ],
+        "v10_source_map": "../../qdao_ui_style_recut_v10/source-map.common.json",
+        "png_sha256": "681d22181097954f64a11634cbd335165d57c90eb8f9c471cf709e0ec2d2eb19",
+        "svg_sha256": "e3fa9c2040c65beb64ff66ed5f93760741e10b0b58dbe5fd7047802769f2dcd6"
+      },
+      "unityImportStatus": "suggested; not imported or validated in Unity for this project",
+      "originalModel": "unconfirmed: historical host-managed image_gen, parameters not exposed",
+      "originalQuality": "unconfirmed: historical host-managed image_gen, parameters not exposed",
+      "nativeDetailNote": "Reused exported slice. Pixel canvas is not a claim of original model-native detail; historical source crop/resample information retained in sourceEntry."
+    },
+    {
+      "id": "check",
+      "file": "assets/common/check.png",
+      "source": "F:\\work\\image\\qdao_ui_redesign_v5\\components\\png\\check.png",
+      "sourceRelativePath": "qdao_ui_redesign_v5/components/png/check.png",
+      "sourceRepository": "F:\\work\\image",
+      "associationType": "直接复用",
+      "operation": "byte-for-byte copy; rename only",
+      "sha256": "9d3796e4bae844c78be1b8717946f2f9fef965029ca02bc298f291fe893bc41e",
+      "sourceSha256": "9d3796e4bae844c78be1b8717946f2f9fef965029ca02bc298f291fe893bc41e",
+      "width": 48,
+      "height": 48,
+      "mode": "RGBA",
+      "alpha": {
+        "hasChannel": true,
+        "extrema": [
+          0,
+          255
+        ],
+        "transparentPixelCount": 694,
+        "partialPixelCount": 360
+      },
+      "borderLeftBottomRightTop": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "pivot": [
+        0.5,
+        0.5
+      ],
+      "pixelsPerUnit": 100,
+      "spriteType": "Single",
+      "meshType": "FullRect",
+      "resizeAxes": "uniform",
+      "preserveAspect": true,
+      "purpose": "check",
+      "dynamicTextBaked": false,
+      "sourceRecord": "F:\\work\\image\\qdao_ui_redesign_v5\\components\\manifest.json",
+      "sourceEntry": {
+        "id": "check",
+        "width": 48,
+        "height": 48,
+        "title": "check",
+        "svg": "svg/check.svg",
+        "png": "png/check.png",
+        "state": "normal",
+        "dynamic_text_baked": false,
+        "category": "check",
+        "nine_slice": null,
+        "authoring": "New built-in image_gen v10 painted artwork matching the user reference; explicit source-border nine-slice resampling, alpha-preserving layout; portable embedded PNG in SVG. Dynamic text remains separate.",
+        "v10_sources": [
+          "check"
+        ],
+        "v10_source_map": "../../qdao_ui_style_recut_v10/source-map.common.json",
+        "png_sha256": "9d3796e4bae844c78be1b8717946f2f9fef965029ca02bc298f291fe893bc41e",
+        "svg_sha256": "ee80bb5cb6c3b08a4ee3839a79961feaaf8393334d2c965d4fac9756dc0fc2f1"
+      },
+      "unityImportStatus": "suggested; not imported or validated in Unity for this project",
+      "originalModel": "unconfirmed: historical host-managed image_gen, parameters not exposed",
+      "originalQuality": "unconfirmed: historical host-managed image_gen, parameters not exposed",
+      "nativeDetailNote": "Reused exported slice. Pixel canvas is not a claim of original model-native detail; historical source crop/resample information retained in sourceEntry."
+    },
+    {
+      "id": "lock",
+      "file": "assets/common/lock.png",
+      "source": "F:\\work\\image\\qdao_ui_redesign_v5\\components\\png\\lock.png",
+      "sourceRelativePath": "qdao_ui_redesign_v5/components/png/lock.png",
+      "sourceRepository": "F:\\work\\image",
+      "associationType": "直接复用",
+      "operation": "byte-for-byte copy; rename only",
+      "sha256": "b758762e66962d782062318c3ce98290547a431779cfe3d26188f432c0a73149",
+      "sourceSha256": "b758762e66962d782062318c3ce98290547a431779cfe3d26188f432c0a73149",
+      "width": 48,
+      "height": 48,
+      "mode": "RGBA",
+      "alpha": {
+        "hasChannel": true,
+        "extrema": [
+          0,
+          255
+        ],
+        "transparentPixelCount": 701,
+        "partialPixelCount": 367
+      },
+      "borderLeftBottomRightTop": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "pivot": [
+        0.5,
+        0.5
+      ],
+      "pixelsPerUnit": 100,
+      "spriteType": "Single",
+      "meshType": "FullRect",
+      "resizeAxes": "uniform",
+      "preserveAspect": true,
+      "purpose": "lock",
+      "dynamicTextBaked": false,
+      "sourceRecord": "F:\\work\\image\\qdao_ui_redesign_v5\\components\\manifest.json",
+      "sourceEntry": {
+        "id": "lock",
+        "width": 48,
+        "height": 48,
+        "title": "lock",
+        "svg": "svg/lock.svg",
+        "png": "png/lock.png",
+        "state": "normal",
+        "dynamic_text_baked": false,
+        "category": "lock",
+        "nine_slice": null,
+        "authoring": "New built-in image_gen v10 painted artwork matching the user reference; explicit source-border nine-slice resampling, alpha-preserving layout; portable embedded PNG in SVG. Dynamic text remains separate.",
+        "v10_sources": [
+          "lock"
+        ],
+        "v10_source_map": "../../qdao_ui_style_recut_v10/source-map.common.json",
+        "png_sha256": "b758762e66962d782062318c3ce98290547a431779cfe3d26188f432c0a73149",
+        "svg_sha256": "3a1823d993540991db6c5a052c658a2854d6ae0df81e8f9f1d05997a9a762f2e"
+      },
+      "unityImportStatus": "suggested; not imported or validated in Unity for this project",
+      "originalModel": "unconfirmed: historical host-managed image_gen, parameters not exposed",
+      "originalQuality": "unconfirmed: historical host-managed image_gen, parameters not exposed",
+      "nativeDetailNote": "Reused exported slice. Pixel canvas is not a claim of original model-native detail; historical source crop/resample information retained in sourceEntry."
+    },
+    {
+      "id": "panel_content",
+      "file": "assets/common/panel_content.png",
+      "source": "F:\\work\\image\\qdao_ui_redesign_v5\\components\\png\\content_panel.png",
+      "sourceRelativePath": "qdao_ui_redesign_v5/components/png/content_panel.png",
+      "sourceRepository": "F:\\work\\image",
+      "associationType": "直接复用",
+      "operation": "byte-for-byte copy; rename only",
+      "sha256": "7fec7a6aa7481651784738a908efde76e0edafe6045cd30e24dfdc36b66421a2",
+      "sourceSha256": "7fec7a6aa7481651784738a908efde76e0edafe6045cd30e24dfdc36b66421a2",
+      "width": 1080,
+      "height": 620,
+      "mode": "RGBA",
+      "alpha": {
+        "hasChannel": true,
+        "extrema": [
+          0,
+          255
+        ],
+        "transparentPixelCount": 28414,
+        "partialPixelCount": 13833
+      },
+      "borderLeftBottomRightTop": [
+        145,
+        122,
+        145,
+        108
+      ],
+      "pivot": [
+        0.5,
+        0.5
+      ],
+      "pixelsPerUnit": 100,
+      "spriteType": "Single",
+      "meshType": "FullRect",
+      "resizeAxes": "both",
+      "preserveAspect": false,
+      "purpose": "内容分区面板",
+      "dynamicTextBaked": false,
+      "sourceRecord": "F:\\work\\image\\qdao_ui_redesign_v5\\components\\manifest.json",
+      "sourceEntry": {
+        "id": "content_panel",
+        "width": 1080,
+        "height": 620,
+        "title": "content_panel",
+        "svg": "svg/content_panel.svg",
+        "png": "png/content_panel.png",
+        "state": "normal",
+        "dynamic_text_baked": false,
+        "category": "content_panel",
+        "resize_axes": "both",
+        "nine_slice": {
+          "left": 145,
+          "top": 108,
+          "right": 145,
+          "bottom": 122,
+          "center": {
+            "x": 145,
+            "y": 108,
+            "width": 790,
+            "height": 390
+          }
+        },
+        "minimum_size": [
+          380,
+          290
+        ],
+        "content_insets": {
+          "left": 44,
+          "top": 44,
+          "right": 44,
+          "bottom": 54
+        },
+        "text_color": "#344D43",
+        "authoring": "New built-in image_gen v10 painted artwork matching the user reference; explicit source-border nine-slice resampling, alpha-preserving layout; portable embedded PNG in SVG. Dynamic text remains separate.",
+        "v10_sources": [
+          "panel"
+        ],
+        "v10_source_map": "../../qdao_ui_style_recut_v10/source-map.common.json",
+        "png_sha256": "7fec7a6aa7481651784738a908efde76e0edafe6045cd30e24dfdc36b66421a2",
+        "svg_sha256": "8980afd5887426ad6a0e1e1224b035acbd8908d66f7cbb5aedd47219e1c9efa6"
+      },
+      "unityImportStatus": "suggested; not imported or validated in Unity for this project",
+      "originalModel": "unconfirmed: historical host-managed image_gen, parameters not exposed",
+      "originalQuality": "unconfirmed: historical host-managed image_gen, parameters not exposed",
+      "nativeDetailNote": "Reused exported slice. Pixel canvas is not a claim of original model-native detail; historical source crop/resample information retained in sourceEntry."
+    },
+    {
+      "id": "checkbox_off",
+      "file": "assets/common/checkbox_off.png",
+      "source": "F:\\work\\image\\designs\\equipment-ui-20261008\\sprites\\checkbox_off.png",
+      "sourceRelativePath": "designs/equipment-ui-20261008/sprites/checkbox_off.png",
+      "sourceRepository": "F:\\work\\image",
+      "associationType": "直接复用",
+      "operation": "byte-for-byte copy; rename only",
+      "sha256": "76b6c9f4246d3e979010fe65002dc5566f816f4008892e2a6ef541a747f49407",
+      "sourceSha256": "76b6c9f4246d3e979010fe65002dc5566f816f4008892e2a6ef541a747f49407",
+      "width": 98,
+      "height": 98,
+      "mode": "RGBA",
+      "alpha": {
+        "hasChannel": true,
+        "extrema": [
+          0,
+          253
+        ],
+        "transparentPixelCount": 922,
+        "partialPixelCount": 8682
+      },
+      "borderLeftBottomRightTop": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "pivot": [
+        0.5,
+        0.5
+      ],
+      "pixelsPerUnit": 100,
+      "spriteType": "Single",
+      "meshType": "FullRect",
+      "resizeAxes": "uniform",
+      "preserveAspect": true,
+      "purpose": "设置复选框两态，固定符号",
+      "dynamicTextBaked": false,
+      "sourceRecord": "F:\\work\\image\\designs\\equipment-ui-20261008\\sprites\\checkbox_off.png.generation.json",
+      "sourceEntry": {
+        "file": "checkbox_off.png",
+        "sha256": "76b6c9f4246d3e979010fe65002dc5566f816f4008892e2a6ef541a747f49407",
+        "width": 98,
+        "height": 98,
+        "format": "png",
+        "derivedFrom": {
+          "file": "../skin-atlas.png",
+          "sha256": "91a79e685b53711c40364b460903437eb227a5f257dc25f1307241fdf658a5d8",
+          "generationRecord": "../skin-atlas.png.generation.json"
+        },
+        "operation": {
+          "type": "lossless crop",
+          "left": 814,
+          "top": 780,
+          "width": 98,
+          "height": 98
+        },
+        "unityBorder": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "alphaRange": [
+          0,
+          253
+        ]
+      },
+      "unityImportStatus": "suggested; not imported or validated in Unity for this project",
+      "originalModel": "unconfirmed: historical host-managed image_gen, parameters not exposed",
+      "originalQuality": "unconfirmed: historical host-managed image_gen, parameters not exposed",
+      "nativeDetailNote": "Reused exported slice. Pixel canvas is not a claim of original model-native detail; historical source crop/resample information retained in sourceEntry."
+    },
+    {
+      "id": "checkbox_on",
+      "file": "assets/common/checkbox_on.png",
+      "source": "F:\\work\\image\\designs\\equipment-ui-20261008\\sprites\\checkbox_on.png",
+      "sourceRelativePath": "designs/equipment-ui-20261008/sprites/checkbox_on.png",
+      "sourceRepository": "F:\\work\\image",
+      "associationType": "直接复用",
+      "operation": "byte-for-byte copy; rename only",
+      "sha256": "35cf5de473b3a6273b1e81113bf4f26852950f9057d1e15382ced690e6af250c",
+      "sourceSha256": "35cf5de473b3a6273b1e81113bf4f26852950f9057d1e15382ced690e6af250c",
+      "width": 98,
+      "height": 98,
+      "mode": "RGBA",
+      "alpha": {
+        "hasChannel": true,
+        "extrema": [
+          0,
+          253
+        ],
+        "transparentPixelCount": 1403,
+        "partialPixelCount": 8201
+      },
+      "borderLeftBottomRightTop": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "pivot": [
+        0.5,
+        0.5
+      ],
+      "pixelsPerUnit": 100,
+      "spriteType": "Single",
+      "meshType": "FullRect",
+      "resizeAxes": "uniform",
+      "preserveAspect": true,
+      "purpose": "设置复选框两态，固定符号",
+      "dynamicTextBaked": false,
+      "sourceRecord": "F:\\work\\image\\designs\\equipment-ui-20261008\\sprites\\checkbox_on.png.generation.json",
+      "sourceEntry": {
+        "file": "checkbox_on.png",
+        "sha256": "35cf5de473b3a6273b1e81113bf4f26852950f9057d1e15382ced690e6af250c",
+        "width": 98,
+        "height": 98,
+        "format": "png",
+        "derivedFrom": {
+          "file": "../skin-atlas.png",
+          "sha256": "91a79e685b53711c40364b460903437eb227a5f257dc25f1307241fdf658a5d8",
+          "generationRecord": "../skin-atlas.png.generation.json"
+        },
+        "operation": {
+          "type": "lossless crop",
+          "left": 936,
+          "top": 780,
+          "width": 98,
+          "height": 98
+        },
+        "unityBorder": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "alphaRange": [
+          0,
+          253
+        ]
+      },
+      "unityImportStatus": "suggested; not imported or validated in Unity for this project",
+      "originalModel": "unconfirmed: historical host-managed image_gen, parameters not exposed",
+      "originalQuality": "unconfirmed: historical host-managed image_gen, parameters not exposed",
+      "nativeDetailNote": "Reused exported slice. Pixel canvas is not a claim of original model-native detail; historical source crop/resample information retained in sourceEntry."
+    },
+    {
+      "id": "icon_taiji",
+      "file": "assets/icons-reused/icon_taiji.png",
+      "source": "F:\\work\\image\\qdao_ui_redesign_v5\\components\\png\\round_badge_taiji.png",
+      "sourceRelativePath": "qdao_ui_redesign_v5/components/png/round_badge_taiji.png",
+      "sourceRepository": "F:\\work\\image",
+      "associationType": "直接复用",
+      "operation": "byte-for-byte copy; rename only",
+      "sha256": "c652c5f8377541bed5c8d6c3d23ef32fe1677b9a406f80f6805e44f70846feac",
+      "sourceSha256": "c652c5f8377541bed5c8d6c3d23ef32fe1677b9a406f80f6805e44f70846feac",
+      "width": 120,
+      "height": 120,
+      "mode": "RGBA",
+      "alpha": {
+        "hasChannel": true,
+        "extrema": [
+          0,
+          255
+        ],
+        "transparentPixelCount": 4993,
+        "partialPixelCount": 1035
+      },
+      "borderLeftBottomRightTop": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "pivot": [
+        0.5,
+        0.5
+      ],
+      "pixelsPerUnit": 100,
+      "spriteType": "Single",
+      "meshType": "FullRect",
+      "resizeAxes": "uniform",
+      "preserveAspect": true,
+      "purpose": "主菜单/城市总览",
+      "dynamicTextBaked": false,
+      "sourceRecord": "F:\\work\\image\\qdao_ui_redesign_v5\\components\\manifest.json",
+      "sourceEntry": {
+        "id": "round_badge_taiji",
+        "width": 120,
+        "height": 120,
+        "title": "round_badge_taiji",
+        "svg": "svg/round_badge_taiji.svg",
+        "png": "png/round_badge_taiji.png",
+        "state": "normal",
+        "dynamic_text_baked": false,
+        "category": "round_badge",
+        "symbol": "taiji",
+        "nine_slice": null,
+        "authoring": "New built-in image_gen v10 painted artwork matching the user reference; explicit source-border nine-slice resampling, alpha-preserving layout; portable embedded PNG in SVG. Dynamic text remains separate.",
+        "v10_sources": [
+          "taiji"
+        ],
+        "v10_source_map": "../../qdao_ui_style_recut_v10/source-map.common.json",
+        "png_sha256": "c652c5f8377541bed5c8d6c3d23ef32fe1677b9a406f80f6805e44f70846feac",
+        "svg_sha256": "0ec6279a1a013b9b52fd9649188ff515075d6e431402fc2794dc65e43bdef0bb"
+      },
+      "unityImportStatus": "suggested; not imported or validated in Unity for this project",
+      "originalModel": "unconfirmed: historical host-managed image_gen, parameters not exposed",
+      "originalQuality": "unconfirmed: historical host-managed image_gen, parameters not exposed",
+      "nativeDetailNote": "Reused exported slice. Pixel canvas is not a claim of original model-native detail; historical source crop/resample information retained in sourceEntry."
+    },
+    {
+      "id": "icon_pagoda",
+      "file": "assets/icons-reused/icon_pagoda.png",
+      "source": "F:\\work\\image\\qdao_ui_redesign_v5\\components\\png\\round_badge_pagoda.png",
+      "sourceRelativePath": "qdao_ui_redesign_v5/components/png/round_badge_pagoda.png",
+      "sourceRepository": "F:\\work\\image",
+      "associationType": "直接复用",
+      "operation": "byte-for-byte copy; rename only",
+      "sha256": "e85ad587ac4a3a68a3afe0b704f2f20a0c871e6088e0967be129f26bd0205a15",
+      "sourceSha256": "e85ad587ac4a3a68a3afe0b704f2f20a0c871e6088e0967be129f26bd0205a15",
+      "width": 120,
+      "height": 120,
+      "mode": "RGBA",
+      "alpha": {
+        "hasChannel": true,
+        "extrema": [
+          0,
+          255
+        ],
+        "transparentPixelCount": 4941,
+        "partialPixelCount": 1033
+      },
+      "borderLeftBottomRightTop": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "pivot": [
+        0.5,
+        0.5
+      ],
+      "pixelsPerUnit": 100,
+      "spriteType": "Single",
+      "meshType": "FullRect",
+      "resizeAxes": "uniform",
+      "preserveAspect": true,
+      "purpose": "城市/建筑分类",
+      "dynamicTextBaked": false,
+      "sourceRecord": "F:\\work\\image\\qdao_ui_redesign_v5\\components\\manifest.json",
+      "sourceEntry": {
+        "id": "round_badge_pagoda",
+        "width": 120,
+        "height": 120,
+        "title": "round_badge_pagoda",
+        "svg": "svg/round_badge_pagoda.svg",
+        "png": "png/round_badge_pagoda.png",
+        "state": "normal",
+        "dynamic_text_baked": false,
+        "category": "round_badge",
+        "symbol": "pagoda",
+        "nine_slice": null,
+        "authoring": "New built-in image_gen v10 painted artwork matching the user reference; explicit source-border nine-slice resampling, alpha-preserving layout; portable embedded PNG in SVG. Dynamic text remains separate.",
+        "v10_sources": [
+          "pagoda"
+        ],
+        "v10_source_map": "../../qdao_ui_style_recut_v10/source-map.common.json",
+        "png_sha256": "e85ad587ac4a3a68a3afe0b704f2f20a0c871e6088e0967be129f26bd0205a15",
+        "svg_sha256": "e7792d502413cb2446536558cb063fffaad8a81f91144e966316f26f02f06918"
+      },
+      "unityImportStatus": "suggested; not imported or validated in Unity for this project",
+      "originalModel": "unconfirmed: historical host-managed image_gen, parameters not exposed",
+      "originalQuality": "unconfirmed: historical host-managed image_gen, parameters not exposed",
+      "nativeDetailNote": "Reused exported slice. Pixel canvas is not a claim of original model-native detail; historical source crop/resample information retained in sourceEntry."
+    },
+    {
+      "id": "icon_mountain",
+      "file": "assets/icons-reused/icon_mountain.png",
+      "source": "F:\\work\\image\\qdao_ui_redesign_v5\\components\\png\\round_badge_mountain.png",
+      "sourceRelativePath": "qdao_ui_redesign_v5/components/png/round_badge_mountain.png",
+      "sourceRepository": "F:\\work\\image",
+      "associationType": "直接复用",
+      "operation": "byte-for-byte copy; rename only",
+      "sha256": "c756fca7c376d892cd0ee36544684b436dbf03bf67155f9ae98f3aff7078aeb4",
+      "sourceSha256": "c756fca7c376d892cd0ee36544684b436dbf03bf67155f9ae98f3aff7078aeb4",
+      "width": 120,
+      "height": 120,
+      "mode": "RGBA",
+      "alpha": {
+        "hasChannel": true,
+        "extrema": [
+          0,
+          255
+        ],
+        "transparentPixelCount": 4962,
+        "partialPixelCount": 1036
+      },
+      "borderLeftBottomRightTop": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "pivot": [
+        0.5,
+        0.5
+      ],
+      "pixelsPerUnit": 100,
+      "spriteType": "Single",
+      "meshType": "FullRect",
+      "resizeAxes": "uniform",
+      "preserveAspect": true,
+      "purpose": "地形/地势",
+      "dynamicTextBaked": false,
+      "sourceRecord": "F:\\work\\image\\qdao_ui_redesign_v5\\components\\manifest.json",
+      "sourceEntry": {
+        "id": "round_badge_mountain",
+        "width": 120,
+        "height": 120,
+        "title": "round_badge_mountain",
+        "svg": "svg/round_badge_mountain.svg",
+        "png": "png/round_badge_mountain.png",
+        "state": "normal",
+        "dynamic_text_baked": false,
+        "category": "round_badge",
+        "symbol": "mountain",
+        "nine_slice": null,
+        "authoring": "New built-in image_gen v10 painted artwork matching the user reference; explicit source-border nine-slice resampling, alpha-preserving layout; portable embedded PNG in SVG. Dynamic text remains separate.",
+        "v10_sources": [
+          "mountain"
+        ],
+        "v10_source_map": "../../qdao_ui_style_recut_v10/source-map.common.json",
+        "png_sha256": "c756fca7c376d892cd0ee36544684b436dbf03bf67155f9ae98f3aff7078aeb4",
+        "svg_sha256": "49d0bb543e0696e0e9ce53d8600c571bf8ee36581b082e6a452eba3b88f28dc6"
+      },
+      "unityImportStatus": "suggested; not imported or validated in Unity for this project",
+      "originalModel": "unconfirmed: historical host-managed image_gen, parameters not exposed",
+      "originalQuality": "unconfirmed: historical host-managed image_gen, parameters not exposed",
+      "nativeDetailNote": "Reused exported slice. Pixel canvas is not a claim of original model-native detail; historical source crop/resample information retained in sourceEntry."
+    },
+    {
+      "id": "icon_water",
+      "file": "assets/icons-reused/icon_water.png",
+      "source": "F:\\work\\image\\qdao_ui_redesign_v5\\components\\png\\round_badge_water.png",
+      "sourceRelativePath": "qdao_ui_redesign_v5/components/png/round_badge_water.png",
+      "sourceRepository": "F:\\work\\image",
+      "associationType": "直接复用",
+      "operation": "byte-for-byte copy; rename only",
+      "sha256": "0b72b5c1ae4189a5096cb9b1c25efaf2bebfe807151566a81e4651bcc07d14f0",
+      "sourceSha256": "0b72b5c1ae4189a5096cb9b1c25efaf2bebfe807151566a81e4651bcc07d14f0",
+      "width": 120,
+      "height": 120,
+      "mode": "RGBA",
+      "alpha": {
+        "hasChannel": true,
+        "extrema": [
+          0,
+          255
+        ],
+        "transparentPixelCount": 4933,
+        "partialPixelCount": 1026
+      },
+      "borderLeftBottomRightTop": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "pivot": [
+        0.5,
+        0.5
+      ],
+      "pixelsPerUnit": 100,
+      "spriteType": "Single",
+      "meshType": "FullRect",
+      "resizeAxes": "uniform",
+      "preserveAspect": true,
+      "purpose": "供水/水系",
+      "dynamicTextBaked": false,
+      "sourceRecord": "F:\\work\\image\\qdao_ui_redesign_v5\\components\\manifest.json",
+      "sourceEntry": {
+        "id": "round_badge_water",
+        "width": 120,
+        "height": 120,
+        "title": "round_badge_water",
+        "svg": "svg/round_badge_water.svg",
+        "png": "png/round_badge_water.png",
+        "state": "normal",
+        "dynamic_text_baked": false,
+        "category": "round_badge",
+        "symbol": "water",
+        "nine_slice": null,
+        "authoring": "New built-in image_gen v10 painted artwork matching the user reference; explicit source-border nine-slice resampling, alpha-preserving layout; portable embedded PNG in SVG. Dynamic text remains separate.",
+        "v10_sources": [
+          "water"
+        ],
+        "v10_source_map": "../../qdao_ui_style_recut_v10/source-map.common.json",
+        "png_sha256": "0b72b5c1ae4189a5096cb9b1c25efaf2bebfe807151566a81e4651bcc07d14f0",
+        "svg_sha256": "10742e806c2baa5bd9ce2874491aa21cbbeff6da8ba844745fe0b390f75f35ec"
+      },
+      "unityImportStatus": "suggested; not imported or validated in Unity for this project",
+      "originalModel": "unconfirmed: historical host-managed image_gen, parameters not exposed",
+      "originalQuality": "unconfirmed: historical host-managed image_gen, parameters not exposed",
+      "nativeDetailNote": "Reused exported slice. Pixel canvas is not a claim of original model-native detail; historical source crop/resample information retained in sourceEntry."
+    },
+    {
+      "id": "icon_compass",
+      "file": "assets/icons-reused/icon_compass.png",
+      "source": "F:\\work\\image\\qdao_ui_redesign_v5\\components\\png\\round_badge_compass.png",
+      "sourceRelativePath": "qdao_ui_redesign_v5/components/png/round_badge_compass.png",
+      "sourceRepository": "F:\\work\\image",
+      "associationType": "直接复用",
+      "operation": "byte-for-byte copy; rename only",
+      "sha256": "1b415e8aaf92a22801e2413d6312648445140d3d399e73de60b89f17a0ad1b5c",
+      "sourceSha256": "1b415e8aaf92a22801e2413d6312648445140d3d399e73de60b89f17a0ad1b5c",
+      "width": 120,
+      "height": 120,
+      "mode": "RGBA",
+      "alpha": {
+        "hasChannel": true,
+        "extrema": [
+          0,
+          255
+        ],
+        "transparentPixelCount": 4932,
+        "partialPixelCount": 1041
+      },
+      "borderLeftBottomRightTop": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "pivot": [
+        0.5,
+        0.5
+      ],
+      "pixelsPerUnit": 100,
+      "spriteType": "Single",
+      "meshType": "FullRect",
+      "resizeAxes": "uniform",
+      "preserveAspect": true,
+      "purpose": "地图/查询",
+      "dynamicTextBaked": false,
+      "sourceRecord": "F:\\work\\image\\qdao_ui_redesign_v5\\components\\manifest.json",
+      "sourceEntry": {
+        "id": "round_badge_compass",
+        "width": 120,
+        "height": 120,
+        "title": "round_badge_compass",
+        "svg": "svg/round_badge_compass.svg",
+        "png": "png/round_badge_compass.png",
+        "state": "normal",
+        "dynamic_text_baked": false,
+        "category": "round_badge",
+        "symbol": "compass",
+        "nine_slice": null,
+        "authoring": "New built-in image_gen v10 painted artwork matching the user reference; explicit source-border nine-slice resampling, alpha-preserving layout; portable embedded PNG in SVG. Dynamic text remains separate.",
+        "v10_sources": [
+          "compass"
+        ],
+        "v10_source_map": "../../qdao_ui_style_recut_v10/source-map.common.json",
+        "png_sha256": "1b415e8aaf92a22801e2413d6312648445140d3d399e73de60b89f17a0ad1b5c",
+        "svg_sha256": "71f2dd41cce56ba711367e9a800176ef417cc1cc6f2e58d791a1c22ed9b9be44"
+      },
+      "unityImportStatus": "suggested; not imported or validated in Unity for this project",
+      "originalModel": "unconfirmed: historical host-managed image_gen, parameters not exposed",
+      "originalQuality": "unconfirmed: historical host-managed image_gen, parameters not exposed",
+      "nativeDetailNote": "Reused exported slice. Pixel canvas is not a claim of original model-native detail; historical source crop/resample information retained in sourceEntry."
+    },
+    {
+      "id": "icon_flame",
+      "file": "assets/icons-reused/icon_flame.png",
+      "source": "F:\\work\\image\\qdao_ui_redesign_v5\\components\\png\\round_badge_flame.png",
+      "sourceRelativePath": "qdao_ui_redesign_v5/components/png/round_badge_flame.png",
+      "sourceRepository": "F:\\work\\image",
+      "associationType": "直接复用",
+      "operation": "byte-for-byte copy; rename only",
+      "sha256": "f87bd85462fed139b74a77981a645b9241c1b0e3a6a68ce6fa3bd943fb63c1c9",
+      "sourceSha256": "f87bd85462fed139b74a77981a645b9241c1b0e3a6a68ce6fa3bd943fb63c1c9",
+      "width": 120,
+      "height": 120,
+      "mode": "RGBA",
+      "alpha": {
+        "hasChannel": true,
+        "extrema": [
+          0,
+          255
+        ],
+        "transparentPixelCount": 4963,
+        "partialPixelCount": 1051
+      },
+      "borderLeftBottomRightTop": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "pivot": [
+        0.5,
+        0.5
+      ],
+      "pixelsPerUnit": 100,
+      "spriteType": "Single",
+      "meshType": "FullRect",
+      "resizeAxes": "uniform",
+      "preserveAspect": true,
+      "purpose": "消防/灾害",
+      "dynamicTextBaked": false,
+      "sourceRecord": "F:\\work\\image\\qdao_ui_redesign_v5\\components\\manifest.json",
+      "sourceEntry": {
+        "id": "round_badge_flame",
+        "width": 120,
+        "height": 120,
+        "title": "round_badge_flame",
+        "svg": "svg/round_badge_flame.svg",
+        "png": "png/round_badge_flame.png",
+        "state": "normal",
+        "dynamic_text_baked": false,
+        "category": "round_badge",
+        "symbol": "flame",
+        "nine_slice": null,
+        "authoring": "New built-in image_gen v10 painted artwork matching the user reference; explicit source-border nine-slice resampling, alpha-preserving layout; portable embedded PNG in SVG. Dynamic text remains separate.",
+        "v10_sources": [
+          "flame"
+        ],
+        "v10_source_map": "../../qdao_ui_style_recut_v10/source-map.common.json",
+        "png_sha256": "f87bd85462fed139b74a77981a645b9241c1b0e3a6a68ce6fa3bd943fb63c1c9",
+        "svg_sha256": "3d8f8c780c38254de984808a1ad9f5d802ac7d32165b222e20a72faa45d7b218"
+      },
+      "unityImportStatus": "suggested; not imported or validated in Unity for this project",
+      "originalModel": "unconfirmed: historical host-managed image_gen, parameters not exposed",
+      "originalQuality": "unconfirmed: historical host-managed image_gen, parameters not exposed",
+      "nativeDetailNote": "Reused exported slice. Pixel canvas is not a claim of original model-native detail; historical source crop/resample information retained in sourceEntry."
+    },
+    {
+      "id": "icon_lotus",
+      "file": "assets/icons-reused/icon_lotus.png",
+      "source": "F:\\work\\image\\qdao_ui_redesign_v5\\components\\png\\round_badge_lotus.png",
+      "sourceRelativePath": "qdao_ui_redesign_v5/components/png/round_badge_lotus.png",
+      "sourceRepository": "F:\\work\\image",
+      "associationType": "直接复用",
+      "operation": "byte-for-byte copy; rename only",
+      "sha256": "15f4ad1ea7ac089d4fefe25f2fae3d46cc459996639afb8192aee3bd84ca0429",
+      "sourceSha256": "15f4ad1ea7ac089d4fefe25f2fae3d46cc459996639afb8192aee3bd84ca0429",
+      "width": 120,
+      "height": 120,
+      "mode": "RGBA",
+      "alpha": {
+        "hasChannel": true,
+        "extrema": [
+          0,
+          255
+        ],
+        "transparentPixelCount": 5059,
+        "partialPixelCount": 1033
+      },
+      "borderLeftBottomRightTop": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "pivot": [
+        0.5,
+        0.5
+      ],
+      "pixelsPerUnit": 100,
+      "spriteType": "Single",
+      "meshType": "FullRect",
+      "resizeAxes": "uniform",
+      "preserveAspect": true,
+      "purpose": "环境/公园",
+      "dynamicTextBaked": false,
+      "sourceRecord": "F:\\work\\image\\qdao_ui_redesign_v5\\components\\manifest.json",
+      "sourceEntry": {
+        "id": "round_badge_lotus",
+        "width": 120,
+        "height": 120,
+        "title": "round_badge_lotus",
+        "svg": "svg/round_badge_lotus.svg",
+        "png": "png/round_badge_lotus.png",
+        "state": "normal",
+        "dynamic_text_baked": false,
+        "category": "round_badge",
+        "symbol": "lotus",
+        "nine_slice": null,
+        "authoring": "New built-in image_gen v10 painted artwork matching the user reference; explicit source-border nine-slice resampling, alpha-preserving layout; portable embedded PNG in SVG. Dynamic text remains separate.",
+        "v10_sources": [
+          "lotus"
+        ],
+        "v10_source_map": "../../qdao_ui_style_recut_v10/source-map.common.json",
+        "png_sha256": "15f4ad1ea7ac089d4fefe25f2fae3d46cc459996639afb8192aee3bd84ca0429",
+        "svg_sha256": "7a0030bef122226b9263c811419142e726725c69d98748f047893b4c27570358"
+      },
+      "unityImportStatus": "suggested; not imported or validated in Unity for this project",
+      "originalModel": "unconfirmed: historical host-managed image_gen, parameters not exposed",
+      "originalQuality": "unconfirmed: historical host-managed image_gen, parameters not exposed",
+      "nativeDetailNote": "Reused exported slice. Pixel canvas is not a claim of original model-native detail; historical source crop/resample information retained in sourceEntry."
+    },
+    {
+      "id": "button_primary_pressed",
+      "file": "assets/common/button_primary_pressed.png",
+      "source": "assets/common/button_primary.png",
+      "sourceRelativePath": "designs/attribute-panels/v2-painted/unity-slices/png/button_primary.png",
+      "sourceRepository": "F:\\work\\image",
+      "associationType": "改造使用（确定性颜色状态）",
+      "operation": "RGB multiply 0.80; original Alpha unchanged",
+      "sha256": "4094ceca3e12a2487990f5c15c7f7e96d12e356b5723ee546a74301665768ac7",
+      "sourceSha256": "e9e5ada2210d1f57741a3955b7166002c0a41142a92a40f089125678c1c5a24e",
+      "width": 376,
+      "height": 97,
+      "mode": "RGBA",
+      "alpha": {
+        "hasChannel": true,
+        "extrema": [
+          0,
+          255
+        ],
+        "transparentPixelCount": 8527,
+        "partialPixelCount": 2893
+      },
+      "borderLeftBottomRightTop": [
+        66,
+        30,
+        66,
+        30
+      ],
+      "pivot": [
+        0.5,
+        0.5
+      ],
+      "pixelsPerUnit": 100,
+      "spriteType": "Single",
+      "meshType": "FullRect",
+      "resizeAxes": "both",
+      "preserveAspect": false,
+      "purpose": "主要按钮按下态",
+      "dynamicTextBaked": false,
+      "sourceRecord": "F:\\work\\image\\designs\\attribute-panels\\v2-painted\\unity-slices\\manifest.json",
+      "sourceEntry": {
+        "note": "Deterministic color derivation from copied base; historical underlying source metadata remains in reuse-provenance.json"
+      },
+      "unityImportStatus": "suggested; not imported or validated in Unity for this project",
+      "originalModel": "unconfirmed: historical host-managed image_gen, parameters not exposed",
+      "originalQuality": "unconfirmed: historical host-managed image_gen, parameters not exposed",
+      "nativeDetailNote": "Reused exported slice. Pixel canvas is not a claim of original model-native detail; historical source crop/resample information retained in sourceEntry.",
+      "derivedFrom": {
+        "file": "assets/common/button_primary.png",
+        "sha256": "e9e5ada2210d1f57741a3955b7166002c0a41142a92a40f089125678c1c5a24e",
+        "provenanceRecord": "records/reuse-provenance.json#button_primary"
+      },
+      "derivedAt": "2026-10-26T06:22:58.962432-04:00",
+      "modelCalled": false,
+      "alphaMatchesBase": true
+    },
+    {
+      "id": "button_primary_disabled",
+      "file": "assets/common/button_primary_disabled.png",
+      "source": "assets/common/button_primary.png",
+      "sourceRelativePath": "designs/attribute-panels/v2-painted/unity-slices/png/button_primary.png",
+      "sourceRepository": "F:\\work\\image",
+      "associationType": "改造使用（确定性颜色状态）",
+      "operation": "RGB 26% original + 74% Rec.709 grayscale; original Alpha unchanged",
+      "sha256": "bbb7b051ce0df780aa61b179812002ee3a5b82e9745eb4ef21672abc307e0a75",
+      "sourceSha256": "e9e5ada2210d1f57741a3955b7166002c0a41142a92a40f089125678c1c5a24e",
+      "width": 376,
+      "height": 97,
+      "mode": "RGBA",
+      "alpha": {
+        "hasChannel": true,
+        "extrema": [
+          0,
+          255
+        ],
+        "transparentPixelCount": 8527,
+        "partialPixelCount": 2893
+      },
+      "borderLeftBottomRightTop": [
+        66,
+        30,
+        66,
+        30
+      ],
+      "pivot": [
+        0.5,
+        0.5
+      ],
+      "pixelsPerUnit": 100,
+      "spriteType": "Single",
+      "meshType": "FullRect",
+      "resizeAxes": "both",
+      "preserveAspect": false,
+      "purpose": "主要按钮禁用态",
+      "dynamicTextBaked": false,
+      "sourceRecord": "F:\\work\\image\\designs\\attribute-panels\\v2-painted\\unity-slices\\manifest.json",
+      "sourceEntry": {
+        "note": "Deterministic color derivation from copied base; historical underlying source metadata remains in reuse-provenance.json"
+      },
+      "unityImportStatus": "suggested; not imported or validated in Unity for this project",
+      "originalModel": "unconfirmed: historical host-managed image_gen, parameters not exposed",
+      "originalQuality": "unconfirmed: historical host-managed image_gen, parameters not exposed",
+      "nativeDetailNote": "Reused exported slice. Pixel canvas is not a claim of original model-native detail; historical source crop/resample information retained in sourceEntry.",
+      "derivedFrom": {
+        "file": "assets/common/button_primary.png",
+        "sha256": "e9e5ada2210d1f57741a3955b7166002c0a41142a92a40f089125678c1c5a24e",
+        "provenanceRecord": "records/reuse-provenance.json#button_primary"
+      },
+      "derivedAt": "2026-10-26T06:22:58.974494-04:00",
+      "modelCalled": false,
+      "alphaMatchesBase": true
+    }
+  ],
+  "referenceCanvasScope": "Current OpenSC2K UI design canvas only; sourceEntry and sourceRecord preserve historical source metadata and do not define this project canvas.",
+  "lastMetadataVerification": {
+    "checkedAt": "2026-10-26T13:48:15.532346+00:00",
+    "projectReferenceCanvas": [
+      1920,
+      1080
+    ],
+    "assetCount": 51,
+    "byteIdenticalReuseCount": 49,
+    "deterministicColorDerivedCount": 2,
+    "pngFilesModified": false,
+    "unityVerified": false
+  }
+}

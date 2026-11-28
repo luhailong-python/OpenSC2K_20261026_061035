@@ -1,0 +1,67 @@
+{
+  "id": "sign",
+  "file": "assets/icons/sign.png",
+  "sha256": "7c1a0ae22d6f8a3747b51b66dbf53473fdd2930f137bcac5fb6a4c2eabc4e2ed",
+  "width": 384,
+  "height": 384,
+  "format": "PNG",
+  "mode": "RGBA",
+  "pivot": [
+    0.5,
+    0.5
+  ],
+  "pixelsPerUnit": 100,
+  "borderLeftBottomRightTop": [
+    0,
+    0,
+    0,
+    0
+  ],
+  "spriteType": "Single",
+  "preserveAspect": true,
+  "derivedAt": "2026-10-26T06:22:10.623852-04:00",
+  "derivedFrom": {
+    "file": "assets/atlases/operations.png",
+    "sha256": "b2fc86e9891cb66335dee9b1301e6bd4ac58628782528520ff40aee66aab4cbb",
+    "generationRecord": "assets/atlases/operations.png.generation.json",
+    "nativeWidth": 1254,
+    "nativeHeight": 1254
+  },
+  "operation": {
+    "type": "alpha-connected object crop and centered transparent canvas",
+    "modelCalled": false,
+    "sourceRectTopLeftXYWH": [
+      35,
+      649,
+      279,
+      252
+    ],
+    "canvasOffsetXY": [
+      52,
+      66
+    ],
+    "scale": 1,
+    "resampling": "none",
+    "alphaCleanup": "Foreground alpha>30 connected components grouped by nearest major object centroid; original alpha retained within a 4px dilation of their support. Only remote low-alpha speckle pixels removed. All source alpha>30 foreground is retained in exactly one object.",
+    "includedConnectedComponentIds": [
+      12,
+      16
+    ]
+  },
+  "alpha": {
+    "extrema": [
+      0,
+      255
+    ],
+    "transparentPixelCount": 97810,
+    "partialPixelCount": 49607,
+    "canvasEdgeNonzeroPixels": 0
+  },
+  "qa": {
+    "allMainForegroundPreserved": true,
+    "neighborMainComponentIncluded": false,
+    "transparentGuard": true,
+    "status": "passed local mechanical and visual contact-sheet review; Unity not tested"
+  },
+  "nativeDetailNote": "384px is padded export size. Native object pixels are not upscaled. Actual model and quality follow atlas generation record, both unconfirmed if tool did not expose metadata."
+}

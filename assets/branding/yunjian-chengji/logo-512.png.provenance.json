@@ -1,0 +1,40 @@
+{
+  "assetId": "logo-512",
+  "file": "assets/branding/yunjian-chengji/logo-512.png",
+  "sha256": "67ecd37fa24d6b87c6ea5fe6ee2d566f16482362b82793bc44634102e9367d53",
+  "width": 512,
+  "height": 224,
+  "format": "PNG",
+  "mode": "RGBA",
+  "derivedFrom": {
+    "file": "assets/branding/yunjian-chengji/logo-native.png",
+    "sha256": "bb1afc37d35215cfdc5c6c8aa1b57f4b1dc71d78e6b0e7a1c8f14eca9f1cdc8d",
+    "generationRecord": "assets/branding/yunjian-chengji/logo-native.png.generation.json"
+  },
+  "operation": {
+    "type": "uniform downscale from registered primary",
+    "scale": 0.2733582487987186,
+    "resampling": "LANCZOS",
+    "modelCalled": false,
+    "primaryFile": "assets/branding/yunjian-chengji/logo-primary.png"
+  },
+  "spriteType": "Single",
+  "pivot": [
+    0.5,
+    0.5
+  ],
+  "borderLeftBottomRightTop": [
+    0,
+    0,
+    0,
+    0
+  ],
+  "alpha": {
+    "extrema": [
+      0,
+      255
+    ],
+    "canvasEdgeNonzeroPixels": 0
+  },
+  "unityImport": "UI Sprite, preserve aspect, no9-slice; suggestions not verified inUnity"
+}

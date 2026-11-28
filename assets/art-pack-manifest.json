@@ -1,0 +1,111 @@
+{
+  "schemaVersion": 1,
+  "gameName": "云间城记",
+  "createdAt": "2026-11-28T12:49:27.042789+00:00",
+  "artProductionComplete": true,
+  "completionMeaning": "All required original replacement art, source appearances, view scales, overlays and animation data packaged and reviewed for the declared fixed-camera representations. This is an art-resource deliverable, not a running game.",
+  "sourceCommit": "7b38850dc0520279f60023e7ad41fc461c118f0a",
+  "gates": {
+    "branding": true,
+    "ui": true,
+    "canonicalWorld": true,
+    "infrastructure": true,
+    "bridgesAndTunnels": true,
+    "motionAndDisasters": true,
+    "traffic": true,
+    "newsAndEvents": true,
+    "uiArtifactIntegrity": true,
+    "worldArtifactIntegrity": true,
+    "independentAudit": true,
+    "incrementalReaudit": true
+  },
+  "manifests": {
+    "branding": {
+      "file": "assets/branding/yunjian-chengji/manifest.json",
+      "sha256": "3d7b8bd2039fd62d5918ccd6053790bd93e20a1c1f5b4d71e1a2a08887cab072"
+    },
+    "ui": {
+      "file": "records/ui-current-acceptance.json",
+      "sha256": "713815a6f57fb49a762473010126f20abad8b50821f30e5e5caa9c52b2c13dc9"
+    },
+    "canonicalWorld": {
+      "file": "assets/world/manifest.json",
+      "sha256": "1f4c8a481e79d99b9e278a39959b85ac151a8e7bf5d0727f1eb00c5b6298b2b1"
+    },
+    "standing": {
+      "file": "assets/world/standing/manifest.json",
+      "sha256": "f1ee27cb8426cb4693b680b8b2658b4e99213ea0ed12ed6c6fcddd96905497ff"
+    },
+    "infrastructure": {
+      "file": "assets/world/infrastructure-final/manifest.json",
+      "sha256": "e717f6ffc15abb329c285e6239a976c69dac13fbf3b5d9a61445ff91a3469cd2"
+    },
+    "bridgesAndTunnels": {
+      "file": "assets/world/networks/final-33-35/manifest.json",
+      "sha256": "11c12ecb6b427e74e8dadf04d9846d4b3f5306598680c24310c3ea39a336d80b"
+    },
+    "motionAndDisasters": {
+      "file": "assets/world/motion/manifest.json",
+      "sha256": "ef8ea727fccebd93be3f30e9d11064bdd9f3046cf6423c635f6ed669cbf86cf1"
+    },
+    "traffic": {
+      "file": "assets/world/motion/traffic/manifest.json",
+      "sha256": "fcd48590d294ae12d2639c6eec8e31d250f218daa4875923a6c282df7ee5e15e"
+    },
+    "newsAndEvents": {
+      "file": "records/ui-illustration-36-review.json",
+      "sha256": "71d4d5cf626f126c26af8711b83bde06777b8756844f42313c36bf97f8306d39"
+    },
+    "independentAudit": {
+      "file": "records/all-art-final-independent-audit.json",
+      "sha256": "39c142711f387254b4df9d3b1ff8cda1f21c7de36a603a24d0d21e2545989db8"
+    },
+    "uiArtifactIntegrity": {
+      "file": "records/validation-report.json",
+      "sha256": "a28c084cede5fb51f14cbdda3e9d58ce944990984ddaba9a2f33b431afad571a"
+    },
+    "worldArtifactIntegrity": {
+      "file": "records/world-validation-report.json",
+      "sha256": "6a59a28720eabefdd955bdad37e252c897d07fd5315c3558e3817dfb4947e56d"
+    },
+    "incrementalReaudit": {
+      "file": "records/art-pack-reaudit-20261128.json",
+      "sha256": "93e199c0b71f988779ff450ef0e7505842b7868b4a89a570f61e866a6af17d1b"
+    }
+  },
+  "auxiliaryManifests": {
+    "zoneSurfaces": "assets/world/underground/surfaces-32/manifest.json",
+    "wireframes": "assets/world/underground/semantic-32/manifest.json",
+    "servedWaterStates": "assets/world/underground/states-final/manifest.json",
+    "waterAnimation": "assets/world/terrain/flow-final/manifest.json",
+    "railToeNeighborVariants": "assets/world/networks/rail-toes-29/manifest.json",
+    "unpoweredMarker386": "assets/world/power-markers/manifest.json"
+  },
+  "sourceIdPolicy": "255XBLD+64effectiveXTER(shared35appearance)+35XUND=354logicalslots/325canonical. Separate source sprites:62motion,48traffic,warning386,zones291..299,wireframes305..318,watered450..466,served467. FLIPPEDvariants reuse source slot plus flag.",
+  "worldGrid": {
+    "projectedLargeTile": [
+      512,
+      256
+    ],
+    "heightStepLargePx": 192,
+    "meshCellSide": 1.4142135623730951,
+    "meshHeightStep": 0.8660254037844386,
+    "cameraYaw": 45,
+    "cameraPitch": 30,
+    "readIndividualPivot": true
+  },
+  "viewScales": [
+    1,
+    0.5,
+    0.25
+  ],
+  "artSourcePolicy": "Original host image sources; uniform scale/crop/alpha/native-pixel composition; real3Dgeometry with native textures labeled rendered art; semantic overlays labeled code-semantic-overlay. Actual model/quality null when undisclosed.",
+  "runtimeUnityVerified": false,
+  "userFinalAcceptance": "pending",
+  "review": "previews/art-pack.html",
+  "deliveryGuide": "docs/art-pack-delivery.md",
+  "remainingProductionGates": [],
+  "auditScopePolicy": "The original independentAudit is the accepted baseline inspection; incrementalReaudit binds the2026-11-28 source re-audit, new uniform exports, actual representative reviews, reference archive and current file checks. Historical visual review scales are not promoted to full-size reinspection.",
+  "incrementalReview": "previews/re-audit-20261128.html",
+  "perNativeReferenceReview": "previews/native-reference-review-20261128.html"
+}

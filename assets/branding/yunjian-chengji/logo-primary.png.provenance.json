@@ -1,0 +1,49 @@
+{
+  "assetId": "logo-primary",
+  "file": "assets/branding/yunjian-chengji/logo-primary.png",
+  "sha256": "ed767468b717a8f282c3a52bdeb9fabfcf8d686dc3ea31721c101a10d754c5dd",
+  "width": 1873,
+  "height": 819,
+  "format": "PNG",
+  "mode": "RGBA",
+  "derivedFrom": {
+    "file": "assets/branding/yunjian-chengji/logo-native.png",
+    "sha256": "bb1afc37d35215cfdc5c6c8aa1b57f4b1dc71d78e6b0e7a1c8f14eca9f1cdc8d",
+    "generationRecord": "assets/branding/yunjian-chengji/logo-native.png.generation.json"
+  },
+  "operation": {
+    "type": "alpha-component crop and transparent32px guard",
+    "sourceCropXYXY": [
+      26,
+      34,
+      1835,
+      789
+    ],
+    "scale": 1,
+    "resampling": "none",
+    "modelCalled": false,
+    "removedRemoteSpecklePixels": 818,
+    "maximumRemovedAlpha": 1,
+    "allSourceAlphaAbove8Preserved": true,
+    "pixelsInsideRetainedComponentsUnchanged": true
+  },
+  "spriteType": "Single",
+  "pivot": [
+    0.5,
+    0.5
+  ],
+  "borderLeftBottomRightTop": [
+    0,
+    0,
+    0,
+    0
+  ],
+  "alpha": {
+    "extrema": [
+      0,
+      255
+    ],
+    "canvasEdgeNonzeroPixels": 0
+  },
+  "unityImport": "UI Sprite, preserve aspect, no9-slice; suggestions not verified inUnity"
+}

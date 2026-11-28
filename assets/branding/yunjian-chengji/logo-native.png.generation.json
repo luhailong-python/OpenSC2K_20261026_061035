@@ -1,0 +1,60 @@
+{
+  "schemaVersion": 1,
+  "assetId": "brand-logo-yunjian-chengji",
+  "gameName": "云间城记",
+  "file": "assets/branding/yunjian-chengji/logo-native.png",
+  "sha256": "bb1afc37d35215cfdc5c6c8aa1b57f4b1dc71d78e6b0e7a1c8f14eca9f1cdc8d",
+  "width": 1860,
+  "height": 845,
+  "format": "PNG",
+  "mode": "RGBA",
+  "generatedAt": null,
+  "generationStartedAt": "2026-10-29T03:12:53.867Z",
+  "returnedAndAdoptedAt": "2026-10-29T03:43:10.338315+00:00",
+  "clientDate": "2026-10-28",
+  "clientTimezone": "America/New_York",
+  "tool": "image_gen.imagegen",
+  "route": "builtin",
+  "artSource": "host_image",
+  "configSnapshot": {
+    "schema_version": 1,
+    "model": "gpt-image-2.5-sunburst",
+    "quality": "max",
+    "builtin_product": "ChatGPT Images 2.5",
+    "selection": "latest_verified",
+    "preferred_route": "builtin",
+    "verified_on": "2026-10-22",
+    "sources": {
+      "release": "https://openai.com/index/introducing-chatgpt-images-2-5/",
+      "model": "https://developers.openai.com/api/docs/models/gpt-image-2.5-sunburst",
+      "quality": "https://developers.openai.com/api/reference/resources/images/methods/generate"
+    }
+  },
+  "submittedParameters": {
+    "model": null,
+    "quality": null,
+    "transparent_background": true,
+    "referenced_image_paths": [
+      "E:\\work\\image\\OpenSC2K_20261026_061035\\reference\\art-style\\mail-ui-style.png",
+      "E:\\work\\image\\OpenSC2K_20261026_061035\\reference\\art-style\\team-ui-style.png",
+      "E:\\work\\image\\OpenSC2K_20261026_061035\\assets\\world\\residential\\batch-02\\xbld-74-native.png"
+    ]
+  },
+  "actualModel": null,
+  "actualQuality": null,
+  "unverifiedReason": "Host-managed builtin tool exposes no model/quality selector or verified returned metadata; exact image completion timestamp not returned.",
+  "prompt": "records/brand-logo-01.prompt.txt",
+  "evidence": {
+    "toolOutputFile": "C:\\Users\\luyua\\.codex\\generated_images\\01a181fa-26c4-76d2-8d71-f47ba866275c\\exec-3161f6a5-ff80-4d98-91ab-09c63ff0526e.png",
+    "byteCopyVerified": true
+  },
+  "alpha": {
+    "extrema": [
+      0,
+      255
+    ],
+    "transparentPixels": 683526,
+    "partialPixels": 887546
+  },
+  "operation": "Original native PNG byte copy only; no crop, painting or scaling."
+}

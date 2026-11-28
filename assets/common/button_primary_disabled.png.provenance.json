@@ -1,0 +1,56 @@
+{
+  "id": "button_primary_disabled",
+  "file": "assets/common/button_primary_disabled.png",
+  "source": "assets/common/button_primary.png",
+  "sourceRelativePath": "designs/attribute-panels/v2-painted/unity-slices/png/button_primary.png",
+  "sourceRepository": "F:\\work\\image",
+  "associationType": "改造使用（确定性颜色状态）",
+  "operation": "RGB 26% original + 74% Rec.709 grayscale; original Alpha unchanged",
+  "sha256": "bbb7b051ce0df780aa61b179812002ee3a5b82e9745eb4ef21672abc307e0a75",
+  "sourceSha256": "e9e5ada2210d1f57741a3955b7166002c0a41142a92a40f089125678c1c5a24e",
+  "width": 376,
+  "height": 97,
+  "mode": "RGBA",
+  "alpha": {
+    "hasChannel": true,
+    "extrema": [
+      0,
+      255
+    ],
+    "transparentPixelCount": 8527,
+    "partialPixelCount": 2893
+  },
+  "borderLeftBottomRightTop": [
+    66,
+    30,
+    66,
+    30
+  ],
+  "pivot": [
+    0.5,
+    0.5
+  ],
+  "pixelsPerUnit": 100,
+  "spriteType": "Single",
+  "meshType": "FullRect",
+  "resizeAxes": "both",
+  "preserveAspect": false,
+  "purpose": "主要按钮禁用态",
+  "dynamicTextBaked": false,
+  "sourceRecord": "F:\\work\\image\\designs\\attribute-panels\\v2-painted\\unity-slices\\manifest.json",
+  "sourceEntry": {
+    "note": "Deterministic color derivation from copied base; historical underlying source metadata remains in reuse-provenance.json"
+  },
+  "unityImportStatus": "suggested; not imported or validated in Unity for this project",
+  "originalModel": "unconfirmed: historical host-managed image_gen, parameters not exposed",
+  "originalQuality": "unconfirmed: historical host-managed image_gen, parameters not exposed",
+  "nativeDetailNote": "Reused exported slice. Pixel canvas is not a claim of original model-native detail; historical source crop/resample information retained in sourceEntry.",
+  "derivedFrom": {
+    "file": "assets/common/button_primary.png",
+    "sha256": "e9e5ada2210d1f57741a3955b7166002c0a41142a92a40f089125678c1c5a24e",
+    "provenanceRecord": "records/reuse-provenance.json#button_primary"
+  },
+  "derivedAt": "2026-10-26T06:22:58.974494-04:00",
+  "modelCalled": false,
+  "alphaMatchesBase": true
+}
