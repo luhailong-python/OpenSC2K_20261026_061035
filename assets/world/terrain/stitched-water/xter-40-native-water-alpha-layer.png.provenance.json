@@ -1,0 +1,41 @@
+{
+  "file": "assets/world/terrain/stitched-water/xter-40-native-water-alpha-layer.png",
+  "sha256": "d7fb59cd4113f608dea1145e189110290660de8371228df4e8c84c0208215f44",
+  "sources": [
+    {
+      "file": "assets/world/terrain/layered-water/xter-31-land-alpha-layer.png",
+      "sha256": "71c100b0777969835e62deafc52dda04669851dc5e4dde781fc8e46f1522c316"
+    },
+    {
+      "file": "assets/world/terrain/layered-water/xter-31-native-shore-band.png",
+      "sha256": "af4bc2e2c5fb42725384ee69815ba943e005726a0a84ef8447dc85d980e1a2cc"
+    },
+    {
+      "file": "assets/world/terrain/mesh/grass-native-periodic.png",
+      "sha256": "b80d42e81b75d865d2669b825d7eef973387dd616c10357f3e178620e3a61409"
+    },
+    {
+      "file": "assets/world/terrain/layered-water/water-native-material-512.png",
+      "sha256": "7527ab41a9ae84c859097214caf6fade06d16654ed0a1d6541635d74fbbf6c6b"
+    },
+    {
+      "file": "assets/world/terrain/layered-water/xter-40-land-alpha-layer.png",
+      "sha256": "64985457547a48c142a04fce03bef9736d487905965febab8602d1002a6913ee"
+    },
+    {
+      "file": "assets/world/terrain/layered-water/xter-40-native-shore-band.png",
+      "sha256": "890876e41bdabb5a008f10641e93c094193bf0609c70c9cfa2abdc852857567a"
+    },
+    {
+      "file": "assets/world/terrain/layered-water/xter-3d-land-alpha-layer.png",
+      "sha256": "d7546c6f5737ce58197f41661d4b4194c883bc8251bc7df9423f8c6a6752b79d"
+    },
+    {
+      "file": "assets/world/terrain/layered-water/xter-3d-native-shore-band.png",
+      "sha256": "bf19da74ccdf26273795a10a7731d4be766545b66d480847e3156ca709db1fcb"
+    }
+  ],
+  "operation": "Actual native40 channel wet Alpha after integer-lattice overlap and optional exact mirror, over shared native water RGB. No analytic river shape or painted RGB.",
+  "artSource": "host_image",
+  "route": "derived-no-model-call"
+}

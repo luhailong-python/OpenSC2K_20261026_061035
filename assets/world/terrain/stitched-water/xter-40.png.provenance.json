@@ -1,0 +1,59 @@
+{
+  "schemaVersion": 1,
+  "createdAt": "2026-11-12T06:20:21.337701+00:00",
+  "operation": "Actual native coast31 extracted layer, periodic integer translations(-128,64) with normalized Alpha overlap; exact horizontal/vertical pixel permutations. Closed-edge land alpha union and source beach-band compositing, common native grass/water. No pure geometric coastline mask or invented RGB.",
+  "nativeSource": {
+    "file": "assets/world/terrain/batch-28/xter-31-native.png",
+    "sha256": "806438b926212460b3d22f2a9a24302e58250bcf2fa0225fa07b29f6671bf5f2",
+    "generationRecord": "assets/world/terrain/batch-28/xter-31-native.png.generation.json",
+    "uniformCrop": [
+      90,
+      52,
+      1682,
+      848
+    ],
+    "uniformScale": 0.32160804020100503,
+    "horizontalPixelMirror": false
+  },
+  "intermediateSources": [
+    {
+      "file": "assets/world/terrain/layered-water/xter-31-land-alpha-layer.png",
+      "sha256": "71c100b0777969835e62deafc52dda04669851dc5e4dde781fc8e46f1522c316"
+    },
+    {
+      "file": "assets/world/terrain/layered-water/xter-31-native-shore-band.png",
+      "sha256": "af4bc2e2c5fb42725384ee69815ba943e005726a0a84ef8447dc85d980e1a2cc"
+    },
+    {
+      "file": "assets/world/terrain/mesh/grass-native-periodic.png",
+      "sha256": "b80d42e81b75d865d2669b825d7eef973387dd616c10357f3e178620e3a61409"
+    },
+    {
+      "file": "assets/world/terrain/layered-water/water-native-material-512.png",
+      "sha256": "7527ab41a9ae84c859097214caf6fade06d16654ed0a1d6541635d74fbbf6c6b"
+    },
+    {
+      "file": "assets/world/terrain/layered-water/xter-40-land-alpha-layer.png",
+      "sha256": "64985457547a48c142a04fce03bef9736d487905965febab8602d1002a6913ee"
+    },
+    {
+      "file": "assets/world/terrain/layered-water/xter-40-native-shore-band.png",
+      "sha256": "890876e41bdabb5a008f10641e93c094193bf0609c70c9cfa2abdc852857567a"
+    },
+    {
+      "file": "assets/world/terrain/layered-water/xter-3d-land-alpha-layer.png",
+      "sha256": "d7546c6f5737ce58197f41661d4b4194c883bc8251bc7df9423f8c6a6752b79d"
+    },
+    {
+      "file": "assets/world/terrain/layered-water/xter-3d-native-shore-band.png",
+      "sha256": "bf19da74ccdf26273795a10a7731d4be766545b66d480847e3156ca709db1fcb"
+    }
+  ],
+  "finalArtPassed": false,
+  "assetId": "xter-40",
+  "file": "assets/world/terrain/stitched-water/xter-40.png",
+  "sha256": "fe9c9ae95327f1f24cfababf061f68b1d7b3655ce375b2c5483df9a3484661ab",
+  "assembly": {
+    "motif": "Actual native40 channel; integer phase-periodic Alpha overlap along V, no new shape drawn."
+  }
+}

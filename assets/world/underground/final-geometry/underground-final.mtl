@@ -1,0 +1,39 @@
+newmtl jade
+Kd 1 1 1
+Ka 1 1 1
+map_Kd ../volume-31/jade-native-crop.png
+
+newmtl ivory
+Kd 1 1 1
+Ka 1 1 1
+map_Kd ../volume-31/ivory-native-crop.png
+
+newmtl steel
+Kd 1 1 1
+Ka 1 1 1
+map_Kd ../volume-31/steel-native-crop.png
+
+newmtl steeldark
+Kd 1 1 1
+Ka 1 1 1
+map_Kd ../volume-31/steeldark-native-crop.png
+
+newmtl wood
+Kd 1 1 1
+Ka 1 1 1
+map_Kd ../volume-31/wood-native-crop.png
+
+newmtl concrete
+Kd 1 1 1
+Ka 1 1 1
+map_Kd ../volume-31/concrete-native-crop.png
+
+newmtl brass
+Kd 1 1 1
+Ka 1 1 1
+map_Kd ../volume-31/brass-native-crop.png
+
+newmtl ground
+Kd 1 1 1
+Ka 1 1 1
+map_Kd ../surfaces-32/xund-21-periodic-material.png
