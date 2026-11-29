@@ -1,0 +1,23 @@
+newmtl native-0
+Kd 1 1 1
+illum 0
+map_Kd ../../rail/interface-refinement-26/xbld-2c-rail-layer.png
+map_d ../../rail/interface-refinement-26/xbld-2c-rail-layer.png
+
+newmtl native-1
+Kd 1 1 1
+illum 0
+map_Kd ../../rail/interface-refinement-26/xbld-2d-rail-layer.png
+map_d ../../rail/interface-refinement-26/xbld-2d-rail-layer.png
+
+newmtl native-2
+Kd 1 1 1
+illum 0
+map_Kd ../../terrain/mesh/earth-native-crop.png
+map_d ../../terrain/mesh/earth-native-crop.png
+
+newmtl native-3
+Kd 1 1 1
+illum 0
+map_Kd ../../terrain/mesh/grass-native-periodic.png
+map_d ../../terrain/mesh/grass-native-periodic.png

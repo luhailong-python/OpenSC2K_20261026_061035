@@ -1,0 +1,176 @@
+{
+  "schemaVersion": 1,
+  "createdAt": "2026-11-12T06:16:48.731787+00:00",
+  "scope": "4flat rail toes3b..3e plus4matching uphill-slope variants. Source chooses these toes only on flat cells next to2e..31.",
+  "assets": [
+    {
+      "assetId": "xbld-3b",
+      "variant": "flat-low-side-toe",
+      "file": "assets/world/networks/rail-toes-29/xbld-3b.mesh.json",
+      "sha256": "8ca0cbdf83f2bee083fb6433b08be141069305056c310ce21777ff6d59f39aa4",
+      "objFile": "assets/world/networks/rail-toes-29/xbld-3b.obj",
+      "objSha256": "24604e6e00cfd22943e9357017588e5264a3913b2d42bff8289bd159331479df",
+      "dataGeometryPassed": true,
+      "staticMeshArtReviewed": true,
+      "native2dCandidateArtPassed": false,
+      "staticArtAccepted": true
+    },
+    {
+      "assetId": "xbld-3c",
+      "variant": "flat-low-side-toe",
+      "file": "assets/world/networks/rail-toes-29/xbld-3c.mesh.json",
+      "sha256": "bf088b2cd571dbdca6111f6d6002479da9695d58828ca669468e87a2d05de5ba",
+      "objFile": "assets/world/networks/rail-toes-29/xbld-3c.obj",
+      "objSha256": "d420d4d1906ed605f5a338e1ec9db3b3303ce321230d8914e9f58decb5488458",
+      "dataGeometryPassed": true,
+      "staticMeshArtReviewed": true,
+      "native2dCandidateArtPassed": false,
+      "staticArtAccepted": true
+    },
+    {
+      "assetId": "xbld-3d",
+      "variant": "flat-low-side-toe",
+      "file": "assets/world/networks/rail-toes-29/xbld-3d.mesh.json",
+      "sha256": "5a2d834c4380fcdf1e7f8d3ca2c69cf18a89ad1e30627f034c281c5fb42be303",
+      "objFile": "assets/world/networks/rail-toes-29/xbld-3d.obj",
+      "objSha256": "fa374a815b49f2737c9545a948178207889183f364de95b98bb9ca519f4339af",
+      "dataGeometryPassed": true,
+      "staticMeshArtReviewed": true,
+      "native2dCandidateArtPassed": false,
+      "staticArtAccepted": true
+    },
+    {
+      "assetId": "xbld-3e",
+      "variant": "flat-low-side-toe",
+      "file": "assets/world/networks/rail-toes-29/xbld-3e.mesh.json",
+      "sha256": "da697cc19800f4941201af97d78da93b71ad0e42e56b9ab57d46565522891a01",
+      "objFile": "assets/world/networks/rail-toes-29/xbld-3e.obj",
+      "objSha256": "02be3ce5659c457bd2fcb76ef29a0be9677890851d392567c98d7c131b05cef0",
+      "dataGeometryPassed": true,
+      "staticMeshArtReviewed": true,
+      "native2dCandidateArtPassed": false,
+      "staticArtAccepted": true
+    }
+  ],
+  "companionSlopeVariants": [
+    {
+      "assetId": "xbld-2e",
+      "variant": "uphill-neighbor-with-toe",
+      "file": "assets/world/networks/rail-toes-29/xbld-2e-with-toe.mesh.json",
+      "sha256": "dcf4fc00707884039d62e9e53f2ada3ede4b8b11a4dc7520e9f78a94e8b14dc1",
+      "objFile": "assets/world/networks/rail-toes-29/xbld-2e-with-toe.obj",
+      "objSha256": "b67d058cabaeb9bfd32103f2ef680b7f8ae5d741acd6e0023c4030114780d1af",
+      "dataGeometryPassed": true,
+      "staticMeshArtReviewed": true,
+      "native2dCandidateArtPassed": false,
+      "staticArtAccepted": true
+    },
+    {
+      "assetId": "xbld-2f",
+      "variant": "uphill-neighbor-with-toe",
+      "file": "assets/world/networks/rail-toes-29/xbld-2f-with-toe.mesh.json",
+      "sha256": "d4b001e62c060480f7cd9306bc68b51f99d999c34cee70e56af9a46127d7aa42",
+      "objFile": "assets/world/networks/rail-toes-29/xbld-2f-with-toe.obj",
+      "objSha256": "cd83982858a67854871a6f729acfc9ec51fca1e8d3d9057608476ae289c0915c",
+      "dataGeometryPassed": true,
+      "staticMeshArtReviewed": true,
+      "native2dCandidateArtPassed": false,
+      "staticArtAccepted": true
+    },
+    {
+      "assetId": "xbld-30",
+      "variant": "uphill-neighbor-with-toe",
+      "file": "assets/world/networks/rail-toes-29/xbld-30-with-toe.mesh.json",
+      "sha256": "5f1be77801f5688bc79868adf0634fbd12f28db11cc09d9593b1d8a51d42a663",
+      "objFile": "assets/world/networks/rail-toes-29/xbld-30-with-toe.obj",
+      "objSha256": "ac0499c913cdf2c8e8d96e82e7dcd270585af5b629c598663364f0bad8e5a714",
+      "dataGeometryPassed": true,
+      "staticMeshArtReviewed": true,
+      "native2dCandidateArtPassed": false,
+      "staticArtAccepted": true
+    },
+    {
+      "assetId": "xbld-31",
+      "variant": "uphill-neighbor-with-toe",
+      "file": "assets/world/networks/rail-toes-29/xbld-31-with-toe.mesh.json",
+      "sha256": "37af2cc00d891cc1273cdc812d6c93a4e7d9f14d2eb5704a5c074b9b78566cd9",
+      "objFile": "assets/world/networks/rail-toes-29/xbld-31-with-toe.obj",
+      "objSha256": "28301ec1fcb7c7c42ddb3585d81260be9504ba1b02c0e39911ccd25b653cf64b",
+      "dataGeometryPassed": true,
+      "staticMeshArtReviewed": true,
+      "native2dCandidateArtPassed": false,
+      "staticArtAccepted": true
+    }
+  ],
+  "sourceContract": {
+    "file": "reference/OpenSC2K/native/core/sim/src/sim/tools/network.rs",
+    "sha256": "14e6ed495d0bcd89a40e22f945041c7e07ab4812cbcc4c6aa2874f2e842e5eab",
+    "lines": "297..309 choose RAIL_CROSSROADS+shape on flat ground at low side of a matching adjacent rail slope."
+  },
+  "checks": {
+    "toeCount": 4,
+    "matchingNeighborVariantCount": 4,
+    "toeGroundCornerHeights": [
+      0,
+      0,
+      0,
+      0
+    ],
+    "sharedBoundaryRailHeightScreenPixels": 9.083405006737634,
+    "railBoundaryHeightErrorWorld": 0.0,
+    "railBoundaryAnalyticGradeError": 0.0,
+    "flatOutletRailHeightWorld": 0.0,
+    "flatOutletGrade": 0.0,
+    "slopeHighOutletHeightWorld": 0.8660254037844386,
+    "slopeHighOutletGrade": -0.6123724356957945,
+    "logicalCurveBoundaryHeightScreenPx": 8.64,
+    "texturedFaceClearanceWorld": 0.002,
+    "measuredSavedBoundarySets": [
+      {
+        "assetId": "xbld-3b",
+        "companion": "xbld-2e",
+        "savedBoundaryVertexGapWorld": 0.0,
+        "texturedBallastClearanceWorld": 0.002,
+        "clearanceProjectedPx": 0.4434050067376326
+      },
+      {
+        "assetId": "xbld-3c",
+        "companion": "xbld-2f",
+        "savedBoundaryVertexGapWorld": 0.0,
+        "texturedBallastClearanceWorld": 0.002,
+        "clearanceProjectedPx": 0.4434050067376326
+      },
+      {
+        "assetId": "xbld-3d",
+        "companion": "xbld-30",
+        "savedBoundaryVertexGapWorld": 0.0,
+        "texturedBallastClearanceWorld": 0.002,
+        "clearanceProjectedPx": 0.4434050067376326
+      },
+      {
+        "assetId": "xbld-3e",
+        "companion": "xbld-31",
+        "savedBoundaryVertexGapWorld": 0.0,
+        "texturedBallastClearanceWorld": 0.002,
+        "clearanceProjectedPx": 0.4434050067376326
+      }
+    ]
+  },
+  "visualReview": {
+    "completed": true,
+    "reviewedAt": "2026-11-12T08:31:33.692400+00:00",
+    "scope": "Adopted declared fixed-camera/native-textured real-mesh and independent-animation art. Source-bound evidence in unified acceptance.",
+    "record": "records/infrastructure-final-acceptance.json"
+  },
+  "acceptanceLimits": [
+    "A toe must be used with its matching uphill-neighbor-with-toe variant; ordinary slope remains for continuing slope chains. Runtime neighbor-aware variant selection remains unverified.",
+    "Native2D originals3b/3c add ground mounds,3d has plan bending; they are not approved as exact flat-toe substitutes.",
+    "Actual current GPU renders and independent saved-mesh measurements are required before static acceptance.",
+    "This finite18percent support curve is an explicit3D design, not a claimed extraction of an undocumented original-game numerical profile.",
+    "Vehicle/train masks, rail solids and runtime colliders remain unverified."
+  ],
+  "finalArtPassed": false,
+  "wholeGameArtComplete": false,
+  "artProductionAccepted": true,
+  "remainingArtFindings": []
+}

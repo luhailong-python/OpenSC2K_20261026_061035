@@ -1,0 +1,20 @@
+{
+  "file": "assets/world/networks/mesh-30/xbld-46-native-component-crossing.png",
+  "sha256": "b44146b790a8b862fbb8c92ed9f17ac9a0f2fd24d75a92a3df67800a643d23d8",
+  "route": "derived-no-model-call",
+  "operation": "Exact512x256 existing native road image plus normal-Alpha composite of accepted native rail layer at identical coordinates. No resize, warp, RGB painting or new detail. Ballast/sleepers/steel form level crossing across paving; overlay covers road curbs within its actual native Alpha.",
+  "actualSources": [
+    {
+      "file": "assets/world/roads/conformed-10/xbld-1e.png",
+      "sha256": "0e6cdb3b95bf8e8315deb108ad07829f34dfad986753d44d42de7829e2d233e9",
+      "provenance": "assets/world/roads/conformed-10/xbld-1e.png.provenance.json"
+    },
+    {
+      "file": "assets/world/rail/interface-refinement-26/xbld-2c-rail-layer.png",
+      "sha256": "8dd1dba6dc5da16a19889128ffa7f7b6074e0d6e29871d963beff1ea704eff38",
+      "provenance": "assets/world/rail/interface-refinement-26/xbld-2c-rail-layer.png.provenance.json"
+    }
+  ],
+  "nativeImageNotNew": true,
+  "finalArtPassed": false
+}

@@ -1,0 +1,59 @@
+newmtl native-0
+Kd 1 1 1
+illum 0
+map_Kd ../../terrain/mesh/grass-native-periodic.png
+map_d ../../terrain/mesh/grass-native-periodic.png
+
+newmtl native-1
+Kd 1 1 1
+illum 0
+map_Kd ../batch-30/xbld-49-native.png
+map_d ../batch-30/xbld-49-native.png
+
+newmtl native-2
+Kd 1 1 1
+illum 0
+map_Kd ../../roads/conformed-10/xbld-1d.png
+map_d ../../roads/conformed-10/xbld-1d.png
+
+newmtl native-3
+Kd 1 1 1
+illum 0
+map_Kd ../../power/mesh-25/pole-native-cutout.png
+map_d ../../power/mesh-25/pole-native-cutout.png
+
+newmtl native-4
+Kd 1 1 1
+illum 0
+map_Kd ../../power/mesh-25/cable-native-material.png
+map_d ../../power/mesh-25/cable-native-material.png
+
+newmtl native-5
+Kd 1 1 1
+illum 0
+map_Kd ../../roads/conformed-10/xbld-1e.png
+map_d ../../roads/conformed-10/xbld-1e.png
+
+newmtl native-6
+Kd 1 1 1
+illum 0
+map_Kd xbld-45-native-component-crossing.png
+map_d xbld-45-native-component-crossing.png
+
+newmtl native-7
+Kd 1 1 1
+illum 0
+map_Kd xbld-46-native-component-crossing.png
+map_d xbld-46-native-component-crossing.png
+
+newmtl native-8
+Kd 1 1 1
+illum 0
+map_Kd ../../rail/interface-refinement-26/xbld-2c.png
+map_d ../../rail/interface-refinement-26/xbld-2c.png
+
+newmtl native-9
+Kd 1 1 1
+illum 0
+map_Kd ../../rail/interface-refinement-26/xbld-2d.png
+map_d ../../rail/interface-refinement-26/xbld-2d.png

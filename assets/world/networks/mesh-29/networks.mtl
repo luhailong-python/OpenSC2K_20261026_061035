@@ -1,0 +1,39 @@
+newmtl xbld-1f
+Kd 1 1 1
+Ka 1 1 1
+map_Kd ../../roads/conformed-10/xbld-1e.png
+
+newmtl xbld-20
+Kd 1 1 1
+Ka 1 1 1
+map_Kd ../../roads/conformed-10/xbld-1d.png
+
+newmtl xbld-21
+Kd 1 1 1
+Ka 1 1 1
+map_Kd ../../roads/conformed-10/xbld-1e.png
+
+newmtl xbld-22
+Kd 1 1 1
+Ka 1 1 1
+map_Kd ../../roads/conformed-10/xbld-1d.png
+
+newmtl xbld-2e
+Kd 1 1 1
+Ka 1 1 1
+map_Kd ../../rail/interface-refinement-26/xbld-2d.png
+
+newmtl xbld-2f
+Kd 1 1 1
+Ka 1 1 1
+map_Kd ../../rail/interface-refinement-26/xbld-2c.png
+
+newmtl xbld-30
+Kd 1 1 1
+Ka 1 1 1
+map_Kd ../../rail/interface-refinement-26/xbld-2d.png
+
+newmtl xbld-31
+Kd 1 1 1
+Ka 1 1 1
+map_Kd ../../rail/interface-refinement-26/xbld-2c.png
