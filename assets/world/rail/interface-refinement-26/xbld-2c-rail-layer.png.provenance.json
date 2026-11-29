@@ -1,0 +1,59 @@
+{
+  "file": "assets/world/rail/interface-refinement-26/xbld-2c-rail-layer.png",
+  "sha256": "8dd1dba6dc5da16a19889128ffa7f7b6074e0d6e29871d963beff1ea704eff38",
+  "canvas": [
+    512,
+    256
+  ],
+  "actualSources": [
+    {
+      "file": "assets/world/rail/batch-26/xbld-2c-native.png",
+      "sha256": "b43b3a6b199241e51d323c0128eef1acb7175cec6e27b96df924be38083aad9c",
+      "generationRecord": "assets/world/rail/batch-26/xbld-2c-native.png.generation.json"
+    },
+    {
+      "file": "assets/world/rail/conformed-26/xbld-2c-native-track-extraction.png",
+      "sha256": "7d85d29f6969d270fcc85fe3aa38b8f8a7277a2a1f6022b06cdaefb373e1ac0a",
+      "provenance": "assets/world/rail/conformed-26/xbld-2c-native-track-extraction.png.provenance.json"
+    },
+    {
+      "file": "assets/world/rail/interface-refinement-26/standard-arm-N.png",
+      "sha256": "827dbf8d00de63f44b1be9ee6e28661b325605ed5cc13bf758fc9dc67b8f8326",
+      "provenance": "assets/world/rail/interface-refinement-26/standard-arm-N.png.provenance.json"
+    },
+    {
+      "file": "assets/world/rail/interface-refinement-26/standard-arm-S.png",
+      "sha256": "53dd4b3db33ede242492076d92c218b5b98039e08d891fb6255d3e0228f69878",
+      "provenance": "assets/world/rail/interface-refinement-26/standard-arm-S.png.provenance.json"
+    }
+  ],
+  "derivation": {
+    "operation": "Uniformly registered native topology body plus independently uniformly registered existing3a straight arm pixels beyond each recorded cut. Exact peripheral alpha crop; native grass composite. No RGB painting or nonuniform warp.",
+    "bodyTransform": {
+      "uniformScaleNativeToOutput": 0.26965056411672106,
+      "rotationClockwiseDegrees": 0.7203094040067166,
+      "translationOffsetPx": [
+        29.612312457414852,
+        -15.45456191707609
+      ],
+      "sourceRegistrationCenterNativeXY": [
+        887,
+        444
+      ],
+      "fitLoss": 0.0010376912750010225,
+      "noNativeUpscaling": true,
+      "nonUniformWarp": false
+    },
+    "cuts": {
+      "N": 0.33000000000000007,
+      "S": 0.29000000000000004
+    },
+    "RGBPainting": false,
+    "nonUniformWarp": false,
+    "newNativeGeneration": false
+  },
+  "newNativeGeneration": false,
+  "modelCalled": false,
+  "RGBPainting": false,
+  "finalArtPassed": false
+}
