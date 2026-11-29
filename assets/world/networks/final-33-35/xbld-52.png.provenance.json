@@ -1,0 +1,88 @@
+{
+  "schemaVersion": 1,
+  "assetId": "xbld-52",
+  "file": "assets/world/networks/final-33-35/xbld-52.png",
+  "sha256": "87895f43dd7a8b5433853ccd71625ed9207228134c0eb2c32cc63aa028257267",
+  "route": "derived-native-textured-3d-WebGL-render",
+  "artSource": "host_image",
+  "actualModel": null,
+  "actualQuality": null,
+  "submittedModel": null,
+  "submittedQuality": null,
+  "noModelCallForDerivative": true,
+  "renderIsNewNativeArt": false,
+  "noProceduralRgbPainting": true,
+  "operation": "Saved exact editable geometry is rasterized with actual native RGB texture samples by unlit WebGL at a fixed isometric camera. This is a3D-render derivative, not a new image generation or extra native detail. PNG is read from canvas.toDataURL, preserving empty-space Alpha.",
+  "mesh": {
+    "file": "assets/world/networks/final-33-35/xbld-52.mesh.json",
+    "sha256": "19cb66342a8735b3f88887566d487507f839fa43edcfc2bf35418b8c6284a073"
+  },
+  "obj": {
+    "file": "assets/world/networks/final-33-35/xbld-52.obj",
+    "sha256": "e409f1d941001231dcb92d7b0674ab0907ecc518b4131ddbdbf6ff04a8c49eb1"
+  },
+  "nativeTextureSources": [
+    {
+      "file": "assets/world/networks/batch-30/xbld-49-native.png",
+      "sha256": "81bbe1f11f1cd174059918cb702d50843c9bbde7257b1354df1db436a0927396"
+    },
+    {
+      "file": "assets/world/networks/batch-34/xbld-57-native.png",
+      "sha256": "9a2b86d6a9ba75a613ba89773821aae17e46c9020cac9ff5a9a716af58944dc8"
+    }
+  ],
+  "renderer": {
+    "file": "tools/render_bridge_highway_final.mjs",
+    "sha256": "577f3cd4ad66b040a564d146233cfbc3e2341197de8385b21f024f14f5bc0734",
+    "browser": "157.0.8103.39",
+    "html": "previews/world-bridge-highway-final.html",
+    "htmlSha256": "f7c410d729ad7c0ee6e1bd2e2c9f93bccc7fcd4653764cb831ed9c4a2b7190a5"
+  },
+  "anchors": {
+    "pivotWorld": [
+      0,
+      0,
+      0
+    ],
+    "pivotPixelsTopLeft": [
+      1024,
+      1408
+    ],
+    "pivotNormalizedTopLeft": [
+      0.5,
+      0.6875
+    ],
+    "unitySpritePivotNormalizedBottomLeft": [
+      0.5,
+      0.3125
+    ],
+    "anchorMeaning": "Cell or2x2 composite center on ground/water plane, not the image canvas center or bridge deck center."
+  },
+  "render": {
+    "canvas": [
+      2048,
+      2048
+    ],
+    "pixelsPerOrthographicUnit": 256,
+    "viewYawDegrees": 45,
+    "viewPitchDegrees": 30,
+    "projectedSingleCell": [
+      512,
+      256
+    ],
+    "alphaBoundingBox": [
+      849,
+      1006,
+      1199,
+      1310
+    ],
+    "contentCenterPixels": [
+      1024.0,
+      1158.0
+    ],
+    "materialMode": "unlit, doubleSided, native RGB only; Alpha blend/cutout",
+    "notNewNativeResolution": true
+  },
+  "acceptedScope": "Production art accepted for native-textured editable infrastructure mesh and fixed45yaw/30pitch transparent sprite export; source topology, visual direction, footprint, world ports and shared lift pivot verified. Does not accept the original AI painting as exact modular geometry or claim a Unity runtime test.",
+  "sealedAt": "2026-11-12T07:58:37.901180+00:00"
+}

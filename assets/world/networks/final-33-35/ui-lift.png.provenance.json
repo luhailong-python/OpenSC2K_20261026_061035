@@ -1,0 +1,61 @@
+{
+  "schemaVersion": 1,
+  "route": "derived-native-textured-WebGL-composite",
+  "actualModel": null,
+  "actualQuality": null,
+  "noModelCallForDerivative": true,
+  "renderIsNewNativeArt": false,
+  "file": "assets/world/networks/final-33-35/ui-lift.png",
+  "sha256": "f66cdf20dc1632e3fbc782723c09e67f7f820e5c41725ccd96044a709ce27da5",
+  "components": [
+    {
+      "assetId": "xbld-56",
+      "meshFile": "assets/world/networks/final-33-35/xbld-56.mesh.json",
+      "meshSha256": "f059819884672dfdb24056a24b9c4c7e7f8fe21d7ab59e9e0aa2d011e420fa5f"
+    },
+    {
+      "assetId": "xbld-58",
+      "meshFile": "assets/world/networks/final-33-35/xbld-58.mesh.json",
+      "meshSha256": "ede2021da5aa64894621d0d5178645c9a856b0f527597d82550043157b6d41b5"
+    },
+    {
+      "assetId": "xbld-56",
+      "meshFile": "assets/world/networks/final-33-35/xbld-56.mesh.json",
+      "meshSha256": "f059819884672dfdb24056a24b9c4c7e7f8fe21d7ab59e9e0aa2d011e420fa5f"
+    }
+  ],
+  "layout": "Contiguous canonical cells along Z with spacing sqrt2, centered around world origin. Actual3D geometry is rendered, not a2D composite warp.",
+  "render": {
+    "uiId": "closed-lift-bridge",
+    "preferredFile": "assets/world/networks/final-33-35/ui-lift.png",
+    "preferredSha256": "f66cdf20dc1632e3fbc782723c09e67f7f820e5c41725ccd96044a709ce27da5",
+    "canvas": [
+      2048,
+      2048
+    ],
+    "anchorPixelsTopLeft": [
+      1024,
+      1408
+    ],
+    "alphaBoundingBox": [
+      670,
+      960,
+      1378,
+      1549
+    ],
+    "contentCenterPixels": [
+      1024.0,
+      1254.5
+    ],
+    "pixelsPerOrthographicUnit": 210,
+    "componentIds": [
+      "xbld-56",
+      "xbld-58",
+      "xbld-56"
+    ],
+    "thumbnailInstruction": "For UI, uniformly fit the Alpha bounding box into the slot and center the fitted content; for a world sprite use the world-origin anchor. Never stretch width and height independently.",
+    "acceptedScope": "Actual native-textured3D structural bridge thumbnail illustration; complete Alpha silhouette.",
+    "provenanceFile": "assets/world/networks/final-33-35/ui-lift.png.provenance.json"
+  },
+  "rendererSha256": "577f3cd4ad66b040a564d146233cfbc3e2341197de8385b21f024f14f5bc0734"
+}

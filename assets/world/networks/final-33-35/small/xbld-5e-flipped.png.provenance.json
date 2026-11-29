@@ -1,0 +1,38 @@
+{
+  "schemaVersion": 1,
+  "assetId": "xbld-5e-flipped",
+  "sourceAssetId": "xbld-5e",
+  "sourceFlippedFlag": true,
+  "sourceSpriteId": 94,
+  "file": "assets/world/networks/final-33-35/small/xbld-5e-flipped.png",
+  "sha256": "6a621023f06d95c1d4fb608fbb2fa75516f41a24da9374bd294cf798322fbed2",
+  "route": "derived-uniform-downsample-no-model-call",
+  "actualModel": null,
+  "actualQuality": null,
+  "renderIsNewNativeArt": false,
+  "operation": "Uniform Lanczos downsample directly from sealed large RGBA; no crop, padding, nonuniform transform, recolor, added detail or model call.",
+  "parentLarge": {
+    "file": "assets/world/networks/final-33-35/xbld-5e-flipped.png",
+    "sha256": "1428ce00041613ffd32662eac4ad2cd88861d93494c56e4c307cba3eb78662e1",
+    "canvas": [
+      2048,
+      2048
+    ],
+    "anchorPixelsTopLeft": [
+      1024,
+      1408
+    ],
+    "pixelsPerOrthographicUnit": 256
+  },
+  "uniformScale": 0.25,
+  "canvas": [
+    512,
+    512
+  ],
+  "anchorPixelsTopLeft": [
+    256.0,
+    352.0
+  ],
+  "pixelsPerOrthographicUnit": 64,
+  "exportedAt": "2026-11-12T08:53:00.475272+00:00"
+}

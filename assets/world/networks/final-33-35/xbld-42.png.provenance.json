@@ -1,0 +1,100 @@
+{
+  "schemaVersion": 1,
+  "assetId": "xbld-42",
+  "file": "assets/world/networks/final-33-35/xbld-42.png",
+  "sha256": "000b0950af1e03f5c4846a3e8c05c98b8a339c535b389ba755e9600301cf5578",
+  "route": "derived-native-textured-3d-WebGL-render",
+  "artSource": "host_image",
+  "actualModel": null,
+  "actualQuality": null,
+  "submittedModel": null,
+  "submittedQuality": null,
+  "noModelCallForDerivative": true,
+  "renderIsNewNativeArt": false,
+  "noProceduralRgbPainting": true,
+  "operation": "Saved exact editable geometry is rasterized with actual native RGB texture samples by unlit WebGL at a fixed isometric camera. This is a3D-render derivative, not a new image generation or extra native detail. PNG is read from canvas.toDataURL, preserving empty-space Alpha.",
+  "mesh": {
+    "file": "assets/world/networks/final-33-35/xbld-42.mesh.json",
+    "sha256": "3c7c5c92ca4173f82847c0e2de64315712611f393266ddaaf454b2701c7794bb"
+  },
+  "obj": {
+    "file": "assets/world/networks/final-33-35/xbld-42.obj",
+    "sha256": "a035d32be97f2933a358dfa82b1f308b537218163d7e7df01c9dffe80353d009"
+  },
+  "nativeTextureSources": [
+    {
+      "file": "assets/world/networks/batch-30/xbld-49-native.png",
+      "sha256": "81bbe1f11f1cd174059918cb702d50843c9bbde7257b1354df1db436a0927396"
+    },
+    {
+      "file": "assets/world/networks/batch-33/xbld-6d-native.png",
+      "sha256": "883a7b13b54b7381fbef518ea1ff5591b92ebe19f2aaff502fa2cba4efd228d0"
+    },
+    {
+      "file": "assets/world/networks/batch-34/xbld-57-native.png",
+      "sha256": "9a2b86d6a9ba75a613ba89773821aae17e46c9020cac9ff5a9a716af58944dc8"
+    },
+    {
+      "file": "assets/world/terrain/mesh/earth-native-crop.png",
+      "sha256": "80e82859da777d993d9ec9a4bde0fee6289564701c8c66539b417789bf46b0bb"
+    },
+    {
+      "file": "assets/world/terrain/mesh/grass-native-periodic.png",
+      "sha256": "b80d42e81b75d865d2669b825d7eef973387dd616c10357f3e178620e3a61409"
+    }
+  ],
+  "renderer": {
+    "file": "tools/render_bridge_highway_final.mjs",
+    "sha256": "577f3cd4ad66b040a564d146233cfbc3e2341197de8385b21f024f14f5bc0734",
+    "browser": "157.0.8103.39",
+    "html": "previews/world-bridge-highway-final.html",
+    "htmlSha256": "f7c410d729ad7c0ee6e1bd2e2c9f93bccc7fcd4653764cb831ed9c4a2b7190a5"
+  },
+  "anchors": {
+    "pivotWorld": [
+      0,
+      0,
+      0
+    ],
+    "pivotPixelsTopLeft": [
+      1024,
+      1408
+    ],
+    "pivotNormalizedTopLeft": [
+      0.5,
+      0.6875
+    ],
+    "unitySpritePivotNormalizedBottomLeft": [
+      0.5,
+      0.3125
+    ],
+    "anchorMeaning": "Cell or2x2 composite center on ground/water plane, not the image canvas center or bridge deck center."
+  },
+  "render": {
+    "canvas": [
+      2048,
+      2048
+    ],
+    "pixelsPerOrthographicUnit": 256,
+    "viewYawDegrees": 45,
+    "viewPitchDegrees": 30,
+    "projectedSingleCell": [
+      512,
+      256
+    ],
+    "alphaBoundingBox": [
+      768,
+      1162,
+      1280,
+      1536
+    ],
+    "contentCenterPixels": [
+      1024.0,
+      1349.0
+    ],
+    "materialMode": "unlit, doubleSided, native RGB only; Alpha blend/cutout",
+    "notNewNativeResolution": true
+  },
+  "acceptedScope": "Production art accepted for native-textured editable infrastructure mesh and fixed45yaw/30pitch transparent sprite export; source topology, visual direction, footprint, world ports and shared lift pivot verified. Does not accept the original AI painting as exact modular geometry or claim a Unity runtime test.",
+  "sealedAt": "2026-11-12T07:58:37.901180+00:00"
+}

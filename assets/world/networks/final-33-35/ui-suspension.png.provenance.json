@@ -1,0 +1,73 @@
+{
+  "schemaVersion": 1,
+  "route": "derived-native-textured-WebGL-composite",
+  "actualModel": null,
+  "actualQuality": null,
+  "noModelCallForDerivative": true,
+  "renderIsNewNativeArt": false,
+  "file": "assets/world/networks/final-33-35/ui-suspension.png",
+  "sha256": "57fb140e99e9a45e0a9cc6ea157950e119e68c63f2b1c1903030ac62335c1dee",
+  "components": [
+    {
+      "assetId": "xbld-51",
+      "meshFile": "assets/world/networks/final-33-35/xbld-51.mesh.json",
+      "meshSha256": "6873b277e312c17406f03fc1ec78f0fe7d6ec3eef4f2ce665d2e12dfdf6288e7"
+    },
+    {
+      "assetId": "xbld-52",
+      "meshFile": "assets/world/networks/final-33-35/xbld-52.mesh.json",
+      "meshSha256": "19cb66342a8735b3f88887566d487507f839fa43edcfc2bf35418b8c6284a073"
+    },
+    {
+      "assetId": "xbld-53",
+      "meshFile": "assets/world/networks/final-33-35/xbld-53.mesh.json",
+      "meshSha256": "e4b964484adcae65b2c5e1e3b4622d6964522dcee62d45d7f4c7219970e9ceec"
+    },
+    {
+      "assetId": "xbld-54",
+      "meshFile": "assets/world/networks/final-33-35/xbld-54.mesh.json",
+      "meshSha256": "5645400aa65e2c00b473af8caa0fe06c24341e78261aee72b338bee9bb6407d3"
+    },
+    {
+      "assetId": "xbld-55",
+      "meshFile": "assets/world/networks/final-33-35/xbld-55.mesh.json",
+      "meshSha256": "ce6f1719b397a16aaa1edf7210590584fc3ee448134a0a5b8d34944f62b6961f"
+    }
+  ],
+  "layout": "Contiguous canonical cells along Z with spacing sqrt2, centered around world origin. Actual3D geometry is rendered, not a2D composite warp.",
+  "render": {
+    "uiId": "suspension-bridge",
+    "preferredFile": "assets/world/networks/final-33-35/ui-suspension.png",
+    "preferredSha256": "57fb140e99e9a45e0a9cc6ea157950e119e68c63f2b1c1903030ac62335c1dee",
+    "canvas": [
+      2048,
+      2048
+    ],
+    "anchorPixelsTopLeft": [
+      1024,
+      1408
+    ],
+    "alphaBoundingBox": [
+      586,
+      888,
+      1462,
+      1625
+    ],
+    "contentCenterPixels": [
+      1024.0,
+      1256.5
+    ],
+    "pixelsPerOrthographicUnit": 160,
+    "componentIds": [
+      "xbld-51",
+      "xbld-52",
+      "xbld-53",
+      "xbld-54",
+      "xbld-55"
+    ],
+    "thumbnailInstruction": "For UI, uniformly fit the Alpha bounding box into the slot and center the fitted content; for a world sprite use the world-origin anchor. Never stretch width and height independently.",
+    "acceptedScope": "Actual native-textured3D structural bridge thumbnail illustration; complete Alpha silhouette.",
+    "provenanceFile": "assets/world/networks/final-33-35/ui-suspension.png.provenance.json"
+  },
+  "rendererSha256": "577f3cd4ad66b040a564d146233cfbc3e2341197de8385b21f024f14f5bc0734"
+}

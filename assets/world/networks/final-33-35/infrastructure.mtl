@@ -1,0 +1,47 @@
+newmtl native-0
+Kd 1 1 1
+illum 0
+map_Kd ../batch-30/xbld-49-native.png
+map_d ../batch-30/xbld-49-native.png
+
+newmtl native-1
+Kd 1 1 1
+illum 0
+map_Kd ../batch-33/xbld-6d-native.png
+map_d ../batch-33/xbld-6d-native.png
+
+newmtl native-2
+Kd 1 1 1
+illum 0
+map_Kd ../batch-34/xbld-57-native.png
+map_d ../batch-34/xbld-57-native.png
+
+newmtl native-3
+Kd 1 1 1
+illum 0
+map_Kd ../../power/mesh-25/cable-native-material.png
+map_d ../../power/mesh-25/cable-native-material.png
+
+newmtl native-4
+Kd 1 1 1
+illum 0
+map_Kd ../../power/mesh-25/pole-native-cutout.png
+map_d ../../power/mesh-25/pole-native-cutout.png
+
+newmtl native-5
+Kd 1 1 1
+illum 0
+map_Kd ../../rail/interface-refinement-26/xbld-2c-rail-layer.png
+map_d ../../rail/interface-refinement-26/xbld-2c-rail-layer.png
+
+newmtl native-6
+Kd 1 1 1
+illum 0
+map_Kd ../../terrain/mesh/earth-native-crop.png
+map_d ../../terrain/mesh/earth-native-crop.png
+
+newmtl native-7
+Kd 1 1 1
+illum 0
+map_Kd ../../terrain/mesh/grass-native-periodic.png
+map_d ../../terrain/mesh/grass-native-periodic.png
