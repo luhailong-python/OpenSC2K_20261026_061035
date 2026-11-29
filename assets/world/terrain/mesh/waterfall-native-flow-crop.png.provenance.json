@@ -1,0 +1,12 @@
+{
+  "file": "assets/world/terrain/mesh/waterfall-native-flow-crop.png",
+  "sha256": "eb5c148ecac667a6a2f3808d401d3ceac2b3a4333101bb904228da809629b99a",
+  "source": {
+    "file": "assets/world/terrain/batch-28/xter-3e-native.png",
+    "sha256": "96a1e6bbc35536c42cb86e67cf1b43664e65bdc2998edf59f4e90055ac7f9c54",
+    "generationRecord": "assets/world/terrain/batch-28/xter-3e-native.png.generation.json"
+  },
+  "operation": "RGB/Alpha byte-exact native100x120 falling-water crop790,365,890,485; no resize, repaint, invented flow or color correction. Actual3D material sampling can magnify the texture; this does not add native resolution.",
+  "artSource": "host_image",
+  "route": "derived-no-model-call"
+}

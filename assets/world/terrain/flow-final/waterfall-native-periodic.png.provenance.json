@@ -1,0 +1,10 @@
+{
+  "file": "assets/world/terrain/flow-final/waterfall-native-periodic.png",
+  "sha256": "623b50ce6700c0a12182edea19831d19c1682547113f68d71c11a6486cdf1882",
+  "source": {
+    "file": "assets/world/terrain/mesh/waterfall-native-flow-crop.png",
+    "sha256": "eb5c148ecac667a6a2f3808d401d3ceac2b3a4333101bb904228da809629b99a",
+    "provenance": "assets/world/terrain/mesh/waterfall-native-flow-crop.png.provenance.json"
+  },
+  "operation": "Native120px flow crop overlapped at60px integer periods with normalized Alpha weights to create a60px periodic sampler. No new RGB drawing or image-generation claim."
+}

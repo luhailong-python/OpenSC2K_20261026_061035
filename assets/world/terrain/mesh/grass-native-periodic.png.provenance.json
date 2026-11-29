@@ -1,0 +1,17 @@
+{
+  "schemaVersion": 1,
+  "file": "assets/world/terrain/mesh/grass-native-periodic.png",
+  "sha256": "b80d42e81b75d865d2669b825d7eef973387dd616c10357f3e178620e3a61409",
+  "nativeSource": {
+    "file": "assets/world/terrain/batch-01/xter-00-native.png",
+    "sha256": "ae4ec8242103f27b7acdcee855ed12769da16ece89f0bc08eebcc1800e34ef45",
+    "generationRecord": "assets/world/terrain/batch-01/xter-00-native.png.generation.json"
+  },
+  "artSource": "host_image",
+  "route": "derived-no-model-call",
+  "actualModel": null,
+  "actualQuality": null,
+  "operation": "Crop119,60,1655,828 of actual native grass; uniform .5 resize; integer lattice translations and normalized Alpha overlap. Opaque rectangular sampler stores only native-pixel weighted mixtures. No procedural RGB art or nonuniform warp.",
+  "resampling": "uniform Lanczos",
+  "renderIsNewNativeArt": false
+}

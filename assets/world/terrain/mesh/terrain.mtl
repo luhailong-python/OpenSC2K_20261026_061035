@@ -1,0 +1,4 @@
+newmtl grass_native
+Kd 1 1 1
+Ka 1 1 1
+map_Kd grass-native-periodic.png

@@ -1,0 +1,24 @@
+{
+  "schemaVersion": 1,
+  "artSource": "host_image",
+  "route": "derived-no-model-call",
+  "actualModel": null,
+  "actualQuality": null,
+  "operation": "Uniform .5 resize of native water crop1536x768, integer-translated copies at rhombus lattice vectors(256,128),(-256,128), normalized Alpha-weighted overlap. No hand/code RGB painting, no color correction, no nonuniform warp, no new native detail.",
+  "sources": [
+    {
+      "file": "assets/world/terrain/batch-27/xter-10-native.png",
+      "sha256": "9098cdf022404411f2e5e332fc885a7d0485300702d51b471b299917c8eecfc1",
+      "generationRecord": "assets/world/terrain/batch-27/xter-10-native.png.generation.json",
+      "crop": [
+        118,
+        59,
+        1654,
+        827
+      ]
+    }
+  ],
+  "finalArtPassed": false,
+  "file": "assets/world/terrain/layered-water/water-native-material-512.png",
+  "sha256": "7527ab41a9ae84c859097214caf6fade06d16654ed0a1d6541635d74fbbf6c6b"
+}

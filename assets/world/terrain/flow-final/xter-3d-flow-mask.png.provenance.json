@@ -1,0 +1,9 @@
+{
+  "file": "assets/world/terrain/flow-final/xter-3d-flow-mask.png",
+  "sha256": "d1754c09373064fb784d9a6d23f57809b844082c9bb7b7d484dd073eb7c95cef",
+  "source": {
+    "file": "assets/world/terrain/stitched-water/xter-3d-native-water-alpha-layer.png",
+    "sha256": "612e7a00fe0b8f07725b25c8afad333dd519164bdb898c7fd20bd47692e1a15d"
+  },
+  "operation": "Actual native coast/channel wet Alpha, 0.5..3px support inset to preserve painted shore bands; no RGB art. Mask white RGB is control data only."
+}

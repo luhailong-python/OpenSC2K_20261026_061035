@@ -1,0 +1,16 @@
+{
+  "schemaVersion": 1,
+  "file": "assets/world/terrain/mesh/earth-native-crop.png",
+  "sha256": "80e82859da777d993d9ec9a4bde0fee6289564701c8c66539b417789bf46b0bb",
+  "nativeSource": {
+    "file": "assets/world/terrain/batch-27/xter-01-native.png",
+    "sha256": "1b369b93f68ca4bf0a7c6ba55118cdbe26b91849ba9cb637e86be01db9bb56a3",
+    "generationRecord": "assets/world/terrain/batch-27/xter-01-native.png.generation.json"
+  },
+  "artSource": "host_image",
+  "route": "derived-no-model-call",
+  "actualModel": null,
+  "actualQuality": null,
+  "operation": "Actual native earth face160x160 crop300,475,460,635. RGB byte-exact, no resize/repaint; material Alpha251..253 made255 for an opaque3D boundary face.",
+  "noUpscaling": true
+}
