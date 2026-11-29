@@ -1,0 +1,194 @@
+{
+  "file": "assets/world/roads/conformed-10/xbld-1d.png",
+  "sha256": "6b3fe7a845052c03ce271cee5395d5439e5794b5de7d92e3e37c33a28d7ae2bd",
+  "canvas": [
+    512,
+    256
+  ],
+  "actualSources": [
+    {
+      "file": "assets/world/roads/batch-10/xbld-1d-native.png",
+      "sha256": "a1496578370bda07fe141d23becf91464358c5d34bec1d11f5e0b9c35a9c0f83",
+      "generationRecord": "assets/world/roads/batch-10/xbld-1d-native.png.generation.json"
+    },
+    {
+      "file": "assets/world/terrain/batch-01/xter-00-512.png",
+      "sha256": "a00a94e693814249789da5f0d308f58b7bd11f1a9b1d1437b32ebc2de5999159"
+    }
+  ],
+  "derivation": {
+    "extraction": {
+      "method": "RGB class mask, one-native-pixel close, central connected component, enclosed-hole fill; alpha-only extraction",
+      "classifier": {
+        "GminusBMaxExclusive": 50,
+        "RminusBMaxExclusive": 70,
+        "BMinExclusive": 85,
+        "nativeAlphaMin": 128
+      },
+      "seedNativeXY": [
+        887,
+        443
+      ],
+      "retainedNativePixels": 267939,
+      "RGBRetainedEqualsSource": true,
+      "RGBPainting": false
+    },
+    "uniformScaleRelativeToRegisteredCrop": 0.88,
+    "nativeToFinalUniformScale": 0.29333333333333333,
+    "rotationClockwiseDegrees": 1.4,
+    "integerTranslationFinalXY": [
+      3,
+      2
+    ],
+    "assembly": [
+      {
+        "region": "V < -0.30",
+        "extraTranslationFinalXY": [
+          48,
+          -24
+        ]
+      },
+      {
+        "region": "-0.30 <= V <= 0.30",
+        "extraTranslationFinalXY": [
+          0,
+          0
+        ]
+      },
+      {
+        "region": "V > 0.30",
+        "extraTranslationFinalXY": [
+          -56,
+          28
+        ]
+      }
+    ],
+    "reasonForAssembly": "Single similarity makes native ends too short after width reduction; source central road supplies the two end sections by same-axis translation.",
+    "resampling": "premultiplied RGBA uniform similarity at 4x output with BICUBIC; LANCZOS reduction to 512x256",
+    "sourceRegistrationCenterNativeXY": [
+      887,
+      444
+    ],
+    "alpha": "source road extraction, final exact logical diamond cut; opaque existing ground composite",
+    "nonUniformWarp": false,
+    "topologyRotationOrSubstitution": false
+  },
+  "newNativeGeneration": false,
+  "modelCalled": false,
+  "RGBPainting": false,
+  "assetId": "xbld-1d",
+  "connectionMask": 5,
+  "connectedEdges": [
+    "N",
+    "S"
+  ],
+  "logicalTile": [
+    256,
+    128
+  ],
+  "footprint": [
+    1,
+    1
+  ],
+  "pivotUnityBottomLeftUV": [
+    0.5,
+    0.5
+  ],
+  "pixelsPerUnitForTileWorldWidth2": 256,
+  "measuredFinalEdgeBands": {
+    "N": {
+      "extractedRoadAlpha": {
+        "samples": 368,
+        "minPx": -45.75,
+        "maxPx": 45.75,
+        "centerPx": 0.0,
+        "widthPx": 91.5
+      },
+      "stoneRGB": {
+        "samples": 364,
+        "minPx": -45.75,
+        "maxPx": 45.75,
+        "centerPx": 0.0,
+        "widthPx": 91.5
+      }
+    },
+    "E": {
+      "extractedRoadAlpha": {
+        "samples": 0,
+        "minPx": null,
+        "maxPx": null,
+        "centerPx": null,
+        "widthPx": 0
+      },
+      "stoneRGB": {
+        "samples": 0,
+        "minPx": null,
+        "maxPx": null,
+        "centerPx": null,
+        "widthPx": 0
+      }
+    },
+    "S": {
+      "extractedRoadAlpha": {
+        "samples": 370,
+        "minPx": -45.75,
+        "maxPx": 46.25,
+        "centerPx": 0.25,
+        "widthPx": 92.0
+      },
+      "stoneRGB": {
+        "samples": 367,
+        "minPx": -45.75,
+        "maxPx": 46.25,
+        "centerPx": 0.25,
+        "widthPx": 92.0
+      }
+    },
+    "W": {
+      "extractedRoadAlpha": {
+        "samples": 0,
+        "minPx": null,
+        "maxPx": null,
+        "centerPx": null,
+        "widthPx": 0
+      },
+      "stoneRGB": {
+        "samples": 0,
+        "minPx": null,
+        "maxPx": null,
+        "centerPx": null,
+        "widthPx": 0
+      }
+    }
+  },
+  "measuredFinalEndpointProfiles": {
+    "N": {
+      "roadPresent": true,
+      "outerMinProjectedPx": -46.0,
+      "outerMaxProjectedPx": 46.0,
+      "centerProjectedPx": 0.0,
+      "widthProjectedPx": 92.0,
+      "curbNegativeWidthProjectedPx": 10.75,
+      "curbPositiveWidthProjectedPx": 11.5,
+      "curbNegativeInnerProjectedPx": -35.25,
+      "curbPositiveInnerProjectedPx": 34.5
+    },
+    "E": {
+      "roadPresent": false
+    },
+    "S": {
+      "roadPresent": true,
+      "outerMinProjectedPx": -46.0,
+      "outerMaxProjectedPx": 46.25,
+      "centerProjectedPx": 0.125,
+      "widthProjectedPx": 92.25,
+      "curbNegativeWidthProjectedPx": 10.75,
+      "curbPositiveWidthProjectedPx": 11.25,
+      "curbNegativeInnerProjectedPx": -35.25,
+      "curbPositiveInnerProjectedPx": 35.0
+    },
+    "W": {
+      "roadPresent": false
+    }
+  }
+}

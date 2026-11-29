@@ -1,0 +1,170 @@
+{
+  "file": "assets/world/roads/conformed-10/xbld-1e.png",
+  "sha256": "0e6cdb3b95bf8e8315deb108ad07829f34dfad986753d44d42de7829e2d233e9",
+  "canvas": [
+    512,
+    256
+  ],
+  "actualSources": [
+    {
+      "file": "assets/world/roads/batch-10/xbld-1e-native.png",
+      "sha256": "61dfadad11187b10791b5c574f59143cf25f09180688c78c82395278ba7318a9",
+      "generationRecord": "assets/world/roads/batch-10/xbld-1e-native.png.generation.json"
+    },
+    {
+      "file": "assets/world/terrain/batch-01/xter-00-512.png",
+      "sha256": "a00a94e693814249789da5f0d308f58b7bd11f1a9b1d1437b32ebc2de5999159"
+    }
+  ],
+  "derivation": {
+    "extraction": {
+      "method": "RGB class mask, one-native-pixel close, central connected component, enclosed-hole fill; alpha-only extraction",
+      "classifier": {
+        "GminusBMaxExclusive": 50,
+        "RminusBMaxExclusive": 70,
+        "BMinExclusive": 85,
+        "nativeAlphaMin": 128
+      },
+      "seedNativeXY": [
+        887,
+        443
+      ],
+      "retainedNativePixels": 249638,
+      "RGBRetainedEqualsSource": true,
+      "RGBPainting": false
+    },
+    "uniformScaleRelativeToRegisteredCrop": 0.995,
+    "nativeToFinalUniformScale": 0.33166666666666667,
+    "rotationClockwiseDegrees": 0.75,
+    "integerTranslationFinalXY": [
+      14,
+      -7
+    ],
+    "resampling": "premultiplied RGBA uniform similarity at 4x output with BICUBIC; LANCZOS reduction to 512x256",
+    "sourceRegistrationCenterNativeXY": [
+      887,
+      444
+    ],
+    "alpha": "source road extraction, final exact logical diamond cut; opaque existing ground composite",
+    "nonUniformWarp": false,
+    "topologyRotationOrSubstitution": false
+  },
+  "newNativeGeneration": false,
+  "modelCalled": false,
+  "RGBPainting": false,
+  "assetId": "xbld-1e",
+  "connectionMask": 10,
+  "connectedEdges": [
+    "E",
+    "W"
+  ],
+  "logicalTile": [
+    256,
+    128
+  ],
+  "footprint": [
+    1,
+    1
+  ],
+  "pivotUnityBottomLeftUV": [
+    0.5,
+    0.5
+  ],
+  "pixelsPerUnitForTileWorldWidth2": 256,
+  "measuredFinalEdgeBands": {
+    "N": {
+      "extractedRoadAlpha": {
+        "samples": 0,
+        "minPx": null,
+        "maxPx": null,
+        "centerPx": null,
+        "widthPx": 0
+      },
+      "stoneRGB": {
+        "samples": 0,
+        "minPx": null,
+        "maxPx": null,
+        "centerPx": null,
+        "widthPx": 0
+      }
+    },
+    "E": {
+      "extractedRoadAlpha": {
+        "samples": 376,
+        "minPx": -46.25,
+        "maxPx": 47.25,
+        "centerPx": 0.5,
+        "widthPx": 93.5
+      },
+      "stoneRGB": {
+        "samples": 370,
+        "minPx": -46.25,
+        "maxPx": 47.25,
+        "centerPx": 0.5,
+        "widthPx": 93.5
+      }
+    },
+    "S": {
+      "extractedRoadAlpha": {
+        "samples": 0,
+        "minPx": null,
+        "maxPx": null,
+        "centerPx": null,
+        "widthPx": 0
+      },
+      "stoneRGB": {
+        "samples": 0,
+        "minPx": null,
+        "maxPx": null,
+        "centerPx": null,
+        "widthPx": 0
+      }
+    },
+    "W": {
+      "extractedRoadAlpha": {
+        "samples": 367,
+        "minPx": -45.25,
+        "maxPx": 46.25,
+        "centerPx": 0.5,
+        "widthPx": 91.5
+      },
+      "stoneRGB": {
+        "samples": 365,
+        "minPx": -45.25,
+        "maxPx": 46.25,
+        "centerPx": 0.5,
+        "widthPx": 91.5
+      }
+    }
+  },
+  "measuredFinalEndpointProfiles": {
+    "N": {
+      "roadPresent": false
+    },
+    "E": {
+      "roadPresent": true,
+      "outerMinProjectedPx": -46.25,
+      "outerMaxProjectedPx": 47.25,
+      "centerProjectedPx": 0.5,
+      "widthProjectedPx": 93.5,
+      "curbNegativeWidthProjectedPx": 11.75,
+      "curbPositiveWidthProjectedPx": 11.0,
+      "curbNegativeInnerProjectedPx": -34.5,
+      "curbPositiveInnerProjectedPx": 36.25
+    },
+    "S": {
+      "roadPresent": false
+    },
+    "W": {
+      "roadPresent": true,
+      "outerMinProjectedPx": -45.5,
+      "outerMaxProjectedPx": 46.25,
+      "centerProjectedPx": 0.375,
+      "widthProjectedPx": 91.75,
+      "curbNegativeWidthProjectedPx": 12.0,
+      "curbPositiveWidthProjectedPx": 10.0,
+      "curbNegativeInnerProjectedPx": -33.5,
+      "curbPositiveInnerProjectedPx": 36.25
+    }
+  }
+}
