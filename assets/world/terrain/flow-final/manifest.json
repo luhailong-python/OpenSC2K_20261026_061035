@@ -1,0 +1,1407 @@
+{
+  "schemaVersion": 1,
+  "createdAt": "2026-11-12T08:29:41.935350+00:00",
+  "scope": "20 canonical flat water/shore/channel states plus four real waterfall boundary directions. Independent native-texture surface motion, not newAI video.",
+  "coordinateContract": {
+    "projectedCell512": [
+      512,
+      256
+    ],
+    "flatPivotTopLeftXY": [
+      256,
+      128
+    ],
+    "flatPivotUnityUV": [
+      0.5,
+      0.5
+    ],
+    "meshOrigin": "cell center at lower surface",
+    "sourceLevelRisePx": 192
+  },
+  "sharedWaterFrames": {
+    "schemaVersion": 1,
+    "route": "derived-no-model-call",
+    "artSource": "host_image",
+    "actualModel": null,
+    "actualQuality": null,
+    "source": {
+      "file": "assets/world/terrain/layered-water/water-native-material-512.png",
+      "sha256": "7527ab41a9ae84c859097214caf6fade06d16654ed0a1d6541635d74fbbf6c6b",
+      "provenance": "assets/world/terrain/layered-water/water-native-material-512.png.provenance.json"
+    },
+    "operation": "Integer periodic translation of existing native-pixel water material. All RGBA pixels are exact source permutations; no painted RGB, generative motion claim or upscaling.",
+    "frames": [
+      {
+        "index": 0,
+        "file": "assets/world/terrain/flow-final/water-sample-00.png",
+        "sha256": "7527ab41a9ae84c859097214caf6fade06d16654ed0a1d6541635d74fbbf6c6b",
+        "integerSourceTranslationXY": [
+          0,
+          0
+        ]
+      },
+      {
+        "index": 1,
+        "file": "assets/world/terrain/flow-final/water-sample-01.png",
+        "sha256": "3dd9ede50aed8544a57c8d35dc45042eb18296ceb7cb6462c76100719f87fca6",
+        "integerSourceTranslationXY": [
+          8,
+          4
+        ]
+      },
+      {
+        "index": 2,
+        "file": "assets/world/terrain/flow-final/water-sample-02.png",
+        "sha256": "034f87787ae1b549ee8c650497137c4b98c9d20cfee07630ef825239829940ff",
+        "integerSourceTranslationXY": [
+          16,
+          8
+        ]
+      },
+      {
+        "index": 3,
+        "file": "assets/world/terrain/flow-final/water-sample-03.png",
+        "sha256": "ab87260a3235d745ee89597efc43d639d7d315abbb05b43d1b76ca0d25265093",
+        "integerSourceTranslationXY": [
+          24,
+          12
+        ]
+      },
+      {
+        "index": 4,
+        "file": "assets/world/terrain/flow-final/water-sample-04.png",
+        "sha256": "a15ed19748ea65d618b40f52e79ed08a999e0901de9c79300f1bedc4fc312688",
+        "integerSourceTranslationXY": [
+          32,
+          16
+        ]
+      },
+      {
+        "index": 5,
+        "file": "assets/world/terrain/flow-final/water-sample-05.png",
+        "sha256": "849f3faec6252d17f18605925655bf6ed9f0b02440272733c84c9650eeaff6ee",
+        "integerSourceTranslationXY": [
+          40,
+          20
+        ]
+      },
+      {
+        "index": 6,
+        "file": "assets/world/terrain/flow-final/water-sample-06.png",
+        "sha256": "4865bf0f7567b899a92ea7a3e861a352f157aa221a8a561b8dfcdb069edded44",
+        "integerSourceTranslationXY": [
+          48,
+          24
+        ]
+      },
+      {
+        "index": 7,
+        "file": "assets/world/terrain/flow-final/water-sample-07.png",
+        "sha256": "fbb4eb1c7c8d6fe2dadd8f5604536e4a40a696cc6c4dcb2e5dc73618d26aad5e",
+        "integerSourceTranslationXY": [
+          56,
+          28
+        ]
+      },
+      {
+        "index": 8,
+        "file": "assets/world/terrain/flow-final/water-sample-08.png",
+        "sha256": "c9990bcac7ab24faf82ed1e5a780904cdb8104857addde5c58975ad9bf3e563c",
+        "integerSourceTranslationXY": [
+          64,
+          32
+        ]
+      },
+      {
+        "index": 9,
+        "file": "assets/world/terrain/flow-final/water-sample-09.png",
+        "sha256": "2f142c19c7ad2f18e1d86236504c17bd96359f830af1959b9b1aa5e7a04120fc",
+        "integerSourceTranslationXY": [
+          72,
+          36
+        ]
+      },
+      {
+        "index": 10,
+        "file": "assets/world/terrain/flow-final/water-sample-10.png",
+        "sha256": "69f2a3cda112561a1bcf1bad66bbfa647748fc345d91f500e584258839e3b4cc",
+        "integerSourceTranslationXY": [
+          80,
+          40
+        ]
+      },
+      {
+        "index": 11,
+        "file": "assets/world/terrain/flow-final/water-sample-11.png",
+        "sha256": "8ecde117f2a08814d089e56827c1605d55858275d0cf7a6f0251e9a6ad26f1f8",
+        "integerSourceTranslationXY": [
+          88,
+          44
+        ]
+      },
+      {
+        "index": 12,
+        "file": "assets/world/terrain/flow-final/water-sample-12.png",
+        "sha256": "57a7e085ddde878e2c0952497aa700d60fd1b8de88eb2eec7ab4bd9c6ab3d765",
+        "integerSourceTranslationXY": [
+          96,
+          48
+        ]
+      },
+      {
+        "index": 13,
+        "file": "assets/world/terrain/flow-final/water-sample-13.png",
+        "sha256": "4489b4bedd003399ac9858352dd82d32e8c73919788fab79689e0eab60f81044",
+        "integerSourceTranslationXY": [
+          104,
+          52
+        ]
+      },
+      {
+        "index": 14,
+        "file": "assets/world/terrain/flow-final/water-sample-14.png",
+        "sha256": "07ca783094d395aa8db218c52645bc142900254d140c741e13b31208cf682a84",
+        "integerSourceTranslationXY": [
+          112,
+          56
+        ]
+      },
+      {
+        "index": 15,
+        "file": "assets/world/terrain/flow-final/water-sample-15.png",
+        "sha256": "5e074c7bb9e78ce5916ae281395013cd08c12e562cbaea4fa521d2bfa59bd268",
+        "integerSourceTranslationXY": [
+          120,
+          60
+        ]
+      },
+      {
+        "index": 16,
+        "file": "assets/world/terrain/flow-final/water-sample-16.png",
+        "sha256": "5e30658ef010410a3aba541cfce827d12b2ad65dc3060a51be9f1cff1ebe9781",
+        "integerSourceTranslationXY": [
+          128,
+          64
+        ]
+      },
+      {
+        "index": 17,
+        "file": "assets/world/terrain/flow-final/water-sample-17.png",
+        "sha256": "14fe9e6f5397d719c952f58cef69129bdb45b408f25c64e831a93fa18c01be36",
+        "integerSourceTranslationXY": [
+          136,
+          68
+        ]
+      },
+      {
+        "index": 18,
+        "file": "assets/world/terrain/flow-final/water-sample-18.png",
+        "sha256": "8aabefb7462ab16f1731107a6d82aa029e9bffea46b0faf596725a6fdf41f397",
+        "integerSourceTranslationXY": [
+          144,
+          72
+        ]
+      },
+      {
+        "index": 19,
+        "file": "assets/world/terrain/flow-final/water-sample-19.png",
+        "sha256": "ae1a39eec2d4ba923960a5f77a6e8a1f0a8f714398d171e1dd9a96d15ae6d6e6",
+        "integerSourceTranslationXY": [
+          152,
+          76
+        ]
+      },
+      {
+        "index": 20,
+        "file": "assets/world/terrain/flow-final/water-sample-20.png",
+        "sha256": "7e08570b4a507b3761f47ccbda350b4bc56fde91b2efab92bb1934207cb42446",
+        "integerSourceTranslationXY": [
+          160,
+          80
+        ]
+      },
+      {
+        "index": 21,
+        "file": "assets/world/terrain/flow-final/water-sample-21.png",
+        "sha256": "2129776abfd7e66dd6772518d43390a4f57722d72682a1046ebae2153961c6c7",
+        "integerSourceTranslationXY": [
+          168,
+          84
+        ]
+      },
+      {
+        "index": 22,
+        "file": "assets/world/terrain/flow-final/water-sample-22.png",
+        "sha256": "166eb94e9c460d6ae517f371bf845456799242cf4a6cbd8043d7866af77b988f",
+        "integerSourceTranslationXY": [
+          176,
+          88
+        ]
+      },
+      {
+        "index": 23,
+        "file": "assets/world/terrain/flow-final/water-sample-23.png",
+        "sha256": "ea4e671a266e3bfd782f4b2e409280f04e4c19d06bba2d713034b94991ba9b63",
+        "integerSourceTranslationXY": [
+          184,
+          92
+        ]
+      },
+      {
+        "index": 24,
+        "file": "assets/world/terrain/flow-final/water-sample-24.png",
+        "sha256": "0baa2f5a93842e41f1f4adb45341d6ee3d2806fb9d87e237e140fdcbd7c86d05",
+        "integerSourceTranslationXY": [
+          192,
+          96
+        ]
+      },
+      {
+        "index": 25,
+        "file": "assets/world/terrain/flow-final/water-sample-25.png",
+        "sha256": "7f7b513b997d4b9f9e68e9b53554e673b855b488950b6c1214c77e888c2a118f",
+        "integerSourceTranslationXY": [
+          200,
+          100
+        ]
+      },
+      {
+        "index": 26,
+        "file": "assets/world/terrain/flow-final/water-sample-26.png",
+        "sha256": "44e79bf7ce6340d16a8bdc8915dacf6e4e83e7f53cfd0551322cfe39802e9543",
+        "integerSourceTranslationXY": [
+          208,
+          104
+        ]
+      },
+      {
+        "index": 27,
+        "file": "assets/world/terrain/flow-final/water-sample-27.png",
+        "sha256": "f44acd091932259cd3a1f63b6ec063fd02e60f9b8160e54ddceb1cd9d19e9464",
+        "integerSourceTranslationXY": [
+          216,
+          108
+        ]
+      },
+      {
+        "index": 28,
+        "file": "assets/world/terrain/flow-final/water-sample-28.png",
+        "sha256": "0ab33730bfd45896788fcebbc9ae1d5a1c51ba0c42fe6cb2e590e218aaf6db6f",
+        "integerSourceTranslationXY": [
+          224,
+          112
+        ]
+      },
+      {
+        "index": 29,
+        "file": "assets/world/terrain/flow-final/water-sample-29.png",
+        "sha256": "727ff696cae22d2fe8d4cf101f0fc67dc231e7b83827be89680bd2b7b6aba231",
+        "integerSourceTranslationXY": [
+          232,
+          116
+        ]
+      },
+      {
+        "index": 30,
+        "file": "assets/world/terrain/flow-final/water-sample-30.png",
+        "sha256": "714fbfb01caee06561545b5668147ba6b2c93db14c1a126ae43f5d7a890ae044",
+        "integerSourceTranslationXY": [
+          240,
+          120
+        ]
+      },
+      {
+        "index": 31,
+        "file": "assets/world/terrain/flow-final/water-sample-31.png",
+        "sha256": "b640348f777b843285bcd0b0691e33f48dcc05f2923c8d4eb685f2e069de6ad3",
+        "integerSourceTranslationXY": [
+          248,
+          124
+        ]
+      }
+    ],
+    "southAxisFrames": [
+      {
+        "index": 0,
+        "file": "assets/world/terrain/flow-final/water-south-sample-00.png",
+        "sha256": "7527ab41a9ae84c859097214caf6fade06d16654ed0a1d6541635d74fbbf6c6b",
+        "integerSourceTranslationXY": [
+          0,
+          0
+        ]
+      },
+      {
+        "index": 1,
+        "file": "assets/world/terrain/flow-final/water-south-sample-01.png",
+        "sha256": "3de7ab6fcb05f7c885ceb7870ab3c24ab215209a260d4fb96c193d6b80d6702d",
+        "integerSourceTranslationXY": [
+          -8,
+          4
+        ]
+      },
+      {
+        "index": 2,
+        "file": "assets/world/terrain/flow-final/water-south-sample-02.png",
+        "sha256": "3ee0940457c250e41eb07c45cfe4aad264b23d11c67bef6071c6eefe8a9403e8",
+        "integerSourceTranslationXY": [
+          -16,
+          8
+        ]
+      },
+      {
+        "index": 3,
+        "file": "assets/world/terrain/flow-final/water-south-sample-03.png",
+        "sha256": "755eece1b36722406f77990ec95c3cd981957ddff2207b4ea7ac1f1c2679bb82",
+        "integerSourceTranslationXY": [
+          -24,
+          12
+        ]
+      },
+      {
+        "index": 4,
+        "file": "assets/world/terrain/flow-final/water-south-sample-04.png",
+        "sha256": "1ef8985b3c077354749a65d4ba518af78abf78226551d1e6a38f3e6f1f2c193d",
+        "integerSourceTranslationXY": [
+          -32,
+          16
+        ]
+      },
+      {
+        "index": 5,
+        "file": "assets/world/terrain/flow-final/water-south-sample-05.png",
+        "sha256": "0eefcd61bb6eecb14c7f19c551bd9bb5c01b8feaa7935ca9fda6101bfcf668c0",
+        "integerSourceTranslationXY": [
+          -40,
+          20
+        ]
+      },
+      {
+        "index": 6,
+        "file": "assets/world/terrain/flow-final/water-south-sample-06.png",
+        "sha256": "707f5912dbef2ef85981fb3e21be124238fdbf038ca0007ac259e3c22595b211",
+        "integerSourceTranslationXY": [
+          -48,
+          24
+        ]
+      },
+      {
+        "index": 7,
+        "file": "assets/world/terrain/flow-final/water-south-sample-07.png",
+        "sha256": "edb803e3d23b9dc03d6a82e879e6917d1986918e25cb419d759cf38b0f361820",
+        "integerSourceTranslationXY": [
+          -56,
+          28
+        ]
+      },
+      {
+        "index": 8,
+        "file": "assets/world/terrain/flow-final/water-south-sample-08.png",
+        "sha256": "7f1774c720958701c4366324ae317eaa127c59cbccb83d8dad35316bfcc0d19e",
+        "integerSourceTranslationXY": [
+          -64,
+          32
+        ]
+      },
+      {
+        "index": 9,
+        "file": "assets/world/terrain/flow-final/water-south-sample-09.png",
+        "sha256": "52b5f44126241d6ccfb5bcd5f5c75878caf80eaa25e652ae652d6b18ca989457",
+        "integerSourceTranslationXY": [
+          -72,
+          36
+        ]
+      },
+      {
+        "index": 10,
+        "file": "assets/world/terrain/flow-final/water-south-sample-10.png",
+        "sha256": "f951d1c3ca6631905dde5e35d610c27c2e686996b0ae41ca39b120e81c8b0798",
+        "integerSourceTranslationXY": [
+          -80,
+          40
+        ]
+      },
+      {
+        "index": 11,
+        "file": "assets/world/terrain/flow-final/water-south-sample-11.png",
+        "sha256": "0c5c983cc0a753030a789ecaab5a011047bfb20dc55dbf5769c563d965a510be",
+        "integerSourceTranslationXY": [
+          -88,
+          44
+        ]
+      },
+      {
+        "index": 12,
+        "file": "assets/world/terrain/flow-final/water-south-sample-12.png",
+        "sha256": "876b2e97a6d1986075b94fec8c1f2fc7eefb030797edc56032dc528a87a3b9dd",
+        "integerSourceTranslationXY": [
+          -96,
+          48
+        ]
+      },
+      {
+        "index": 13,
+        "file": "assets/world/terrain/flow-final/water-south-sample-13.png",
+        "sha256": "b05706594b9c2a74c8bbdc4d6fc08866773c63fecb6482fb1eb10c26915d4196",
+        "integerSourceTranslationXY": [
+          -104,
+          52
+        ]
+      },
+      {
+        "index": 14,
+        "file": "assets/world/terrain/flow-final/water-south-sample-14.png",
+        "sha256": "33e38f5afa3a758beb8a90e1911e396b88c73df4435d56fd164e91355a49071d",
+        "integerSourceTranslationXY": [
+          -112,
+          56
+        ]
+      },
+      {
+        "index": 15,
+        "file": "assets/world/terrain/flow-final/water-south-sample-15.png",
+        "sha256": "8fbe852cb5dce71a48ef10e4d443e0072eb6a23479bdab3ba789b6a0fac14028",
+        "integerSourceTranslationXY": [
+          -120,
+          60
+        ]
+      },
+      {
+        "index": 16,
+        "file": "assets/world/terrain/flow-final/water-south-sample-16.png",
+        "sha256": "5617120a669b044c45009fbdfdc2c9d34515f49b707f49fe4ef9bc41ff48b2df",
+        "integerSourceTranslationXY": [
+          -128,
+          64
+        ]
+      },
+      {
+        "index": 17,
+        "file": "assets/world/terrain/flow-final/water-south-sample-17.png",
+        "sha256": "f4ec798138ff1a8726b558bca2da0781319436a256f700b1e4a51a401bb65fc2",
+        "integerSourceTranslationXY": [
+          -136,
+          68
+        ]
+      },
+      {
+        "index": 18,
+        "file": "assets/world/terrain/flow-final/water-south-sample-18.png",
+        "sha256": "75ddef21f3744c00fcbeba1d0bbb0ffcb089267fd1e97f24e3821982cfaeb837",
+        "integerSourceTranslationXY": [
+          -144,
+          72
+        ]
+      },
+      {
+        "index": 19,
+        "file": "assets/world/terrain/flow-final/water-south-sample-19.png",
+        "sha256": "f655adfe539c8cb4f162dfefaa9ddc22a0aa20d5b8a0da63ad956c4c94e18d98",
+        "integerSourceTranslationXY": [
+          -152,
+          76
+        ]
+      },
+      {
+        "index": 20,
+        "file": "assets/world/terrain/flow-final/water-south-sample-20.png",
+        "sha256": "9e5b8b7d01055bad44b3adda7c5d04c27109ceb6280948f86d477fb764086efa",
+        "integerSourceTranslationXY": [
+          -160,
+          80
+        ]
+      },
+      {
+        "index": 21,
+        "file": "assets/world/terrain/flow-final/water-south-sample-21.png",
+        "sha256": "d6ed0af58d028911c33b12cc35f63c8a1f20e28aa4eaf3de2e11f27442900c1c",
+        "integerSourceTranslationXY": [
+          -168,
+          84
+        ]
+      },
+      {
+        "index": 22,
+        "file": "assets/world/terrain/flow-final/water-south-sample-22.png",
+        "sha256": "0a5b4b0c0ecd29d2cf65fc34d9c3f2c7cb7a347c6d25150402b5b45be183d48d",
+        "integerSourceTranslationXY": [
+          -176,
+          88
+        ]
+      },
+      {
+        "index": 23,
+        "file": "assets/world/terrain/flow-final/water-south-sample-23.png",
+        "sha256": "7cfee0439e8e19984fcd8a6ae52c4e5d1953c1acf3da502bfce5f4be02e03738",
+        "integerSourceTranslationXY": [
+          -184,
+          92
+        ]
+      },
+      {
+        "index": 24,
+        "file": "assets/world/terrain/flow-final/water-south-sample-24.png",
+        "sha256": "30dbcae0723ab38b120ab10e6e10cd7c9ef24d2cdb1219e0804ea3cafa35ac86",
+        "integerSourceTranslationXY": [
+          -192,
+          96
+        ]
+      },
+      {
+        "index": 25,
+        "file": "assets/world/terrain/flow-final/water-south-sample-25.png",
+        "sha256": "5aa3ab9a5efa3b75a9a20847bf760a46e15c2a66bd5de0ce7c7503e8d0ae5b9b",
+        "integerSourceTranslationXY": [
+          -200,
+          100
+        ]
+      },
+      {
+        "index": 26,
+        "file": "assets/world/terrain/flow-final/water-south-sample-26.png",
+        "sha256": "45b49be26ac61de08aafe43d2477f4b85310687704075b19b4a8294267e8a7f3",
+        "integerSourceTranslationXY": [
+          -208,
+          104
+        ]
+      },
+      {
+        "index": 27,
+        "file": "assets/world/terrain/flow-final/water-south-sample-27.png",
+        "sha256": "f5954de90bca91edb2fd74adb1a7b4fffd0366076f63f4515551eee680d6b90d",
+        "integerSourceTranslationXY": [
+          -216,
+          108
+        ]
+      },
+      {
+        "index": 28,
+        "file": "assets/world/terrain/flow-final/water-south-sample-28.png",
+        "sha256": "4c3ead9721edcccc64d160a4430aeed34b15351e287c92b2def1ea58d0d87d64",
+        "integerSourceTranslationXY": [
+          -224,
+          112
+        ]
+      },
+      {
+        "index": 29,
+        "file": "assets/world/terrain/flow-final/water-south-sample-29.png",
+        "sha256": "4f4c7fb2451b24f3833e42f9fbc43eab92c03f48c13ea335a9f2fd440b6bde22",
+        "integerSourceTranslationXY": [
+          -232,
+          116
+        ]
+      },
+      {
+        "index": 30,
+        "file": "assets/world/terrain/flow-final/water-south-sample-30.png",
+        "sha256": "25c850cc9d443a8344f45bceab2abc1dc4e844178c78ec269d75e4f92b40a8a5",
+        "integerSourceTranslationXY": [
+          -240,
+          120
+        ]
+      },
+      {
+        "index": 31,
+        "file": "assets/world/terrain/flow-final/water-south-sample-31.png",
+        "sha256": "9a9414d0653fc5c407718cecde06fc37a4b5909a1ccf661b8b4c6d343c2fa788",
+        "integerSourceTranslationXY": [
+          -248,
+          124
+        ]
+      }
+    ],
+    "directionUse": {
+      "E": "frames forward",
+      "W": "frames reversed cyclically",
+      "S": "southAxisFrames forward",
+      "N": "southAxisFrames reversed cyclically"
+    }
+  },
+  "assets": [
+    {
+      "assetId": "xter-31",
+      "baseFile": "assets/world/terrain/stitched-water/xter-31.png",
+      "baseSha256": "cf28bcae7b13794dca009a5a30bc1ca77be3bd2b58b24f9bae08d9ae52da6e54",
+      "baseContainsStillWaterFallback": true,
+      "independentFlowMask": {
+        "file": "assets/world/terrain/flow-final/xter-31-flow-mask.png",
+        "sha256": "8518b818843d2ffea4edc77b90807c043989079b0f691d25d19a39c874a72e48"
+      },
+      "nativeAlphaSource": {
+        "file": "assets/world/terrain/stitched-water/xter-31-native-water-alpha-layer.png",
+        "sha256": "cd1933f1bde8963686b3f2113c03b8ccf957c171d1e765b89b52641b594035b8"
+      },
+      "sharedTextureFrames": "water-samples.provenance.json",
+      "durationSeconds": 4,
+      "fallbackFramesPerSecond": 8,
+      "frameCount": 32,
+      "continuousUV": {
+        "sampler": "assets/world/terrain/layered-water/water-native-material-512.png",
+        "samplerSha256": "7527ab41a9ae84c859097214caf6fade06d16654ed0a1d6541635d74fbbf6c6b",
+        "repeat": true,
+        "cycleOffsetUV": [
+          0.5,
+          0.5
+        ],
+        "fragment": "mix(baseRGBA, waterTexture(fract(uv - phase * cycleOffsetUV)), flowMaskAlpha)",
+        "globalPhaseRequired": true,
+        "neighborContract": "Share clock and chosen flow override across a connected water body. Axis hints are defaults; E/W and N/S forward/reverse samples are supplied. Runtime hydrology/flow-field interpolation remains implementation."
+      },
+      "staticAndAnimationArtAccepted": true,
+      "flowDirection": "E",
+      "fallbackFrameGroup": "frames",
+      "fallbackFrameOrder": "forward",
+      "staticArtAccepted": true,
+      "staticMeshArtReviewed": true
+    },
+    {
+      "assetId": "xter-32",
+      "baseFile": "assets/world/terrain/stitched-water/xter-32.png",
+      "baseSha256": "a7a8c82c55dbda7753333659c51a0b4393dd1dfa89a3272a76a35bcb5a07252b",
+      "baseContainsStillWaterFallback": true,
+      "independentFlowMask": {
+        "file": "assets/world/terrain/flow-final/xter-32-flow-mask.png",
+        "sha256": "b152112cd87e9ac36ac0c45db0535b708742f2b1a756904736a68f15dfb5f660"
+      },
+      "nativeAlphaSource": {
+        "file": "assets/world/terrain/stitched-water/xter-32-native-water-alpha-layer.png",
+        "sha256": "f27891c8d92ecbc90c48e164c9d27b54ddda77e0a5f680ad36fc0df654b14729"
+      },
+      "sharedTextureFrames": "water-samples.provenance.json",
+      "durationSeconds": 4,
+      "fallbackFramesPerSecond": 8,
+      "frameCount": 32,
+      "continuousUV": {
+        "sampler": "assets/world/terrain/layered-water/water-native-material-512.png",
+        "samplerSha256": "7527ab41a9ae84c859097214caf6fade06d16654ed0a1d6541635d74fbbf6c6b",
+        "repeat": true,
+        "cycleOffsetUV": [
+          0.5,
+          0.5
+        ],
+        "fragment": "mix(baseRGBA, waterTexture(fract(uv - phase * cycleOffsetUV)), flowMaskAlpha)",
+        "globalPhaseRequired": true,
+        "neighborContract": "Share clock and chosen flow override across a connected water body. Axis hints are defaults; E/W and N/S forward/reverse samples are supplied. Runtime hydrology/flow-field interpolation remains implementation."
+      },
+      "staticAndAnimationArtAccepted": true,
+      "flowDirection": "E",
+      "fallbackFrameGroup": "frames",
+      "fallbackFrameOrder": "forward",
+      "staticArtAccepted": true,
+      "staticMeshArtReviewed": true
+    },
+    {
+      "assetId": "xter-33",
+      "baseFile": "assets/world/terrain/stitched-water/xter-33.png",
+      "baseSha256": "6ddf27505717894f64f88b96a2daf65508adbcc9f20e01ae5ab1f710daf92bf5",
+      "baseContainsStillWaterFallback": true,
+      "independentFlowMask": {
+        "file": "assets/world/terrain/flow-final/xter-33-flow-mask.png",
+        "sha256": "ebb4db15340e8e0e50789ab5e19d3d22de3e9e9afd349b1151265fa09271d0a5"
+      },
+      "nativeAlphaSource": {
+        "file": "assets/world/terrain/stitched-water/xter-33-native-water-alpha-layer.png",
+        "sha256": "7929dffe502792d471e80146116a7548eec643ff99980658fcea131bf5ed178c"
+      },
+      "sharedTextureFrames": "water-samples.provenance.json",
+      "durationSeconds": 4,
+      "fallbackFramesPerSecond": 8,
+      "frameCount": 32,
+      "continuousUV": {
+        "sampler": "assets/world/terrain/layered-water/water-native-material-512.png",
+        "samplerSha256": "7527ab41a9ae84c859097214caf6fade06d16654ed0a1d6541635d74fbbf6c6b",
+        "repeat": true,
+        "cycleOffsetUV": [
+          0.5,
+          0.5
+        ],
+        "fragment": "mix(baseRGBA, waterTexture(fract(uv - phase * cycleOffsetUV)), flowMaskAlpha)",
+        "globalPhaseRequired": true,
+        "neighborContract": "Share clock and chosen flow override across a connected water body. Axis hints are defaults; E/W and N/S forward/reverse samples are supplied. Runtime hydrology/flow-field interpolation remains implementation."
+      },
+      "staticAndAnimationArtAccepted": true,
+      "flowDirection": "E",
+      "fallbackFrameGroup": "frames",
+      "fallbackFrameOrder": "forward",
+      "staticArtAccepted": true,
+      "staticMeshArtReviewed": true
+    },
+    {
+      "assetId": "xter-34",
+      "baseFile": "assets/world/terrain/stitched-water/xter-34.png",
+      "baseSha256": "79a1472825b72168a1fad52c88621c75789ee7d7334cce631491a5e1b385f20e",
+      "baseContainsStillWaterFallback": true,
+      "independentFlowMask": {
+        "file": "assets/world/terrain/flow-final/xter-34-flow-mask.png",
+        "sha256": "3b233086d4927a2751162d427c2e7ca6fd7f68fb2d04c3ca71b020cd5b5b6f2b"
+      },
+      "nativeAlphaSource": {
+        "file": "assets/world/terrain/stitched-water/xter-34-native-water-alpha-layer.png",
+        "sha256": "7d9a60ad8f93c2ebe21a092b0b60dbf09edd93d812704e1827c1bde44f6f8524"
+      },
+      "sharedTextureFrames": "water-samples.provenance.json",
+      "durationSeconds": 4,
+      "fallbackFramesPerSecond": 8,
+      "frameCount": 32,
+      "continuousUV": {
+        "sampler": "assets/world/terrain/layered-water/water-native-material-512.png",
+        "samplerSha256": "7527ab41a9ae84c859097214caf6fade06d16654ed0a1d6541635d74fbbf6c6b",
+        "repeat": true,
+        "cycleOffsetUV": [
+          0.5,
+          0.5
+        ],
+        "fragment": "mix(baseRGBA, waterTexture(fract(uv - phase * cycleOffsetUV)), flowMaskAlpha)",
+        "globalPhaseRequired": true,
+        "neighborContract": "Share clock and chosen flow override across a connected water body. Axis hints are defaults; E/W and N/S forward/reverse samples are supplied. Runtime hydrology/flow-field interpolation remains implementation."
+      },
+      "staticAndAnimationArtAccepted": true,
+      "flowDirection": "E",
+      "fallbackFrameGroup": "frames",
+      "fallbackFrameOrder": "forward",
+      "staticArtAccepted": true,
+      "staticMeshArtReviewed": true
+    },
+    {
+      "assetId": "xter-35",
+      "baseFile": "assets/world/terrain/stitched-water/xter-35.png",
+      "baseSha256": "a14c55f386c427ecf85f86778df29483df68dc0a9ccce81f2187bd23d2edd5fe",
+      "baseContainsStillWaterFallback": true,
+      "independentFlowMask": {
+        "file": "assets/world/terrain/flow-final/xter-35-flow-mask.png",
+        "sha256": "825ef77d72bceb742caa59937cda48b184c5e81c06a57e5af5686357d188f077"
+      },
+      "nativeAlphaSource": {
+        "file": "assets/world/terrain/stitched-water/xter-35-native-water-alpha-layer.png",
+        "sha256": "ef618d9692a8a21818aefe0b81ac8330e5b373e324438ce7f98c05f18a2c4731"
+      },
+      "sharedTextureFrames": "water-samples.provenance.json",
+      "durationSeconds": 4,
+      "fallbackFramesPerSecond": 8,
+      "frameCount": 32,
+      "continuousUV": {
+        "sampler": "assets/world/terrain/layered-water/water-native-material-512.png",
+        "samplerSha256": "7527ab41a9ae84c859097214caf6fade06d16654ed0a1d6541635d74fbbf6c6b",
+        "repeat": true,
+        "cycleOffsetUV": [
+          0.5,
+          0.5
+        ],
+        "fragment": "mix(baseRGBA, waterTexture(fract(uv - phase * cycleOffsetUV)), flowMaskAlpha)",
+        "globalPhaseRequired": true,
+        "neighborContract": "Share clock and chosen flow override across a connected water body. Axis hints are defaults; E/W and N/S forward/reverse samples are supplied. Runtime hydrology/flow-field interpolation remains implementation."
+      },
+      "staticAndAnimationArtAccepted": true,
+      "flowDirection": "E",
+      "fallbackFrameGroup": "frames",
+      "fallbackFrameOrder": "forward",
+      "staticArtAccepted": true,
+      "staticMeshArtReviewed": true
+    },
+    {
+      "assetId": "xter-36",
+      "baseFile": "assets/world/terrain/stitched-water/xter-36.png",
+      "baseSha256": "616c74af05dcec982416ae54d94f4a3b78da19d15b9d29b692760dd9eca689db",
+      "baseContainsStillWaterFallback": true,
+      "independentFlowMask": {
+        "file": "assets/world/terrain/flow-final/xter-36-flow-mask.png",
+        "sha256": "8d117b8db63fb4dea8f1f779ff035a6794c073bbb848bec0df504baae5002a40"
+      },
+      "nativeAlphaSource": {
+        "file": "assets/world/terrain/stitched-water/xter-36-native-water-alpha-layer.png",
+        "sha256": "913c3d8ab0a1ebb88d2b7e18b54a5ff94bc689cca0ac3a07b58c3f47133a4144"
+      },
+      "sharedTextureFrames": "water-samples.provenance.json",
+      "durationSeconds": 4,
+      "fallbackFramesPerSecond": 8,
+      "frameCount": 32,
+      "continuousUV": {
+        "sampler": "assets/world/terrain/layered-water/water-native-material-512.png",
+        "samplerSha256": "7527ab41a9ae84c859097214caf6fade06d16654ed0a1d6541635d74fbbf6c6b",
+        "repeat": true,
+        "cycleOffsetUV": [
+          0.5,
+          0.5
+        ],
+        "fragment": "mix(baseRGBA, waterTexture(fract(uv - phase * cycleOffsetUV)), flowMaskAlpha)",
+        "globalPhaseRequired": true,
+        "neighborContract": "Share clock and chosen flow override across a connected water body. Axis hints are defaults; E/W and N/S forward/reverse samples are supplied. Runtime hydrology/flow-field interpolation remains implementation."
+      },
+      "staticAndAnimationArtAccepted": true,
+      "flowDirection": "E",
+      "fallbackFrameGroup": "frames",
+      "fallbackFrameOrder": "forward",
+      "staticArtAccepted": true,
+      "staticMeshArtReviewed": true
+    },
+    {
+      "assetId": "xter-37",
+      "baseFile": "assets/world/terrain/stitched-water/xter-37.png",
+      "baseSha256": "d87b33fe1e4eba501c940d2021a0818383816a46831ed8cd9113892992092149",
+      "baseContainsStillWaterFallback": true,
+      "independentFlowMask": {
+        "file": "assets/world/terrain/flow-final/xter-37-flow-mask.png",
+        "sha256": "ef61fe917886f91c336fc5e7f15599ff8ef450899bbf248cf4c681e9cf9c97e7"
+      },
+      "nativeAlphaSource": {
+        "file": "assets/world/terrain/stitched-water/xter-37-native-water-alpha-layer.png",
+        "sha256": "a153c37861ff8c6313945f58c359578845aceea1d8e355802ccd7fb78a7805b3"
+      },
+      "sharedTextureFrames": "water-samples.provenance.json",
+      "durationSeconds": 4,
+      "fallbackFramesPerSecond": 8,
+      "frameCount": 32,
+      "continuousUV": {
+        "sampler": "assets/world/terrain/layered-water/water-native-material-512.png",
+        "samplerSha256": "7527ab41a9ae84c859097214caf6fade06d16654ed0a1d6541635d74fbbf6c6b",
+        "repeat": true,
+        "cycleOffsetUV": [
+          0.5,
+          0.5
+        ],
+        "fragment": "mix(baseRGBA, waterTexture(fract(uv - phase * cycleOffsetUV)), flowMaskAlpha)",
+        "globalPhaseRequired": true,
+        "neighborContract": "Share clock and chosen flow override across a connected water body. Axis hints are defaults; E/W and N/S forward/reverse samples are supplied. Runtime hydrology/flow-field interpolation remains implementation."
+      },
+      "staticAndAnimationArtAccepted": true,
+      "flowDirection": "E",
+      "fallbackFrameGroup": "frames",
+      "fallbackFrameOrder": "forward",
+      "staticArtAccepted": true,
+      "staticMeshArtReviewed": true
+    },
+    {
+      "assetId": "xter-38",
+      "baseFile": "assets/world/terrain/stitched-water/xter-38.png",
+      "baseSha256": "5513341054affca154a3392189a04e3c6e0f8cfb495216550c65e4c3b4e35083",
+      "baseContainsStillWaterFallback": true,
+      "independentFlowMask": {
+        "file": "assets/world/terrain/flow-final/xter-38-flow-mask.png",
+        "sha256": "5030d9095e1b2007b85a0693b1df57f71a1767423d5c6ada6b7c607fc22a0e2a"
+      },
+      "nativeAlphaSource": {
+        "file": "assets/world/terrain/stitched-water/xter-38-native-water-alpha-layer.png",
+        "sha256": "03d2b858fa4815d98a4b96098323107f9f2d6922939a8590e9139254f70d4fdb"
+      },
+      "sharedTextureFrames": "water-samples.provenance.json",
+      "durationSeconds": 4,
+      "fallbackFramesPerSecond": 8,
+      "frameCount": 32,
+      "continuousUV": {
+        "sampler": "assets/world/terrain/layered-water/water-native-material-512.png",
+        "samplerSha256": "7527ab41a9ae84c859097214caf6fade06d16654ed0a1d6541635d74fbbf6c6b",
+        "repeat": true,
+        "cycleOffsetUV": [
+          0.5,
+          0.5
+        ],
+        "fragment": "mix(baseRGBA, waterTexture(fract(uv - phase * cycleOffsetUV)), flowMaskAlpha)",
+        "globalPhaseRequired": true,
+        "neighborContract": "Share clock and chosen flow override across a connected water body. Axis hints are defaults; E/W and N/S forward/reverse samples are supplied. Runtime hydrology/flow-field interpolation remains implementation."
+      },
+      "staticAndAnimationArtAccepted": true,
+      "flowDirection": "E",
+      "fallbackFrameGroup": "frames",
+      "fallbackFrameOrder": "forward",
+      "staticArtAccepted": true,
+      "staticMeshArtReviewed": true
+    },
+    {
+      "assetId": "xter-39",
+      "baseFile": "assets/world/terrain/stitched-water/xter-39.png",
+      "baseSha256": "48da87666e774ecf931c016401bf2d39a7721dad22f782de03e911bd2c97e8b6",
+      "baseContainsStillWaterFallback": true,
+      "independentFlowMask": {
+        "file": "assets/world/terrain/flow-final/xter-39-flow-mask.png",
+        "sha256": "c46fca5fb86e7e5a67760965cdab054c99d60ea3d57075c0ab9d994fac8e3011"
+      },
+      "nativeAlphaSource": {
+        "file": "assets/world/terrain/stitched-water/xter-39-native-water-alpha-layer.png",
+        "sha256": "fd392cf360ca7f20eb5a44faa0892d09778de751b333ddcf0f8f6b971e549e24"
+      },
+      "sharedTextureFrames": "water-samples.provenance.json",
+      "durationSeconds": 4,
+      "fallbackFramesPerSecond": 8,
+      "frameCount": 32,
+      "continuousUV": {
+        "sampler": "assets/world/terrain/layered-water/water-native-material-512.png",
+        "samplerSha256": "7527ab41a9ae84c859097214caf6fade06d16654ed0a1d6541635d74fbbf6c6b",
+        "repeat": true,
+        "cycleOffsetUV": [
+          0.5,
+          0.5
+        ],
+        "fragment": "mix(baseRGBA, waterTexture(fract(uv - phase * cycleOffsetUV)), flowMaskAlpha)",
+        "globalPhaseRequired": true,
+        "neighborContract": "Share clock and chosen flow override across a connected water body. Axis hints are defaults; E/W and N/S forward/reverse samples are supplied. Runtime hydrology/flow-field interpolation remains implementation."
+      },
+      "staticAndAnimationArtAccepted": true,
+      "flowDirection": "E",
+      "fallbackFrameGroup": "frames",
+      "fallbackFrameOrder": "forward",
+      "staticArtAccepted": true,
+      "staticMeshArtReviewed": true
+    },
+    {
+      "assetId": "xter-3a",
+      "baseFile": "assets/world/terrain/stitched-water/xter-3a.png",
+      "baseSha256": "5d629f96de1edc25edb8b7fd2ed53340f7c6d276ae66d35df632f4a02b0786c3",
+      "baseContainsStillWaterFallback": true,
+      "independentFlowMask": {
+        "file": "assets/world/terrain/flow-final/xter-3a-flow-mask.png",
+        "sha256": "1f953d4938dbb60c5d3909791e6ea1d7226f2ecdcf1e7068b4bbd0003c0cddc6"
+      },
+      "nativeAlphaSource": {
+        "file": "assets/world/terrain/stitched-water/xter-3a-native-water-alpha-layer.png",
+        "sha256": "151a012f3382fdc438335d8095bac7df5bf7aec9172426ef4dd3cff4addd85e7"
+      },
+      "sharedTextureFrames": "water-samples.provenance.json",
+      "durationSeconds": 4,
+      "fallbackFramesPerSecond": 8,
+      "frameCount": 32,
+      "continuousUV": {
+        "sampler": "assets/world/terrain/layered-water/water-native-material-512.png",
+        "samplerSha256": "7527ab41a9ae84c859097214caf6fade06d16654ed0a1d6541635d74fbbf6c6b",
+        "repeat": true,
+        "cycleOffsetUV": [
+          0.5,
+          0.5
+        ],
+        "fragment": "mix(baseRGBA, waterTexture(fract(uv - phase * cycleOffsetUV)), flowMaskAlpha)",
+        "globalPhaseRequired": true,
+        "neighborContract": "Share clock and chosen flow override across a connected water body. Axis hints are defaults; E/W and N/S forward/reverse samples are supplied. Runtime hydrology/flow-field interpolation remains implementation."
+      },
+      "staticAndAnimationArtAccepted": true,
+      "flowDirection": "E",
+      "fallbackFrameGroup": "frames",
+      "fallbackFrameOrder": "forward",
+      "staticArtAccepted": true,
+      "staticMeshArtReviewed": true
+    },
+    {
+      "assetId": "xter-3b",
+      "baseFile": "assets/world/terrain/stitched-water/xter-3b.png",
+      "baseSha256": "b814b04a8958a6a44df5d6a9d10f9087acadaff16522a8366559cc097f2ce44a",
+      "baseContainsStillWaterFallback": true,
+      "independentFlowMask": {
+        "file": "assets/world/terrain/flow-final/xter-3b-flow-mask.png",
+        "sha256": "6c7c27cfc592db1e5d3bce43e4108567c95f9936648544e4267559afb08f3e70"
+      },
+      "nativeAlphaSource": {
+        "file": "assets/world/terrain/stitched-water/xter-3b-native-water-alpha-layer.png",
+        "sha256": "b7cbba790ce6c937663a41b02efbe2ad85758c97277220d72cee2ca39ac3b4f9"
+      },
+      "sharedTextureFrames": "water-samples.provenance.json",
+      "durationSeconds": 4,
+      "fallbackFramesPerSecond": 8,
+      "frameCount": 32,
+      "continuousUV": {
+        "sampler": "assets/world/terrain/layered-water/water-native-material-512.png",
+        "samplerSha256": "7527ab41a9ae84c859097214caf6fade06d16654ed0a1d6541635d74fbbf6c6b",
+        "repeat": true,
+        "cycleOffsetUV": [
+          0.5,
+          0.5
+        ],
+        "fragment": "mix(baseRGBA, waterTexture(fract(uv - phase * cycleOffsetUV)), flowMaskAlpha)",
+        "globalPhaseRequired": true,
+        "neighborContract": "Share clock and chosen flow override across a connected water body. Axis hints are defaults; E/W and N/S forward/reverse samples are supplied. Runtime hydrology/flow-field interpolation remains implementation."
+      },
+      "staticAndAnimationArtAccepted": true,
+      "flowDirection": "E",
+      "fallbackFrameGroup": "frames",
+      "fallbackFrameOrder": "forward",
+      "staticArtAccepted": true,
+      "staticMeshArtReviewed": true
+    },
+    {
+      "assetId": "xter-3c",
+      "baseFile": "assets/world/terrain/stitched-water/xter-3c.png",
+      "baseSha256": "86d698a3b1e6818de7e37c02b79ee5b3bb5b04c0741eccd6cb5a589168c3a564",
+      "baseContainsStillWaterFallback": true,
+      "independentFlowMask": {
+        "file": "assets/world/terrain/flow-final/xter-3c-flow-mask.png",
+        "sha256": "09dc66c88d315d5f2bf76aa64ec49c63a94b73dba82ff156ce3f8cf49bfc641c"
+      },
+      "nativeAlphaSource": {
+        "file": "assets/world/terrain/stitched-water/xter-3c-native-water-alpha-layer.png",
+        "sha256": "5e88d250dce921c1d913bd171f9ccbbeef2c356046e31b883e6494fdcd9288b6"
+      },
+      "sharedTextureFrames": "water-samples.provenance.json",
+      "durationSeconds": 4,
+      "fallbackFramesPerSecond": 8,
+      "frameCount": 32,
+      "continuousUV": {
+        "sampler": "assets/world/terrain/layered-water/water-native-material-512.png",
+        "samplerSha256": "7527ab41a9ae84c859097214caf6fade06d16654ed0a1d6541635d74fbbf6c6b",
+        "repeat": true,
+        "cycleOffsetUV": [
+          0.5,
+          0.5
+        ],
+        "fragment": "mix(baseRGBA, waterTexture(fract(uv - phase * cycleOffsetUV)), flowMaskAlpha)",
+        "globalPhaseRequired": true,
+        "neighborContract": "Share clock and chosen flow override across a connected water body. Axis hints are defaults; E/W and N/S forward/reverse samples are supplied. Runtime hydrology/flow-field interpolation remains implementation."
+      },
+      "staticAndAnimationArtAccepted": true,
+      "flowDirection": "E",
+      "fallbackFrameGroup": "frames",
+      "fallbackFrameOrder": "forward",
+      "staticArtAccepted": true,
+      "staticMeshArtReviewed": true
+    },
+    {
+      "assetId": "xter-40",
+      "baseFile": "assets/world/terrain/stitched-water/xter-40.png",
+      "baseSha256": "fe9c9ae95327f1f24cfababf061f68b1d7b3655ce375b2c5483df9a3484661ab",
+      "baseContainsStillWaterFallback": true,
+      "independentFlowMask": {
+        "file": "assets/world/terrain/flow-final/xter-40-flow-mask.png",
+        "sha256": "158bad158c7606e7bd5b4aa932f10c55c7375a291191b9c5c25bd503893d15ba"
+      },
+      "nativeAlphaSource": {
+        "file": "assets/world/terrain/stitched-water/xter-40-native-water-alpha-layer.png",
+        "sha256": "d7fb59cd4113f608dea1145e189110290660de8371228df4e8c84c0208215f44"
+      },
+      "sharedTextureFrames": "water-samples.provenance.json",
+      "durationSeconds": 4,
+      "fallbackFramesPerSecond": 8,
+      "frameCount": 32,
+      "continuousUV": {
+        "sampler": "assets/world/terrain/layered-water/water-native-material-512.png",
+        "samplerSha256": "7527ab41a9ae84c859097214caf6fade06d16654ed0a1d6541635d74fbbf6c6b",
+        "repeat": true,
+        "cycleOffsetUV": [
+          -0.5,
+          0.5
+        ],
+        "fragment": "mix(baseRGBA, waterTexture(fract(uv - phase * cycleOffsetUV)), flowMaskAlpha)",
+        "globalPhaseRequired": true,
+        "neighborContract": "Share clock and chosen flow override across a connected water body. Axis hints are defaults; E/W and N/S forward/reverse samples are supplied. Runtime hydrology/flow-field interpolation remains implementation."
+      },
+      "staticAndAnimationArtAccepted": true,
+      "flowDirection": "S",
+      "fallbackFrameGroup": "southAxisFrames",
+      "fallbackFrameOrder": "forward",
+      "staticArtAccepted": true,
+      "staticMeshArtReviewed": true
+    },
+    {
+      "assetId": "xter-41",
+      "baseFile": "assets/world/terrain/stitched-water/xter-41.png",
+      "baseSha256": "2c979fba6e24b3d0cd1ec50a66dbcc9348b2aa4287f878ec0b96e2599b0513a1",
+      "baseContainsStillWaterFallback": true,
+      "independentFlowMask": {
+        "file": "assets/world/terrain/flow-final/xter-41-flow-mask.png",
+        "sha256": "7a91a7cde705f622d3943d31ecc59fb4afbcf9de33489a9c890a077ec015a05c"
+      },
+      "nativeAlphaSource": {
+        "file": "assets/world/terrain/stitched-water/xter-41-native-water-alpha-layer.png",
+        "sha256": "963fe90a20c38f2808a99efd92edc8c82c3adef47b4426871e48722ea4d57b5d"
+      },
+      "sharedTextureFrames": "water-samples.provenance.json",
+      "durationSeconds": 4,
+      "fallbackFramesPerSecond": 8,
+      "frameCount": 32,
+      "continuousUV": {
+        "sampler": "assets/world/terrain/layered-water/water-native-material-512.png",
+        "samplerSha256": "7527ab41a9ae84c859097214caf6fade06d16654ed0a1d6541635d74fbbf6c6b",
+        "repeat": true,
+        "cycleOffsetUV": [
+          0.5,
+          0.5
+        ],
+        "fragment": "mix(baseRGBA, waterTexture(fract(uv - phase * cycleOffsetUV)), flowMaskAlpha)",
+        "globalPhaseRequired": true,
+        "neighborContract": "Share clock and chosen flow override across a connected water body. Axis hints are defaults; E/W and N/S forward/reverse samples are supplied. Runtime hydrology/flow-field interpolation remains implementation."
+      },
+      "staticAndAnimationArtAccepted": true,
+      "flowDirection": "E",
+      "fallbackFrameGroup": "frames",
+      "fallbackFrameOrder": "forward",
+      "staticArtAccepted": true,
+      "staticMeshArtReviewed": true
+    },
+    {
+      "assetId": "xter-42",
+      "baseFile": "assets/world/terrain/stitched-water/xter-42.png",
+      "baseSha256": "82e8d88316485ad50edb472938730503dd3274c4f42db67ffa686d5abab09605",
+      "baseContainsStillWaterFallback": true,
+      "independentFlowMask": {
+        "file": "assets/world/terrain/flow-final/xter-42-flow-mask.png",
+        "sha256": "4023a06e622ce91ebbd37dff3768ae859a94a469c2524c9884ab09974fddd699"
+      },
+      "nativeAlphaSource": {
+        "file": "assets/world/terrain/stitched-water/xter-42-native-water-alpha-layer.png",
+        "sha256": "4d1313681ca147f1f8c9d4484465950be5e9dee77fa96b728de811b1ac128a57"
+      },
+      "sharedTextureFrames": "water-samples.provenance.json",
+      "durationSeconds": 4,
+      "fallbackFramesPerSecond": 8,
+      "frameCount": 32,
+      "continuousUV": {
+        "sampler": "assets/world/terrain/layered-water/water-native-material-512.png",
+        "samplerSha256": "7527ab41a9ae84c859097214caf6fade06d16654ed0a1d6541635d74fbbf6c6b",
+        "repeat": true,
+        "cycleOffsetUV": [
+          0.5,
+          0.5
+        ],
+        "fragment": "mix(baseRGBA, waterTexture(fract(uv - phase * cycleOffsetUV)), flowMaskAlpha)",
+        "globalPhaseRequired": true,
+        "neighborContract": "Share clock and chosen flow override across a connected water body. Axis hints are defaults; E/W and N/S forward/reverse samples are supplied. Runtime hydrology/flow-field interpolation remains implementation."
+      },
+      "staticAndAnimationArtAccepted": true,
+      "flowDirection": "E",
+      "fallbackFrameGroup": "frames",
+      "fallbackFrameOrder": "forward",
+      "staticArtAccepted": true,
+      "staticMeshArtReviewed": true
+    },
+    {
+      "assetId": "xter-43",
+      "baseFile": "assets/world/terrain/stitched-water/xter-43.png",
+      "baseSha256": "8f3126ef326fd7013c74ac2489e4df20094cd1b9df01de3dbd87f29f08152372",
+      "baseContainsStillWaterFallback": true,
+      "independentFlowMask": {
+        "file": "assets/world/terrain/flow-final/xter-43-flow-mask.png",
+        "sha256": "d5d1c5f12a94e3f1133f07bd1e519d30d5eeaad9106d913f73319d5d213e129c"
+      },
+      "nativeAlphaSource": {
+        "file": "assets/world/terrain/stitched-water/xter-43-native-water-alpha-layer.png",
+        "sha256": "0b3ae3af69fb6fb9634c2e1dda3eabd28b54ce4471ee50758e6cbe5bd0eced87"
+      },
+      "sharedTextureFrames": "water-samples.provenance.json",
+      "durationSeconds": 4,
+      "fallbackFramesPerSecond": 8,
+      "frameCount": 32,
+      "continuousUV": {
+        "sampler": "assets/world/terrain/layered-water/water-native-material-512.png",
+        "samplerSha256": "7527ab41a9ae84c859097214caf6fade06d16654ed0a1d6541635d74fbbf6c6b",
+        "repeat": true,
+        "cycleOffsetUV": [
+          -0.5,
+          0.5
+        ],
+        "fragment": "mix(baseRGBA, waterTexture(fract(uv - phase * cycleOffsetUV)), flowMaskAlpha)",
+        "globalPhaseRequired": true,
+        "neighborContract": "Share clock and chosen flow override across a connected water body. Axis hints are defaults; E/W and N/S forward/reverse samples are supplied. Runtime hydrology/flow-field interpolation remains implementation."
+      },
+      "staticAndAnimationArtAccepted": true,
+      "flowDirection": "S",
+      "fallbackFrameGroup": "southAxisFrames",
+      "fallbackFrameOrder": "forward",
+      "staticArtAccepted": true,
+      "staticMeshArtReviewed": true
+    },
+    {
+      "assetId": "xter-44",
+      "baseFile": "assets/world/terrain/stitched-water/xter-44.png",
+      "baseSha256": "9f1a514c8b4165623d197de2561e673dc733fc79f6997e24c777ac13aec38998",
+      "baseContainsStillWaterFallback": true,
+      "independentFlowMask": {
+        "file": "assets/world/terrain/flow-final/xter-44-flow-mask.png",
+        "sha256": "6e62d2fde3d05c866b7723f7a8b72158365a875ef4ca24984a3e9caa39fdc11a"
+      },
+      "nativeAlphaSource": {
+        "file": "assets/world/terrain/stitched-water/xter-44-native-water-alpha-layer.png",
+        "sha256": "cf3cdb2a825b25680425a110e3cd86f467b17425110de91d37349bd851fc0f7b"
+      },
+      "sharedTextureFrames": "water-samples.provenance.json",
+      "durationSeconds": 4,
+      "fallbackFramesPerSecond": 8,
+      "frameCount": 32,
+      "continuousUV": {
+        "sampler": "assets/world/terrain/layered-water/water-native-material-512.png",
+        "samplerSha256": "7527ab41a9ae84c859097214caf6fade06d16654ed0a1d6541635d74fbbf6c6b",
+        "repeat": true,
+        "cycleOffsetUV": [
+          0.5,
+          0.5
+        ],
+        "fragment": "mix(baseRGBA, waterTexture(fract(uv - phase * cycleOffsetUV)), flowMaskAlpha)",
+        "globalPhaseRequired": true,
+        "neighborContract": "Share clock and chosen flow override across a connected water body. Axis hints are defaults; E/W and N/S forward/reverse samples are supplied. Runtime hydrology/flow-field interpolation remains implementation."
+      },
+      "staticAndAnimationArtAccepted": true,
+      "flowDirection": "E",
+      "fallbackFrameGroup": "frames",
+      "fallbackFrameOrder": "forward",
+      "staticArtAccepted": true,
+      "staticMeshArtReviewed": true
+    },
+    {
+      "assetId": "xter-45",
+      "baseFile": "assets/world/terrain/stitched-water/xter-45.png",
+      "baseSha256": "2a0e44e0065b51453607009b6b8f4d2857062328a1e51b366281a4ea01d9edca",
+      "baseContainsStillWaterFallback": true,
+      "independentFlowMask": {
+        "file": "assets/world/terrain/flow-final/xter-45-flow-mask.png",
+        "sha256": "a8da94b529d906487fbef5e2dfd8bc415e08ad95ad2b4934eaad82de3db9433a"
+      },
+      "nativeAlphaSource": {
+        "file": "assets/world/terrain/stitched-water/xter-45-native-water-alpha-layer.png",
+        "sha256": "87a6a4a1bdd2b31cc57dbc10e9c1159ffeca17d5f0411fbf90a7e6160c5d82d1"
+      },
+      "sharedTextureFrames": "water-samples.provenance.json",
+      "durationSeconds": 4,
+      "fallbackFramesPerSecond": 8,
+      "frameCount": 32,
+      "continuousUV": {
+        "sampler": "assets/world/terrain/layered-water/water-native-material-512.png",
+        "samplerSha256": "7527ab41a9ae84c859097214caf6fade06d16654ed0a1d6541635d74fbbf6c6b",
+        "repeat": true,
+        "cycleOffsetUV": [
+          -0.5,
+          0.5
+        ],
+        "fragment": "mix(baseRGBA, waterTexture(fract(uv - phase * cycleOffsetUV)), flowMaskAlpha)",
+        "globalPhaseRequired": true,
+        "neighborContract": "Share clock and chosen flow override across a connected water body. Axis hints are defaults; E/W and N/S forward/reverse samples are supplied. Runtime hydrology/flow-field interpolation remains implementation."
+      },
+      "staticAndAnimationArtAccepted": true,
+      "flowDirection": "S",
+      "fallbackFrameGroup": "southAxisFrames",
+      "fallbackFrameOrder": "forward",
+      "staticArtAccepted": true,
+      "staticMeshArtReviewed": true
+    },
+    {
+      "assetId": "xter-10",
+      "baseFile": "assets/world/terrain/stitched-water/xter-10.png",
+      "baseSha256": "1d5e850ca542b24098a6fd93fb6a45a276a638b2e413a0597fb5235f6d08ee6a",
+      "baseContainsStillWaterFallback": true,
+      "independentFlowMask": {
+        "file": "assets/world/terrain/flow-final/xter-10-flow-mask.png",
+        "sha256": "525fc44c9b553d8389625ba3a4c2c48d552dcf71c321889d13f820d940762ed8"
+      },
+      "nativeAlphaSource": {
+        "file": "assets/world/terrain/stitched-water/xter-10-native-water-alpha-layer.png",
+        "sha256": "4f78dc0d186c147f16046b03fb86f78d0c3bddceb769b4393147dab32fb8df6f"
+      },
+      "sharedTextureFrames": "water-samples.provenance.json",
+      "durationSeconds": 4,
+      "fallbackFramesPerSecond": 8,
+      "frameCount": 32,
+      "continuousUV": {
+        "sampler": "assets/world/terrain/layered-water/water-native-material-512.png",
+        "samplerSha256": "7527ab41a9ae84c859097214caf6fade06d16654ed0a1d6541635d74fbbf6c6b",
+        "repeat": true,
+        "cycleOffsetUV": [
+          0.5,
+          0.5
+        ],
+        "fragment": "mix(baseRGBA, waterTexture(fract(uv - phase * cycleOffsetUV)), flowMaskAlpha)",
+        "globalPhaseRequired": true,
+        "neighborContract": "Share clock and chosen flow override across a connected water body. Axis hints are defaults; E/W and N/S forward/reverse samples are supplied. Runtime hydrology/flow-field interpolation remains implementation."
+      },
+      "staticAndAnimationArtAccepted": true,
+      "flowDirection": "E",
+      "fallbackFrameGroup": "frames",
+      "fallbackFrameOrder": "forward",
+      "staticArtAccepted": true,
+      "staticMeshArtReviewed": true
+    },
+    {
+      "assetId": "xter-3d",
+      "baseFile": "assets/world/terrain/stitched-water/xter-3d.png",
+      "baseSha256": "ab8fa892bb759c57b3a4b4f8fb5862fe548e434679d4bd943c256c20b673c8f9",
+      "baseContainsStillWaterFallback": true,
+      "independentFlowMask": {
+        "file": "assets/world/terrain/flow-final/xter-3d-flow-mask.png",
+        "sha256": "d1754c09373064fb784d9a6d23f57809b844082c9bb7b7d484dd073eb7c95cef"
+      },
+      "nativeAlphaSource": {
+        "file": "assets/world/terrain/stitched-water/xter-3d-native-water-alpha-layer.png",
+        "sha256": "612e7a00fe0b8f07725b25c8afad333dd519164bdb898c7fd20bd47692e1a15d"
+      },
+      "sharedTextureFrames": "water-samples.provenance.json",
+      "durationSeconds": 4,
+      "fallbackFramesPerSecond": 8,
+      "frameCount": 32,
+      "continuousUV": {
+        "sampler": "assets/world/terrain/layered-water/water-native-material-512.png",
+        "samplerSha256": "7527ab41a9ae84c859097214caf6fade06d16654ed0a1d6541635d74fbbf6c6b",
+        "repeat": true,
+        "cycleOffsetUV": [
+          0.5,
+          0.5
+        ],
+        "fragment": "mix(baseRGBA, waterTexture(fract(uv - phase * cycleOffsetUV)), flowMaskAlpha)",
+        "globalPhaseRequired": true,
+        "neighborContract": "Share clock and chosen flow override across a connected water body. Axis hints are defaults; E/W and N/S forward/reverse samples are supplied. Runtime hydrology/flow-field interpolation remains implementation."
+      },
+      "staticAndAnimationArtAccepted": true,
+      "flowDirection": "E",
+      "fallbackFrameGroup": "frames",
+      "fallbackFrameOrder": "forward",
+      "staticArtAccepted": true,
+      "staticMeshArtReviewed": true
+    }
+  ],
+  "waterfall": {
+    "assetId": "xter-3e",
+    "meshFile": "assets/world/terrain/mesh/xter-3e.mesh.json",
+    "directions": [
+      "N",
+      "E",
+      "S",
+      "W"
+    ],
+    "fallingTexture": {
+      "file": "assets/world/terrain/flow-final/waterfall-native-periodic.png",
+      "sha256": "623b50ce6700c0a12182edea19831d19c1682547113f68d71c11a6486cdf1882"
+    },
+    "independentLayer": true,
+    "durationSeconds": 4,
+    "continuousUVOffsetPerCycle": [
+      0,
+      1
+    ],
+    "fragment": "sample falling native texture at fract(vec2(uv.x,uv.y-phase)); clip with actual native channel wet Alpha; bank material does not move",
+    "surfaceCycleUVByHighNeighborEdge": {
+      "N": [
+        -0.5,
+        0.5
+      ],
+      "E": [
+        -0.5,
+        -0.5
+      ],
+      "S": [
+        0.5,
+        -0.5
+      ],
+      "W": [
+        0.5,
+        0.5
+      ]
+    },
+    "meshSha256": "a5b06f255be6fe62541698f5a3cfba47ff3399b3fbeca12923c8fdbb8982929f"
+  },
+  "checks": {
+    "sourceExactLatticePeriod": true,
+    "cycleReturnRgbaMaxDifference": 0,
+    "frameCount": 32,
+    "distinctTextureFrameHashes": 32,
+    "all20NativeMasksBound": true,
+    "allFlatTextureFramesByteExactPixelPermutations": true,
+    "maskNoOutsideAlpha": true,
+    "twoNativeIntegerFlowAxes": true,
+    "totalSharedTextureFrames": 64,
+    "actualFlatCycleScreenshotByteIdentical": true,
+    "actualWaterfallCycleRGBAQuantizationMaxDifference": 1
+  },
+  "visualReview": {
+    "completed": true,
+    "reviewedAt": "2026-11-12T08:31:33.692400+00:00",
+    "scope": "Adopted declared fixed-camera/native-textured real-mesh and independent-animation art. Source-bound evidence in unified acceptance.",
+    "record": "records/infrastructure-final-acceptance.json"
+  },
+  "acceptedScope": [],
+  "remainingFindings": [
+    "Target-engine material/importer and runtime hydrology update are not integrated."
+  ],
+  "artProductionAccepted": true,
+  "remainingArtFindings": []
+}
