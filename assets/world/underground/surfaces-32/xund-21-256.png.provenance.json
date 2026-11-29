@@ -1,0 +1,63 @@
+{
+  "schemaVersion": 1,
+  "assetId": "xund-21",
+  "artSource": "host_image",
+  "route": "derived-no-model-call",
+  "actualModel": null,
+  "actualQuality": null,
+  "nativeSource": {
+    "file": "assets/world/underground/batch-31/xund-21-native.png",
+    "sha256": "eef2125bd70c622f3467a1f59f815b6e86d300c06af9a521a84cd03415d7a754",
+    "generationRecord": "assets/world/underground/batch-31/xund-21-native.png.generation.json"
+  },
+  "operation": "Inscribed2:1 crop, uniform Lanczos downscale, exact integer isometric-lattice native-pixel translations and normalized Alpha-weighted overlap. No procedural surface RGB, no nonuniform warp, no new native detail. Tiny source corner markers may be omitted by the repeatable-material crop.",
+  "sourceCrop": [
+    170,
+    90,
+    1594,
+    802
+  ],
+  "sourceCropSize": [
+    1424,
+    712
+  ],
+  "uniformSourceScale": 0.5393258426966292,
+  "minimumMontageAlphaWeight": 0.7138347369639237,
+  "material": {
+    "file": "assets/world/underground/surfaces-32/xund-21-periodic-material.png",
+    "sha256": "0f252f34a9249de50fbc634af21e29ac36f1647a06d9bb74b3640a7a6507e974"
+  },
+  "outputs": [
+    {
+      "file": "assets/world/underground/surfaces-32/xund-21-512.png",
+      "sha256": "45e0e7c2be9b39bf157495eec026daa9511703d07dfbd8617425fd2e6aaa0998",
+      "size": [
+        512,
+        256
+      ],
+      "uniformScale": 1.0
+    },
+    {
+      "file": "assets/world/underground/surfaces-32/xund-21-256.png",
+      "sha256": "79eb5bf090df298c8e29cb7ced31d968db7e40f51b1b9a9fd02411608410f474",
+      "size": [
+        256,
+        128
+      ],
+      "uniformScale": 0.5
+    },
+    {
+      "file": "assets/world/underground/surfaces-32/xund-21-128.png",
+      "sha256": "d5a2f052aa8c2dd36cf70d3d2f127dfabf78d5f8746dc582b05f2ce8e8d2b538",
+      "size": [
+        128,
+        64
+      ],
+      "uniformScale": 0.25
+    }
+  ],
+  "canonicalObjectSlot": 351,
+  "finalArtPassed": false,
+  "file": "assets/world/underground/surfaces-32/xund-21-256.png",
+  "sha256": "79eb5bf090df298c8e29cb7ced31d968db7e40f51b1b9a9fd02411608410f474"
+}

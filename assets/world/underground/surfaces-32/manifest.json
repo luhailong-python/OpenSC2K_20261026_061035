@@ -1,0 +1,673 @@
+{
+  "schemaVersion": 1,
+  "createdAt": "2026-11-02T09:48:30.009599+00:00",
+  "scope": "Native-pixel periodic materials and exact512x256diamond sprites for9normal zones and dry underground service ground351",
+  "assets": [
+    {
+      "schemaVersion": 1,
+      "assetId": "zone-residential-light",
+      "artSource": "host_image",
+      "route": "derived-no-model-call",
+      "actualModel": null,
+      "actualQuality": null,
+      "nativeSource": {
+        "file": "assets/world/underground/batch-32/zone-residential-light-native.png",
+        "sha256": "16a085e29b4036a7d92fb8d348bb27bd33f3ad7705f993ba53ab27264c74611c",
+        "generationRecord": "assets/world/underground/batch-32/zone-residential-light-native.png.generation.json"
+      },
+      "operation": "Inscribed2:1 crop, uniform Lanczos downscale, exact integer isometric-lattice native-pixel translations and normalized Alpha-weighted overlap. No procedural surface RGB, no nonuniform warp, no new native detail. Tiny source corner markers may be omitted by the repeatable-material crop.",
+      "sourceCrop": [
+        58,
+        32,
+        1714,
+        860
+      ],
+      "sourceCropSize": [
+        1656,
+        828
+      ],
+      "uniformSourceScale": 0.463768115942029,
+      "minimumMontageAlphaWeight": 0.7138347369639237,
+      "material": {
+        "file": "assets/world/underground/surfaces-32/zone-residential-light-periodic-material.png",
+        "sha256": "1094a8d876a2c6cb5d2f4128eb17b575e8d7c5940855e82b4e50409f70394480"
+      },
+      "outputs": [
+        {
+          "file": "assets/world/underground/surfaces-32/zone-residential-light-512.png",
+          "sha256": "13d52ca253cb971d137d041f1c3da7430f8d6b52ded80ad5864e9d82af49c1d5",
+          "size": [
+            512,
+            256
+          ],
+          "uniformScale": 1.0
+        },
+        {
+          "file": "assets/world/underground/surfaces-32/zone-residential-light-256.png",
+          "sha256": "6ee2bb201818c5486389784797112a7fb68d4e8de79e52b419b1506e2bd143cf",
+          "size": [
+            256,
+            128
+          ],
+          "uniformScale": 0.5
+        },
+        {
+          "file": "assets/world/underground/surfaces-32/zone-residential-light-128.png",
+          "sha256": "316860025f75dd36a9dc8d22f247f0b952c42a169228af17ebda2beba844fbe5",
+          "size": [
+            128,
+            64
+          ],
+          "uniformScale": 0.25
+        }
+      ],
+      "canonicalObjectSlot": 291,
+      "finalArtPassed": false
+    },
+    {
+      "schemaVersion": 1,
+      "assetId": "zone-residential-dense",
+      "artSource": "host_image",
+      "route": "derived-no-model-call",
+      "actualModel": null,
+      "actualQuality": null,
+      "nativeSource": {
+        "file": "assets/world/underground/batch-32/zone-residential-dense-native.png",
+        "sha256": "eb0eb5dad5a5825bd3531ec74807e2b1c30ce4ae369f48bee6f38524f5627e7d",
+        "generationRecord": "assets/world/underground/batch-32/zone-residential-dense-native.png.generation.json"
+      },
+      "operation": "Inscribed2:1 crop, uniform Lanczos downscale, exact integer isometric-lattice native-pixel translations and normalized Alpha-weighted overlap. No procedural surface RGB, no nonuniform warp, no new native detail. Tiny source corner markers may be omitted by the repeatable-material crop.",
+      "sourceCrop": [
+        54,
+        28,
+        1718,
+        860
+      ],
+      "sourceCropSize": [
+        1664,
+        832
+      ],
+      "uniformSourceScale": 0.46153846153846156,
+      "minimumMontageAlphaWeight": 0.7138347369639237,
+      "material": {
+        "file": "assets/world/underground/surfaces-32/zone-residential-dense-periodic-material.png",
+        "sha256": "e27396a90e03361a96ea16f96afe0e8d06f92ee2b2d8be55d46d2372df5ef338"
+      },
+      "outputs": [
+        {
+          "file": "assets/world/underground/surfaces-32/zone-residential-dense-512.png",
+          "sha256": "fc6c64d78f8f7673cdcf8beae80957d65c646fb31aef48a10e9cb9d182f0956f",
+          "size": [
+            512,
+            256
+          ],
+          "uniformScale": 1.0
+        },
+        {
+          "file": "assets/world/underground/surfaces-32/zone-residential-dense-256.png",
+          "sha256": "001d554ad7cb949b9e069a44c9fafe9b2ed9409d0d44ef0826bcfea3ca871cf5",
+          "size": [
+            256,
+            128
+          ],
+          "uniformScale": 0.5
+        },
+        {
+          "file": "assets/world/underground/surfaces-32/zone-residential-dense-128.png",
+          "sha256": "9ad7ecc14fcd3eb8c80ac095178c2bd231e6f98542d68734b67fa5922de59853",
+          "size": [
+            128,
+            64
+          ],
+          "uniformScale": 0.25
+        }
+      ],
+      "canonicalObjectSlot": 292,
+      "finalArtPassed": false
+    },
+    {
+      "schemaVersion": 1,
+      "assetId": "zone-commercial-light",
+      "artSource": "host_image",
+      "route": "derived-no-model-call",
+      "actualModel": null,
+      "actualQuality": null,
+      "nativeSource": {
+        "file": "assets/world/underground/batch-32/zone-commercial-light-native.png",
+        "sha256": "543c55a9d4f89fd1f5d282a8852f87f1d40e88f4546374da80b1cbfd13fbbe7a",
+        "generationRecord": "assets/world/underground/batch-32/zone-commercial-light-native.png.generation.json"
+      },
+      "operation": "Inscribed2:1 crop, uniform Lanczos downscale, exact integer isometric-lattice native-pixel translations and normalized Alpha-weighted overlap. No procedural surface RGB, no nonuniform warp, no new native detail. Tiny source corner markers may be omitted by the repeatable-material crop.",
+      "sourceCrop": [
+        58,
+        33,
+        1714,
+        861
+      ],
+      "sourceCropSize": [
+        1656,
+        828
+      ],
+      "uniformSourceScale": 0.463768115942029,
+      "minimumMontageAlphaWeight": 0.7110045924950259,
+      "material": {
+        "file": "assets/world/underground/surfaces-32/zone-commercial-light-periodic-material.png",
+        "sha256": "6401e78b18defcadc677b6c73b280b5d786180720ab5b1ef3e433058067f40e2"
+      },
+      "outputs": [
+        {
+          "file": "assets/world/underground/surfaces-32/zone-commercial-light-512.png",
+          "sha256": "32ed325b8c5b2a03fa0271a4736e2703e33fd659ca149d9374b26f9397bb69e8",
+          "size": [
+            512,
+            256
+          ],
+          "uniformScale": 1.0
+        },
+        {
+          "file": "assets/world/underground/surfaces-32/zone-commercial-light-256.png",
+          "sha256": "e0f276cb9358d525249ce5f9648f1d63815dc210c088e7cfabb0c5c1bec56b53",
+          "size": [
+            256,
+            128
+          ],
+          "uniformScale": 0.5
+        },
+        {
+          "file": "assets/world/underground/surfaces-32/zone-commercial-light-128.png",
+          "sha256": "d9e8a65af4655283e9ff2c21670a17ca25e24ba3cf4a8e4ff67993d97f32c41e",
+          "size": [
+            128,
+            64
+          ],
+          "uniformScale": 0.25
+        }
+      ],
+      "canonicalObjectSlot": 293,
+      "finalArtPassed": false
+    },
+    {
+      "schemaVersion": 1,
+      "assetId": "zone-commercial-dense",
+      "artSource": "host_image",
+      "route": "derived-no-model-call",
+      "actualModel": null,
+      "actualQuality": null,
+      "nativeSource": {
+        "file": "assets/world/underground/batch-32/zone-commercial-dense-native.png",
+        "sha256": "1ed21d3f06586735c5dfc505a7fb026dc207d94586b67fc0d5413c31597a7a70",
+        "generationRecord": "assets/world/underground/batch-32/zone-commercial-dense-native.png.generation.json"
+      },
+      "operation": "Inscribed2:1 crop, uniform Lanczos downscale, exact integer isometric-lattice native-pixel translations and normalized Alpha-weighted overlap. No procedural surface RGB, no nonuniform warp, no new native detail. Tiny source corner markers may be omitted by the repeatable-material crop.",
+      "sourceCrop": [
+        46,
+        24,
+        1726,
+        864
+      ],
+      "sourceCropSize": [
+        1680,
+        840
+      ],
+      "uniformSourceScale": 0.45714285714285713,
+      "minimumMontageAlphaWeight": 0.7127489751133478,
+      "material": {
+        "file": "assets/world/underground/surfaces-32/zone-commercial-dense-periodic-material.png",
+        "sha256": "d6de9fb06657db163116cb5efb10e3ac37e110e30305d4ed2190577e082a8039"
+      },
+      "outputs": [
+        {
+          "file": "assets/world/underground/surfaces-32/zone-commercial-dense-512.png",
+          "sha256": "468c6e35b9005815050909b0176337a7a974b7860d8b6713e4019b32f143f042",
+          "size": [
+            512,
+            256
+          ],
+          "uniformScale": 1.0
+        },
+        {
+          "file": "assets/world/underground/surfaces-32/zone-commercial-dense-256.png",
+          "sha256": "8d7a6d48317237d9dc3060599dd2b8bfb4ff7f4bf7bdbf3a53465cdb690bf59a",
+          "size": [
+            256,
+            128
+          ],
+          "uniformScale": 0.5
+        },
+        {
+          "file": "assets/world/underground/surfaces-32/zone-commercial-dense-128.png",
+          "sha256": "3529c3f404d07309be828cb9efd54c50db9bf6207c1cde96d76d69b4ad395b87",
+          "size": [
+            128,
+            64
+          ],
+          "uniformScale": 0.25
+        }
+      ],
+      "canonicalObjectSlot": 294,
+      "finalArtPassed": false
+    },
+    {
+      "schemaVersion": 1,
+      "assetId": "zone-industrial-light",
+      "artSource": "host_image",
+      "route": "derived-no-model-call",
+      "actualModel": null,
+      "actualQuality": null,
+      "nativeSource": {
+        "file": "assets/world/underground/batch-32/zone-industrial-light-native.png",
+        "sha256": "533bda7134b4a7046a96731255767e91b140024167c841786617eacd88f84923",
+        "generationRecord": "assets/world/underground/batch-32/zone-industrial-light-native.png.generation.json"
+      },
+      "operation": "Inscribed2:1 crop, uniform Lanczos downscale, exact integer isometric-lattice native-pixel translations and normalized Alpha-weighted overlap. No procedural surface RGB, no nonuniform warp, no new native detail. Tiny source corner markers may be omitted by the repeatable-material crop.",
+      "sourceCrop": [
+        52,
+        25,
+        1720,
+        859
+      ],
+      "sourceCropSize": [
+        1668,
+        834
+      ],
+      "uniformSourceScale": 0.460431654676259,
+      "minimumMontageAlphaWeight": 0.7138372700226606,
+      "material": {
+        "file": "assets/world/underground/surfaces-32/zone-industrial-light-periodic-material.png",
+        "sha256": "78dc8ebdde5b99be1fe1756b560eaff6eccbda0aa5e2527a9f9c4c155c9c2c2b"
+      },
+      "outputs": [
+        {
+          "file": "assets/world/underground/surfaces-32/zone-industrial-light-512.png",
+          "sha256": "532d6b9456dc745411fd110fc4cbbc575c8f742953f20662ceba996f49d1294f",
+          "size": [
+            512,
+            256
+          ],
+          "uniformScale": 1.0
+        },
+        {
+          "file": "assets/world/underground/surfaces-32/zone-industrial-light-256.png",
+          "sha256": "bda9d4f7953a189648a89f41c64cd555b3de50b81f8e1c367cdb4a67170a4dfe",
+          "size": [
+            256,
+            128
+          ],
+          "uniformScale": 0.5
+        },
+        {
+          "file": "assets/world/underground/surfaces-32/zone-industrial-light-128.png",
+          "sha256": "a1411915a7c6d679906afb5d3b80d525aa596a56eb8206051bc787c52d8b1f7f",
+          "size": [
+            128,
+            64
+          ],
+          "uniformScale": 0.25
+        }
+      ],
+      "canonicalObjectSlot": 295,
+      "finalArtPassed": false
+    },
+    {
+      "schemaVersion": 1,
+      "assetId": "zone-industrial-dense",
+      "artSource": "host_image",
+      "route": "derived-no-model-call",
+      "actualModel": null,
+      "actualQuality": null,
+      "nativeSource": {
+        "file": "assets/world/underground/batch-32/zone-industrial-dense-native.png",
+        "sha256": "b6897412716f51ddfa9d7c889faa75f282d89fea278f4adf3b1ee652000b3b7d",
+        "generationRecord": "assets/world/underground/batch-32/zone-industrial-dense-native.png.generation.json"
+      },
+      "operation": "Inscribed2:1 crop, uniform Lanczos downscale, exact integer isometric-lattice native-pixel translations and normalized Alpha-weighted overlap. No procedural surface RGB, no nonuniform warp, no new native detail. Tiny source corner markers may be omitted by the repeatable-material crop.",
+      "sourceCrop": [
+        40,
+        19,
+        1732,
+        865
+      ],
+      "sourceCropSize": [
+        1692,
+        846
+      ],
+      "uniformSourceScale": 0.45390070921985815,
+      "minimumMontageAlphaWeight": 0.7138372700226606,
+      "material": {
+        "file": "assets/world/underground/surfaces-32/zone-industrial-dense-periodic-material.png",
+        "sha256": "bdaf2f7696a042497f3efe9bdabc2dae646db1539f0aee4b1e262559256bf8b4"
+      },
+      "outputs": [
+        {
+          "file": "assets/world/underground/surfaces-32/zone-industrial-dense-512.png",
+          "sha256": "7e4fde233491890fae2caa6e61662a80924d2ae2c44b081fa685b23d09edf4a4",
+          "size": [
+            512,
+            256
+          ],
+          "uniformScale": 1.0
+        },
+        {
+          "file": "assets/world/underground/surfaces-32/zone-industrial-dense-256.png",
+          "sha256": "cea031da99a38ea5bd86b31fbd25bba9edeae92eea4eb05b047fbc000cc52a1f",
+          "size": [
+            256,
+            128
+          ],
+          "uniformScale": 0.5
+        },
+        {
+          "file": "assets/world/underground/surfaces-32/zone-industrial-dense-128.png",
+          "sha256": "b8aa05734066c76af73af91d7fce75dcfbe38ed5c09f1c515707f3a67f6a8b98",
+          "size": [
+            128,
+            64
+          ],
+          "uniformScale": 0.25
+        }
+      ],
+      "canonicalObjectSlot": 296,
+      "finalArtPassed": false
+    },
+    {
+      "schemaVersion": 1,
+      "assetId": "zone-military",
+      "artSource": "host_image",
+      "route": "derived-no-model-call",
+      "actualModel": null,
+      "actualQuality": null,
+      "nativeSource": {
+        "file": "assets/world/underground/batch-32/zone-military-native.png",
+        "sha256": "0c42e8c032377b74966a9d1812f5cd171f2849d6abdd96127d974d54d664e8fd",
+        "generationRecord": "assets/world/underground/batch-32/zone-military-native.png.generation.json"
+      },
+      "operation": "Inscribed2:1 crop, uniform Lanczos downscale, exact integer isometric-lattice native-pixel translations and normalized Alpha-weighted overlap. No procedural surface RGB, no nonuniform warp, no new native detail. Tiny source corner markers may be omitted by the repeatable-material crop.",
+      "sourceCrop": [
+        42,
+        19,
+        1730,
+        863
+      ],
+      "sourceCropSize": [
+        1688,
+        844
+      ],
+      "uniformSourceScale": 0.4549763033175355,
+      "minimumMontageAlphaWeight": 0.7138347369639237,
+      "material": {
+        "file": "assets/world/underground/surfaces-32/zone-military-periodic-material.png",
+        "sha256": "6ecf11f42ab0af73e1a3fe212191e33a8d6ba27a07df3c3de8be4b9862e6dbd5"
+      },
+      "outputs": [
+        {
+          "file": "assets/world/underground/surfaces-32/zone-military-512.png",
+          "sha256": "c8f120750856f5089d71fb3c86465246601f7d7a1dde6faedce5e116916576cc",
+          "size": [
+            512,
+            256
+          ],
+          "uniformScale": 1.0
+        },
+        {
+          "file": "assets/world/underground/surfaces-32/zone-military-256.png",
+          "sha256": "4f6b985b566ebba1d9e7501a5bfa6be7129eca3068ff433b9e5104346e68cf1f",
+          "size": [
+            256,
+            128
+          ],
+          "uniformScale": 0.5
+        },
+        {
+          "file": "assets/world/underground/surfaces-32/zone-military-128.png",
+          "sha256": "a3f93f29ce975abf23528569aa5069c9bbff6a67b889d76970bb310133e4117d",
+          "size": [
+            128,
+            64
+          ],
+          "uniformScale": 0.25
+        }
+      ],
+      "canonicalObjectSlot": 297,
+      "finalArtPassed": false
+    },
+    {
+      "schemaVersion": 1,
+      "assetId": "zone-airport",
+      "artSource": "host_image",
+      "route": "derived-no-model-call",
+      "actualModel": null,
+      "actualQuality": null,
+      "nativeSource": {
+        "file": "assets/world/underground/batch-32/zone-airport-native.png",
+        "sha256": "321124c656c3e444cb3e2c2047cf158093ed83eeeb2da65dbfa872ace976a3b3",
+        "generationRecord": "assets/world/underground/batch-32/zone-airport-native.png.generation.json"
+      },
+      "operation": "Inscribed2:1 crop, uniform Lanczos downscale, exact integer isometric-lattice native-pixel translations and normalized Alpha-weighted overlap. No procedural surface RGB, no nonuniform warp, no new native detail. Tiny source corner markers may be omitted by the repeatable-material crop.",
+      "sourceCrop": [
+        32,
+        15,
+        1740,
+        869
+      ],
+      "sourceCropSize": [
+        1708,
+        854
+      ],
+      "uniformSourceScale": 0.4496487119437939,
+      "minimumMontageAlphaWeight": 0.715588612464397,
+      "material": {
+        "file": "assets/world/underground/surfaces-32/zone-airport-periodic-material.png",
+        "sha256": "b151838c1ab128b32792104abf8e1cb3ae9c33110a0ab69e8d9a5a10045f0a46"
+      },
+      "outputs": [
+        {
+          "file": "assets/world/underground/surfaces-32/zone-airport-512.png",
+          "sha256": "9bc5710e76579dec4e34444b0f9f7bb3d7a6802683fe667966e6f152db59fb52",
+          "size": [
+            512,
+            256
+          ],
+          "uniformScale": 1.0
+        },
+        {
+          "file": "assets/world/underground/surfaces-32/zone-airport-256.png",
+          "sha256": "5638871653e2122d30935ce60c41f2c2b980e1b10504d74fa6555e43ac94819f",
+          "size": [
+            256,
+            128
+          ],
+          "uniformScale": 0.5
+        },
+        {
+          "file": "assets/world/underground/surfaces-32/zone-airport-128.png",
+          "sha256": "88ea05189235f15fec2319ce6a486f5799ea4c70be3161750235a34ec2494a7e",
+          "size": [
+            128,
+            64
+          ],
+          "uniformScale": 0.25
+        }
+      ],
+      "canonicalObjectSlot": 298,
+      "finalArtPassed": false
+    },
+    {
+      "schemaVersion": 1,
+      "assetId": "zone-seaport",
+      "artSource": "host_image",
+      "route": "derived-no-model-call",
+      "actualModel": null,
+      "actualQuality": null,
+      "nativeSource": {
+        "file": "assets/world/underground/batch-32/zone-seaport-native.png",
+        "sha256": "987bad6bb7f632544fbc590447ef7348a6280031ebbb81233255bfa69e6ed63c",
+        "generationRecord": "assets/world/underground/batch-32/zone-seaport-native.png.generation.json"
+      },
+      "operation": "Inscribed2:1 crop, uniform Lanczos downscale, exact integer isometric-lattice native-pixel translations and normalized Alpha-weighted overlap. No procedural surface RGB, no nonuniform warp, no new native detail. Tiny source corner markers may be omitted by the repeatable-material crop.",
+      "sourceCrop": [
+        38,
+        18,
+        1734,
+        866
+      ],
+      "sourceCropSize": [
+        1696,
+        848
+      ],
+      "uniformSourceScale": 0.4528301886792453,
+      "minimumMontageAlphaWeight": 0.7166263944997388,
+      "material": {
+        "file": "assets/world/underground/surfaces-32/zone-seaport-periodic-material.png",
+        "sha256": "71feb1f0cd224d129736fe6442240b5e325310e3018987db576f8281e8682703"
+      },
+      "outputs": [
+        {
+          "file": "assets/world/underground/surfaces-32/zone-seaport-512.png",
+          "sha256": "fc557b5dae99cd479e01c6ce0612a0fcc0a70c830f78ccaa94348adf603e05e3",
+          "size": [
+            512,
+            256
+          ],
+          "uniformScale": 1.0
+        },
+        {
+          "file": "assets/world/underground/surfaces-32/zone-seaport-256.png",
+          "sha256": "ca443cb7f14c92256a5865f0426412ce9768e53b1d1374bc58d55f88b351bf35",
+          "size": [
+            256,
+            128
+          ],
+          "uniformScale": 0.5
+        },
+        {
+          "file": "assets/world/underground/surfaces-32/zone-seaport-128.png",
+          "sha256": "92580f63b2fa168e751ca58a0271ab29f0db774b2282ba257a4284bff54c9ebc",
+          "size": [
+            128,
+            64
+          ],
+          "uniformScale": 0.25
+        }
+      ],
+      "canonicalObjectSlot": 299,
+      "finalArtPassed": false
+    },
+    {
+      "schemaVersion": 1,
+      "assetId": "xund-21",
+      "artSource": "host_image",
+      "route": "derived-no-model-call",
+      "actualModel": null,
+      "actualQuality": null,
+      "nativeSource": {
+        "file": "assets/world/underground/batch-31/xund-21-native.png",
+        "sha256": "eef2125bd70c622f3467a1f59f815b6e86d300c06af9a521a84cd03415d7a754",
+        "generationRecord": "assets/world/underground/batch-31/xund-21-native.png.generation.json"
+      },
+      "operation": "Inscribed2:1 crop, uniform Lanczos downscale, exact integer isometric-lattice native-pixel translations and normalized Alpha-weighted overlap. No procedural surface RGB, no nonuniform warp, no new native detail. Tiny source corner markers may be omitted by the repeatable-material crop.",
+      "sourceCrop": [
+        170,
+        90,
+        1594,
+        802
+      ],
+      "sourceCropSize": [
+        1424,
+        712
+      ],
+      "uniformSourceScale": 0.5393258426966292,
+      "minimumMontageAlphaWeight": 0.7138347369639237,
+      "material": {
+        "file": "assets/world/underground/surfaces-32/xund-21-periodic-material.png",
+        "sha256": "0f252f34a9249de50fbc634af21e29ac36f1647a06d9bb74b3640a7a6507e974"
+      },
+      "outputs": [
+        {
+          "file": "assets/world/underground/surfaces-32/xund-21-512.png",
+          "sha256": "45e0e7c2be9b39bf157495eec026daa9511703d07dfbd8617425fd2e6aaa0998",
+          "size": [
+            512,
+            256
+          ],
+          "uniformScale": 1.0
+        },
+        {
+          "file": "assets/world/underground/surfaces-32/xund-21-256.png",
+          "sha256": "79eb5bf090df298c8e29cb7ced31d968db7e40f51b1b9a9fd02411608410f474",
+          "size": [
+            256,
+            128
+          ],
+          "uniformScale": 0.5
+        },
+        {
+          "file": "assets/world/underground/surfaces-32/xund-21-128.png",
+          "sha256": "d5a2f052aa8c2dd36cf70d3d2f127dfabf78d5f8746dc582b05f2ce8e8d2b538",
+          "size": [
+            128,
+            64
+          ],
+          "uniformScale": 0.25
+        }
+      ],
+      "canonicalObjectSlot": 351,
+      "finalArtPassed": false
+    }
+  ],
+  "preview": {
+    "file": "previews/world-32-surfaces-contact.png",
+    "sha256": "4e909bd680cbf2bd35116ab9abff62b2786c1ae9a4487d453e049052a7090529"
+  },
+  "repeatPreviews": [
+    {
+      "file": "previews/world-32-zone-residential-light-3x3.png",
+      "sha256": "58cc716b9f96550ff23fc6f46619bd69ca133d1ef2b95432d6424a24ed01c10c"
+    },
+    {
+      "file": "previews/world-32-zone-residential-dense-3x3.png",
+      "sha256": "8b6213a7323ec7383d9e0c80b9b9d3d6a12c2cc8ceb907ce3d0b2047866ff3a9"
+    },
+    {
+      "file": "previews/world-32-zone-commercial-light-3x3.png",
+      "sha256": "52f63ba69dcf9c6c08db38c7654beb917f7a829a80906f799b5e7fd6b16d4093"
+    },
+    {
+      "file": "previews/world-32-zone-commercial-dense-3x3.png",
+      "sha256": "5452cb23e29ace2e8b98cf2b1d09eedc093413097fd6b336f4cd007ee306b72c"
+    },
+    {
+      "file": "previews/world-32-zone-industrial-light-3x3.png",
+      "sha256": "40e10c267b26654d70300740831be27f108f66ae0f74a8fcff884ef9f54128e7"
+    },
+    {
+      "file": "previews/world-32-zone-industrial-dense-3x3.png",
+      "sha256": "f177497c39688038d0a16f09a9c3d66ee4882943d23e34029b92824b9d832ce8"
+    },
+    {
+      "file": "previews/world-32-zone-military-3x3.png",
+      "sha256": "80eca770bc4fc3354d09dc199c3c5e73b7ef7d7f03c009b2c7d4226391cb1723"
+    },
+    {
+      "file": "previews/world-32-zone-airport-3x3.png",
+      "sha256": "ed7b1921946871bc2d67abab215f0440a7eb709ff611f7b1a5ec772da325188a"
+    },
+    {
+      "file": "previews/world-32-zone-seaport-3x3.png",
+      "sha256": "9e426a198e93121ce4e2e9e1306858bac05038b839501af2abfb3b47416522d8"
+    },
+    {
+      "file": "previews/world-32-xund-21-3x3.png",
+      "sha256": "81270f99162f143013e2ba826a57abcbe19eecf49a5db0776e509067d69bb996"
+    }
+  ],
+  "technicalExactDiamond": true,
+  "visualReview": {
+    "completed": true,
+    "reviewedAt": "2026-11-02T10:38:25.189859+00:00",
+    "evidence": "ActualRGBA contact and all10 actual3x3repeat boards viewed; material covers exact diamonds without voids or hard seam edges. Repeated native motif rhythm remains visible.",
+    "scopePassed": "9normal zone ground tiles and dry service ground only; no whole-game/runtime claim",
+    "surfaceArtPassed": true
+  },
+  "finalArtPassed": false,
+  "limitedSurfaceArtPassed": true
+}

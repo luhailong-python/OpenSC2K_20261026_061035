@@ -1,0 +1,63 @@
+{
+  "schemaVersion": 1,
+  "assetId": "zone-commercial-dense",
+  "artSource": "host_image",
+  "route": "derived-no-model-call",
+  "actualModel": null,
+  "actualQuality": null,
+  "nativeSource": {
+    "file": "assets/world/underground/batch-32/zone-commercial-dense-native.png",
+    "sha256": "1ed21d3f06586735c5dfc505a7fb026dc207d94586b67fc0d5413c31597a7a70",
+    "generationRecord": "assets/world/underground/batch-32/zone-commercial-dense-native.png.generation.json"
+  },
+  "operation": "Inscribed2:1 crop, uniform Lanczos downscale, exact integer isometric-lattice native-pixel translations and normalized Alpha-weighted overlap. No procedural surface RGB, no nonuniform warp, no new native detail. Tiny source corner markers may be omitted by the repeatable-material crop.",
+  "sourceCrop": [
+    46,
+    24,
+    1726,
+    864
+  ],
+  "sourceCropSize": [
+    1680,
+    840
+  ],
+  "uniformSourceScale": 0.45714285714285713,
+  "minimumMontageAlphaWeight": 0.7127489751133478,
+  "material": {
+    "file": "assets/world/underground/surfaces-32/zone-commercial-dense-periodic-material.png",
+    "sha256": "d6de9fb06657db163116cb5efb10e3ac37e110e30305d4ed2190577e082a8039"
+  },
+  "outputs": [
+    {
+      "file": "assets/world/underground/surfaces-32/zone-commercial-dense-512.png",
+      "sha256": "468c6e35b9005815050909b0176337a7a974b7860d8b6713e4019b32f143f042",
+      "size": [
+        512,
+        256
+      ],
+      "uniformScale": 1.0
+    },
+    {
+      "file": "assets/world/underground/surfaces-32/zone-commercial-dense-256.png",
+      "sha256": "8d7a6d48317237d9dc3060599dd2b8bfb4ff7f4bf7bdbf3a53465cdb690bf59a",
+      "size": [
+        256,
+        128
+      ],
+      "uniformScale": 0.5
+    },
+    {
+      "file": "assets/world/underground/surfaces-32/zone-commercial-dense-128.png",
+      "sha256": "3529c3f404d07309be828cb9efd54c50db9bf6207c1cde96d76d69b4ad395b87",
+      "size": [
+        128,
+        64
+      ],
+      "uniformScale": 0.25
+    }
+  ],
+  "canonicalObjectSlot": 294,
+  "finalArtPassed": false,
+  "file": "assets/world/underground/surfaces-32/zone-commercial-dense-128.png",
+  "sha256": "3529c3f404d07309be828cb9efd54c50db9bf6207c1cde96d76d69b4ad395b87"
+}

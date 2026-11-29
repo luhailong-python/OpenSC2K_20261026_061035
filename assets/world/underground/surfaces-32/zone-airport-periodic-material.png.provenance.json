@@ -1,0 +1,63 @@
+{
+  "schemaVersion": 1,
+  "assetId": "zone-airport",
+  "artSource": "host_image",
+  "route": "derived-no-model-call",
+  "actualModel": null,
+  "actualQuality": null,
+  "nativeSource": {
+    "file": "assets/world/underground/batch-32/zone-airport-native.png",
+    "sha256": "321124c656c3e444cb3e2c2047cf158093ed83eeeb2da65dbfa872ace976a3b3",
+    "generationRecord": "assets/world/underground/batch-32/zone-airport-native.png.generation.json"
+  },
+  "operation": "Inscribed2:1 crop, uniform Lanczos downscale, exact integer isometric-lattice native-pixel translations and normalized Alpha-weighted overlap. No procedural surface RGB, no nonuniform warp, no new native detail. Tiny source corner markers may be omitted by the repeatable-material crop.",
+  "sourceCrop": [
+    32,
+    15,
+    1740,
+    869
+  ],
+  "sourceCropSize": [
+    1708,
+    854
+  ],
+  "uniformSourceScale": 0.4496487119437939,
+  "minimumMontageAlphaWeight": 0.715588612464397,
+  "material": {
+    "file": "assets/world/underground/surfaces-32/zone-airport-periodic-material.png",
+    "sha256": "b151838c1ab128b32792104abf8e1cb3ae9c33110a0ab69e8d9a5a10045f0a46"
+  },
+  "outputs": [
+    {
+      "file": "assets/world/underground/surfaces-32/zone-airport-512.png",
+      "sha256": "9bc5710e76579dec4e34444b0f9f7bb3d7a6802683fe667966e6f152db59fb52",
+      "size": [
+        512,
+        256
+      ],
+      "uniformScale": 1.0
+    },
+    {
+      "file": "assets/world/underground/surfaces-32/zone-airport-256.png",
+      "sha256": "5638871653e2122d30935ce60c41f2c2b980e1b10504d74fa6555e43ac94819f",
+      "size": [
+        256,
+        128
+      ],
+      "uniformScale": 0.5
+    },
+    {
+      "file": "assets/world/underground/surfaces-32/zone-airport-128.png",
+      "sha256": "88ea05189235f15fec2319ce6a486f5799ea4c70be3161750235a34ec2494a7e",
+      "size": [
+        128,
+        64
+      ],
+      "uniformScale": 0.25
+    }
+  ],
+  "canonicalObjectSlot": 298,
+  "finalArtPassed": false,
+  "file": "assets/world/underground/surfaces-32/zone-airport-periodic-material.png",
+  "sha256": "b151838c1ab128b32792104abf8e1cb3ae9c33110a0ab69e8d9a5a10045f0a46"
+}

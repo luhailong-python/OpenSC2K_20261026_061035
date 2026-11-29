@@ -1,0 +1,1239 @@
+{
+  "schemaVersion": 1,
+  "createdAt": "2026-11-02T12:45:53.458413+00:00",
+  "sourceCommit": "7b38850dc0520279f60023e7ad41fc461c118f0a",
+  "scope": "14 code-native semantic wireframe overlays, source305..318; these are source geometry data rendered as lines, not AI or painted world art",
+  "authorization": "Root clarified semantic wireframes are allowed code-native overlays like existing UI grid/placement overlays; no authority to code-paint pipe, track, soil or zoning texture.",
+  "assets": [
+    {
+      "assetId": "wireframe-305",
+      "canonicalObjectSlot": 305,
+      "terrainShape": 0,
+      "cornerMask": 0,
+      "logicalFootprint": [
+        1,
+        1
+      ],
+      "logicalTilePx": [
+        256,
+        128
+      ],
+      "largeCellWidthPx": 512,
+      "altitudeStepPx": 192,
+      "surfaceVerticesPx": [
+        [
+          384,
+          384
+        ],
+        [
+          640,
+          512
+        ],
+        [
+          384,
+          640
+        ],
+        [
+          128,
+          512
+        ]
+      ],
+      "artSource": "code-semantic-overlay",
+      "route": "deterministic-vector-and-raster",
+      "notAiOriginal": true,
+      "operation": "Thin source-topology wireframe only, source corner heights32width/12step. No final terrain texture or pipe/track painted.",
+      "vector": {
+        "file": "assets/world/underground/semantic-32/wireframe-305.svg",
+        "sha256": "3873e5c3fc02a38ea8e6483275a9277a891b93d94dfce29948e06c06dd312260"
+      },
+      "outputs": [
+        {
+          "file": "assets/world/underground/semantic-32/wireframe-305-large.png",
+          "sha256": "33bb63f5124a5f795eb2555759c6f7a9874ed2a7eef64b500246e10f809af8d7",
+          "size": [
+            768,
+            768
+          ],
+          "sourceUniformScale": 1,
+          "anchorPx": [
+            384,
+            512
+          ]
+        },
+        {
+          "file": "assets/world/underground/semantic-32/wireframe-305-medium.png",
+          "sha256": "3c4ad9714d9f62b4644190b872a7dd20afd742f43d4f15d4093fcf7c7e06bc24",
+          "size": [
+            384,
+            384
+          ],
+          "sourceUniformScale": 0.5,
+          "anchorPx": [
+            192.0,
+            256.0
+          ]
+        },
+        {
+          "file": "assets/world/underground/semantic-32/wireframe-305-small.png",
+          "sha256": "ba5a504e94c26535b5fc0a8a2fb3a480c189823bbc168a4c8fd1ea25211db80a",
+          "size": [
+            192,
+            192
+          ],
+          "sourceUniformScale": 0.25,
+          "anchorPx": [
+            96.0,
+            128.0
+          ]
+        }
+      ],
+      "geometryCheck": {
+        "matchesExpectedCornerMask": true,
+        "replacesUndergroundArt": false
+      }
+    },
+    {
+      "assetId": "wireframe-306",
+      "canonicalObjectSlot": 306,
+      "terrainShape": 1,
+      "cornerMask": 9,
+      "logicalFootprint": [
+        1,
+        1
+      ],
+      "logicalTilePx": [
+        256,
+        128
+      ],
+      "largeCellWidthPx": 512,
+      "altitudeStepPx": 192,
+      "surfaceVerticesPx": [
+        [
+          384,
+          192
+        ],
+        [
+          640,
+          512
+        ],
+        [
+          384,
+          640
+        ],
+        [
+          128,
+          320
+        ]
+      ],
+      "artSource": "code-semantic-overlay",
+      "route": "deterministic-vector-and-raster",
+      "notAiOriginal": true,
+      "operation": "Thin source-topology wireframe only, source corner heights32width/12step. No final terrain texture or pipe/track painted.",
+      "vector": {
+        "file": "assets/world/underground/semantic-32/wireframe-306.svg",
+        "sha256": "d4da1501acbc06be46c0da45cc308e3491f9547fe07428a333002c084b71f3ca"
+      },
+      "outputs": [
+        {
+          "file": "assets/world/underground/semantic-32/wireframe-306-large.png",
+          "sha256": "8572862e859e8b7443a2131d91a6df33ffba49b8257d7f7852a4bce39ba63559",
+          "size": [
+            768,
+            768
+          ],
+          "sourceUniformScale": 1,
+          "anchorPx": [
+            384,
+            512
+          ]
+        },
+        {
+          "file": "assets/world/underground/semantic-32/wireframe-306-medium.png",
+          "sha256": "1b7fe2c278d5dd6208d436b4fb8b2d9d4196d061c05c03983593538ef80c3294",
+          "size": [
+            384,
+            384
+          ],
+          "sourceUniformScale": 0.5,
+          "anchorPx": [
+            192.0,
+            256.0
+          ]
+        },
+        {
+          "file": "assets/world/underground/semantic-32/wireframe-306-small.png",
+          "sha256": "c48efd4bc0e11bf84508d1bfd8f41e0f67ed48c228a9e7467da0c5af4e3905e2",
+          "size": [
+            192,
+            192
+          ],
+          "sourceUniformScale": 0.25,
+          "anchorPx": [
+            96.0,
+            128.0
+          ]
+        }
+      ],
+      "geometryCheck": {
+        "matchesExpectedCornerMask": true,
+        "replacesUndergroundArt": false
+      }
+    },
+    {
+      "assetId": "wireframe-307",
+      "canonicalObjectSlot": 307,
+      "terrainShape": 2,
+      "cornerMask": 3,
+      "logicalFootprint": [
+        1,
+        1
+      ],
+      "logicalTilePx": [
+        256,
+        128
+      ],
+      "largeCellWidthPx": 512,
+      "altitudeStepPx": 192,
+      "surfaceVerticesPx": [
+        [
+          384,
+          192
+        ],
+        [
+          640,
+          320
+        ],
+        [
+          384,
+          640
+        ],
+        [
+          128,
+          512
+        ]
+      ],
+      "artSource": "code-semantic-overlay",
+      "route": "deterministic-vector-and-raster",
+      "notAiOriginal": true,
+      "operation": "Thin source-topology wireframe only, source corner heights32width/12step. No final terrain texture or pipe/track painted.",
+      "vector": {
+        "file": "assets/world/underground/semantic-32/wireframe-307.svg",
+        "sha256": "c9e98fbe193e0122364c0076f0de9e1198630a18f2e9f33cd9f9abdba3e8bf74"
+      },
+      "outputs": [
+        {
+          "file": "assets/world/underground/semantic-32/wireframe-307-large.png",
+          "sha256": "7b3471b8a76644571214d058fd6c57731801dc1b1f3f2b21c83a2b986586c75f",
+          "size": [
+            768,
+            768
+          ],
+          "sourceUniformScale": 1,
+          "anchorPx": [
+            384,
+            512
+          ]
+        },
+        {
+          "file": "assets/world/underground/semantic-32/wireframe-307-medium.png",
+          "sha256": "86e13c30be6720ac147d6b556f3cc8004b27c964acbdb7761edb455503fa95da",
+          "size": [
+            384,
+            384
+          ],
+          "sourceUniformScale": 0.5,
+          "anchorPx": [
+            192.0,
+            256.0
+          ]
+        },
+        {
+          "file": "assets/world/underground/semantic-32/wireframe-307-small.png",
+          "sha256": "9d02065781bcfd3fdfea4087773e3fde58d9e4aa510199c3ca0b46294ec112bd",
+          "size": [
+            192,
+            192
+          ],
+          "sourceUniformScale": 0.25,
+          "anchorPx": [
+            96.0,
+            128.0
+          ]
+        }
+      ],
+      "geometryCheck": {
+        "matchesExpectedCornerMask": true,
+        "replacesUndergroundArt": false
+      }
+    },
+    {
+      "assetId": "wireframe-308",
+      "canonicalObjectSlot": 308,
+      "terrainShape": 3,
+      "cornerMask": 6,
+      "logicalFootprint": [
+        1,
+        1
+      ],
+      "logicalTilePx": [
+        256,
+        128
+      ],
+      "largeCellWidthPx": 512,
+      "altitudeStepPx": 192,
+      "surfaceVerticesPx": [
+        [
+          384,
+          384
+        ],
+        [
+          640,
+          320
+        ],
+        [
+          384,
+          448
+        ],
+        [
+          128,
+          512
+        ]
+      ],
+      "artSource": "code-semantic-overlay",
+      "route": "deterministic-vector-and-raster",
+      "notAiOriginal": true,
+      "operation": "Thin source-topology wireframe only, source corner heights32width/12step. No final terrain texture or pipe/track painted.",
+      "vector": {
+        "file": "assets/world/underground/semantic-32/wireframe-308.svg",
+        "sha256": "1ea8fe4aa8ee83e475d32542db8c1bef1ca2b898022242f748f10f2ce5967ff2"
+      },
+      "outputs": [
+        {
+          "file": "assets/world/underground/semantic-32/wireframe-308-large.png",
+          "sha256": "f11de821f92515d87fd736f17f576fb7165190d64bf1ee9ad07a0d343d0fec27",
+          "size": [
+            768,
+            768
+          ],
+          "sourceUniformScale": 1,
+          "anchorPx": [
+            384,
+            512
+          ]
+        },
+        {
+          "file": "assets/world/underground/semantic-32/wireframe-308-medium.png",
+          "sha256": "d9f778d9c02a6cffe582a4ae1871d455e11e6ad918057c72612d2c78ed4d1d06",
+          "size": [
+            384,
+            384
+          ],
+          "sourceUniformScale": 0.5,
+          "anchorPx": [
+            192.0,
+            256.0
+          ]
+        },
+        {
+          "file": "assets/world/underground/semantic-32/wireframe-308-small.png",
+          "sha256": "800d0fafecffa53f5ae11a2b1e5ea6d69dc4f27d02c5675661f91067414993a5",
+          "size": [
+            192,
+            192
+          ],
+          "sourceUniformScale": 0.25,
+          "anchorPx": [
+            96.0,
+            128.0
+          ]
+        }
+      ],
+      "geometryCheck": {
+        "matchesExpectedCornerMask": true,
+        "replacesUndergroundArt": false
+      }
+    },
+    {
+      "assetId": "wireframe-309",
+      "canonicalObjectSlot": 309,
+      "terrainShape": 4,
+      "cornerMask": 12,
+      "logicalFootprint": [
+        1,
+        1
+      ],
+      "logicalTilePx": [
+        256,
+        128
+      ],
+      "largeCellWidthPx": 512,
+      "altitudeStepPx": 192,
+      "surfaceVerticesPx": [
+        [
+          384,
+          384
+        ],
+        [
+          640,
+          512
+        ],
+        [
+          384,
+          448
+        ],
+        [
+          128,
+          320
+        ]
+      ],
+      "artSource": "code-semantic-overlay",
+      "route": "deterministic-vector-and-raster",
+      "notAiOriginal": true,
+      "operation": "Thin source-topology wireframe only, source corner heights32width/12step. No final terrain texture or pipe/track painted.",
+      "vector": {
+        "file": "assets/world/underground/semantic-32/wireframe-309.svg",
+        "sha256": "10017da530e2ed2a295469898809172ab307058d050a7dbd2bfddd85a4e32dcc"
+      },
+      "outputs": [
+        {
+          "file": "assets/world/underground/semantic-32/wireframe-309-large.png",
+          "sha256": "50eb491dafe54b8fac5a481f3d49a84bb739bafcc3fd306aa39321ece33e0ca8",
+          "size": [
+            768,
+            768
+          ],
+          "sourceUniformScale": 1,
+          "anchorPx": [
+            384,
+            512
+          ]
+        },
+        {
+          "file": "assets/world/underground/semantic-32/wireframe-309-medium.png",
+          "sha256": "e6b7cb232d2448c03418f13b7d5f92b136ab1fd6a24bed45f4338894df8a3866",
+          "size": [
+            384,
+            384
+          ],
+          "sourceUniformScale": 0.5,
+          "anchorPx": [
+            192.0,
+            256.0
+          ]
+        },
+        {
+          "file": "assets/world/underground/semantic-32/wireframe-309-small.png",
+          "sha256": "c2200e0d9eb1206d0fe51e634fa9550d16629f7a6a8123ab4c6493806c3aa5d5",
+          "size": [
+            192,
+            192
+          ],
+          "sourceUniformScale": 0.25,
+          "anchorPx": [
+            96.0,
+            128.0
+          ]
+        }
+      ],
+      "geometryCheck": {
+        "matchesExpectedCornerMask": true,
+        "replacesUndergroundArt": false
+      }
+    },
+    {
+      "assetId": "wireframe-310",
+      "canonicalObjectSlot": 310,
+      "terrainShape": 5,
+      "cornerMask": 11,
+      "logicalFootprint": [
+        1,
+        1
+      ],
+      "logicalTilePx": [
+        256,
+        128
+      ],
+      "largeCellWidthPx": 512,
+      "altitudeStepPx": 192,
+      "surfaceVerticesPx": [
+        [
+          384,
+          192
+        ],
+        [
+          640,
+          320
+        ],
+        [
+          384,
+          640
+        ],
+        [
+          128,
+          320
+        ]
+      ],
+      "artSource": "code-semantic-overlay",
+      "route": "deterministic-vector-and-raster",
+      "notAiOriginal": true,
+      "operation": "Thin source-topology wireframe only, source corner heights32width/12step. No final terrain texture or pipe/track painted.",
+      "vector": {
+        "file": "assets/world/underground/semantic-32/wireframe-310.svg",
+        "sha256": "09015b2eb797a7987c87acd2f20b707288dc1c765f6bbc3d5d28e97436017b22"
+      },
+      "outputs": [
+        {
+          "file": "assets/world/underground/semantic-32/wireframe-310-large.png",
+          "sha256": "d5999b4020d36d06c2c073eb29b40531a1c9214f9e24c4258a322d7453422469",
+          "size": [
+            768,
+            768
+          ],
+          "sourceUniformScale": 1,
+          "anchorPx": [
+            384,
+            512
+          ]
+        },
+        {
+          "file": "assets/world/underground/semantic-32/wireframe-310-medium.png",
+          "sha256": "74afa8998d142708a5f7a210124bb109a910f47ced01e4c40e9ab38aa7026f3c",
+          "size": [
+            384,
+            384
+          ],
+          "sourceUniformScale": 0.5,
+          "anchorPx": [
+            192.0,
+            256.0
+          ]
+        },
+        {
+          "file": "assets/world/underground/semantic-32/wireframe-310-small.png",
+          "sha256": "9cd77a420ebba4395b5672babfb345c5b49281976b9524e1feaa18bbbc45187f",
+          "size": [
+            192,
+            192
+          ],
+          "sourceUniformScale": 0.25,
+          "anchorPx": [
+            96.0,
+            128.0
+          ]
+        }
+      ],
+      "geometryCheck": {
+        "matchesExpectedCornerMask": true,
+        "replacesUndergroundArt": false
+      }
+    },
+    {
+      "assetId": "wireframe-311",
+      "canonicalObjectSlot": 311,
+      "terrainShape": 6,
+      "cornerMask": 7,
+      "logicalFootprint": [
+        1,
+        1
+      ],
+      "logicalTilePx": [
+        256,
+        128
+      ],
+      "largeCellWidthPx": 512,
+      "altitudeStepPx": 192,
+      "surfaceVerticesPx": [
+        [
+          384,
+          192
+        ],
+        [
+          640,
+          320
+        ],
+        [
+          384,
+          448
+        ],
+        [
+          128,
+          512
+        ]
+      ],
+      "artSource": "code-semantic-overlay",
+      "route": "deterministic-vector-and-raster",
+      "notAiOriginal": true,
+      "operation": "Thin source-topology wireframe only, source corner heights32width/12step. No final terrain texture or pipe/track painted.",
+      "vector": {
+        "file": "assets/world/underground/semantic-32/wireframe-311.svg",
+        "sha256": "e119423595ddbc659d2e0d967d556b10dee80eb70880685d9c1f54cbc31275a3"
+      },
+      "outputs": [
+        {
+          "file": "assets/world/underground/semantic-32/wireframe-311-large.png",
+          "sha256": "698264dbec97c0c3a6b7f5db2bf98f3d0982faf47d3468f3ed3dbbc6505dab20",
+          "size": [
+            768,
+            768
+          ],
+          "sourceUniformScale": 1,
+          "anchorPx": [
+            384,
+            512
+          ]
+        },
+        {
+          "file": "assets/world/underground/semantic-32/wireframe-311-medium.png",
+          "sha256": "a102ccf3f0583bd342e4040d93c22d0edd3133a0886da72ed4ca1b45ffb3ac01",
+          "size": [
+            384,
+            384
+          ],
+          "sourceUniformScale": 0.5,
+          "anchorPx": [
+            192.0,
+            256.0
+          ]
+        },
+        {
+          "file": "assets/world/underground/semantic-32/wireframe-311-small.png",
+          "sha256": "c2b0520d8efa11d46e7922ef0813f7103eeadb3d0e791a3f11e46b01f5363d40",
+          "size": [
+            192,
+            192
+          ],
+          "sourceUniformScale": 0.25,
+          "anchorPx": [
+            96.0,
+            128.0
+          ]
+        }
+      ],
+      "geometryCheck": {
+        "matchesExpectedCornerMask": true,
+        "replacesUndergroundArt": false
+      }
+    },
+    {
+      "assetId": "wireframe-312",
+      "canonicalObjectSlot": 312,
+      "terrainShape": 7,
+      "cornerMask": 14,
+      "logicalFootprint": [
+        1,
+        1
+      ],
+      "logicalTilePx": [
+        256,
+        128
+      ],
+      "largeCellWidthPx": 512,
+      "altitudeStepPx": 192,
+      "surfaceVerticesPx": [
+        [
+          384,
+          384
+        ],
+        [
+          640,
+          320
+        ],
+        [
+          384,
+          448
+        ],
+        [
+          128,
+          320
+        ]
+      ],
+      "artSource": "code-semantic-overlay",
+      "route": "deterministic-vector-and-raster",
+      "notAiOriginal": true,
+      "operation": "Thin source-topology wireframe only, source corner heights32width/12step. No final terrain texture or pipe/track painted.",
+      "vector": {
+        "file": "assets/world/underground/semantic-32/wireframe-312.svg",
+        "sha256": "76cf4849490fb481d93db8c74a159ff6d43acb24d7325795f5d7d74c7b7c2eda"
+      },
+      "outputs": [
+        {
+          "file": "assets/world/underground/semantic-32/wireframe-312-large.png",
+          "sha256": "f5e04efc7613abc2d0a9d13e5b76853c6a46025aaab87d9ac2bd09ea672aa905",
+          "size": [
+            768,
+            768
+          ],
+          "sourceUniformScale": 1,
+          "anchorPx": [
+            384,
+            512
+          ]
+        },
+        {
+          "file": "assets/world/underground/semantic-32/wireframe-312-medium.png",
+          "sha256": "65c05eb32ddfca61694a7530f54aa67535dae0c92f0cb5995d40939237f60caf",
+          "size": [
+            384,
+            384
+          ],
+          "sourceUniformScale": 0.5,
+          "anchorPx": [
+            192.0,
+            256.0
+          ]
+        },
+        {
+          "file": "assets/world/underground/semantic-32/wireframe-312-small.png",
+          "sha256": "8f4033f37b41d19b7db05d5d28bb50a0a11ebad466ad1e9415726d9cafe3b537",
+          "size": [
+            192,
+            192
+          ],
+          "sourceUniformScale": 0.25,
+          "anchorPx": [
+            96.0,
+            128.0
+          ]
+        }
+      ],
+      "geometryCheck": {
+        "matchesExpectedCornerMask": true,
+        "replacesUndergroundArt": false
+      }
+    },
+    {
+      "assetId": "wireframe-313",
+      "canonicalObjectSlot": 313,
+      "terrainShape": 8,
+      "cornerMask": 13,
+      "logicalFootprint": [
+        1,
+        1
+      ],
+      "logicalTilePx": [
+        256,
+        128
+      ],
+      "largeCellWidthPx": 512,
+      "altitudeStepPx": 192,
+      "surfaceVerticesPx": [
+        [
+          384,
+          192
+        ],
+        [
+          640,
+          512
+        ],
+        [
+          384,
+          448
+        ],
+        [
+          128,
+          320
+        ]
+      ],
+      "artSource": "code-semantic-overlay",
+      "route": "deterministic-vector-and-raster",
+      "notAiOriginal": true,
+      "operation": "Thin source-topology wireframe only, source corner heights32width/12step. No final terrain texture or pipe/track painted.",
+      "vector": {
+        "file": "assets/world/underground/semantic-32/wireframe-313.svg",
+        "sha256": "cf55d588266b482132275aa9a6d4f7ee8d98705e717c9f2638305d435a1af1b0"
+      },
+      "outputs": [
+        {
+          "file": "assets/world/underground/semantic-32/wireframe-313-large.png",
+          "sha256": "59190238c84a4dbe7add762a3fdc8a3a40df5c7cc30f49a11d8e494518f0fa98",
+          "size": [
+            768,
+            768
+          ],
+          "sourceUniformScale": 1,
+          "anchorPx": [
+            384,
+            512
+          ]
+        },
+        {
+          "file": "assets/world/underground/semantic-32/wireframe-313-medium.png",
+          "sha256": "addc3ff4744161a0ca301598768a3ac3b1a7c83f9cb64af4ef91c8f84bbf8b71",
+          "size": [
+            384,
+            384
+          ],
+          "sourceUniformScale": 0.5,
+          "anchorPx": [
+            192.0,
+            256.0
+          ]
+        },
+        {
+          "file": "assets/world/underground/semantic-32/wireframe-313-small.png",
+          "sha256": "0e45e6a4590a809b39b527383dfae70efb3a13ae17df7e54cd51e4c44e93cf56",
+          "size": [
+            192,
+            192
+          ],
+          "sourceUniformScale": 0.25,
+          "anchorPx": [
+            96.0,
+            128.0
+          ]
+        }
+      ],
+      "geometryCheck": {
+        "matchesExpectedCornerMask": true,
+        "replacesUndergroundArt": false
+      }
+    },
+    {
+      "assetId": "wireframe-314",
+      "canonicalObjectSlot": 314,
+      "terrainShape": 9,
+      "cornerMask": 1,
+      "logicalFootprint": [
+        1,
+        1
+      ],
+      "logicalTilePx": [
+        256,
+        128
+      ],
+      "largeCellWidthPx": 512,
+      "altitudeStepPx": 192,
+      "surfaceVerticesPx": [
+        [
+          384,
+          192
+        ],
+        [
+          640,
+          512
+        ],
+        [
+          384,
+          640
+        ],
+        [
+          128,
+          512
+        ]
+      ],
+      "artSource": "code-semantic-overlay",
+      "route": "deterministic-vector-and-raster",
+      "notAiOriginal": true,
+      "operation": "Thin source-topology wireframe only, source corner heights32width/12step. No final terrain texture or pipe/track painted.",
+      "vector": {
+        "file": "assets/world/underground/semantic-32/wireframe-314.svg",
+        "sha256": "1c0aab38789a6797efabdf4014508de20689d4e39cc26dcd86dee9bf07848520"
+      },
+      "outputs": [
+        {
+          "file": "assets/world/underground/semantic-32/wireframe-314-large.png",
+          "sha256": "b70d081e3e8dd865f1e0aab7c7e6e9aecb69d09f855903a40d6dc6b19b98a8d8",
+          "size": [
+            768,
+            768
+          ],
+          "sourceUniformScale": 1,
+          "anchorPx": [
+            384,
+            512
+          ]
+        },
+        {
+          "file": "assets/world/underground/semantic-32/wireframe-314-medium.png",
+          "sha256": "d854a4e270c39785881f11854d12afd218a371e1ff0d21eea5f3400a9bc8371e",
+          "size": [
+            384,
+            384
+          ],
+          "sourceUniformScale": 0.5,
+          "anchorPx": [
+            192.0,
+            256.0
+          ]
+        },
+        {
+          "file": "assets/world/underground/semantic-32/wireframe-314-small.png",
+          "sha256": "33c74b8c1cf82c286d7cb9ea2f3030322e664da31ac02a415479d6979335b10e",
+          "size": [
+            192,
+            192
+          ],
+          "sourceUniformScale": 0.25,
+          "anchorPx": [
+            96.0,
+            128.0
+          ]
+        }
+      ],
+      "geometryCheck": {
+        "matchesExpectedCornerMask": true,
+        "replacesUndergroundArt": false
+      }
+    },
+    {
+      "assetId": "wireframe-315",
+      "canonicalObjectSlot": 315,
+      "terrainShape": 10,
+      "cornerMask": 2,
+      "logicalFootprint": [
+        1,
+        1
+      ],
+      "logicalTilePx": [
+        256,
+        128
+      ],
+      "largeCellWidthPx": 512,
+      "altitudeStepPx": 192,
+      "surfaceVerticesPx": [
+        [
+          384,
+          384
+        ],
+        [
+          640,
+          320
+        ],
+        [
+          384,
+          640
+        ],
+        [
+          128,
+          512
+        ]
+      ],
+      "artSource": "code-semantic-overlay",
+      "route": "deterministic-vector-and-raster",
+      "notAiOriginal": true,
+      "operation": "Thin source-topology wireframe only, source corner heights32width/12step. No final terrain texture or pipe/track painted.",
+      "vector": {
+        "file": "assets/world/underground/semantic-32/wireframe-315.svg",
+        "sha256": "654541a66de45ecb945c3a71d6d61188985453ab7a00114773615e7d1a24d7ad"
+      },
+      "outputs": [
+        {
+          "file": "assets/world/underground/semantic-32/wireframe-315-large.png",
+          "sha256": "d64437383e8412bb98a807483f535a646ded83e48c031db97be93b74973d3d24",
+          "size": [
+            768,
+            768
+          ],
+          "sourceUniformScale": 1,
+          "anchorPx": [
+            384,
+            512
+          ]
+        },
+        {
+          "file": "assets/world/underground/semantic-32/wireframe-315-medium.png",
+          "sha256": "09c806c69a214a103734d100662c1ed1ef9b9a2176dd11729e8430cd43983c45",
+          "size": [
+            384,
+            384
+          ],
+          "sourceUniformScale": 0.5,
+          "anchorPx": [
+            192.0,
+            256.0
+          ]
+        },
+        {
+          "file": "assets/world/underground/semantic-32/wireframe-315-small.png",
+          "sha256": "25a2e8b7737c09d4c6ea27196c938beea50b0e5e437a83c79093f810dc1b6ce2",
+          "size": [
+            192,
+            192
+          ],
+          "sourceUniformScale": 0.25,
+          "anchorPx": [
+            96.0,
+            128.0
+          ]
+        }
+      ],
+      "geometryCheck": {
+        "matchesExpectedCornerMask": true,
+        "replacesUndergroundArt": false
+      }
+    },
+    {
+      "assetId": "wireframe-316",
+      "canonicalObjectSlot": 316,
+      "terrainShape": 11,
+      "cornerMask": 4,
+      "logicalFootprint": [
+        1,
+        1
+      ],
+      "logicalTilePx": [
+        256,
+        128
+      ],
+      "largeCellWidthPx": 512,
+      "altitudeStepPx": 192,
+      "surfaceVerticesPx": [
+        [
+          384,
+          384
+        ],
+        [
+          640,
+          512
+        ],
+        [
+          384,
+          448
+        ],
+        [
+          128,
+          512
+        ]
+      ],
+      "artSource": "code-semantic-overlay",
+      "route": "deterministic-vector-and-raster",
+      "notAiOriginal": true,
+      "operation": "Thin source-topology wireframe only, source corner heights32width/12step. No final terrain texture or pipe/track painted.",
+      "vector": {
+        "file": "assets/world/underground/semantic-32/wireframe-316.svg",
+        "sha256": "8b4fdb0f598fc08ef4be728fbec5fb4bd8ecf4abae83686acbba3230de11638a"
+      },
+      "outputs": [
+        {
+          "file": "assets/world/underground/semantic-32/wireframe-316-large.png",
+          "sha256": "31376b8ee663f467da1b50b60437defaba30ec3510d9ca8cb22cf5ce1571056f",
+          "size": [
+            768,
+            768
+          ],
+          "sourceUniformScale": 1,
+          "anchorPx": [
+            384,
+            512
+          ]
+        },
+        {
+          "file": "assets/world/underground/semantic-32/wireframe-316-medium.png",
+          "sha256": "95c4e17bfc377da51403d10015ba45cbb99d028bcb18e7f07110704a44eb41d6",
+          "size": [
+            384,
+            384
+          ],
+          "sourceUniformScale": 0.5,
+          "anchorPx": [
+            192.0,
+            256.0
+          ]
+        },
+        {
+          "file": "assets/world/underground/semantic-32/wireframe-316-small.png",
+          "sha256": "7f9cef744a51cafbdf7939189e9f9ddd722d1003aa9719874e380e6461242652",
+          "size": [
+            192,
+            192
+          ],
+          "sourceUniformScale": 0.25,
+          "anchorPx": [
+            96.0,
+            128.0
+          ]
+        }
+      ],
+      "geometryCheck": {
+        "matchesExpectedCornerMask": true,
+        "replacesUndergroundArt": false
+      }
+    },
+    {
+      "assetId": "wireframe-317",
+      "canonicalObjectSlot": 317,
+      "terrainShape": 12,
+      "cornerMask": 8,
+      "logicalFootprint": [
+        1,
+        1
+      ],
+      "logicalTilePx": [
+        256,
+        128
+      ],
+      "largeCellWidthPx": 512,
+      "altitudeStepPx": 192,
+      "surfaceVerticesPx": [
+        [
+          384,
+          384
+        ],
+        [
+          640,
+          512
+        ],
+        [
+          384,
+          640
+        ],
+        [
+          128,
+          320
+        ]
+      ],
+      "artSource": "code-semantic-overlay",
+      "route": "deterministic-vector-and-raster",
+      "notAiOriginal": true,
+      "operation": "Thin source-topology wireframe only, source corner heights32width/12step. No final terrain texture or pipe/track painted.",
+      "vector": {
+        "file": "assets/world/underground/semantic-32/wireframe-317.svg",
+        "sha256": "a05aadb4b0438a499b9a6588e1403c719bcb6f0d9b1e7ca84ed6ce23da94ef36"
+      },
+      "outputs": [
+        {
+          "file": "assets/world/underground/semantic-32/wireframe-317-large.png",
+          "sha256": "e39e7244225e93660a006de86629796d09f9bc5586dcea13c935a1278cd9d4e3",
+          "size": [
+            768,
+            768
+          ],
+          "sourceUniformScale": 1,
+          "anchorPx": [
+            384,
+            512
+          ]
+        },
+        {
+          "file": "assets/world/underground/semantic-32/wireframe-317-medium.png",
+          "sha256": "f3f2898b57d3b0d76657b692e253f43a7a062e60d96717003dd7f611df2c8563",
+          "size": [
+            384,
+            384
+          ],
+          "sourceUniformScale": 0.5,
+          "anchorPx": [
+            192.0,
+            256.0
+          ]
+        },
+        {
+          "file": "assets/world/underground/semantic-32/wireframe-317-small.png",
+          "sha256": "f2b52167e11b296f2c76efaed7c61c3b8d201d0bde83a9b7b46d6e525230f091",
+          "size": [
+            192,
+            192
+          ],
+          "sourceUniformScale": 0.25,
+          "anchorPx": [
+            96.0,
+            128.0
+          ]
+        }
+      ],
+      "geometryCheck": {
+        "matchesExpectedCornerMask": true,
+        "replacesUndergroundArt": false
+      }
+    },
+    {
+      "assetId": "wireframe-318",
+      "canonicalObjectSlot": 318,
+      "terrainShape": 13,
+      "cornerMask": 15,
+      "logicalFootprint": [
+        1,
+        1
+      ],
+      "logicalTilePx": [
+        256,
+        128
+      ],
+      "largeCellWidthPx": 512,
+      "altitudeStepPx": 192,
+      "surfaceVerticesPx": [
+        [
+          384,
+          192
+        ],
+        [
+          640,
+          320
+        ],
+        [
+          384,
+          448
+        ],
+        [
+          128,
+          320
+        ]
+      ],
+      "artSource": "code-semantic-overlay",
+      "route": "deterministic-vector-and-raster",
+      "notAiOriginal": true,
+      "operation": "Thin source-topology wireframe only, source corner heights32width/12step. No final terrain texture or pipe/track painted.",
+      "vector": {
+        "file": "assets/world/underground/semantic-32/wireframe-318.svg",
+        "sha256": "ede3bb2ffe2d355962f3bfbfe63414cb982f5b82f0adfaa75fbf3441607bf341"
+      },
+      "outputs": [
+        {
+          "file": "assets/world/underground/semantic-32/wireframe-318-large.png",
+          "sha256": "5a5f000f801607edaef0fced614e304b0d1a09047aff37096e4e17cc6b74dd94",
+          "size": [
+            768,
+            768
+          ],
+          "sourceUniformScale": 1,
+          "anchorPx": [
+            384,
+            512
+          ]
+        },
+        {
+          "file": "assets/world/underground/semantic-32/wireframe-318-medium.png",
+          "sha256": "3a671204b9f8991b6893af7c2aabf70da3f02b47291b95be459ef6ae2617cd48",
+          "size": [
+            384,
+            384
+          ],
+          "sourceUniformScale": 0.5,
+          "anchorPx": [
+            192.0,
+            256.0
+          ]
+        },
+        {
+          "file": "assets/world/underground/semantic-32/wireframe-318-small.png",
+          "sha256": "ca8f63e0f0e0baf154121d33a59dccc950a796dce6f8549c07c191e1c2433748",
+          "size": [
+            192,
+            192
+          ],
+          "sourceUniformScale": 0.25,
+          "anchorPx": [
+            96.0,
+            128.0
+          ]
+        }
+      ],
+      "geometryCheck": {
+        "matchesExpectedCornerMask": true,
+        "replacesUndergroundArt": false
+      }
+    }
+  ],
+  "preview": {
+    "file": "previews/world-32-wireframe-contact.png",
+    "sha256": "9d914211734d0195911bf5b06177d99fd961aa567fbcd56edef50b8fb20f4e51"
+  },
+  "geometryPassed": true,
+  "visualReviewCompleted": true,
+  "wholeArtAccepted": false,
+  "visualReview": {
+    "reviewedAt": "2026-11-02T13:16:38.244011+00:00",
+    "evidence": "Actual latest14-shape contact viewed after pivot alignment to384,512; all source corner masks retain192px height steps",
+    "limitedSemanticGeometryPassed": true
+  }
+}
