@@ -1,0 +1,63 @@
+{
+  "schemaVersion": 1,
+  "assetId": "zone-seaport",
+  "artSource": "host_image",
+  "route": "derived-no-model-call",
+  "actualModel": null,
+  "actualQuality": null,
+  "nativeSource": {
+    "file": "assets/world/underground/batch-32/zone-seaport-native.png",
+    "sha256": "987bad6bb7f632544fbc590447ef7348a6280031ebbb81233255bfa69e6ed63c",
+    "generationRecord": "assets/world/underground/batch-32/zone-seaport-native.png.generation.json"
+  },
+  "operation": "Inscribed2:1 crop, uniform Lanczos downscale, exact integer isometric-lattice native-pixel translations and normalized Alpha-weighted overlap. No procedural surface RGB, no nonuniform warp, no new native detail. Tiny source corner markers may be omitted by the repeatable-material crop.",
+  "sourceCrop": [
+    38,
+    18,
+    1734,
+    866
+  ],
+  "sourceCropSize": [
+    1696,
+    848
+  ],
+  "uniformSourceScale": 0.4528301886792453,
+  "minimumMontageAlphaWeight": 0.7166263944997388,
+  "material": {
+    "file": "assets/world/underground/surfaces-32/zone-seaport-periodic-material.png",
+    "sha256": "71feb1f0cd224d129736fe6442240b5e325310e3018987db576f8281e8682703"
+  },
+  "outputs": [
+    {
+      "file": "assets/world/underground/surfaces-32/zone-seaport-512.png",
+      "sha256": "fc557b5dae99cd479e01c6ce0612a0fcc0a70c830f78ccaa94348adf603e05e3",
+      "size": [
+        512,
+        256
+      ],
+      "uniformScale": 1.0
+    },
+    {
+      "file": "assets/world/underground/surfaces-32/zone-seaport-256.png",
+      "sha256": "ca443cb7f14c92256a5865f0426412ce9768e53b1d1374bc58d55f88b351bf35",
+      "size": [
+        256,
+        128
+      ],
+      "uniformScale": 0.5
+    },
+    {
+      "file": "assets/world/underground/surfaces-32/zone-seaport-128.png",
+      "sha256": "92580f63b2fa168e751ca58a0271ab29f0db774b2282ba257a4284bff54c9ebc",
+      "size": [
+        128,
+        64
+      ],
+      "uniformScale": 0.25
+    }
+  ],
+  "canonicalObjectSlot": 299,
+  "finalArtPassed": false,
+  "file": "assets/world/underground/surfaces-32/zone-seaport-512.png",
+  "sha256": "fc557b5dae99cd479e01c6ce0612a0fcc0a70c830f78ccaa94348adf603e05e3"
+}

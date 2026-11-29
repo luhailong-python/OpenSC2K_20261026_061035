@@ -1,0 +1,63 @@
+{
+  "schemaVersion": 1,
+  "assetId": "zone-industrial-dense",
+  "artSource": "host_image",
+  "route": "derived-no-model-call",
+  "actualModel": null,
+  "actualQuality": null,
+  "nativeSource": {
+    "file": "assets/world/underground/batch-32/zone-industrial-dense-native.png",
+    "sha256": "b6897412716f51ddfa9d7c889faa75f282d89fea278f4adf3b1ee652000b3b7d",
+    "generationRecord": "assets/world/underground/batch-32/zone-industrial-dense-native.png.generation.json"
+  },
+  "operation": "Inscribed2:1 crop, uniform Lanczos downscale, exact integer isometric-lattice native-pixel translations and normalized Alpha-weighted overlap. No procedural surface RGB, no nonuniform warp, no new native detail. Tiny source corner markers may be omitted by the repeatable-material crop.",
+  "sourceCrop": [
+    40,
+    19,
+    1732,
+    865
+  ],
+  "sourceCropSize": [
+    1692,
+    846
+  ],
+  "uniformSourceScale": 0.45390070921985815,
+  "minimumMontageAlphaWeight": 0.7138372700226606,
+  "material": {
+    "file": "assets/world/underground/surfaces-32/zone-industrial-dense-periodic-material.png",
+    "sha256": "bdaf2f7696a042497f3efe9bdabc2dae646db1539f0aee4b1e262559256bf8b4"
+  },
+  "outputs": [
+    {
+      "file": "assets/world/underground/surfaces-32/zone-industrial-dense-512.png",
+      "sha256": "7e4fde233491890fae2caa6e61662a80924d2ae2c44b081fa685b23d09edf4a4",
+      "size": [
+        512,
+        256
+      ],
+      "uniformScale": 1.0
+    },
+    {
+      "file": "assets/world/underground/surfaces-32/zone-industrial-dense-256.png",
+      "sha256": "cea031da99a38ea5bd86b31fbd25bba9edeae92eea4eb05b047fbc000cc52a1f",
+      "size": [
+        256,
+        128
+      ],
+      "uniformScale": 0.5
+    },
+    {
+      "file": "assets/world/underground/surfaces-32/zone-industrial-dense-128.png",
+      "sha256": "b8aa05734066c76af73af91d7fce75dcfbe38ed5c09f1c515707f3a67f6a8b98",
+      "size": [
+        128,
+        64
+      ],
+      "uniformScale": 0.25
+    }
+  ],
+  "canonicalObjectSlot": 296,
+  "finalArtPassed": false,
+  "file": "assets/world/underground/surfaces-32/zone-industrial-dense-512.png",
+  "sha256": "7e4fde233491890fae2caa6e61662a80924d2ae2c44b081fa685b23d09edf4a4"
+}

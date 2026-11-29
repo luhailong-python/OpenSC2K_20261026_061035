@@ -1,0 +1,63 @@
+{
+  "schemaVersion": 1,
+  "assetId": "zone-residential-dense",
+  "artSource": "host_image",
+  "route": "derived-no-model-call",
+  "actualModel": null,
+  "actualQuality": null,
+  "nativeSource": {
+    "file": "assets/world/underground/batch-32/zone-residential-dense-native.png",
+    "sha256": "eb0eb5dad5a5825bd3531ec74807e2b1c30ce4ae369f48bee6f38524f5627e7d",
+    "generationRecord": "assets/world/underground/batch-32/zone-residential-dense-native.png.generation.json"
+  },
+  "operation": "Inscribed2:1 crop, uniform Lanczos downscale, exact integer isometric-lattice native-pixel translations and normalized Alpha-weighted overlap. No procedural surface RGB, no nonuniform warp, no new native detail. Tiny source corner markers may be omitted by the repeatable-material crop.",
+  "sourceCrop": [
+    54,
+    28,
+    1718,
+    860
+  ],
+  "sourceCropSize": [
+    1664,
+    832
+  ],
+  "uniformSourceScale": 0.46153846153846156,
+  "minimumMontageAlphaWeight": 0.7138347369639237,
+  "material": {
+    "file": "assets/world/underground/surfaces-32/zone-residential-dense-periodic-material.png",
+    "sha256": "e27396a90e03361a96ea16f96afe0e8d06f92ee2b2d8be55d46d2372df5ef338"
+  },
+  "outputs": [
+    {
+      "file": "assets/world/underground/surfaces-32/zone-residential-dense-512.png",
+      "sha256": "fc6c64d78f8f7673cdcf8beae80957d65c646fb31aef48a10e9cb9d182f0956f",
+      "size": [
+        512,
+        256
+      ],
+      "uniformScale": 1.0
+    },
+    {
+      "file": "assets/world/underground/surfaces-32/zone-residential-dense-256.png",
+      "sha256": "001d554ad7cb949b9e069a44c9fafe9b2ed9409d0d44ef0826bcfea3ca871cf5",
+      "size": [
+        256,
+        128
+      ],
+      "uniformScale": 0.5
+    },
+    {
+      "file": "assets/world/underground/surfaces-32/zone-residential-dense-128.png",
+      "sha256": "9ad7ecc14fcd3eb8c80ac095178c2bd231e6f98542d68734b67fa5922de59853",
+      "size": [
+        128,
+        64
+      ],
+      "uniformScale": 0.25
+    }
+  ],
+  "canonicalObjectSlot": 292,
+  "finalArtPassed": false,
+  "file": "assets/world/underground/surfaces-32/zone-residential-dense-256.png",
+  "sha256": "001d554ad7cb949b9e069a44c9fafe9b2ed9409d0d44ef0826bcfea3ca871cf5"
+}

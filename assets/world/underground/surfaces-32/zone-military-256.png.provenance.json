@@ -1,0 +1,63 @@
+{
+  "schemaVersion": 1,
+  "assetId": "zone-military",
+  "artSource": "host_image",
+  "route": "derived-no-model-call",
+  "actualModel": null,
+  "actualQuality": null,
+  "nativeSource": {
+    "file": "assets/world/underground/batch-32/zone-military-native.png",
+    "sha256": "0c42e8c032377b74966a9d1812f5cd171f2849d6abdd96127d974d54d664e8fd",
+    "generationRecord": "assets/world/underground/batch-32/zone-military-native.png.generation.json"
+  },
+  "operation": "Inscribed2:1 crop, uniform Lanczos downscale, exact integer isometric-lattice native-pixel translations and normalized Alpha-weighted overlap. No procedural surface RGB, no nonuniform warp, no new native detail. Tiny source corner markers may be omitted by the repeatable-material crop.",
+  "sourceCrop": [
+    42,
+    19,
+    1730,
+    863
+  ],
+  "sourceCropSize": [
+    1688,
+    844
+  ],
+  "uniformSourceScale": 0.4549763033175355,
+  "minimumMontageAlphaWeight": 0.7138347369639237,
+  "material": {
+    "file": "assets/world/underground/surfaces-32/zone-military-periodic-material.png",
+    "sha256": "6ecf11f42ab0af73e1a3fe212191e33a8d6ba27a07df3c3de8be4b9862e6dbd5"
+  },
+  "outputs": [
+    {
+      "file": "assets/world/underground/surfaces-32/zone-military-512.png",
+      "sha256": "c8f120750856f5089d71fb3c86465246601f7d7a1dde6faedce5e116916576cc",
+      "size": [
+        512,
+        256
+      ],
+      "uniformScale": 1.0
+    },
+    {
+      "file": "assets/world/underground/surfaces-32/zone-military-256.png",
+      "sha256": "4f6b985b566ebba1d9e7501a5bfa6be7129eca3068ff433b9e5104346e68cf1f",
+      "size": [
+        256,
+        128
+      ],
+      "uniformScale": 0.5
+    },
+    {
+      "file": "assets/world/underground/surfaces-32/zone-military-128.png",
+      "sha256": "a3f93f29ce975abf23528569aa5069c9bbff6a67b889d76970bb310133e4117d",
+      "size": [
+        128,
+        64
+      ],
+      "uniformScale": 0.25
+    }
+  ],
+  "canonicalObjectSlot": 297,
+  "finalArtPassed": false,
+  "file": "assets/world/underground/surfaces-32/zone-military-256.png",
+  "sha256": "4f6b985b566ebba1d9e7501a5bfa6be7129eca3068ff433b9e5104346e68cf1f"
+}

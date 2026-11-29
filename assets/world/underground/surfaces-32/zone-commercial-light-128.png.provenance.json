@@ -1,0 +1,63 @@
+{
+  "schemaVersion": 1,
+  "assetId": "zone-commercial-light",
+  "artSource": "host_image",
+  "route": "derived-no-model-call",
+  "actualModel": null,
+  "actualQuality": null,
+  "nativeSource": {
+    "file": "assets/world/underground/batch-32/zone-commercial-light-native.png",
+    "sha256": "543c55a9d4f89fd1f5d282a8852f87f1d40e88f4546374da80b1cbfd13fbbe7a",
+    "generationRecord": "assets/world/underground/batch-32/zone-commercial-light-native.png.generation.json"
+  },
+  "operation": "Inscribed2:1 crop, uniform Lanczos downscale, exact integer isometric-lattice native-pixel translations and normalized Alpha-weighted overlap. No procedural surface RGB, no nonuniform warp, no new native detail. Tiny source corner markers may be omitted by the repeatable-material crop.",
+  "sourceCrop": [
+    58,
+    33,
+    1714,
+    861
+  ],
+  "sourceCropSize": [
+    1656,
+    828
+  ],
+  "uniformSourceScale": 0.463768115942029,
+  "minimumMontageAlphaWeight": 0.7110045924950259,
+  "material": {
+    "file": "assets/world/underground/surfaces-32/zone-commercial-light-periodic-material.png",
+    "sha256": "6401e78b18defcadc677b6c73b280b5d786180720ab5b1ef3e433058067f40e2"
+  },
+  "outputs": [
+    {
+      "file": "assets/world/underground/surfaces-32/zone-commercial-light-512.png",
+      "sha256": "32ed325b8c5b2a03fa0271a4736e2703e33fd659ca149d9374b26f9397bb69e8",
+      "size": [
+        512,
+        256
+      ],
+      "uniformScale": 1.0
+    },
+    {
+      "file": "assets/world/underground/surfaces-32/zone-commercial-light-256.png",
+      "sha256": "e0f276cb9358d525249ce5f9648f1d63815dc210c088e7cfabb0c5c1bec56b53",
+      "size": [
+        256,
+        128
+      ],
+      "uniformScale": 0.5
+    },
+    {
+      "file": "assets/world/underground/surfaces-32/zone-commercial-light-128.png",
+      "sha256": "d9e8a65af4655283e9ff2c21670a17ca25e24ba3cf4a8e4ff67993d97f32c41e",
+      "size": [
+        128,
+        64
+      ],
+      "uniformScale": 0.25
+    }
+  ],
+  "canonicalObjectSlot": 293,
+  "finalArtPassed": false,
+  "file": "assets/world/underground/surfaces-32/zone-commercial-light-128.png",
+  "sha256": "d9e8a65af4655283e9ff2c21670a17ca25e24ba3cf4a8e4ff67993d97f32c41e"
+}

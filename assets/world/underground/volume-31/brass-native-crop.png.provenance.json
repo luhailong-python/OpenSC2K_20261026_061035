@@ -1,0 +1,25 @@
+{
+  "schemaVersion": 1,
+  "file": "assets/world/underground/volume-31/brass-native-crop.png",
+  "sha256": "a1e2e450a714ef2dc13dc4621c05d1197eb99ca7410737cc7da7dbf96d5a9d33",
+  "artSource": "host_image",
+  "actualModel": null,
+  "actualQuality": null,
+  "route": "native-pixel-material-crop-no-model-call",
+  "nativeSource": {
+    "file": "assets/world/underground/batch-31/xund-10-native.png",
+    "sha256": "6ecbfc0b2dd532de59ecd66ef4a1644c7012d5271766f8a3fdfbe1855b1ad365",
+    "generationRecord": "assets/world/underground/batch-31/xund-10-native.png.generation.json"
+  },
+  "operation": "Byte-exact RGB native interior crop; Alpha made255 for opaque3D material; no resize, procedural RGB, recoloring or new native detail.",
+  "crop": [
+    645,
+    573,
+    653,
+    581
+  ],
+  "sourceAlphaRange": [
+    252,
+    253
+  ]
+}

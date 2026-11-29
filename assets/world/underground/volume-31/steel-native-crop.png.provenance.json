@@ -1,0 +1,25 @@
+{
+  "schemaVersion": 1,
+  "file": "assets/world/underground/volume-31/steel-native-crop.png",
+  "sha256": "bf7cdca4d8965f4f1fb7f9588968fa94a47a2c7a124ad242c028dd7bb5eadb30",
+  "artSource": "host_image",
+  "actualModel": null,
+  "actualQuality": null,
+  "route": "native-pixel-material-crop-no-model-call",
+  "nativeSource": {
+    "file": "assets/world/underground/batch-31/xund-01-native.png",
+    "sha256": "1b6e326f5432750ee2c5601b4d2157111002053df1b910dbd11188724eb930b8",
+    "generationRecord": "assets/world/underground/batch-31/xund-01-native.png.generation.json"
+  },
+  "operation": "Byte-exact RGB native interior crop; Alpha made255 for opaque3D material; no resize, procedural RGB, recoloring or new native detail.",
+  "crop": [
+    999,
+    372,
+    1001,
+    374
+  ],
+  "sourceAlphaRange": [
+    252,
+    252
+  ]
+}

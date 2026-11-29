@@ -1,0 +1,25 @@
+{
+  "schemaVersion": 1,
+  "file": "assets/world/underground/volume-31/steeldark-native-crop.png",
+  "sha256": "cb5baec1fe8951b627173e7eb40b4d8fb8845bf7b2d91bfb3c99c601f95511d3",
+  "artSource": "host_image",
+  "actualModel": null,
+  "actualQuality": null,
+  "route": "native-pixel-material-crop-no-model-call",
+  "nativeSource": {
+    "file": "assets/world/underground/batch-31/xund-01-native.png",
+    "sha256": "1b6e326f5432750ee2c5601b4d2157111002053df1b910dbd11188724eb930b8",
+    "generationRecord": "assets/world/underground/batch-31/xund-01-native.png.generation.json"
+  },
+  "operation": "Byte-exact RGB native interior crop; Alpha made255 for opaque3D material; no resize, procedural RGB, recoloring or new native detail.",
+  "crop": [
+    972,
+    390,
+    980,
+    398
+  ],
+  "sourceAlphaRange": [
+    253,
+    253
+  ]
+}

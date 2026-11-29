@@ -1,0 +1,63 @@
+{
+  "schemaVersion": 1,
+  "assetId": "zone-industrial-light",
+  "artSource": "host_image",
+  "route": "derived-no-model-call",
+  "actualModel": null,
+  "actualQuality": null,
+  "nativeSource": {
+    "file": "assets/world/underground/batch-32/zone-industrial-light-native.png",
+    "sha256": "533bda7134b4a7046a96731255767e91b140024167c841786617eacd88f84923",
+    "generationRecord": "assets/world/underground/batch-32/zone-industrial-light-native.png.generation.json"
+  },
+  "operation": "Inscribed2:1 crop, uniform Lanczos downscale, exact integer isometric-lattice native-pixel translations and normalized Alpha-weighted overlap. No procedural surface RGB, no nonuniform warp, no new native detail. Tiny source corner markers may be omitted by the repeatable-material crop.",
+  "sourceCrop": [
+    52,
+    25,
+    1720,
+    859
+  ],
+  "sourceCropSize": [
+    1668,
+    834
+  ],
+  "uniformSourceScale": 0.460431654676259,
+  "minimumMontageAlphaWeight": 0.7138372700226606,
+  "material": {
+    "file": "assets/world/underground/surfaces-32/zone-industrial-light-periodic-material.png",
+    "sha256": "78dc8ebdde5b99be1fe1756b560eaff6eccbda0aa5e2527a9f9c4c155c9c2c2b"
+  },
+  "outputs": [
+    {
+      "file": "assets/world/underground/surfaces-32/zone-industrial-light-512.png",
+      "sha256": "532d6b9456dc745411fd110fc4cbbc575c8f742953f20662ceba996f49d1294f",
+      "size": [
+        512,
+        256
+      ],
+      "uniformScale": 1.0
+    },
+    {
+      "file": "assets/world/underground/surfaces-32/zone-industrial-light-256.png",
+      "sha256": "bda9d4f7953a189648a89f41c64cd555b3de50b81f8e1c367cdb4a67170a4dfe",
+      "size": [
+        256,
+        128
+      ],
+      "uniformScale": 0.5
+    },
+    {
+      "file": "assets/world/underground/surfaces-32/zone-industrial-light-128.png",
+      "sha256": "a1411915a7c6d679906afb5d3b80d525aa596a56eb8206051bc787c52d8b1f7f",
+      "size": [
+        128,
+        64
+      ],
+      "uniformScale": 0.25
+    }
+  ],
+  "canonicalObjectSlot": 295,
+  "finalArtPassed": false,
+  "file": "assets/world/underground/surfaces-32/zone-industrial-light-256.png",
+  "sha256": "bda9d4f7953a189648a89f41c64cd555b3de50b81f8e1c367cdb4a67170a4dfe"
+}

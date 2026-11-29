@@ -1,0 +1,63 @@
+{
+  "schemaVersion": 1,
+  "assetId": "zone-residential-light",
+  "artSource": "host_image",
+  "route": "derived-no-model-call",
+  "actualModel": null,
+  "actualQuality": null,
+  "nativeSource": {
+    "file": "assets/world/underground/batch-32/zone-residential-light-native.png",
+    "sha256": "16a085e29b4036a7d92fb8d348bb27bd33f3ad7705f993ba53ab27264c74611c",
+    "generationRecord": "assets/world/underground/batch-32/zone-residential-light-native.png.generation.json"
+  },
+  "operation": "Inscribed2:1 crop, uniform Lanczos downscale, exact integer isometric-lattice native-pixel translations and normalized Alpha-weighted overlap. No procedural surface RGB, no nonuniform warp, no new native detail. Tiny source corner markers may be omitted by the repeatable-material crop.",
+  "sourceCrop": [
+    58,
+    32,
+    1714,
+    860
+  ],
+  "sourceCropSize": [
+    1656,
+    828
+  ],
+  "uniformSourceScale": 0.463768115942029,
+  "minimumMontageAlphaWeight": 0.7138347369639237,
+  "material": {
+    "file": "assets/world/underground/surfaces-32/zone-residential-light-periodic-material.png",
+    "sha256": "1094a8d876a2c6cb5d2f4128eb17b575e8d7c5940855e82b4e50409f70394480"
+  },
+  "outputs": [
+    {
+      "file": "assets/world/underground/surfaces-32/zone-residential-light-512.png",
+      "sha256": "13d52ca253cb971d137d041f1c3da7430f8d6b52ded80ad5864e9d82af49c1d5",
+      "size": [
+        512,
+        256
+      ],
+      "uniformScale": 1.0
+    },
+    {
+      "file": "assets/world/underground/surfaces-32/zone-residential-light-256.png",
+      "sha256": "6ee2bb201818c5486389784797112a7fb68d4e8de79e52b419b1506e2bd143cf",
+      "size": [
+        256,
+        128
+      ],
+      "uniformScale": 0.5
+    },
+    {
+      "file": "assets/world/underground/surfaces-32/zone-residential-light-128.png",
+      "sha256": "316860025f75dd36a9dc8d22f247f0b952c42a169228af17ebda2beba844fbe5",
+      "size": [
+        128,
+        64
+      ],
+      "uniformScale": 0.25
+    }
+  ],
+  "canonicalObjectSlot": 291,
+  "finalArtPassed": false,
+  "file": "assets/world/underground/surfaces-32/zone-residential-light-256.png",
+  "sha256": "6ee2bb201818c5486389784797112a7fb68d4e8de79e52b419b1506e2bd143cf"
+}

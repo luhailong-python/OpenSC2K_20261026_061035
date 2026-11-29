@@ -1,0 +1,25 @@
+{
+  "schemaVersion": 1,
+  "file": "assets/world/underground/volume-31/concrete-native-crop.png",
+  "sha256": "8b21c362ef0ffefed8b8da4c861cf5653cf053e398d4eb28e5eccdc7a0b3a946",
+  "artSource": "host_image",
+  "actualModel": null,
+  "actualQuality": null,
+  "route": "native-pixel-material-crop-no-model-call",
+  "nativeSource": {
+    "file": "assets/world/underground/batch-31/xund-01-native.png",
+    "sha256": "1b6e326f5432750ee2c5601b4d2157111002053df1b910dbd11188724eb930b8",
+    "generationRecord": "assets/world/underground/batch-31/xund-01-native.png.generation.json"
+  },
+  "operation": "Byte-exact RGB native interior crop; Alpha made255 for opaque3D material; no resize, procedural RGB, recoloring or new native detail.",
+  "crop": [
+    1030,
+    428,
+    1042,
+    440
+  ],
+  "sourceAlphaRange": [
+    253,
+    253
+  ]
+}

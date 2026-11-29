@@ -1,0 +1,38 @@
+{
+  "schemaVersion": 1,
+  "file": "assets/world/underground/volume-31/ivory-native-crop.png",
+  "sha256": "9991cef0ad197d36493e77a26a56d992be57c6e87f99c173c2311a39475cf769",
+  "artSource": "host_image",
+  "actualModel": null,
+  "actualQuality": null,
+  "route": "native-pixel-material-extraction-no-model-call",
+  "nativeSource": {
+    "file": "assets/world/underground/batch-31/xund-10-native.png",
+    "sha256": "6ecbfc0b2dd532de59ecd66ef4a1644c7012d5271766f8a3fdfbe1855b1ad365",
+    "generationRecord": "assets/world/underground/batch-31/xund-10-native.png.generation.json"
+  },
+  "operation": "One uniform1:1rotation of the actual native straight pipe to extract its painted cylindrical material, then rectangular crop; source interior Alpha made255 for opaque3D material. No invented RGB, nonuniform PNG warp, texture enlargement or newAI original.",
+  "sourceToAlignedAffine": [
+    [
+      0.8980275757606156,
+      -0.43993916985591514,
+      636.5836878050613
+    ],
+    [
+      0.43993916985591514,
+      0.8980275757606156,
+      -592.4073955999006
+    ]
+  ],
+  "alignedCrop": [
+    662,
+    214,
+    677,
+    302
+  ],
+  "uniformScale": 1,
+  "sourceAlphaRange": [
+    252,
+    253
+  ]
+}
