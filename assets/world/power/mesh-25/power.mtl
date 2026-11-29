@@ -1,0 +1,15 @@
+newmtl ground
+Kd 1 1 1
+illum 0
+map_Kd ../../terrain/mesh/grass-native-periodic.png
+
+newmtl pole
+Kd 1 1 1
+illum 0
+map_Kd pole-native-cutout.png
+map_d pole-native-cutout.png
+
+newmtl cable
+Kd 1 1 1
+illum 0
+map_Kd cable-native-material.png

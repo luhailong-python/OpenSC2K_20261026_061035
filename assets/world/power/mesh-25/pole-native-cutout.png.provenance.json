@@ -1,0 +1,193 @@
+{
+  "schemaVersion": 1,
+  "file": "assets/world/power/mesh-25/pole-native-cutout.png",
+  "sha256": "cd0537ef1725b8e716f2e33dc967c49e2fee31c901cd9cd061671aadb1237a89",
+  "nativeSource": {
+    "file": "assets/world/power/batch-25/xbld-1c-native.png",
+    "sha256": "aacd33928e74c69da1a7933f8f006efaacbf5051e1f68361f9f6af0009274de0",
+    "generationRecord": "assets/world/power/batch-25/xbld-1c-native.png.generation.json"
+  },
+  "route": "derived-no-model-call",
+  "artSource": "host_image",
+  "actualModel": null,
+  "actualQuality": null,
+  "operation": "Alpha-only observed native pole polygon, grass-color Alpha removal in holes, lower stem single color run through887 plus7px Alpha opening to remove leaf spikes, largest connected pole component seeded887,325, exact248x452 crop. RetainedRGB equals source byte-for-byte. No native resize/repaint.",
+  "sourceCrop": [
+    766,
+    100,
+    1014,
+    552
+  ],
+  "sourceRootXY": [
+    887.0,
+    540.0
+  ],
+  "poleRootXYInCrop": [
+    121.0,
+    440.0
+  ],
+  "sourceAlphaPolygonXY": [
+    [
+      873,
+      106
+    ],
+    [
+      903,
+      106
+    ],
+    [
+      912,
+      150
+    ],
+    [
+      968,
+      126
+    ],
+    [
+      971,
+      109
+    ],
+    [
+      990,
+      109
+    ],
+    [
+      1004,
+      128
+    ],
+    [
+      1006,
+      172
+    ],
+    [
+      982,
+      189
+    ],
+    [
+      929,
+      202
+    ],
+    [
+      927,
+      216
+    ],
+    [
+      957,
+      223
+    ],
+    [
+      959,
+      214
+    ],
+    [
+      978,
+      214
+    ],
+    [
+      987,
+      236
+    ],
+    [
+      985,
+      268
+    ],
+    [
+      969,
+      286
+    ],
+    [
+      916,
+      302
+    ],
+    [
+      914,
+      537
+    ],
+    [
+      904,
+      548
+    ],
+    [
+      868,
+      548
+    ],
+    [
+      857,
+      536
+    ],
+    [
+      858,
+      304
+    ],
+    [
+      800,
+      288
+    ],
+    [
+      785,
+      270
+    ],
+    [
+      785,
+      235
+    ],
+    [
+      792,
+      219
+    ],
+    [
+      813,
+      219
+    ],
+    [
+      818,
+      238
+    ],
+    [
+      846,
+      222
+    ],
+    [
+      848,
+      206
+    ],
+    [
+      791,
+      187
+    ],
+    [
+      774,
+      171
+    ],
+    [
+      773,
+      129
+    ],
+    [
+      780,
+      110
+    ],
+    [
+      800,
+      110
+    ],
+    [
+      812,
+      130
+    ],
+    [
+      812,
+      152
+    ],
+    [
+      859,
+      171
+    ],
+    [
+      864,
+      125
+    ]
+  ],
+  "retainedRgbEqualsNative": true,
+  "visualReviewRequired": true
+}

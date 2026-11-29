@@ -1,0 +1,30 @@
+{
+  "schemaVersion": 1,
+  "assetId": "unpowered-marker386",
+  "file": "assets/world/power-markers/unpowered-386-small.png",
+  "sha256": "73dfbf0141e51b9ba48223033e864afb359a15da05c229449cf57241fb2e2fe8",
+  "artSource": "host_image-derived+code-semantic-overlay",
+  "route": "derived-no-model-call",
+  "newNativeAIOriginal": false,
+  "actualModel": null,
+  "actualQuality": null,
+  "nativeSource": {
+    "file": "assets/icons/power.png",
+    "sha256": "53486b13ca1fb805d88bf62a093e69fbeff689e100fb557f37b3640e563f09d9",
+    "provenance": "assets/icons/power.png.provenance.json",
+    "originalNativeAtlasGenerationRecord": "assets/atlases/construction.png.generation.json"
+  },
+  "operation": "Uniform Lanczos reduction of the existing native power icon; separate cinnabar prohibition ring/slash with ivory contrast border alpha-composited. No recolor, desaturation or redraw of native RGB.",
+  "nativeBase": {
+    "file": "assets/world/power-markers/power-native-base-small.png",
+    "sha256": "cc88b047811d5d42700448fcfed68e398fc6ae6689f96fd1ab2f61aa2cbb76d1"
+  },
+  "semanticOverlay": {
+    "file": "assets/world/power-markers/unpowered-semantic-overlay-small.png",
+    "sha256": "ca3c41553cb5fc59e4188fac58d003f6697ad367efa020f7715bb03bfd184039"
+  },
+  "anchorTopLeftXY": [
+    12.0,
+    24
+  ]
+}

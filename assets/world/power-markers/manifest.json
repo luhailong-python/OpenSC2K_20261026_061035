@@ -1,0 +1,231 @@
+{
+  "schemaVersion": 1,
+  "createdAt": "2026-11-12T09:09:32.921498+00:00",
+  "scope": "One auxiliary source Sprite386, outside the354canonical logical-slot list. Distinct unpowered warning; not a normal power category icon or new building.",
+  "assetId": "unpowered-marker386",
+  "sourceOffset": 386,
+  "artSource": "host_image-derived+code-semantic-overlay",
+  "nativeSource": {
+    "file": "assets/icons/power.png",
+    "sha256": "53486b13ca1fb805d88bf62a093e69fbeff689e100fb557f37b3640e563f09d9",
+    "provenance": "assets/icons/power.png.provenance.json",
+    "originalNativeAtlasGenerationRecord": "assets/atlases/construction.png.generation.json"
+  },
+  "outputs": [
+    {
+      "view": "large",
+      "sourceSpriteId": 1386,
+      "file": "assets/world/power-markers/unpowered-386-large.png",
+      "sha256": "987422d7933d064e2f34452173131e55c420f77ae3020adc44afa67bc7dbd8d9",
+      "size": [
+        96,
+        96
+      ],
+      "nativeUniformScale": 0.25,
+      "anchorTopLeftXY": [
+        48.0,
+        96
+      ],
+      "unityPivotBottomLeftUV": [
+        0.5,
+        0
+      ],
+      "nativeBase": {
+        "file": "assets/world/power-markers/power-native-base-large.png",
+        "sha256": "2ec810345dedbf6fd094191f9b941704b5557c39aa793f74dd8ac972ca782881"
+      },
+      "semanticOverlay": {
+        "file": "assets/world/power-markers/unpowered-semantic-overlay-large.png",
+        "sha256": "fc3fd39278dfcf23c420413315d6785270ce8d9cf2a4b51033a626b264a7d69c"
+      },
+      "artProductionAccepted": true
+    },
+    {
+      "view": "medium",
+      "sourceSpriteId": 886,
+      "file": "assets/world/power-markers/unpowered-386-medium.png",
+      "sha256": "605c74bfcd3aa89166587b707ccb15d2978521af6e7311dd2e0cac6c9078fe02",
+      "size": [
+        48,
+        48
+      ],
+      "nativeUniformScale": 0.125,
+      "anchorTopLeftXY": [
+        24.0,
+        48
+      ],
+      "unityPivotBottomLeftUV": [
+        0.5,
+        0
+      ],
+      "nativeBase": {
+        "file": "assets/world/power-markers/power-native-base-medium.png",
+        "sha256": "a5bf24d0b1aeac50818d6c794a4abf6ae27ee8b41c79b9067a5a61af4e9ecff7"
+      },
+      "semanticOverlay": {
+        "file": "assets/world/power-markers/unpowered-semantic-overlay-medium.png",
+        "sha256": "e7421dde3f8c6b4ba036aca85688813bfe337d59edb91a857b3700118d6bf607"
+      },
+      "artProductionAccepted": true
+    },
+    {
+      "view": "small",
+      "sourceSpriteId": 386,
+      "file": "assets/world/power-markers/unpowered-386-small.png",
+      "sha256": "73dfbf0141e51b9ba48223033e864afb359a15da05c229449cf57241fb2e2fe8",
+      "size": [
+        24,
+        24
+      ],
+      "nativeUniformScale": 0.0625,
+      "anchorTopLeftXY": [
+        12.0,
+        24
+      ],
+      "unityPivotBottomLeftUV": [
+        0.5,
+        0
+      ],
+      "nativeBase": {
+        "file": "assets/world/power-markers/power-native-base-small.png",
+        "sha256": "cc88b047811d5d42700448fcfed68e398fc6ae6689f96fd1ab2f61aa2cbb76d1"
+      },
+      "semanticOverlay": {
+        "file": "assets/world/power-markers/unpowered-semantic-overlay-small.png",
+        "sha256": "ca3c41553cb5fc59e4188fac58d003f6697ad367efa020f7715bb03bfd184039"
+      },
+      "artProductionAccepted": true
+    }
+  ],
+  "sourceMapping": {
+    "painter": {
+      "file": "reference/OpenSC2K/native/core/render/src/painter.rs",
+      "sha256": "1f95337718a86f82d4c977597ffb3d3994fef81ca51237abd23c2ffbcd77d59f",
+      "constantLine": 34,
+      "conditionLines": [
+        260,
+        261
+      ],
+      "placementLines": [
+        262,
+        270
+      ]
+    },
+    "flags": {
+      "file": "reference/OpenSC2K/native/core/render/src/ids.rs",
+      "sha256": "025eeb70b9a5c23e795ee2cad66dc4343fb71d34b7e7d88977abbf0036998d1a",
+      "POWERED": "0x40",
+      "POWERABLE": "0x80",
+      "POWER_MASK": "0xc0"
+    },
+    "drawCondition": "buildingId>=tiles::DEVELOPED_FIRST && buildingAnchor && (flags & 0xc0)==0x80",
+    "notShownFor": [
+      "not developed",
+      "not powerable",
+      "powerable and powered"
+    ],
+    "spriteFlip": false,
+    "animationFrames": 1,
+    "placement": {
+      "anchor": "bottom center of the marker canvas on the building baseline",
+      "sourceTopLeft": "x=sx+buildingSpriteWidth/2-markerWidth/2; y=buildingBaseline-markerHeight",
+      "overlayPivotPlacement": "x=sx+buildingSpriteWidth/2; y=buildingBaseline",
+      "unityPivotBottomLeftUV": [
+        0.5,
+        0
+      ],
+      "extraVerticalOffsetPx": 0,
+      "afterBuildingDraw": true
+    }
+  },
+  "semanticOverlay": {
+    "meaning": "No electricity / unpowered",
+    "ringAndSlashRGBA": [
+      184,
+      54,
+      41,
+      255
+    ],
+    "contrastBorderRGBA": [
+      255,
+      244,
+      213,
+      255
+    ],
+    "nativeRGBRedrawn": false,
+    "generatedGlowAdded": false
+  },
+  "checks": [
+    {
+      "view": "large",
+      "transparentAlphaPixels": 3987,
+      "significantCanvasEdgeContacts": 0,
+      "nativeRGBAUnchangedWhereSemanticOverlayAlphaZero": true,
+      "semanticRedPixelCount": 1398,
+      "centerSlashClearlyRed": true
+    },
+    {
+      "view": "medium",
+      "transparentAlphaPixels": 880,
+      "significantCanvasEdgeContacts": 0,
+      "nativeRGBAUnchangedWhereSemanticOverlayAlphaZero": true,
+      "semanticRedPixelCount": 294,
+      "centerSlashClearlyRed": true
+    },
+    {
+      "view": "small",
+      "transparentAlphaPixels": 148,
+      "significantCanvasEdgeContacts": 0,
+      "nativeRGBAUnchangedWhereSemanticOverlayAlphaZero": true,
+      "semanticRedPixelCount": 52,
+      "centerSlashClearlyRed": true
+    }
+  ],
+  "stateTruthTable": [
+    {
+      "developed": false,
+      "flagsHex": "0x80",
+      "draw": false
+    },
+    {
+      "developed": true,
+      "flagsHex": "0x00",
+      "draw": false
+    },
+    {
+      "developed": true,
+      "flagsHex": "0x40",
+      "draw": false
+    },
+    {
+      "developed": true,
+      "flagsHex": "0x80",
+      "draw": true
+    },
+    {
+      "developed": true,
+      "flagsHex": "0xc0",
+      "draw": false
+    },
+    {
+      "developed": true,
+      "flagsHex": "0x81",
+      "draw": true
+    }
+  ],
+  "visualReview": {
+    "completed": true,
+    "reviewedAt": "2026-11-12T09:11:17.132245+00:00",
+    "file": "previews/world-unpowered-marker386-contact.png",
+    "sha256": "b9bb413ab384efd904825fe037c8b08f154c1992aa718aaa2a4148b750628013",
+    "evidence": "Actual96/48/24pixel normal-versus-unpowered comparison viewed on ivory and dark-jade backgrounds. Cinnabar ring/slash is visible at all three sizes and cannot be mistaken for the normal power category icon."
+  },
+  "artProductionAccepted": true,
+  "remainingArtFindings": [],
+  "runtimeVerified": false,
+  "runtimeRemaining": [
+    "Source draw-condition and anchor implementation in target engine not integrated."
+  ],
+  "preferredFile": "assets/world/power-markers/unpowered-386-large.png",
+  "preferredSha256": "987422d7933d064e2f34452173131e55c420f77ae3020adc44afa67bc7dbd8d9"
+}

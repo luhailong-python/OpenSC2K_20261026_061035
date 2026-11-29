@@ -1,0 +1,26 @@
+{
+  "schemaVersion": 1,
+  "file": "assets/world/power/mesh-25/cable-native-material.png",
+  "sha256": "6b8d0fbf8d3835cd8cf1d965d28e5c70d13bcc9ff196f06847366bc072e79383",
+  "nativeSource": {
+    "file": "assets/world/power/batch-25/xbld-1c-native.png",
+    "sha256": "aacd33928e74c69da1a7933f8f006efaacbf5051e1f68361f9f6af0009274de0",
+    "generationRecord": "assets/world/power/batch-25/xbld-1c-native.png.generation.json"
+  },
+  "route": "derived-no-model-call",
+  "artSource": "host_image",
+  "actualModel": null,
+  "actualQuality": null,
+  "operation": "One actual graphite cable RGB pixel selected from the native image; exactRGB retained,Alpha normalized255 for an opaque3D cable material. This color sampler adds no native detail.",
+  "sourcePixelXY": [
+    1228,
+    44
+  ],
+  "sourceRgba": [
+    38,
+    39,
+    44,
+    255
+  ],
+  "newNativeImage": false
+}
