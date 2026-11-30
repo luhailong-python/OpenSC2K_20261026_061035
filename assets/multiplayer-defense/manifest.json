@@ -1,0 +1,778 @@
+{
+  "schemaVersion": 1,
+  "packName": "yunjian-multiplayer-defense-ui",
+  "generatedAtUtc": "2026-11-30T06:23:43.785127+00:00",
+  "totalPngCount": 44,
+  "uiAssets": [
+    {
+      "id": "avatar_01",
+      "category": "mp-avatars",
+      "width": 384,
+      "height": 384,
+      "borderLeftBottomRightTop": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "pivot": [
+        0.5,
+        0.5
+      ],
+      "file": "assets/multiplayer-defense/avatars/avatar_01.png",
+      "sha256": "e1798f722c8dd544da65338f756df1bd031fe9a29c7fe4d6f5456416c8c70ccf"
+    },
+    {
+      "id": "avatar_02",
+      "category": "mp-avatars",
+      "width": 384,
+      "height": 384,
+      "borderLeftBottomRightTop": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "pivot": [
+        0.5,
+        0.5
+      ],
+      "file": "assets/multiplayer-defense/avatars/avatar_02.png",
+      "sha256": "7d592f5f54a69a27a067e3c1e4cdf9f36f36f7495900069c7ec91548b66fdeda"
+    },
+    {
+      "id": "avatar_03",
+      "category": "mp-avatars",
+      "width": 384,
+      "height": 384,
+      "borderLeftBottomRightTop": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "pivot": [
+        0.5,
+        0.5
+      ],
+      "file": "assets/multiplayer-defense/avatars/avatar_03.png",
+      "sha256": "e43ccc4995532b966c46067432e8e251dc73f35ad4ad2f69e887a24d12151999"
+    },
+    {
+      "id": "avatar_04",
+      "category": "mp-avatars",
+      "width": 384,
+      "height": 384,
+      "borderLeftBottomRightTop": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "pivot": [
+        0.5,
+        0.5
+      ],
+      "file": "assets/multiplayer-defense/avatars/avatar_04.png",
+      "sha256": "e08b7557295fabc09a91bb43d2ed37dc37d674520df1254027dcca98a0dd8258"
+    },
+    {
+      "id": "avatar_05",
+      "category": "mp-avatars",
+      "width": 384,
+      "height": 384,
+      "borderLeftBottomRightTop": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "pivot": [
+        0.5,
+        0.5
+      ],
+      "file": "assets/multiplayer-defense/avatars/avatar_05.png",
+      "sha256": "175f23e304fc18f7f6109b629f8309c11174b1c2def47f69e06e74d59ccb8999"
+    },
+    {
+      "id": "avatar_06",
+      "category": "mp-avatars",
+      "width": 384,
+      "height": 384,
+      "borderLeftBottomRightTop": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "pivot": [
+        0.5,
+        0.5
+      ],
+      "file": "assets/multiplayer-defense/avatars/avatar_06.png",
+      "sha256": "6ef5b6c4e48b44e600ed5e639cc18c37fb99f2e2152bcdd5acb0eb3af93d28e6"
+    },
+    {
+      "id": "avatar_07",
+      "category": "mp-avatars",
+      "width": 384,
+      "height": 384,
+      "borderLeftBottomRightTop": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "pivot": [
+        0.5,
+        0.5
+      ],
+      "file": "assets/multiplayer-defense/avatars/avatar_07.png",
+      "sha256": "4bd99c100f02059acda8b8827686b02de0dd6e2db126d8f4f9d50a348872d1a3"
+    },
+    {
+      "id": "avatar_08",
+      "category": "mp-avatars",
+      "width": 384,
+      "height": 384,
+      "borderLeftBottomRightTop": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "pivot": [
+        0.5,
+        0.5
+      ],
+      "file": "assets/multiplayer-defense/avatars/avatar_08.png",
+      "sha256": "a2ec8ae84103ca5a1b36aeaf7c9303006426a9dc13c11a79ef685b56c9000282"
+    },
+    {
+      "id": "avatar_frame_commander",
+      "category": "mp-avatars",
+      "width": 384,
+      "height": 384,
+      "borderLeftBottomRightTop": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "pivot": [
+        0.5,
+        0.5
+      ],
+      "file": "assets/multiplayer-defense/avatars/avatar_frame_commander.png",
+      "sha256": "6378423ea3830bdf92265e7a87dd8e985b80a7bfd7ebff7dc745ec9330603bcc"
+    },
+    {
+      "id": "avatar_frame_owner",
+      "category": "mp-avatars",
+      "width": 384,
+      "height": 384,
+      "borderLeftBottomRightTop": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "pivot": [
+        0.5,
+        0.5
+      ],
+      "file": "assets/multiplayer-defense/avatars/avatar_frame_owner.png",
+      "sha256": "5068965870a5c66f25ed4e93d4d2d83311db13e1697233e29be4a5b3f0a76b54"
+    },
+    {
+      "id": "avatar_frame_visitor",
+      "category": "mp-avatars",
+      "width": 384,
+      "height": 384,
+      "borderLeftBottomRightTop": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "pivot": [
+        0.5,
+        0.5
+      ],
+      "file": "assets/multiplayer-defense/avatars/avatar_frame_visitor.png",
+      "sha256": "84e7d09c39672af94b88725edcd42413e377582613b3e03c86a398197598fda5"
+    },
+    {
+      "id": "mp_alliance",
+      "category": "mp-icons",
+      "width": 384,
+      "height": 384,
+      "borderLeftBottomRightTop": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "pivot": [
+        0.5,
+        0.5
+      ],
+      "file": "assets/multiplayer-defense/icons/mp_alliance.png",
+      "sha256": "070ed3800ab2753069b5c102956afe702bd752135d28e8398fc80cf63e4d783e"
+    },
+    {
+      "id": "mp_chat",
+      "category": "mp-icons",
+      "width": 384,
+      "height": 384,
+      "borderLeftBottomRightTop": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "pivot": [
+        0.5,
+        0.5
+      ],
+      "file": "assets/multiplayer-defense/icons/mp_chat.png",
+      "sha256": "09befbb11ddb286f0e11daee393c04bebf47a8b89888dfc182a09cc4d1b25b09"
+    },
+    {
+      "id": "mp_defense_battle",
+      "category": "mp-icons",
+      "width": 384,
+      "height": 384,
+      "borderLeftBottomRightTop": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "pivot": [
+        0.5,
+        0.5
+      ],
+      "file": "assets/multiplayer-defense/icons/mp_defense_battle.png",
+      "sha256": "bc7ffe0d76aaac1e6242e91e40b0b53f68cbbceeb3e9eb88c88bd2712eba151e"
+    },
+    {
+      "id": "mp_friends",
+      "category": "mp-icons",
+      "width": 384,
+      "height": 384,
+      "borderLeftBottomRightTop": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "pivot": [
+        0.5,
+        0.5
+      ],
+      "file": "assets/multiplayer-defense/icons/mp_friends.png",
+      "sha256": "ff7664333d070579afcac4ebee2e2e994421e3f15dfe12a9466f95e7b677c3b9"
+    },
+    {
+      "id": "mp_rank",
+      "category": "mp-icons",
+      "width": 384,
+      "height": 384,
+      "borderLeftBottomRightTop": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "pivot": [
+        0.5,
+        0.5
+      ],
+      "file": "assets/multiplayer-defense/icons/mp_rank.png",
+      "sha256": "25b17d2f3f6001f4cf9a87b42cab94faa80bf21a3eed547917f9532617ee23fa"
+    },
+    {
+      "id": "mp_trade_market",
+      "category": "mp-icons",
+      "width": 384,
+      "height": 384,
+      "borderLeftBottomRightTop": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "pivot": [
+        0.5,
+        0.5
+      ],
+      "file": "assets/multiplayer-defense/icons/mp_trade_market.png",
+      "sha256": "29ba0b62b2b820198db7ca5f363e8a2e9a25ad8ec9d77fb004963d30af0a69a9"
+    },
+    {
+      "id": "mp_visit_city",
+      "category": "mp-icons",
+      "width": 384,
+      "height": 384,
+      "borderLeftBottomRightTop": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "pivot": [
+        0.5,
+        0.5
+      ],
+      "file": "assets/multiplayer-defense/icons/mp_visit_city.png",
+      "sha256": "ab3e09c746754039c1026910bc6dd237018d355188e386983e01c111826d5c46"
+    },
+    {
+      "id": "mp_world_map",
+      "category": "mp-icons",
+      "width": 384,
+      "height": 384,
+      "borderLeftBottomRightTop": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "pivot": [
+        0.5,
+        0.5
+      ],
+      "file": "assets/multiplayer-defense/icons/mp_world_map.png",
+      "sha256": "8c5293bc40e17b1f0dd0cdb582313ac9e0bf16545c28a7a49b6b614c37d695ef"
+    },
+    {
+      "id": "city_pin_lv1",
+      "category": "mp-worldmap",
+      "width": 256,
+      "height": 256,
+      "borderLeftBottomRightTop": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "pivot": [
+        0.5,
+        0.0625
+      ],
+      "file": "assets/multiplayer-defense/worldmap/city_pin_lv1.png",
+      "sha256": "7085df93970ed60c7db1fdbcf546dde6c26f5e51198535cb3bbd7604a7a35c59"
+    },
+    {
+      "id": "city_pin_lv2",
+      "category": "mp-worldmap",
+      "width": 256,
+      "height": 256,
+      "borderLeftBottomRightTop": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "pivot": [
+        0.5,
+        0.0625
+      ],
+      "file": "assets/multiplayer-defense/worldmap/city_pin_lv2.png",
+      "sha256": "5a5e48a0b40ba6f0e9734194ad605783acef911b23fbb785a6be12cc78a8949e"
+    },
+    {
+      "id": "city_pin_lv3",
+      "category": "mp-worldmap",
+      "width": 256,
+      "height": 256,
+      "borderLeftBottomRightTop": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "pivot": [
+        0.5,
+        0.0625
+      ],
+      "file": "assets/multiplayer-defense/worldmap/city_pin_lv3.png",
+      "sha256": "260276bde0a1f17e706a5cb82aca72b983c86d114b9111ab1209cc43ad565d5a"
+    },
+    {
+      "id": "city_pin_lv4",
+      "category": "mp-worldmap",
+      "width": 256,
+      "height": 256,
+      "borderLeftBottomRightTop": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "pivot": [
+        0.5,
+        0.0625
+      ],
+      "file": "assets/multiplayer-defense/worldmap/city_pin_lv4.png",
+      "sha256": "3da3c6f64211910bbe949f5524d0a3783eb71b153d0e0482796248e717ecd061"
+    },
+    {
+      "id": "pin_flag_alert",
+      "category": "mp-worldmap",
+      "width": 96,
+      "height": 96,
+      "borderLeftBottomRightTop": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "pivot": [
+        0.5,
+        0.5
+      ],
+      "file": "assets/multiplayer-defense/worldmap/pin_flag_alert.png",
+      "sha256": "1e1cab991cf2b319320d4d788fea9649463553c2a60b9b1dc1561bb5c9aff940"
+    },
+    {
+      "id": "pin_flag_ally",
+      "category": "mp-worldmap",
+      "width": 96,
+      "height": 96,
+      "borderLeftBottomRightTop": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "pivot": [
+        0.5,
+        0.5
+      ],
+      "file": "assets/multiplayer-defense/worldmap/pin_flag_ally.png",
+      "sha256": "4675060d162a0fb000321621c289aec880f0e97f08393345edc2dd05e0045106"
+    },
+    {
+      "id": "pin_flag_self",
+      "category": "mp-worldmap",
+      "width": 96,
+      "height": 96,
+      "borderLeftBottomRightTop": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "pivot": [
+        0.5,
+        0.5
+      ],
+      "file": "assets/multiplayer-defense/worldmap/pin_flag_self.png",
+      "sha256": "bd3746f3b037d3aecaba1234fda981bc82902ce238e1de1e3786830e01cb6593"
+    },
+    {
+      "id": "world_map_bg",
+      "category": "mp-worldmap",
+      "width": 1920,
+      "height": 1080,
+      "borderLeftBottomRightTop": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "pivot": [
+        0.5,
+        0.5
+      ],
+      "file": "assets/multiplayer-defense/worldmap/world_map_bg.png",
+      "sha256": "68b0e0e30fcbb51fd9c9ad3ecef3c2ab91ad57bf7204995c83471cb0ae3dcbf8"
+    },
+    {
+      "id": "def_skill_reinforce",
+      "category": "mp-defense",
+      "width": 384,
+      "height": 384,
+      "borderLeftBottomRightTop": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "pivot": [
+        0.5,
+        0.5
+      ],
+      "file": "assets/multiplayer-defense/defense/def_skill_reinforce.png",
+      "sha256": "d844807ab15494dc98c063dfc266ce3b9a3d33892101056b6c8ac70a9ed45627"
+    },
+    {
+      "id": "def_skill_repair",
+      "category": "mp-defense",
+      "width": 384,
+      "height": 384,
+      "borderLeftBottomRightTop": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "pivot": [
+        0.5,
+        0.5
+      ],
+      "file": "assets/multiplayer-defense/defense/def_skill_repair.png",
+      "sha256": "19d6d62d77e66ff385047e6c8562632fefb4fe1b21bad8d86961d37065dd58fa"
+    },
+    {
+      "id": "def_skill_shield",
+      "category": "mp-defense",
+      "width": 384,
+      "height": 384,
+      "borderLeftBottomRightTop": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "pivot": [
+        0.5,
+        0.5
+      ],
+      "file": "assets/multiplayer-defense/defense/def_skill_shield.png",
+      "sha256": "ce107d63a1df452f8f21281ab1017e698a5f29190930411d457e91e826abd7a6"
+    },
+    {
+      "id": "def_tower_fire",
+      "category": "mp-defense",
+      "width": 384,
+      "height": 384,
+      "borderLeftBottomRightTop": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "pivot": [
+        0.5,
+        0.5
+      ],
+      "file": "assets/multiplayer-defense/defense/def_tower_fire.png",
+      "sha256": "9718305bc21a76c2c045a751347af80b8883b0da83fd6e37d9aeaf3515baaac3"
+    },
+    {
+      "id": "def_tower_thunder",
+      "category": "mp-defense",
+      "width": 384,
+      "height": 384,
+      "borderLeftBottomRightTop": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "pivot": [
+        0.5,
+        0.5
+      ],
+      "file": "assets/multiplayer-defense/defense/def_tower_thunder.png",
+      "sha256": "f6df925fb455ed33ee9224e757ce715160f006b4117dbd157497712c56779116"
+    },
+    {
+      "id": "def_tower_water",
+      "category": "mp-defense",
+      "width": 384,
+      "height": 384,
+      "borderLeftBottomRightTop": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "pivot": [
+        0.5,
+        0.5
+      ],
+      "file": "assets/multiplayer-defense/defense/def_tower_water.png",
+      "sha256": "77ed7296817fa3452105672c09bc58fcdf53901abdd61876b6118cf855d86bac"
+    },
+    {
+      "id": "defense_hp_bar_bg",
+      "category": "mp-defense",
+      "width": 360,
+      "height": 36,
+      "borderLeftBottomRightTop": [
+        16,
+        0,
+        16,
+        0
+      ],
+      "pivot": [
+        0.5,
+        0.5
+      ],
+      "file": "assets/multiplayer-defense/defense/defense_hp_bar_bg.png",
+      "sha256": "eafc501be7e68481bc0d491539e650a57f9363751c81ed96e8a8f8a09129b1a5"
+    },
+    {
+      "id": "defense_hp_bar_fill",
+      "category": "mp-defense",
+      "width": 344,
+      "height": 24,
+      "borderLeftBottomRightTop": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "pivot": [
+        0.5,
+        0.5
+      ],
+      "file": "assets/multiplayer-defense/defense/defense_hp_bar_fill.png",
+      "sha256": "38dcdcba6046218b3ca903f4a2703efdca4fa182efe088ad86dd41bfcc76be4e"
+    },
+    {
+      "id": "defense_hud_wave_bar",
+      "category": "mp-defense",
+      "width": 720,
+      "height": 120,
+      "borderLeftBottomRightTop": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "pivot": [
+        0.5,
+        0.5
+      ],
+      "file": "assets/multiplayer-defense/defense/defense_hud_wave_bar.png",
+      "sha256": "14c1d1b42e3427fa17f583c2bb7af1cccaa263dc2363c8a5e785afaa50a83a98"
+    },
+    {
+      "id": "defense_result_defeat",
+      "category": "mp-defense",
+      "width": 960,
+      "height": 240,
+      "borderLeftBottomRightTop": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "pivot": [
+        0.5,
+        0.5
+      ],
+      "file": "assets/multiplayer-defense/defense/defense_result_defeat.png",
+      "sha256": "dfb9cc2c4ef67208ca0d22a0aa1ab1a22ae245bfb484aa8e7892aa5402a325d0"
+    },
+    {
+      "id": "defense_result_victory",
+      "category": "mp-defense",
+      "width": 960,
+      "height": 240,
+      "borderLeftBottomRightTop": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "pivot": [
+        0.5,
+        0.5
+      ],
+      "file": "assets/multiplayer-defense/defense/defense_result_victory.png",
+      "sha256": "a25811f5264bc4655da39bf5d28d6ad98aeb7f3c2c3c2c6f818c555cd167c68e"
+    }
+  ],
+  "worldAssets": [
+    {
+      "assetId": "enemy_boss_01",
+      "family": "defense-enemy",
+      "category": "defense-enemy",
+      "width": 256,
+      "height": 256,
+      "pivot": [
+        0.5,
+        0.08
+      ],
+      "pixelsPerUnit": 128.0,
+      "file": "assets/multiplayer-defense/defense/enemy_boss_01.png",
+      "sha256": "634d8386f37673196e3aff4df1a8880aeef4f57eec2c221a62de14dadc20c733"
+    },
+    {
+      "assetId": "enemy_boss_02",
+      "family": "defense-enemy",
+      "category": "defense-enemy",
+      "width": 256,
+      "height": 256,
+      "pivot": [
+        0.5,
+        0.08
+      ],
+      "pixelsPerUnit": 128.0,
+      "file": "assets/multiplayer-defense/defense/enemy_boss_02.png",
+      "sha256": "846160de704bc1a4af880d8869400b22f26b213aab5ac7b4d904b5b9dde10470"
+    },
+    {
+      "assetId": "enemy_golem_01",
+      "family": "defense-enemy",
+      "category": "defense-enemy",
+      "width": 256,
+      "height": 256,
+      "pivot": [
+        0.5,
+        0.08
+      ],
+      "pixelsPerUnit": 128.0,
+      "file": "assets/multiplayer-defense/defense/enemy_golem_01.png",
+      "sha256": "02bee550e73841180d0bea249a5d47eee16997313e59ec79e4d1edee66b72a5b"
+    },
+    {
+      "assetId": "enemy_golem_02",
+      "family": "defense-enemy",
+      "category": "defense-enemy",
+      "width": 256,
+      "height": 256,
+      "pivot": [
+        0.5,
+        0.08
+      ],
+      "pixelsPerUnit": 128.0,
+      "file": "assets/multiplayer-defense/defense/enemy_golem_02.png",
+      "sha256": "6772c2f235686933490e83de4929f28073dd1571393c26bbdef004ea4ed0c415"
+    },
+    {
+      "assetId": "enemy_imp_01",
+      "family": "defense-enemy",
+      "category": "defense-enemy",
+      "width": 256,
+      "height": 256,
+      "pivot": [
+        0.5,
+        0.08
+      ],
+      "pixelsPerUnit": 128.0,
+      "file": "assets/multiplayer-defense/defense/enemy_imp_01.png",
+      "sha256": "d80bc82e3d35c89224af622a8744ae08e43578332cf60b98182878c7f2334750"
+    },
+    {
+      "assetId": "enemy_imp_02",
+      "family": "defense-enemy",
+      "category": "defense-enemy",
+      "width": 256,
+      "height": 256,
+      "pivot": [
+        0.5,
+        0.08
+      ],
+      "pixelsPerUnit": 128.0,
+      "file": "assets/multiplayer-defense/defense/enemy_imp_02.png",
+      "sha256": "20a522236e50c84a3dcd28a099f952cc3dea267b270a46a0f6886ebcebfdcb0e"
+    }
+  ]
+}
